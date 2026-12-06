@@ -45,9 +45,11 @@ const lines = handles.map((h) => {
   if (!p) { console.error('Unknown product handle "' + h + '" (library courses have no LMS id and cannot use card checkout).'); process.exit(1); }
   if (!p.lms_id) { console.error('"' + h + '" has no LMS course id in catalog.json' + (p.lms_note ? ': ' + p.lms_note : '.')); process.exit(1); }
   const seats = args.seats ? Number(args.seats) : p.variants[0].seats;
-  const v = p.variants.find((x) => x.seats === seats);
-  if (!v) { console.error(h + ' has no ' + seats + '-seat tier. Tiers: ' + p.variants.map((x) => x.seats).join(', ')); process.exit(1); }
-  return { p, seats, total: v.price, unit: Math.round(v.price / seats * 100) / 100 };
+  // The site prices LMS courses from the course page's bulk table (build.py product_tiers).
+  const row = p.lms_price && p.lms_price.bulk.find((b) => b[0] <= seats && seats <= b[1]);
+  if (!row) { console.error(h + ': no LMS bulk price for ' + seats + ' seats (run scripts/import/scrape_lms_prices.py).'); process.exit(1); }
+  const unit = row[2];
+  return { p, seats, unit, total: Math.round(unit * seats * 100) / 100 };
 });
 
 const api = (typeof args.api === 'string' ? args.api : cfg.apiBaseUrl).replace(/\/$/, '');

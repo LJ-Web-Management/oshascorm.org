@@ -143,8 +143,30 @@ def library_tiers(base, seats_list):
     return out
 
 
+def lms_per_seat(lp, seats):
+    """The LMS per-seat price for a seat count, from the course page's bulk table, or None."""
+    for lo, hi, per in lp["bulk"]:
+        if lo <= seats <= hi:
+            return per
+    return None
+
+
 def product_tiers(p):
-    return [[v["seats"], v["price"], v["compare_at"] or v["price"]] for v in p["variants"]]
+    """[[seats, total, regular], ...] for a product's seat tiers.
+
+    A product with an LMS course is priced the way hazwoper-osha.com's add_order charges it:
+    the bulk-table per-seat price x seats (regular = list price x seats), so card checkout's
+    amount check passes. A tier past the end of the LMS table is left out, since what the LMS
+    charges there is unknown. Products without an LMS course keep their Shopify prices."""
+    lp = p.get("lms_price")
+    if not lp:
+        return [[v["seats"], v["price"], v["compare_at"] or v["price"]] for v in p["variants"]]
+    out = []
+    for v in p["variants"]:
+        per = lms_per_seat(lp, v["seats"])
+        if per is not None:
+            out.append([v["seats"], cents(per * v["seats"]), cents(lp["base"] * v["seats"])])
+    return out
 
 
 def per_seat(tier):

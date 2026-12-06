@@ -117,7 +117,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/John_Martin.png?v=1723664385"
     }
    ],
-   "rating": 4.4
+   "rating": 4.4,
+   "lms_price": {
+    "base": 179.99,
+    "bulk": [
+     [
+      1,
+      1,
+      179.99
+     ],
+     [
+      2,
+      10,
+      178.19
+     ],
+     [
+      11,
+      20,
+      176.39
+     ],
+     [
+      21,
+      50,
+      174.59
+     ],
+     [
+      51,
+      100,
+      170.99
+     ],
+     [
+      101,
+      250,
+      167.39
+     ],
+     [
+      251,
+      500,
+      165.59
+     ],
+     [
+      501,
+      1000,
+      161.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "epa-spill-prevention-control-and-countermeasure-spcc-training",
@@ -236,7 +282,53 @@
     }
    ],
    "rating": 4.7,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 42.99,
+    "bulk": [
+     [
+      1,
+      1,
+      42.99
+     ],
+     [
+      2,
+      10,
+      42.56
+     ],
+     [
+      11,
+      20,
+      42.13
+     ],
+     [
+      21,
+      50,
+      41.7
+     ],
+     [
+      51,
+      100,
+      40.84
+     ],
+     [
+      101,
+      250,
+      39.98
+     ],
+     [
+      251,
+      500,
+      39.55
+     ],
+     [
+      501,
+      1000,
+      38.69
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-ansi-lockout-tagout-loto-certificate-training",
@@ -354,7 +446,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Emily_Williams.png?v=1723738451"
     }
    ],
-   "rating": 4.7
+   "rating": 4.7,
+   "lms_price": {
+    "base": 129.99,
+    "bulk": [
+     [
+      1,
+      1,
+      129.99
+     ],
+     [
+      2,
+      10,
+      128.69
+     ],
+     [
+      11,
+      20,
+      127.39
+     ],
+     [
+      21,
+      50,
+      126.09
+     ],
+     [
+      51,
+      100,
+      123.49
+     ],
+     [
+      101,
+      250,
+      120.89
+     ],
+     [
+      251,
+      500,
+      119.59
+     ],
+     [
+      501,
+      1000,
+      116.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-warehouse-safety-training",
@@ -503,7 +641,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Daniel_Mustelier.png?v=1723739478"
     }
    ],
-   "rating": 4.4
+   "rating": 4.4,
+   "lms_price": {
+    "base": 133.99,
+    "bulk": [
+     [
+      1,
+      1,
+      133.99
+     ],
+     [
+      2,
+      10,
+      132.65
+     ],
+     [
+      11,
+      20,
+      131.31
+     ],
+     [
+      21,
+      50,
+      129.97
+     ],
+     [
+      51,
+      100,
+      127.29
+     ],
+     [
+      101,
+      250,
+      124.61
+     ],
+     [
+      251,
+      500,
+      123.27
+     ],
+     [
+      501,
+      1000,
+      120.59
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-spill-prevention-and-response-safety-training",
@@ -621,7 +805,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Michael_Pratt.png?v=1723737222"
     }
    ],
-   "rating": 4.6
+   "rating": 4.6,
+   "lms_price": {
+    "base": 29.99,
+    "bulk": [
+     [
+      1,
+      1,
+      29.99
+     ],
+     [
+      2,
+      10,
+      29.69
+     ],
+     [
+      11,
+      20,
+      29.39
+     ],
+     [
+      21,
+      50,
+      29.09
+     ],
+     [
+      51,
+      100,
+      28.49
+     ],
+     [
+      101,
+      250,
+      27.89
+     ],
+     [
+      251,
+      500,
+      27.59
+     ],
+     [
+      501,
+      1000,
+      26.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "qualified-swppp-preparer-training",
@@ -740,7 +970,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Herbie_Perez.png?v=1723739478"
     }
    ],
-   "rating": 4.3
+   "rating": 4.3,
+   "lms_price": {
+    "base": 379.99,
+    "bulk": [
+     [
+      1,
+      1,
+      379.99
+     ],
+     [
+      2,
+      10,
+      376.19
+     ],
+     [
+      11,
+      20,
+      372.39
+     ],
+     [
+      21,
+      50,
+      368.59
+     ],
+     [
+      51,
+      100,
+      360.99
+     ],
+     [
+      101,
+      250,
+      353.39
+     ],
+     [
+      251,
+      500,
+      349.59
+     ],
+     [
+      501,
+      1000,
+      341.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "introduction-to-the-incident-command-system-ics-100-training",
@@ -888,7 +1164,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Michael_Pratt.png?v=1723737222"
     }
    ],
-   "rating": 4.5
+   "rating": 4.5,
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "basic-incident-command-system-for-initial-response-ics-200-training",
@@ -1006,7 +1328,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Daniel_Canas.png?v=1723644012"
     }
    ],
-   "rating": 4.7
+   "rating": 4.7,
+   "lms_price": {
+    "base": 79.99,
+    "bulk": [
+     [
+      1,
+      1,
+      79.99
+     ],
+     [
+      2,
+      10,
+      79.19
+     ],
+     [
+      11,
+      20,
+      78.39
+     ],
+     [
+      21,
+      50,
+      77.59
+     ],
+     [
+      51,
+      100,
+      75.99
+     ],
+     [
+      101,
+      250,
+      74.39
+     ],
+     [
+      251,
+      500,
+      73.59
+     ],
+     [
+      501,
+      1000,
+      71.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-workplace-violence-prevention-training",
@@ -1124,7 +1492,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Michael_Pratt.png?v=1723737222"
     }
    ],
-   "rating": 4.7
+   "rating": 4.7,
+   "lms_price": {
+    "base": 29.99,
+    "bulk": [
+     [
+      1,
+      1,
+      29.99
+     ],
+     [
+      2,
+      10,
+      29.69
+     ],
+     [
+      11,
+      20,
+      29.39
+     ],
+     [
+      21,
+      50,
+      29.09
+     ],
+     [
+      51,
+      100,
+      28.49
+     ],
+     [
+      101,
+      250,
+      27.89
+     ],
+     [
+      251,
+      500,
+      27.59
+     ],
+     [
+      501,
+      1000,
+      26.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-powered-mobile-equipment-safety-training",
@@ -1273,7 +1687,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Daniel_Mustelier.png?v=1723739478"
     }
    ],
-   "rating": 4.7
+   "rating": 4.7,
+   "lms_price": {
+    "base": 139.99,
+    "bulk": [
+     [
+      1,
+      1,
+      139.99
+     ],
+     [
+      2,
+      10,
+      138.59
+     ],
+     [
+      11,
+      20,
+      137.19
+     ],
+     [
+      21,
+      50,
+      135.79
+     ],
+     [
+      51,
+      100,
+      132.99
+     ],
+     [
+      101,
+      250,
+      130.19
+     ],
+     [
+      251,
+      500,
+      128.79
+     ],
+     [
+      501,
+      1000,
+      125.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-ground-fault-protection-gfci-safety-training-nfpa-70e-2024",
@@ -1421,7 +1881,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Mateo_Garcia.png?v=1723643767"
     }
    ],
-   "rating": 4.5
+   "rating": 4.5,
+   "lms_price": {
+    "base": 59.99,
+    "bulk": [
+     [
+      1,
+      1,
+      59.99
+     ],
+     [
+      2,
+      10,
+      59.39
+     ],
+     [
+      11,
+      20,
+      58.79
+     ],
+     [
+      21,
+      50,
+      58.19
+     ],
+     [
+      51,
+      100,
+      56.99
+     ],
+     [
+      101,
+      250,
+      55.79
+     ],
+     [
+      251,
+      500,
+      55.19
+     ],
+     [
+      501,
+      1000,
+      53.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-respiratory-protection-safety-training",
@@ -1719,7 +2225,53 @@
     }
    ],
    "rating": 4.3,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 29.99,
+    "bulk": [
+     [
+      1,
+      1,
+      29.99
+     ],
+     [
+      2,
+      10,
+      29.69
+     ],
+     [
+      11,
+      20,
+      29.39
+     ],
+     [
+      21,
+      50,
+      29.09
+     ],
+     [
+      51,
+      100,
+      28.49
+     ],
+     [
+      101,
+      250,
+      27.89
+     ],
+     [
+      251,
+      500,
+      27.59
+     ],
+     [
+      501,
+      1000,
+      26.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-driving-safety-training",
@@ -2020,7 +2572,53 @@
     }
    ],
    "rating": 4.3,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 149.99,
+    "bulk": [
+     [
+      1,
+      1,
+      149.99
+     ],
+     [
+      2,
+      10,
+      148.49
+     ],
+     [
+      11,
+      20,
+      146.99
+     ],
+     [
+      21,
+      50,
+      145.49
+     ],
+     [
+      51,
+      100,
+      142.49
+     ],
+     [
+      101,
+      250,
+      139.49
+     ],
+     [
+      251,
+      500,
+      137.99
+     ],
+     [
+      501,
+      1000,
+      134.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "cdl-entry-level-driver-training-eldt-tanker-n-endorsement",
@@ -2137,7 +2735,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/John_Rocca.png?v=1723731410"
     }
    ],
-   "rating": 4.4
+   "rating": 4.4,
+   "lms_price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "cdl-entry-level-driver-training-eldt-hazmat-and-tank-vehicle-x-endorsement",
@@ -2254,7 +2888,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Daniel_Mustelier.png?v=1723739478"
     }
    ],
-   "rating": 4.4
+   "rating": 4.4,
+   "lms_price": {
+    "base": 129.99,
+    "bulk": [
+     [
+      1,
+      1,
+      129.99
+     ],
+     [
+      2,
+      10,
+      128.69
+     ],
+     [
+      11,
+      20,
+      127.39
+     ],
+     [
+      21,
+      50,
+      126.09
+     ],
+     [
+      51,
+      100,
+      123.49
+     ],
+     [
+      101,
+      250,
+      120.89
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-cadmium-awareness-training",
@@ -2373,7 +3043,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Sheryl_Gregg.png?v=1723735481"
     }
    ],
-   "rating": 4.6
+   "rating": 4.6,
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-fall-protection-safety-training",
@@ -2491,7 +3197,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/David_Brown.png?v=1723665406"
     }
    ],
-   "rating": 4.7
+   "rating": 4.7,
+   "lms_price": {
+    "base": 59.99,
+    "bulk": [
+     [
+      1,
+      1,
+      59.99
+     ],
+     [
+      2,
+      10,
+      59.39
+     ],
+     [
+      11,
+      20,
+      58.79
+     ],
+     [
+      21,
+      50,
+      58.19
+     ],
+     [
+      51,
+      100,
+      56.99
+     ],
+     [
+      101,
+      250,
+      55.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-compressed-gas-cylinder-safety-training",
@@ -2610,7 +3352,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Maria_Garcia_d00a9c00-c357-4aec-ad01-7406c96f86fa.png?v=1723735974"
     }
    ],
-   "rating": 4.3
+   "rating": 4.3,
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-flammable-and-combustible-liquids-awareness-training",
@@ -2728,7 +3506,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Cheryl_Gomes.png?v=1723734942"
     }
    ],
-   "rating": 4.8
+   "rating": 4.8,
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-lead-awareness-training",
@@ -2847,7 +3661,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Cheryl_Gomes.png?v=1723734942"
     }
    ],
-   "rating": 4.8
+   "rating": 4.8,
+   "lms_price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      44.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "cal-osha-heat-illness-prevention-training-for-construction",
@@ -2961,7 +3811,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/John_Rocca.png?v=1723731410"
     }
    ],
-   "rating": 4.7
+   "rating": 4.7,
+   "lms_price": {
+    "base": 47.99,
+    "bulk": [
+     [
+      1,
+      1,
+      47.99
+     ],
+     [
+      2,
+      10,
+      47.51
+     ],
+     [
+      11,
+      20,
+      47.03
+     ],
+     [
+      21,
+      50,
+      46.55
+     ],
+     [
+      51,
+      100,
+      45.59
+     ],
+     [
+      101,
+      250,
+      44.63
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "dot-hazmat-transportation-general-awareness-with-function-specific-training-in-packaging-labeling",
@@ -3080,7 +3966,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/James_Martinez.png?v=1723731101"
     }
    ],
-   "rating": 4.6
+   "rating": 4.6,
+   "lms_price": {
+    "base": 158.99,
+    "bulk": [
+     [
+      1,
+      1,
+      158.99
+     ],
+     [
+      2,
+      10,
+      157.4
+     ],
+     [
+      11,
+      20,
+      155.81
+     ],
+     [
+      21,
+      50,
+      154.22
+     ],
+     [
+      51,
+      100,
+      151.04
+     ],
+     [
+      101,
+      250,
+      147.86
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "qualified-swppp-practitioner-qsp-training",
@@ -3199,7 +4121,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Herbie_Perez.png?v=1723739478"
     }
    ],
-   "rating": 4.7
+   "rating": 4.7,
+   "lms_price": {
+    "base": 379.99,
+    "bulk": [
+     [
+      1,
+      1,
+      379.99
+     ],
+     [
+      2,
+      10,
+      376.19
+     ],
+     [
+      11,
+      20,
+      372.39
+     ],
+     [
+      21,
+      50,
+      368.59
+     ],
+     [
+      51,
+      100,
+      360.99
+     ],
+     [
+      101,
+      250,
+      353.39
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-scba-awareness-and-safe-use-training",
@@ -3318,7 +4276,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Maria_Lopez.png?v=1723668168"
     }
    ],
-   "rating": 4.7
+   "rating": 4.7,
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-confined-space-supervisor-training",
@@ -3438,7 +4432,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/John_Davis.png?v=1723738451"
     }
    ],
-   "rating": 4.8
+   "rating": 4.8,
+   "lms_price": {
+    "base": 69.99,
+    "bulk": [
+     [
+      1,
+      1,
+      69.99
+     ],
+     [
+      2,
+      10,
+      69.29
+     ],
+     [
+      11,
+      20,
+      68.59
+     ],
+     [
+      21,
+      50,
+      67.89
+     ],
+     [
+      51,
+      100,
+      66.49
+     ],
+     [
+      101,
+      250,
+      65.09
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "em-385-1-1-8-hour-refresher-training-for-workers",
@@ -3556,7 +4586,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Sarah_Joness.png?v=1723735331"
     }
    ],
-   "rating": 4.4
+   "rating": 4.4,
+   "lms_price": {
+    "base": 99.99,
+    "bulk": [
+     [
+      1,
+      1,
+      99.99
+     ],
+     [
+      2,
+      10,
+      98.99
+     ],
+     [
+      11,
+      20,
+      97.99
+     ],
+     [
+      21,
+      50,
+      96.99
+     ],
+     [
+      51,
+      100,
+      94.99
+     ],
+     [
+      101,
+      250,
+      92.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "em-385-1-1-16-hour-training-for-workers",
@@ -3674,7 +4740,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Carlie_Martinez.png?v=1723739160"
     }
    ],
-   "rating": 4.3
+   "rating": 4.3,
+   "lms_price": {
+    "base": 114.99,
+    "bulk": [
+     [
+      1,
+      1,
+      114.99
+     ],
+     [
+      2,
+      10,
+      113.84
+     ],
+     [
+      11,
+      20,
+      112.69
+     ],
+     [
+      21,
+      50,
+      111.54
+     ],
+     [
+      51,
+      100,
+      109.24
+     ],
+     [
+      101,
+      250,
+      106.94
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "em-385-1-1-8-hour-refresher-training-for-site-safety-and-health-officers-sshos",
@@ -3792,7 +4894,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Sarah_Joness.png?v=1723735331"
     }
    ],
-   "rating": 4.7
+   "rating": 4.7,
+   "lms_price": {
+    "base": 99.99,
+    "bulk": [
+     [
+      1,
+      1,
+      99.99
+     ],
+     [
+      2,
+      10,
+      98.99
+     ],
+     [
+      11,
+      20,
+      97.99
+     ],
+     [
+      21,
+      50,
+      96.99
+     ],
+     [
+      51,
+      100,
+      94.99
+     ],
+     [
+      101,
+      250,
+      92.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "em-385-1-1-24-hour-training",
@@ -3911,7 +5049,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Robert_Johnson.png?v=1723665039"
     }
    ],
-   "rating": 4.3
+   "rating": 4.3,
+   "lms_price": {
+    "base": 239.99,
+    "bulk": [
+     [
+      1,
+      1,
+      239.99
+     ],
+     [
+      2,
+      10,
+      237.59
+     ],
+     [
+      11,
+      20,
+      235.19
+     ],
+     [
+      21,
+      50,
+      232.79
+     ],
+     [
+      51,
+      100,
+      227.99
+     ],
+     [
+      101,
+      250,
+      223.19
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-competent-person-for-swing-stage-suspended-scaffold-training",
@@ -4031,7 +5205,43 @@
     }
    ],
    "rating": 4.5,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-steel-erection-safety-training",
@@ -4150,7 +5360,53 @@
     }
    ],
    "rating": 4.8,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 59.99,
+    "bulk": [
+     [
+      1,
+      1,
+      59.99
+     ],
+     [
+      2,
+      10,
+      59.39
+     ],
+     [
+      11,
+      20,
+      58.79
+     ],
+     [
+      21,
+      50,
+      58.19
+     ],
+     [
+      51,
+      100,
+      56.99
+     ],
+     [
+      101,
+      250,
+      55.79
+     ],
+     [
+      251,
+      500,
+      55.19
+     ],
+     [
+      501,
+      1000,
+      53.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-excavation-trenching-and-shoring-safety-training",
@@ -4269,7 +5525,53 @@
     }
    ],
    "rating": 4.7,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 59.99,
+    "bulk": [
+     [
+      1,
+      1,
+      59.99
+     ],
+     [
+      2,
+      10,
+      59.39
+     ],
+     [
+      11,
+      20,
+      58.79
+     ],
+     [
+      21,
+      50,
+      58.19
+     ],
+     [
+      51,
+      100,
+      56.99
+     ],
+     [
+      101,
+      250,
+      55.79
+     ],
+     [
+      251,
+      500,
+      55.19
+     ],
+     [
+      501,
+      1000,
+      53.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "em-385-1-1-40-hour-training",
@@ -4389,7 +5691,43 @@
     }
    ],
    "rating": 4.6,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 349.99,
+    "bulk": [
+     [
+      1,
+      1,
+      349.99
+     ],
+     [
+      2,
+      10,
+      346.49
+     ],
+     [
+      11,
+      20,
+      342.99
+     ],
+     [
+      21,
+      50,
+      339.49
+     ],
+     [
+      51,
+      100,
+      332.49
+     ],
+     [
+      101,
+      250,
+      325.49
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-qualified-person-for-scaffolding-safety-training",
@@ -4507,7 +5845,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Abby_Lippincott.png?v=1723739611"
     }
    ],
-   "rating": 4.3
+   "rating": 4.3,
+   "lms_price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ],
+     [
+      251,
+      500,
+      147.19
+     ],
+     [
+      501,
+      1000,
+      143.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-competent-person-for-basic-rigging-and-inspection-training",
@@ -4626,7 +6010,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Isabel_Hernandez.png?v=1723731654"
     }
    ],
-   "rating": 4.7
+   "rating": 4.7,
+   "lms_price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-competent-person-for-confined-spaces-training",
@@ -4747,7 +6167,43 @@
     }
    ],
    "rating": 4.8,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-permit-required-confined-space-entry-training",
@@ -4867,7 +6323,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/David_Wilson.png?v=1723665756"
     }
    ],
-   "rating": 4.7
+   "rating": 4.7,
+   "lms_price": {
+    "base": 59.99,
+    "bulk": [
+     [
+      1,
+      1,
+      59.99
+     ],
+     [
+      2,
+      10,
+      59.39
+     ],
+     [
+      11,
+      20,
+      58.19
+     ],
+     [
+      21,
+      50,
+      56.99
+     ],
+     [
+      51,
+      100,
+      56.39
+     ],
+     [
+      101,
+      250,
+      55.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "drug-and-alcohol-abuse-prevention-training-for-construction-workers",
@@ -4985,7 +6477,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Joy_Arauz.png?v=1723739478"
     }
    ],
-   "rating": 4.4
+   "rating": 4.4,
+   "lms_price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-hazwoper-and-rcra-hazardous-waste-management-technician-safety-training",
@@ -5104,7 +6632,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/John_Smithh.png?v=1723739160"
     }
    ],
-   "rating": 4.7
+   "rating": 4.7,
+   "lms_price": {
+    "base": 349.99,
+    "bulk": [
+     [
+      1,
+      1,
+      349.99
+     ],
+     [
+      2,
+      10,
+      346.49
+     ],
+     [
+      11,
+      20,
+      342.99
+     ],
+     [
+      21,
+      50,
+      339.49
+     ],
+     [
+      51,
+      100,
+      332.49
+     ],
+     [
+      101,
+      250,
+      325.49
+     ],
+     [
+      251,
+      500,
+      321.99
+     ],
+     [
+      501,
+      1000,
+      314.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-ladder-safety-training",
@@ -5337,7 +6911,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/sARAH_TAYLOR.png?v=1723737222"
     }
    ],
-   "rating": 4.5
+   "rating": 4.5,
+   "lms_price": {
+    "base": 229.99,
+    "bulk": [
+     [
+      1,
+      1,
+      229.99
+     ],
+     [
+      2,
+      10,
+      227.69
+     ],
+     [
+      11,
+      20,
+      225.39
+     ],
+     [
+      21,
+      50,
+      223.09
+     ],
+     [
+      51,
+      100,
+      218.49
+     ],
+     [
+      101,
+      250,
+      213.89
+     ],
+     [
+      251,
+      500,
+      211.59
+     ],
+     [
+      501,
+      1000,
+      206.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "mold-awareness-prevention-and-remediation-training-for-property-management-teams",
@@ -5456,7 +7076,43 @@
     }
    ],
    "rating": 4.6,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 229.99,
+    "bulk": [
+     [
+      1,
+      1,
+      229.99
+     ],
+     [
+      2,
+      10,
+      227.69
+     ],
+     [
+      11,
+      20,
+      225.39
+     ],
+     [
+      21,
+      50,
+      223.09
+     ],
+     [
+      51,
+      100,
+      220.79
+     ],
+     [
+      101,
+      250,
+      218.49
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "hazardous-waste-manifest-training",
@@ -5574,7 +7230,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Sai_Kranthi.png?v=1723737376"
     }
    ],
-   "rating": 4.7
+   "rating": 4.7,
+   "lms_price": {
+    "base": 58.99,
+    "bulk": [
+     [
+      1,
+      1,
+      58.99
+     ],
+     [
+      2,
+      10,
+      58.4
+     ],
+     [
+      11,
+      20,
+      57.81
+     ],
+     [
+      21,
+      50,
+      57.22
+     ],
+     [
+      51,
+      100,
+      56.63
+     ],
+     [
+      101,
+      250,
+      56.04
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-competent-person-for-silica-training",
@@ -5693,7 +7385,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Emily_Johnson.png?v=1723739160"
     }
    ],
-   "rating": 4.6
+   "rating": 4.6,
+   "lms_price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "hipaa-general-awareness-training",
@@ -5811,7 +7539,44 @@
      "image": "https://oshascorm.org/cdn/shop/files/Maria_Gomez.png?v=1723738451"
     }
    ],
-   "rating": 4.3
+   "rating": 4.3,
+   "lms_price": {
+    "base": 59.99,
+    "bulk": [
+     [
+      1,
+      1,
+      59.99
+     ],
+     [
+      2,
+      10,
+      59.39
+     ],
+     [
+      11,
+      20,
+      58.79
+     ],
+     [
+      21,
+      50,
+      58.19
+     ],
+     [
+      51,
+      100,
+      56.99
+     ],
+     [
+      101,
+      250,
+      55.79
+     ]
+    ],
+    "checked": "2026-12-05",
+    "online_demand_price": 47.99
+   }
   },
   {
    "handle": "osha-machine-guarding-safety-training",
@@ -5929,7 +7694,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Bryan_Romano.png?v=1723645874"
     }
    ],
-   "rating": 4.6
+   "rating": 4.6,
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-competent-person-for-fall-protection-training",
@@ -6048,7 +7859,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Javier_Garcia.png?v=1723664576"
     }
    ],
-   "rating": 4.8
+   "rating": 4.8,
+   "lms_price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "comprehensive-hydrogen-sulfide-h2s-safety-training-for-the-oil-gas-industry",
@@ -6167,7 +8014,53 @@
     }
    ],
    "rating": 4.6,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 199.99,
+    "bulk": [
+     [
+      1,
+      1,
+      199.99
+     ],
+     [
+      2,
+      10,
+      197.99
+     ],
+     [
+      11,
+      20,
+      195.99
+     ],
+     [
+      21,
+      50,
+      193.99
+     ],
+     [
+      51,
+      100,
+      189.99
+     ],
+     [
+      101,
+      250,
+      185.99
+     ],
+     [
+      251,
+      500,
+      183.99
+     ],
+     [
+      501,
+      1000,
+      179.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-8-hour-hazwoper-and-safe-ammonia-handling-refresher-training",
@@ -6285,7 +8178,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/John_Davis.png?v=1723738451"
     }
    ],
-   "rating": 4.4
+   "rating": 4.4,
+   "lms_price": {
+    "base": 89.99,
+    "bulk": [
+     [
+      1,
+      1,
+      89.99
+     ],
+     [
+      2,
+      10,
+      89.09
+     ],
+     [
+      11,
+      20,
+      88.19
+     ],
+     [
+      21,
+      50,
+      87.29
+     ],
+     [
+      51,
+      100,
+      85.49
+     ],
+     [
+      101,
+      250,
+      83.69
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-24-hour-hazwoper-rcra-tsd-operations-training",
@@ -6399,7 +8328,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Javier_Martinez.png?v=1723664876"
     }
    ],
-   "rating": 4.6
+   "rating": 4.6,
+   "lms_price": {
+    "base": 229.99,
+    "bulk": [
+     [
+      1,
+      1,
+      229.99
+     ],
+     [
+      2,
+      10,
+      227.69
+     ],
+     [
+      11,
+      20,
+      225.39
+     ],
+     [
+      21,
+      50,
+      223.09
+     ],
+     [
+      51,
+      100,
+      218.49
+     ],
+     [
+      101,
+      250,
+      213.89
+     ],
+     [
+      251,
+      500,
+      211.59
+     ],
+     [
+      501,
+      1000,
+      206.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "back-safety-and-injury-prevention-training",
@@ -6517,7 +8492,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Diego_Garcia.png?v=1723736189"
     }
    ],
-   "rating": 4.4
+   "rating": 4.4,
+   "lms_price": {
+    "base": 29.99,
+    "bulk": [
+     [
+      1,
+      1,
+      29.99
+     ],
+     [
+      2,
+      10,
+      29.69
+     ],
+     [
+      11,
+      20,
+      29.39
+     ],
+     [
+      21,
+      50,
+      29.09
+     ],
+     [
+      51,
+      100,
+      28.49
+     ],
+     [
+      101,
+      250,
+      27.89
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-hand-and-power-tools-safety-training",
@@ -6635,7 +8646,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/John_Smithh.png?v=1723739160"
     }
    ],
-   "rating": 4.4
+   "rating": 4.4,
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-job-hazard-analysis-training",
@@ -6754,7 +8801,53 @@
     }
    ],
    "rating": 4.6,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-personal-protective-equipment-training",
@@ -6872,7 +8965,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/John_Smithh.png?v=1723739160"
     }
    ],
-   "rating": 4.4
+   "rating": 4.4,
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-process-safety-management-training",
@@ -6990,7 +9129,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Michael_Brown.png?v=1723735974"
     }
    ],
-   "rating": 4.6
+   "rating": 4.6,
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-emergency-action-plans-training",
@@ -7109,7 +9294,53 @@
     }
    ],
    "rating": 4.4,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-incident-investigation-training",
@@ -7228,7 +9459,53 @@
     }
    ],
    "rating": 4.7,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 29.99,
+    "bulk": [
+     [
+      1,
+      1,
+      29.99
+     ],
+     [
+      2,
+      10,
+      29.69
+     ],
+     [
+      11,
+      20,
+      29.39
+     ],
+     [
+      21,
+      50,
+      29.09
+     ],
+     [
+      51,
+      100,
+      28.49
+     ],
+     [
+      101,
+      250,
+      27.89
+     ],
+     [
+      251,
+      500,
+      27.59
+     ],
+     [
+      501,
+      1000,
+      26.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-30-hour-construction-industry-outreach-training-with-dol-card",
@@ -7346,7 +9623,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Javier_Garcia.png?v=1723664576"
     }
    ],
-   "rating": 4.5
+   "rating": 4.5,
+   "lms_price": {
+    "base": 189.99,
+    "bulk": [
+     [
+      1,
+      1,
+      189.99
+     ],
+     [
+      2,
+      10,
+      188.09
+     ],
+     [
+      11,
+      20,
+      186.19
+     ],
+     [
+      21,
+      50,
+      184.29
+     ],
+     [
+      51,
+      100,
+      180.49
+     ],
+     [
+      101,
+      250,
+      176.69
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-10-hour-construction-industry-outreach-training",
@@ -7464,7 +9777,39 @@
      "image": "https://oshascorm.org/cdn/shop/files/Linda_Martinez.png?v=1723818929"
     }
    ],
-   "rating": 4.3
+   "rating": 4.3,
+   "lms_price": {
+    "base": 89.99,
+    "bulk": [
+     [
+      1,
+      1,
+      89.99
+     ],
+     [
+      2,
+      10,
+      89.09
+     ],
+     [
+      11,
+      20,
+      88.19
+     ],
+     [
+      21,
+      50,
+      87.29
+     ],
+     [
+      51,
+      100,
+      85.49
+     ]
+    ],
+    "checked": "2026-12-05",
+    "online_demand_price": 59.0
+   }
   },
   {
    "handle": "cdl-entry-level-driver-training-eldt-class-b",
@@ -7582,7 +9927,53 @@
     }
    ],
    "rating": 4.6,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ],
+     [
+      251,
+      500,
+      147.19
+     ],
+     [
+      501,
+      1000,
+      143.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "cdl-entry-level-driver-training-eldt-class-b-to-class-a-upgrade",
@@ -7699,7 +10090,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Daniel_Mustelier.png?v=1723739478"
     }
    ],
-   "rating": 4.5
+   "rating": 4.5,
+   "lms_price": {
+    "base": 129.99,
+    "bulk": [
+     [
+      1,
+      1,
+      129.99
+     ],
+     [
+      2,
+      10,
+      128.69
+     ],
+     [
+      11,
+      20,
+      127.39
+     ],
+     [
+      21,
+      50,
+      126.09
+     ],
+     [
+      51,
+      100,
+      123.49
+     ],
+     [
+      101,
+      250,
+      120.89
+     ],
+     [
+      251,
+      500,
+      119.59
+     ],
+     [
+      501,
+      1000,
+      116.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "cdl-entry-level-driver-training-eldt-class-a",
@@ -7817,7 +10254,54 @@
     }
    ],
    "rating": 4.6,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ],
+     [
+      251,
+      500,
+      147.19
+     ],
+     [
+      501,
+      1000,
+      143.99
+     ]
+    ],
+    "checked": "2026-12-05",
+    "online_demand_price": 129.99
+   }
   },
   {
    "handle": "cdl-entry-level-driver-training-eldt-school-bus-s-endorsement",
@@ -7930,7 +10414,53 @@
     }
    ],
    "rating": 4.5,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 79.99,
+    "bulk": [
+     [
+      1,
+      1,
+      79.99
+     ],
+     [
+      2,
+      10,
+      79.19
+     ],
+     [
+      11,
+      20,
+      78.39
+     ],
+     [
+      21,
+      50,
+      77.59
+     ],
+     [
+      51,
+      100,
+      75.99
+     ],
+     [
+      101,
+      250,
+      74.39
+     ],
+     [
+      251,
+      500,
+      73.59
+     ],
+     [
+      501,
+      1000,
+      71.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "cdl-entry-level-driver-training-eldt-passenger-p-endorsement",
@@ -8048,7 +10578,53 @@
     }
    ],
    "rating": 4.7,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 79.99,
+    "bulk": [
+     [
+      1,
+      1,
+      79.99
+     ],
+     [
+      2,
+      10,
+      79.19
+     ],
+     [
+      11,
+      20,
+      78.39
+     ],
+     [
+      21,
+      50,
+      77.59
+     ],
+     [
+      51,
+      100,
+      75.99
+     ],
+     [
+      101,
+      250,
+      74.39
+     ],
+     [
+      251,
+      500,
+      73.59
+     ],
+     [
+      501,
+      1000,
+      71.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-competent-person-for-fall-protection-training-refresher",
@@ -8286,7 +10862,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Emily_Williams.png?v=1723738451"
     }
    ],
-   "rating": 4.7
+   "rating": 4.7,
+   "lms_price": {
+    "base": 124.99,
+    "bulk": [
+     [
+      1,
+      1,
+      124.99
+     ],
+     [
+      2,
+      10,
+      123.74
+     ],
+     [
+      11,
+      20,
+      122.49
+     ],
+     [
+      21,
+      50,
+      121.24
+     ],
+     [
+      51,
+      100,
+      118.74
+     ],
+     [
+      101,
+      250,
+      116.24
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-hexavalent-chromium-awareness-training",
@@ -8405,7 +11017,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Casey_Gunnell.png?v=1723734456"
     }
    ],
-   "rating": 4.4
+   "rating": 4.4,
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "rcra-hazardous-waste-generator-training",
@@ -8523,7 +11171,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Carlie_Martinez.png?v=1723739160"
     }
    ],
-   "rating": 4.5
+   "rating": 4.5,
+   "lms_price": {
+    "base": 134.99,
+    "bulk": [
+     [
+      1,
+      1,
+      134.99
+     ],
+     [
+      2,
+      10,
+      133.64
+     ],
+     [
+      11,
+      20,
+      132.29
+     ],
+     [
+      21,
+      50,
+      130.94
+     ],
+     [
+      51,
+      100,
+      128.24
+     ],
+     [
+      101,
+      250,
+      125.54
+     ],
+     [
+      251,
+      500,
+      124.19
+     ],
+     [
+      501,
+      1000,
+      121.49
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-welding-cutting-and-brazing-for-construction-training",
@@ -8641,7 +11335,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Michael_Pratt.png?v=1723737222"
     }
    ],
-   "rating": 4.7
+   "rating": 4.7,
+   "lms_price": {
+    "base": 29.99,
+    "bulk": [
+     [
+      1,
+      1,
+      29.99
+     ],
+     [
+      2,
+      10,
+      29.69
+     ],
+     [
+      11,
+      20,
+      29.39
+     ],
+     [
+      21,
+      50,
+      29.09
+     ],
+     [
+      51,
+      100,
+      28.49
+     ],
+     [
+      101,
+      250,
+      27.89
+     ],
+     [
+      251,
+      500,
+      27.59
+     ],
+     [
+      501,
+      1000,
+      26.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-pallet-jack-safety-training",
@@ -8759,7 +11499,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Cheryl_Gomes.png?v=1723734942"
     }
    ],
-   "rating": 4.4
+   "rating": 4.4,
+   "lms_price": {
+    "base": 69.99,
+    "bulk": [
+     [
+      1,
+      1,
+      69.99
+     ],
+     [
+      2,
+      10,
+      69.29
+     ],
+     [
+      11,
+      20,
+      68.59
+     ],
+     [
+      21,
+      50,
+      67.89
+     ],
+     [
+      51,
+      100,
+      66.49
+     ],
+     [
+      101,
+      250,
+      65.09
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-lockout-tagout-loto-training",
@@ -8878,7 +11654,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Mark_Stevenson.png?v=1723735113"
     }
    ],
-   "rating": 4.8
+   "rating": 4.8,
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-fire-safety-training",
@@ -8996,7 +11818,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Shawn_Brown.png?v=1723732113"
     }
    ],
-   "rating": 4.7
+   "rating": 4.7,
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-confined-space-awareness-training",
@@ -9111,7 +11979,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/John_Rocca.png?v=1723731410"
     }
    ],
-   "rating": 4.4
+   "rating": 4.4,
+   "lms_price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-scaffolding-erection-and-inspection-training-for-competent-person",
@@ -9231,7 +12135,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Sarah_Joness.png?v=1723735331"
     }
    ],
-   "rating": 4.7
+   "rating": 4.7,
+   "lms_price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-hydrogen-sulfide-awareness-training",
@@ -9381,7 +12321,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Natalia_Rodriguez.png?v=1723734676"
     }
    ],
-   "rating": 4.6
+   "rating": 4.6,
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-bloodborne-pathogens-training",
@@ -9500,7 +12486,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Anton_Chawis.png?v=1723668803"
     }
    ],
-   "rating": 4.4
+   "rating": 4.4,
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-silica-awareness-training",
@@ -9619,7 +12641,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Maria_Garcia_d00a9c00-c357-4aec-ad01-7406c96f86fa.png?v=1723735974"
     }
    ],
-   "rating": 4.5
+   "rating": 4.5,
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "hazard-communication-hazcom-with-the-globally-harmonized-system-ghs-training",
@@ -9737,7 +12805,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Jose_Rodriguez.png?v=1723662554"
     }
    ],
-   "rating": 4.3
+   "rating": 4.3,
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-300-recordkeeping-and-reporting-training",
@@ -9856,7 +12960,53 @@
     }
    ],
    "rating": 4.5,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-scaffolding-safety-training",
@@ -9971,7 +13121,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Sheryl_Gregg.png?v=1723735481"
     }
    ],
-   "rating": 4.5
+   "rating": 4.5,
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-asbestos-awareness-training",
@@ -10086,7 +13272,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Maria_Lopez.png?v=1723668168"
     }
    ],
-   "rating": 4.5
+   "rating": 4.5,
+   "lms_price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ],
+     [
+      251,
+      500,
+      45.99
+     ],
+     [
+      501,
+      1000,
+      44.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-forklift-safety-training",
@@ -10205,7 +13437,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Jason_Ayers.png?v=1723732301"
     }
    ],
-   "rating": 4.4
+   "rating": 4.4,
+   "lms_price": {
+    "base": 59.99,
+    "bulk": [
+     [
+      1,
+      1,
+      59.99
+     ],
+     [
+      2,
+      10,
+      59.39
+     ],
+     [
+      11,
+      20,
+      58.79
+     ],
+     [
+      21,
+      50,
+      58.19
+     ],
+     [
+      51,
+      100,
+      56.99
+     ],
+     [
+      101,
+      250,
+      55.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "mold-inspector-certification-for-prevention-remediation-and-removal-training",
@@ -10324,7 +13592,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Robert_Tyson.png?v=1723663995"
     }
    ],
-   "rating": 4.8
+   "rating": 4.8,
+   "lms_price": {
+    "base": 329.99,
+    "bulk": [
+     [
+      1,
+      1,
+      329.99
+     ],
+     [
+      2,
+      10,
+      326.69
+     ],
+     [
+      11,
+      20,
+      313.49
+     ],
+     [
+      21,
+      50,
+      296.99
+     ],
+     [
+      51,
+      100,
+      280.49
+     ],
+     [
+      101,
+      250,
+      263.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "ergonomics-safety-training",
@@ -10442,7 +13746,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Lisa_Lookebill.png?v=1723662203"
     }
    ],
-   "rating": 4.7
+   "rating": 4.7,
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "mold-prevention-and-remediation-awareness-training",
@@ -10560,7 +13900,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Linda_Adams.png?v=1723664218"
     }
    ],
-   "rating": 4.6
+   "rating": 4.6,
+   "lms_price": {
+    "base": 59.99,
+    "bulk": [
+     [
+      1,
+      1,
+      59.99
+     ],
+     [
+      2,
+      10,
+      59.39
+     ],
+     [
+      11,
+      20,
+      58.79
+     ],
+     [
+      21,
+      50,
+      58.19
+     ],
+     [
+      51,
+      100,
+      56.99
+     ],
+     [
+      101,
+      250,
+      55.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-8-hour-hazwoper-supervisor-refresher-training",
@@ -10678,7 +14054,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/David_Miller.png?v=1723665565"
     }
    ],
-   "rating": 4.3
+   "rating": 4.3,
+   "lms_price": {
+    "base": 69.99,
+    "bulk": [
+     [
+      1,
+      1,
+      69.99
+     ],
+     [
+      2,
+      10,
+      69.29
+     ],
+     [
+      11,
+      20,
+      68.59
+     ],
+     [
+      21,
+      50,
+      67.89
+     ],
+     [
+      51,
+      100,
+      66.49
+     ],
+     [
+      101,
+      250,
+      65.09
+     ],
+     [
+      251,
+      500,
+      64.39
+     ],
+     [
+      501,
+      1000,
+      62.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-competent-person-for-excavation-trenching-and-shoring-training",
@@ -10799,7 +14221,43 @@
     }
    ],
    "rating": 4.3,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-aerial-and-scissor-lift-safety-training",
@@ -10918,7 +14376,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Daniel_Donaldson.png?v=1723667547"
     }
    ],
-   "rating": 4.4
+   "rating": 4.4,
+   "lms_price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "electrical-safety-training-nfpa-70e",
@@ -11036,7 +14530,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Jack_Sumner.png?v=1723647649"
     }
    ],
-   "rating": 4.6
+   "rating": 4.6,
+   "lms_price": {
+    "base": 59.99,
+    "bulk": [
+     [
+      1,
+      1,
+      59.99
+     ],
+     [
+      2,
+      10,
+      59.39
+     ],
+     [
+      11,
+      20,
+      58.79
+     ],
+     [
+      21,
+      50,
+      58.19
+     ],
+     [
+      51,
+      100,
+      56.99
+     ],
+     [
+      101,
+      250,
+      55.79
+     ],
+     [
+      251,
+      500,
+      55.19
+     ],
+     [
+      501,
+      1000,
+      53.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "pandemic-awareness-preparedness-and-response-training",
@@ -11154,7 +14694,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Peter_Powell.png?v=1723737376"
     }
    ],
-   "rating": 4.5
+   "rating": 4.5,
+   "lms_price": {
+    "base": 19.99,
+    "bulk": [
+     [
+      1,
+      1,
+      19.99
+     ],
+     [
+      2,
+      10,
+      19.79
+     ],
+     [
+      11,
+      20,
+      19.59
+     ],
+     [
+      21,
+      50,
+      19.39
+     ],
+     [
+      51,
+      100,
+      18.99
+     ],
+     [
+      101,
+      250,
+      18.59
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-8-hour-hazwoper-annual-refresher-rcra-tsd-operations-training",
@@ -11272,7 +14848,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Carie_Keegan.png?v=1723665247"
     }
    ],
-   "rating": 4.4
+   "rating": 4.4,
+   "lms_price": {
+    "base": 89.99,
+    "bulk": [
+     [
+      1,
+      1,
+      89.99
+     ],
+     [
+      2,
+      10,
+      89.09
+     ],
+     [
+      11,
+      20,
+      88.19
+     ],
+     [
+      21,
+      50,
+      87.29
+     ],
+     [
+      51,
+      100,
+      85.49
+     ],
+     [
+      101,
+      250,
+      83.69
+     ],
+     [
+      251,
+      500,
+      82.79
+     ],
+     [
+      501,
+      1000,
+      80.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "arc-flash-safety-training-nfpa-70e",
@@ -11391,7 +15013,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Brenda_Hollander.png?v=1723642475"
     }
    ],
-   "rating": 4.7
+   "rating": 4.7,
+   "lms_price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ],
+     [
+      251,
+      500,
+      45.99
+     ],
+     [
+      501,
+      1000,
+      44.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-8-hour-hazwoper-supervisor-training",
@@ -11509,7 +15177,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/David_Wilson.png?v=1723665756"
     }
    ],
-   "rating": 4.4
+   "rating": 4.4,
+   "lms_price": {
+    "base": 69.99,
+    "bulk": [
+     [
+      1,
+      1,
+      69.99
+     ],
+     [
+      2,
+      10,
+      69.29
+     ],
+     [
+      11,
+      20,
+      68.59
+     ],
+     [
+      21,
+      50,
+      67.89
+     ],
+     [
+      51,
+      100,
+      66.49
+     ],
+     [
+      101,
+      250,
+      65.09
+     ],
+     [
+      251,
+      500,
+      64.39
+     ],
+     [
+      501,
+      1000,
+      62.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-40-hour-hazwoper-training-29-cfr-1910-120",
@@ -11628,7 +15342,49 @@
      "image": "https://oshascorm.org/cdn/shop/files/Robert_Johnson.png?v=1723665039"
     }
    ],
-   "rating": 4.6
+   "rating": 4.6,
+   "lms_price": {
+    "base": 249.99,
+    "bulk": [
+     [
+      1,
+      1,
+      249.99
+     ],
+     [
+      2,
+      10,
+      237.49
+     ],
+     [
+      11,
+      15,
+      234.99
+     ],
+     [
+      16,
+      20,
+      232.49
+     ],
+     [
+      21,
+      50,
+      224.99
+     ],
+     [
+      51,
+      100,
+      212.49
+     ],
+     [
+      101,
+      250,
+      199.99
+     ]
+    ],
+    "checked": "2026-12-05",
+    "online_demand_price": 249.0
+   }
   },
   {
    "handle": "dot-hazmat-function-specific-training-packaging",
@@ -11746,7 +15502,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Robert_Walker.png?v=1723645522"
     }
    ],
-   "rating": 4.8
+   "rating": 4.8,
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-8-hour-hazwoper-refresher-training-29-cfr-1910-120",
@@ -11864,7 +15666,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/David_Brown.png?v=1723665406"
     }
    ],
-   "rating": 4.4
+   "rating": 4.4,
+   "lms_price": {
+    "base": 59.99,
+    "bulk": [
+     [
+      1,
+      1,
+      59.99
+     ],
+     [
+      2,
+      10,
+      59.39
+     ],
+     [
+      11,
+      20,
+      58.79
+     ],
+     [
+      21,
+      50,
+      58.19
+     ],
+     [
+      51,
+      100,
+      56.99
+     ],
+     [
+      101,
+      250,
+      55.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-24-hour-hazwoper-training-29-cfr-1910-120",
@@ -11982,7 +15820,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/John_Martin.png?v=1723664385"
     }
    ],
-   "rating": 4.4
+   "rating": 4.4,
+   "lms_price": {
+    "base": 169.99,
+    "bulk": [
+     [
+      1,
+      1,
+      169.99
+     ],
+     [
+      2,
+      10,
+      168.29
+     ],
+     [
+      11,
+      20,
+      166.59
+     ],
+     [
+      21,
+      50,
+      164.89
+     ],
+     [
+      51,
+      100,
+      161.49
+     ],
+     [
+      101,
+      250,
+      158.09
+     ],
+     [
+      251,
+      500,
+      156.39
+     ],
+     [
+      501,
+      1000,
+      152.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "cdl-entry-level-driver-training-eldt-hazmat-h-endorsement",
@@ -12096,7 +15980,43 @@
     }
    ],
    "rating": 4.3,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 79.99,
+    "bulk": [
+     [
+      1,
+      1,
+      79.99
+     ],
+     [
+      2,
+      10,
+      79.19
+     ],
+     [
+      11,
+      20,
+      78.39
+     ],
+     [
+      21,
+      50,
+      77.59
+     ],
+     [
+      51,
+      100,
+      75.99
+     ],
+     [
+      101,
+      250,
+      74.39
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "8-hour-hazwoper-incident-command-training",
@@ -12214,7 +16134,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Sarah_John.png?v=1723818930"
     }
    ],
-   "rating": 4.5
+   "rating": 4.5,
+   "lms_price": {
+    "base": 199.99,
+    "bulk": [
+     [
+      1,
+      1,
+      199.99
+     ],
+     [
+      2,
+      10,
+      197.99
+     ],
+     [
+      11,
+      20,
+      195.99
+     ],
+     [
+      21,
+      50,
+      193.99
+     ],
+     [
+      51,
+      100,
+      189.99
+     ],
+     [
+      101,
+      250,
+      185.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "dot-hazmat-carrier-requirements-rail",
@@ -12332,7 +16288,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Christina_Jose.png?v=1723644493"
     }
    ],
-   "rating": 4.5
+   "rating": 4.5,
+   "lms_price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ],
+     [
+      251,
+      500,
+      45.99
+     ],
+     [
+      501,
+      1000,
+      44.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "dot-hazmat-transportation-advanced-general-awareness-training",
@@ -12450,7 +16452,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Dennis_Kuyper.png?v=1723647356"
     }
    ],
-   "rating": 4.5
+   "rating": 4.5,
+   "lms_price": {
+    "base": 290.99,
+    "bulk": [
+     [
+      1,
+      1,
+      290.99
+     ],
+     [
+      2,
+      10,
+      288.08
+     ],
+     [
+      11,
+      20,
+      285.17
+     ],
+     [
+      21,
+      50,
+      282.26
+     ],
+     [
+      51,
+      100,
+      276.44
+     ],
+     [
+      101,
+      250,
+      270.62
+     ],
+     [
+      251,
+      500,
+      267.71
+     ],
+     [
+      501,
+      1000,
+      261.89
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "shipping-lithium-batteries-fully-regulated-and-excepted-cells-and-batteries-training-u-s-dot-icao-iata-imo-imdg",
@@ -12570,7 +16618,43 @@
     }
    ],
    "rating": 4.5,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 299.99,
+    "bulk": [
+     [
+      1,
+      1,
+      299.99
+     ],
+     [
+      2,
+      10,
+      296.99
+     ],
+     [
+      11,
+      20,
+      293.99
+     ],
+     [
+      21,
+      50,
+      290.99
+     ],
+     [
+      51,
+      100,
+      284.99
+     ],
+     [
+      101,
+      250,
+      278.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "lithium-batteries-awareness-training",
@@ -12689,7 +16773,43 @@
     }
    ],
    "rating": 4.3,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "dot-hazmat-function-specific-training-security-awareness",
@@ -12808,7 +16928,53 @@
     }
    ],
    "rating": 4.3,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "dot-hazmat-carrier-requirements-air-iata",
@@ -12927,7 +17093,53 @@
     }
    ],
    "rating": 4.7,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ],
+     [
+      251,
+      500,
+      45.99
+     ],
+     [
+      501,
+      1000,
+      44.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "dot-hazmat-carrier-requirements-highway",
@@ -13046,7 +17258,53 @@
     }
    ],
    "rating": 4.6,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ],
+     [
+      251,
+      500,
+      45.99
+     ],
+     [
+      501,
+      1000,
+      44.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "dot-hazmat-function-specific-training-labeling",
@@ -13164,7 +17422,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Nick_Bosse.png?v=1723645134"
     }
    ],
-   "rating": 4.6
+   "rating": 4.6,
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "shipping-lithium-batteries-excepted-cells-and-batteries-u-s-dot-icao-iata-imo-imdg",
@@ -13282,7 +17586,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Alice_Brown.png?v=1723739300"
     }
    ],
-   "rating": 4.3
+   "rating": 4.3,
+   "lms_price": {
+    "base": 169.99,
+    "bulk": [
+     [
+      1,
+      1,
+      169.99
+     ],
+     [
+      2,
+      10,
+      168.29
+     ],
+     [
+      11,
+      20,
+      166.59
+     ],
+     [
+      21,
+      50,
+      164.89
+     ],
+     [
+      51,
+      100,
+      161.49
+     ],
+     [
+      101,
+      250,
+      158.09
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "dot-hazmat-function-specific-training-shipping-papers",
@@ -13401,7 +17741,53 @@
     }
    ],
    "rating": 4.4,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "dot-hazmat-carrier-requirements-vessel",
@@ -13639,7 +18025,43 @@
     }
    ],
    "rating": 4.4,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 169.99,
+    "bulk": [
+     [
+      1,
+      1,
+      169.99
+     ],
+     [
+      2,
+      10,
+      168.29
+     ],
+     [
+      11,
+      20,
+      166.59
+     ],
+     [
+      21,
+      50,
+      164.89
+     ],
+     [
+      51,
+      100,
+      161.49
+     ],
+     [
+      101,
+      250,
+      158.09
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "dot-hazmat-function-specific-training-placarding",
@@ -13757,7 +18179,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Liza_Greene.png?v=1723645706"
     }
    ],
-   "rating": 4.4
+   "rating": 4.4,
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "dot-hazmat-function-specific-training-markings",
@@ -13875,7 +18343,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/James_Snead.png?v=1723645356"
     }
    ],
-   "rating": 4.3
+   "rating": 4.3,
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "dot-hazmat-transportation-general-awareness-training",
@@ -13994,7 +18508,43 @@
     }
    ],
    "rating": 4.8,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 99.99,
+    "bulk": [
+     [
+      1,
+      1,
+      99.99
+     ],
+     [
+      2,
+      10,
+      98.99
+     ],
+     [
+      11,
+      20,
+      97.99
+     ],
+     [
+      21,
+      50,
+      96.99
+     ],
+     [
+      51,
+      100,
+      94.99
+     ],
+     [
+      101,
+      250,
+      92.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "purging-and-piping-strategies-for-ammonia-refrigeration-systems-training",
@@ -14113,7 +18663,43 @@
     }
    ],
    "rating": 4.5,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 59.99,
+    "bulk": [
+     [
+      1,
+      1,
+      59.99
+     ],
+     [
+      2,
+      10,
+      59.39
+     ],
+     [
+      11,
+      20,
+      58.79
+     ],
+     [
+      21,
+      50,
+      58.19
+     ],
+     [
+      51,
+      100,
+      56.99
+     ],
+     [
+      101,
+      250,
+      55.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "design-and-operation-of-ammonia-evaporators-condensers-and-controls-training",
@@ -14231,7 +18817,43 @@
      "image": "https://oshascorm.org/cdn/shop/files/Daniel_Canas.png?v=1723644012"
     }
    ],
-   "rating": 4.7
+   "rating": 4.7,
+   "lms_price": {
+    "base": 79.99,
+    "bulk": [
+     [
+      1,
+      1,
+      79.99
+     ],
+     [
+      2,
+      10,
+      79.19
+     ],
+     [
+      11,
+      20,
+      78.39
+     ],
+     [
+      21,
+      50,
+      77.59
+     ],
+     [
+      51,
+      100,
+      75.99
+     ],
+     [
+      101,
+      250,
+      74.39
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "essentials-of-ammonia-positive-displacement-compressors-training",
@@ -14350,7 +18972,43 @@
     }
    ],
    "rating": 4.6,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 79.99,
+    "bulk": [
+     [
+      1,
+      1,
+      79.99
+     ],
+     [
+      2,
+      10,
+      79.19
+     ],
+     [
+      11,
+      20,
+      78.39
+     ],
+     [
+      21,
+      50,
+      77.59
+     ],
+     [
+      51,
+      100,
+      75.99
+     ],
+     [
+      101,
+      250,
+      74.39
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "ammonia-refrigeration-basics-and-safety-awareness-training",
@@ -14469,7 +19127,43 @@
     }
    ],
    "rating": 4.6,
-   "video_media": true
+   "video_media": true,
+   "lms_price": {
+    "base": 89.99,
+    "bulk": [
+     [
+      1,
+      1,
+      89.99
+     ],
+     [
+      2,
+      10,
+      89.09
+     ],
+     [
+      11,
+      20,
+      88.19
+     ],
+     [
+      21,
+      50,
+      87.29
+     ],
+     [
+      51,
+      100,
+      85.49
+     ],
+     [
+      101,
+      250,
+      83.69
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "dot-hazmat-function-specific-training-the-hazmat-table",
@@ -14587,7 +19281,53 @@
      "image": "https://oshascorm.org/cdn/shop/files/Leon_Van.png?v=1723646124"
     }
    ],
-   "rating": 4.5
+   "rating": 4.5,
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   }
  ],
  "collections": [

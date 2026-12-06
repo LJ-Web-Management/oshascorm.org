@@ -34,8 +34,17 @@ copied into `docs/images` and `docs/fonts`; no page loads anything from Shopify.
 
 ## Prices
 
-- **Products**: each seat tier's price is the Shopify variant price (`catalog.json` →
-  `products[].variants`, `price` and `compare_at`). Edit them there.
+- **Products with an LMS course (116)**: priced the way hazwoper-osha.com's `add_order`
+  charges, so card checkout's total is the amount charged. Each LMS course page has a "Bulk
+  Buying" box (list price less 1% at 2-10 seats, 2% at 11-20, 3% at 21-50, 5% at 51-100, 7% at
+  101-250, 8% at 251-500 for most courses; a few courses differ). `scripts/import/scrape_lms_prices.py`
+  copies it into `products[].lms_price`; `product_tiers()` in `build.py` makes each tier
+  per-seat price x seats, with list price x seats as the struck-through regular price. A tier
+  past the end of a course's table is left out (OSHA 10-Hour Construction: 150 and 200 seats).
+  Re-run the scraper when LMS prices change. Since 5 Dec 2026, replacing the Shopify prices
+  (which capped every course at $12,000 for 200 seats).
+- **Products without an LMS course (5, listed below)**: the Shopify variant price
+  (`products[].variants`, `price` and `compare_at`); these go by order request.
 - **Course library**: computed from each course's `base_price` with the formula the Shopify
   library page ran (`library_tiers()` in `scripts/build.py`): a 10-seat starting discount by price band,
   then a straight line down to the 200-seat subtotal, capped at $12,000. The per-seat price is
@@ -61,17 +70,15 @@ packages (`scripts/assets/checkout.js`):
 
 `checkoutMode` in `scripts/assets/config.js` picks the mode:
 
-- `'request'` (**the setting today**): checkout writes the full order (courses, seat tiers, prices,
+- `'request'`: checkout writes the full order (courses, seat tiers, prices,
   LMS course ids, SKUs, SCORM version, LMS, contact) into an email to info@oshascorm.org. Nothing
   is charged; the team invoices and sends the SCORM ZIP. This needs no backend change.
-- `'card'`: the flow above. Carts containing a course without an LMS id (every library course,
-  and five products, below) still go by request.
+- `'card'` (**the setting since 5 Dec 2026**): the flow above. Carts containing a course
+  without an LMS id (every library course, and five products, below) still go by request.
 
-**Before switching to `'card'`**, hazwoper-osha.com's `add_order` must (a) accept a SCORM order,
-(b) charge the seat-tier price rather than the online course price × seats with the online bulk
-discount (they differ a lot: NORM Worker Safety at 200 seats is $12,000 here and about $33,500 at
-online pricing), and (c) send the SCORM package download link. Check with a dry run, then one live
-test order:
+To check what `add_order` does with an order (accepts it, the amount it charges), run a dry
+run, then, only when needed, one live test order. The open question is delivery: whether
+hazwoper-osha.com sends the SCORM package download link for an `order_type: "scorm"` order.
 
 ```bash
 node scripts/test_lms_order.js --item norm-worker-safety-training --seats 25 --email you+test@example.com          # prints the requests
@@ -86,10 +93,16 @@ secrets are never printed.
 `add_new_user` returned `checkout_token` (the JWT) and user 32111; `add_order` with the Bearer
 token accepted `order_type: "scorm"` and created LMS order **84847**; but the PaymentIntent asks
 **$4,364.75** (LMS price $174.59 × 25) instead of the **$4,274.76** seat-tier total. So (a) works
-and (b) does not yet: the API ignores `unit_price` / `line_total` / `expected_total`. Card mode
-stays off until hazwoper-osha.com charges the seat-tier total; with it on today, the amount
-guard would stop every order whose tier price differs from the LMS price. Order 84847 is a test
-(pending, never charged) and can be deleted in the LMS admin.
+and (b) does not yet: the API ignores `unit_price` / `line_total` / `expected_total`. The site
+was then switched to LMS pricing (see Prices), which makes that order $4,364.75 on the page as
+well, and card mode was turned on. Order 84847 is a test (pending, never charged) and can be
+deleted in the LMS admin.
+
+Four courses show a different `online_demand_price` in their LMS record than the list price
+their bulk table is built from (HIPAA General Awareness, OSHA 10-Hour Construction, CDL ELDT
+Class A, OSHA 40-Hour HAZWOPER). The test order used a course where they are equal; if
+`add_order` charges those four from `online_demand_price`, the amount guard stops the payment
+and offers the order as a request.
 
 ## LMS course ids
 
