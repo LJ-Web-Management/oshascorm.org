@@ -149,6 +149,13 @@ and policy pages). Shopify answers bot checks to fast or browser-like requests: 
 plain `curl/8.4` user agent, about one request a second, and re-fetch any page whose body says
 "Verifying your connection". After the store closes, `catalog.json` is the source of truth.
 
+`catalog.json` has copy fixes that Shopify lacks, so a rebuild from a scrape undoes them. Four
+products' Course Objective tabs named another course: Fall Protection, Cadmium Awareness, DOT
+Hazmat General Awareness (Packaging & Labeling) and SCBA Awareness. The 8-Hour HAZWOPER
+Supervisor description named the refresher. All now name their own course. Still wrong: OSHA
+Qualified Person for Scaffolding's Course Objective tab is the Basic Rigging course's (its
+name and its objectives), so it needs new text, not a name fix.
+
 ## Moving the domain (oshascorm.org from Shopify to GitHub Pages)
 
 oshascorm.org's DNS is at Cloudflare (registrar GoDaddy). Today the apex points at Shopify
