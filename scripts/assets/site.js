@@ -1,4 +1,5 @@
-// oshascorm.org: navigation, course tabs, seat picker, listings, directory, cart page, contact form.
+// oshascorm.org: header search and menu, hero slideshow, carousels, course tabs, seat picker,
+// modals, collection filters / sort / pagination, cart page.
 document.addEventListener('DOMContentLoaded', function () {
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
@@ -8,31 +9,79 @@ document.addEventListener('DOMContentLoaded', function () {
   // The site's path prefix ("/oshascorm.org" on the github.io address, "" on oshascorm.org); build.py sets it.
   var B = (window.OSC_CONFIG && window.OSC_CONFIG.basePath) || '';
 
-  // ---------------------------------------------------------------- navigation
+  // ---------------------------------------------------------------- header
   var toggle = $('#navToggle'), nav = $('#mainNav');
-  if (toggle && nav) {
-    toggle.addEventListener('click', function () {
-      var open = nav.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-    });
-  }
-  $$('.menu-btn').forEach(function (btn) {
-    btn.addEventListener('click', function (e) {
-      e.stopPropagation();
-      var open = btn.getAttribute('aria-expanded') !== 'true';
-      $$('.menu-btn').forEach(function (b) { b.setAttribute('aria-expanded', 'false'); });
-      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  if (toggle && nav) toggle.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  var drawer = $('#searchDrawer');
+  $$('[data-search-toggle]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      if (!drawer) return;
+      e.preventDefault();
+      drawer.hidden = !drawer.hidden;
+      if (!drawer.hidden) $('input', drawer).focus();
     });
   });
+  $$('[data-search-close]').forEach(function (b) { b.addEventListener('click', function () { drawer.hidden = true; }); });
+
+  // ---------------------------------------------------------------- modals (guarantee, video)
+  var openModal = function (m) { m.hidden = false; document.body.style.overflow = 'hidden'; };
+  var closeModal = function (m) {
+    m.hidden = true; document.body.style.overflow = '';
+    $$('video', m).forEach(function (v) { v.pause(); });
+    if (m.hasAttribute('data-temp')) m.remove();
+  };
   document.addEventListener('click', function (e) {
-    if (!e.target.closest('.has-menu')) $$('.menu-btn').forEach(function (b) { b.setAttribute('aria-expanded', 'false'); });
+    var opener = e.target.closest('[data-open-modal]');
+    if (opener) { var m = document.getElementById(opener.getAttribute('data-open-modal')); if (m) openModal(m); return; }
+    var modal = e.target.closest('.modal');
+    if (modal && (e.target === modal || e.target.closest('[data-close-modal]'))) closeModal(modal);
   });
   document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') $$('.menu-btn').forEach(function (b) { b.setAttribute('aria-expanded', 'false'); });
+    if (e.key === 'Escape') $$('.modal').forEach(function (m) { if (!m.hidden) closeModal(m); });
+  });
+  $$('[data-video]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var m = document.createElement('div');
+      m.className = 'modal'; m.setAttribute('data-temp', ''); m.setAttribute('role', 'dialog'); m.setAttribute('aria-modal', 'true');
+      m.innerHTML = '<div class="modal-box"><button type="button" class="modal-close" data-close-modal aria-label="Close">&times;</button>' +
+        '<video controls autoplay playsinline src="' + esc(a.getAttribute('href')) + '"></video></div>';
+      document.body.appendChild(m);
+      openModal(m);
+    });
+  });
+
+  // ---------------------------------------------------------------- hero slideshow (no autoplay, as on Shopify)
+  $$('[data-slideshow]').forEach(function (show) {
+    var track = $('.slides', show), slides = $$('.slide', show), dots = $$('.slide-dots button', show);
+    var go = function (i) {
+      track.style.transform = 'translateX(' + (-100 * i) + '%)';
+      slides.forEach(function (s, j) { if (j === i) s.removeAttribute('aria-hidden'); else s.setAttribute('aria-hidden', 'true'); });
+      dots.forEach(function (d, j) { d.setAttribute('aria-current', j === i ? 'true' : 'false'); });
+    };
+    dots.forEach(function (d, i) { d.addEventListener('click', function () { go(i); }); });
+  });
+
+  // ---------------------------------------------------------------- carousels
+  $$('[data-carousel]').forEach(function (c) {
+    var track = $('.carousel-track', c), prev = $('[data-prev]', c), next = $('[data-next]', c);
+    var step = function () { var item = track.firstElementChild; return item ? item.getBoundingClientRect().width + parseFloat(getComputedStyle(track).columnGap || 0) : track.clientWidth; };
+    var update = function () {
+      prev.disabled = track.scrollLeft <= 2;
+      next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
+    };
+    prev.addEventListener('click', function () { track.scrollBy({ left: -step(), behavior: 'smooth' }); });
+    next.addEventListener('click', function () { track.scrollBy({ left: step(), behavior: 'smooth' }); });
+    track.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
   });
 
   // ---------------------------------------------------------------- course tabs
-  $$('.tabs').forEach(function (list) {
+  $$('[role=tablist]').forEach(function (list) {
     var btns = $$('[role=tab]', list);
     var select = function (btn) {
       btns.forEach(function (b) {
@@ -48,119 +97,128 @@ document.addEventListener('DOMContentLoaded', function () {
       b.addEventListener('keydown', function (e) {
         var j = e.key === 'ArrowRight' ? i + 1 : e.key === 'ArrowLeft' ? i - 1 : null;
         if (j === null) return;
-        var next = btns[(j + btns.length) % btns.length];
-        select(next); next.focus();
+        var n = btns[(j + btns.length) % btns.length];
+        select(n); n.focus();
       });
     });
   });
 
   // ---------------------------------------------------------------- seat picker (course pages)
-  $$('.seat-picker').forEach(function (box) {
+  $$('[data-picker]').forEach(function (box) {
     var tiers = JSON.parse(box.getAttribute('data-tiers'));
     var key = box.getAttribute('data-key');
-    var range = $('.sp-range', box);
-    var radios = $$('input[name=seats]', box);
+    var range = $('[data-range]', box);
     var current = 0;
     var show = function (i) {
       current = i;
-      var t = tiers[i];
+      var t = tiers[i], save = Math.round((t[2] - t[1]) * 100) / 100;
       range.value = String(i + 1);
       range.setAttribute('aria-valuetext', t[0] + ' seats');
-      radios.forEach(function (r) { r.checked = Number(r.value) === t[0]; });
-      $('[data-sp-per]', box).textContent = money(t[1] / t[0]);
-      $('[data-sp-reg]', box).textContent = money(t[2]) + ' USD';
-      $('[data-sp-total]', box).textContent = money(t[1]) + ' USD';
-      var save = Math.round((t[2] - t[1]) * 100) / 100;
-      $('[data-sp-save]', box).textContent = money(save);
-      $('[data-sp-save-row]', box).hidden = !(save > 0);
-      $('[data-sp-reg]', box).hidden = !(save > 0);
+      $('[data-seats]', box).textContent = t[0];
+      $('[data-per]', box).textContent = money(t[1] / t[0]);
+      $('[data-reg]', box).textContent = money(t[2]) + ' USD';
+      $('[data-total]', box).textContent = money(t[1]) + ' USD';
+      $('[data-save]', box).textContent = money(save);
+      $('[data-reg]', box).hidden = !(save > 0);
+      $('[data-save-row]', box).hidden = !(save > 0);
     };
     range.addEventListener('input', function () { show(Number(range.value) - 1); });
-    radios.forEach(function (r, i) { r.addEventListener('change', function () { if (r.checked) show(i); }); });
-    // ?seats=N preselects a tier (links from the cart use it)
     var want = Number(new URLSearchParams(location.search).get('seats'));
-    var start = tiers.findIndex ? tiers.findIndex(function (t) { return t[0] === want; }) : -1;
+    var start = tiers.findIndex(function (t) { return t[0] === want; });
     show(start >= 0 ? start : 0);
-
-    var added = $('[data-sp-added]', box);
-    $('[data-add-to-cart]', box).addEventListener('click', function () {
-      Cart.add(key, tiers[current][0]);
-      added.innerHTML = 'Added ' + tiers[current][0] + ' seats to your cart. <a href="' + B + '/cart">View cart</a> or <a href="' + B + '/checkout">check out</a>.';
-      added.hidden = false;
-    });
     $('[data-buy-now]', box).addEventListener('click', function () {
       Cart.add(key, tiers[current][0]);
       location.href = B + '/checkout';
     });
   });
 
-  // ---------------------------------------------------------------- collection listings: sort + discipline filter
-  $$('[data-listing]').forEach(function (bar) {
-    var grid = $('[data-grid]');
-    if (!grid) return;
-    var cards = $$('.card', grid);
-    var original = cards.slice();
-    var sortSel = $('[data-sort]', bar), filterSel = $('[data-filter-collection]', bar), count = $('[data-count]', bar);
-    var apply = function () {
-      var mode = sortSel ? sortSel.value : '';
-      var list = original.slice();
-      var by = {
-        az: function (a, b) { return a.dataset.title.localeCompare(b.dataset.title); },
-        za: function (a, b) { return b.dataset.title.localeCompare(a.dataset.title); },
-        low: function (a, b) { return a.dataset.price - b.dataset.price; },
-        high: function (a, b) { return b.dataset.price - a.dataset.price; },
-        new: function (a, b) { return (b.dataset.created || '').localeCompare(a.dataset.created || ''); },
-        old: function (a, b) { return (a.dataset.created || '').localeCompare(b.dataset.created || ''); }
-      }[mode];
-      if (by) list.sort(by);
-      var coll = filterSel ? filterSel.value : '';
-      var shown = 0;
-      list.forEach(function (c) {
-        var ok = !coll || (' ' + c.dataset.colls + ' ').indexOf(' ' + coll + ' ') !== -1;
-        c.hidden = !ok;
-        if (ok) shown++;
-        grid.appendChild(c);
-      });
-      if (count) count.textContent = shown + (shown === 1 ? ' product' : ' products');
+  // ---------------------------------------------------------------- listings: filter, sort, paginate
+  var paginate = function (grid, items, nav, page) {
+    var per = Number(grid.getAttribute('data-per-page')) || 15;
+    var pages = Math.max(1, Math.ceil(items.length / per));
+    page = Math.min(Math.max(1, page || 1), pages);
+    items.forEach(function (el, i) { el.hidden = i < (page - 1) * per || i >= page * per; });
+    if (!nav) return page;
+    if (pages < 2) { nav.innerHTML = ''; return page; }
+    var link = function (n, label, cur) {
+      return cur ? '<li><span aria-current="page">' + n + '</span></li>' : '<li><a href="?page=' + n + '" data-page="' + n + '"' + (label ? ' aria-label="' + label + '"' : '') + '>' + (label ? (n < page ? '&lsaquo;' : '&rsaquo;') : n) + '</a></li>';
     };
-    if (sortSel) sortSel.addEventListener('change', apply);
-    if (filterSel) filterSel.addEventListener('change', apply);
-  });
+    var out = [];
+    if (page > 1) out.push(link(page - 1, 'Previous page'));
+    for (var n = 1; n <= pages; n++) {
+      if (n === 1 || n === pages || Math.abs(n - page) <= 1) out.push(link(n, '', n === page));
+      else if (out[out.length - 1] !== '<li><span>&hellip;</span></li>') out.push('<li><span>&hellip;</span></li>');
+    }
+    if (page < pages) out.push(link(page + 1, 'Next page'));
+    nav.innerHTML = '<ul class="pagination">' + out.join('') + '</ul>';
+    return page;
+  };
+  var urlPage = function () { return Number(new URLSearchParams(location.search).get('page')) || 1; };
+  var setUrlPage = function (n) {
+    var u = new URL(location.href);
+    if (n > 1) u.searchParams.set('page', n); else u.searchParams.delete('page');
+    history.replaceState({}, '', u.toString());
+  };
 
-  // ---------------------------------------------------------------- courses directory: search + category
-  var dirBar = $('[data-directory]');
-  if (dirBar) {
-    var input = $('[data-dir-search]', dirBar), catSel = $('[data-dir-category]', dirBar), dirCount = $('[data-dir-count]', dirBar);
-    var groups = $$('.dir-group');
-    var params = new URLSearchParams(location.search);
-    if (params.get('category')) catSel.value = params.get('category');
-    if (params.get('q')) input.value = params.get('q');
-    var filter = function () {
-      var words = input.value.toLowerCase().split(/\s+/).filter(Boolean);
-      var cat = catSel.value, total = 0;
-      groups.forEach(function (g) {
-        var n = 0;
-        var catOk = !cat || g.dataset.category === cat;
-        $$('li', g).forEach(function (li) {
-          var ok = catOk && words.every(function (w) { return li.dataset.title.indexOf(w) !== -1; });
-          li.hidden = !ok;
-          if (ok) n++;
-        });
-        g.hidden = n === 0;
-        total += n;
-      });
-      dirCount.textContent = total + (total === 1 ? ' course' : ' courses');
-      $('[data-dir-empty]').hidden = total > 0;
+  $$('[data-grid]').forEach(function (grid) {
+    var root = grid.closest('[data-listing]') || grid.parentNode;
+    var nav = $('[data-pagination]', root);
+    var all = $$(':scope > li', grid);
+    var sortSel = $('[data-sort]', root), count = $('[data-count]', root);
+    var min = $('[data-price-min]', root), max = $('[data-price-max]', root);
+    var checks = $$('[data-facet-coll]', root);
+    var page = urlPage();
+    var cmp = {
+      'manual': function (a, b) { return a.dataset.featured - b.dataset.featured; },
+      'best-selling': function (a, b) { return a.dataset.best - b.dataset.best; },
+      'title-ascending': function (a, b) { return a.dataset.title.localeCompare(b.dataset.title); },
+      'title-descending': function (a, b) { return b.dataset.title.localeCompare(a.dataset.title); },
+      'price-ascending': function (a, b) { return a.dataset.price - b.dataset.price; },
+      'price-descending': function (a, b) { return b.dataset.price - a.dataset.price; },
+      'created-ascending': function (a, b) { return (a.dataset.created || '').localeCompare(b.dataset.created || ''); },
+      'created-descending': function (a, b) { return (b.dataset.created || '').localeCompare(a.dataset.created || ''); }
     };
-    input.addEventListener('input', filter);
-    catSel.addEventListener('change', function () {
-      filter();
-      var u = new URL(location.href);
-      if (catSel.value) u.searchParams.set('category', catSel.value); else u.searchParams.delete('category');
-      history.replaceState({}, '', u.toString());
+    var apply = function () {
+      var list = all.slice();
+      if (sortSel && cmp[sortSel.value]) list.sort(cmp[sortSel.value]);
+      var colls = checks.filter(function (c) { return c.checked; }).map(function (c) { return c.value; });
+      var lo = min && min.value !== '' ? Number(min.value) : null, hi = max && max.value !== '' ? Number(max.value) : null;
+      var shown = list.filter(function (el) {
+        var ok = true;
+        if (colls.length) ok = colls.some(function (h) { return (' ' + el.dataset.colls + ' ').indexOf(' ' + h + ' ') !== -1; });
+        if (ok && (lo !== null || hi !== null) && el.dataset.prices) {
+          ok = el.dataset.prices.split(' ').some(function (p) { p = Number(p); return (lo === null || p >= lo) && (hi === null || p <= hi); });
+        }
+        if (!ok) el.hidden = true;
+        return ok;
+      });
+      list.forEach(function (el) { grid.appendChild(el); });
+      if (count) count.textContent = shown.length + (shown.length === 1 ? ' product' : ' products');
+      page = paginate(grid, shown, nav, page);
+      return shown;
+    };
+    var reset = function () { page = 1; setUrlPage(1); apply(); };
+    if (sortSel) sortSel.addEventListener('change', reset);
+    checks.forEach(function (c) { c.addEventListener('change', reset); });
+    [min, max].forEach(function (i) { if (i) i.addEventListener('input', reset); });
+    $$('[data-show-more]', root).forEach(function (b) {
+      b.addEventListener('click', function () {
+        var extra = $$('[data-extra]', b.parentNode), hide = !extra[0].hidden;
+        extra.forEach(function (li) { li.hidden = hide; });
+        b.textContent = hide ? '+ Show more' : '- Show less';
+      });
     });
-    filter();
-  }
+    if (nav) nav.addEventListener('click', function (e) {
+      var a = e.target.closest('[data-page]');
+      if (!a) return;
+      e.preventDefault();
+      page = Number(a.getAttribute('data-page'));
+      setUrlPage(page);
+      apply();
+      grid.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+    apply();
+  });
 
   // ---------------------------------------------------------------- cart page
   var cartPage = $('[data-cart-page]');
@@ -168,11 +226,9 @@ document.addEventListener('DOMContentLoaded', function () {
     var linesEl = $('[data-cart-lines]', cartPage), summary = $('[data-cart-summary]', cartPage);
     var render = function () {
       var rows = Cart.detailed();
-      if (!rows.length) {
-        linesEl.innerHTML = '<div class="empty"><p>Your cart is empty.</p><a class="btn btn-primary" href="' + B + '/collections/all">Browse courses</a></div>';
-        summary.hidden = true;
-        return;
-      }
+      $('[data-cart-empty]', cartPage).hidden = rows.length > 0;
+      $('[data-cart-full]', cartPage).hidden = rows.length === 0;
+      if (!rows.length) return;
       var subtotal = 0, regular = 0;
       linesEl.innerHTML = rows.map(function (r) {
         subtotal += r.tier.total; regular += r.tier.regular;
@@ -180,52 +236,25 @@ document.addEventListener('DOMContentLoaded', function () {
           return '<option value="' + t[0] + '"' + (t[0] === r.tier.seats ? ' selected' : '') + '>' + t[0] + ' seats</option>';
         }).join('');
         return '<div class="cart-line" data-key="' + esc(r.key) + '">' +
-          '<a class="cl-img" href="' + B + r.item.u + '"><img src="' + B + (r.item.i || '/images/placeholder.svg') + '" alt="" width="120" height="80" loading="lazy"></a>' +
+          '<a href="' + B + r.item.u + '"><img src="' + B + (r.item.i || '/images/placeholder.svg') + '" alt="" width="120" height="80" loading="lazy"></a>' +
           '<div class="cl-info"><a href="' + B + r.item.u + '?seats=' + r.tier.seats + '">' + esc(r.item.t) + '</a>' +
-          '<span class="muted small">' + money(r.tier.perSeat) + ' per seat · per year</span>' +
+          '<span class="small">' + money(r.tier.perSeat) + ' per seat · per year</span>' +
           '<label class="small">Seats <select data-seats>' + opts + '</select></label></div>' +
           '<div class="cl-price">' + (r.tier.regular > r.tier.total ? '<s>' + money(r.tier.regular) + '</s>' : '') + '<strong>' + money(r.tier.total) + '</strong>' +
           '<button type="button" class="link-btn" data-remove>Remove</button></div></div>';
       }).join('');
-      summary.hidden = false;
       $('[data-cart-subtotal]', summary).textContent = money(subtotal);
       var save = Math.round((regular - subtotal) * 100) / 100;
       $('[data-cart-save]', summary).textContent = money(save);
       $('[data-cart-save-row]', summary).hidden = !(save > 0);
     };
     linesEl.addEventListener('change', function (e) {
-      if (!e.target.matches('[data-seats]')) return;
-      Cart.setSeats(e.target.closest('.cart-line').dataset.key, Number(e.target.value));
+      if (e.target.matches('[data-seats]')) Cart.setSeats(e.target.closest('.cart-line').dataset.key, Number(e.target.value));
     });
     linesEl.addEventListener('click', function (e) {
-      if (!e.target.matches('[data-remove]')) return;
-      Cart.remove(e.target.closest('.cart-line').dataset.key);
+      if (e.target.matches('[data-remove]')) Cart.remove(e.target.closest('.cart-line').dataset.key);
     });
     Cart.onChange(render);
     render();
-  }
-
-  // ---------------------------------------------------------------- contact form -> email
-  var form = $('#contactForm');
-  if (form) {
-    var q = new URLSearchParams(location.search);
-    if (q.get('topic') && form.topic.querySelector('option[value="' + q.get('topic') + '"]')) form.topic.value = q.get('topic');
-    if (q.get('course')) form.course.value = q.get('course').replace(/-/g, ' ');
-    if (q.get('topic') === 'quote' && !form.message.value) {
-      form.message.value = 'I would like a quote for ' + (q.get('course') ? q.get('course').replace(/-/g, ' ') : 'SCORM courses') + '.\nNumber of seats: \nSCORM version (1.2 / 2004): \nWhite-label needed (yes/no): ';
-    }
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      if (!form.reportValidity()) return;
-      var cfg = window.OSC_CONFIG || {};
-      var topicLabel = form.topic.options[form.topic.selectedIndex].text;
-      var body = [
-        form.message.value, '',
-        'Name: ' + form.name.value, 'Email: ' + form.email.value,
-        'Phone: ' + (form.phone.value || '-'), 'Company: ' + (form.company.value || '-'),
-        'Course: ' + (form.course.value || '-'), '', 'Sent from oshascorm.org/pages/contact'
-      ].join('\n');
-      location.href = 'mailto:' + (cfg.orderEmail || 'info@oshascorm.org') + '?subject=' + encodeURIComponent(topicLabel + ' – ' + form.name.value) + '&body=' + encodeURIComponent(body);
-    });
   }
 });

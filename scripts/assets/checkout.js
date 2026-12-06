@@ -190,15 +190,23 @@ document.addEventListener('DOMContentLoaded', function () {
     if (pm.error) throw new Error(pm.error.message || 'Your card could not be used.');
 
     // 2. LMS user (JWT for add_order: `token` for a new email, `checkout_token` for an existing one)
-    var userRes = await fetch(api + '/add_new_user', {
-      method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ first_name: b.first, last_name: b.last, email: b.email, user_name: name, user_role_id: 2, phone: b.phone })
-    });
-    var u = userRes.ok ? await userRes.json() : null;
-    var token = u ? (u.token || u.checkout_token || '') : '';
-    var customerId = u ? (u.user_id || (u.data && u.data.user_id) || (u.success && u.success.user_id) || (u.user && u.user.user_id) ||
-      (u.is_duplicate && Number(u.existing_email)) || 0) : 0;
-    if (!token) throw new Error('We could not start a secure checkout session. Please try again, or send this order as a request.');
+    // Same as datacentertraining.us: a failed call leaves no token, and checkout stops before add_order.
+    var token = '', customerId = 0;
+    try {
+      var userRes = await fetch(api + '/add_new_user', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ first_name: b.first, last_name: b.last, email: b.email, user_name: name, user_role_id: 2, phone: b.phone })
+      });
+      var u = userRes.ok ? await userRes.json() : null;
+      if (u) {
+        token = u.token || u.checkout_token || '';
+        customerId = u.user_id || (u.data && u.data.user_id) || (u.success && u.success.user_id) || (u.user && u.user.user_id) ||
+          (u.is_duplicate && Number(u.existing_email)) || 0;
+      }
+    } catch (userErr) {
+      console.warn('add_new_user API call notice:', userErr);
+    }
+    if (!token) throw new Error('Unable to initialize checkout session. Please try again.');
 
     // 3. SCORM order
     var payload = {

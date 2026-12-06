@@ -89,7 +89,20 @@ const post = async (url, body, token) => {
   let parsed; try { parsed = JSON.parse(text); } catch (e) { parsed = text; }
   return { status: res.status, body: parsed };
 };
-const show = (label, x) => console.log('\n== ' + label + '\n' + (typeof x === 'string' ? x : JSON.stringify(x, null, 2)));
+// Tokens and client secrets are credentials: print their length, never the value.
+const SECRET_KEYS = /^(token|checkout_token|access_token|clientSecret|client_secret|password)$/i;
+const redact = (x) => JSON.stringify(x, (k, v) => (SECRET_KEYS.test(k) && typeof v === 'string' ? '<' + v.length + ' chars, hidden>' : v), 2);
+const show = (label, x) => console.log('\n== ' + label + '\n' + (typeof x === 'string' ? x : redact(x)));
+
+// Reads a PaymentIntent's amount the way checkout.js does (stripe.retrievePaymentIntent):
+// publishable key + client secret, read-only.
+const readIntent = async (clientSecret) => {
+  const id = clientSecret.split('_secret_')[0];
+  const res = await fetch('https://api.stripe.com/v1/payment_intents/' + id + '?client_secret=' + encodeURIComponent(clientSecret),
+    { headers: { Authorization: 'Bearer ' + cfg.stripePublishableKey } });
+  const j = await res.json();
+  return res.ok ? { id: j.id, amount: j.amount, currency: j.currency, status: j.status } : { error: (j.error && j.error.message) || res.status };
+};
 
 (async () => {
   lines.forEach((l) => console.log(l.p.title + ': ' + l.seats + ' seats = $' + l.total.toFixed(2) + ' -> LMS course ' + l.p.lms_id + ' (' + (l.p.lms_name || '') + ')'));
@@ -109,6 +122,14 @@ const show = (label, x) => console.log('\n== ' + label + '\n' + (typeof x === 's
   const order = await post(api + '/add_order', orderPayload(customerId), token);
   show('add_order -> HTTP ' + order.status, order.body);
   const ok = order.status >= 200 && order.status < 300 && order.body && order.body.success !== false && !order.body.error;
+  const secret = order.body && (order.body.clientSecret || order.body.client_secret);
+  if (typeof secret === 'string' && secret.includes('_secret_')) {
+    const pi = await readIntent(secret);
+    show('PaymentIntent (expected ' + Math.round(expected * 100) + ' usd cents)', pi);
+    if (pi.amount !== undefined) console.log(pi.amount === Math.round(expected * 100) && pi.currency === 'usd'
+      ? 'Amount matches: card checkout would charge the seat-tier price.'
+      : 'Amount does NOT match: card checkout\'s guard would stop and offer the order as a request.');
+  }
   console.log('\n' + (ok
     ? 'add_order accepted the request. In the LMS admin, open the order for ' + args.email + ' and check: order type SCORM (not online seats), ' +
       'seat counts, and the amount. If it returned a clientSecret, the PaymentIntent amount must be ' + Math.round(expected * 100) + ' cents.'

@@ -52,10 +52,20 @@ HOME_IMAGES = [
     "https://oshascorm.org/cdn/shop/files/CornerStone-Services-Better-Business-Bureau-A-Rating_png_eac7ae05-5b3b-4b92-9cb5-7d1c05ae9bba.webp?v=1749975372",
     "https://oshascorm.org/cdn/shop/files/IACET-small_ceec1b41-1428-4f50-a620-613018b046f2.webp?v=1749975373",
     "https://oshascorm.org/cdn/shop/files/kevinsig_small.gif?v=6048",
+    "https://oshascorm.org/cdn/shop/files/AdobeStock_543734675.jpg?v=1721864130",
+    "https://oshascorm.org/cdn/shop/files/OSHA_employee.webp?v=1720074265",
+    "https://oshascorm.org/cdn/shop/files/AdobeStock_867181340_copy.webp?v=1779201340",
+]
+
+# Small theme images the stylesheet points at by name (/images/people.webp, /images/quote.webp).
+THEME_IMAGES = [
+    "https://oshascorm.org/cdn/shop/files/people.png",
+    "https://oshascorm.org/cdn/shop/files/quote.png",
 ]
 
 # Display width per kind; Shopify's CDN resizes and serves WebP for Accept: image/webp.
-WIDTHS = {"product": 900, "library": 700, "collection": 700, "article": 1200, "home": 1400}
+WIDTHS = {"product": 900, "library": 700, "collection": 700, "article": 1200, "home": 1400,
+          "avatar": 160, "theme": 128, "landing": 1400}
 
 
 def local_name(url, used):
@@ -107,11 +117,18 @@ def main():
 
     for u in HOME_IMAGES:
         add(u, "home")
+    for u in THEME_IMAGES:
+        add(u, "theme")
     for p in cat["products"]:
         for u in p["images"]:
             add(u, "product")
+        for r in p.get("reviews", []):
+            add(r.get("image"), "avatar")
     for c in cat["collections"]:
         add(c.get("image"), "collection")
+        for s in c.get("landing", []):
+            for u in s.get("images", []):
+                add(u, "landing")
     for x in cat["library"]:
         add(x.get("image"), "library")
     for a in cat["articles"]:

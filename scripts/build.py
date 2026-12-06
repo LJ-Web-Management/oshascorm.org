@@ -4,12 +4,16 @@
     python3 scripts/build.py
 
 Inputs (all in scripts/):
-  catalog.json   products (seat-tier prices), collections, the course library, pages,
-                 policies, blog articles, home FAQ. Scraped from Shopify once; edit it
-                 directly from now on.
-  images.json    Shopify image URL -> /images/<file> (written by fetch_images.py)
-  assets/        site.css, site.js, cart.js, checkout.js, config.js; copied into
-                 docs/assets/ under content-hashed names
+  catalog.json        products (seat-tier prices, ratings, reviews), collections (with their
+                      landing sections), the course library, pages, FAQ groups, policies,
+                      blog articles, home FAQ. Scraped from Shopify once; edit it directly.
+  images.json         Shopify image URL -> /images/<file> (written by fetch_images.py)
+  payment_icons.json  card-brand SVGs for the footer
+  assets/             site.css, site.js, cart.js, checkout.js, config.js; copied into
+                      docs/assets/ under content-hashed names
+
+The markup and stylesheet follow the Shopify theme the store ran (Dawn with the "Section
+Store" sections): same sections, order, copy, sizes and colours.
 
 GitHub Pages serves /x from x.html, so every page is written as <path>.html and
 Shopify's URLs (no trailing slash) keep working with no redirect:
@@ -20,8 +24,9 @@ Shopify's URLs (no trailing slash) keep working with no redirect:
   404.html  robots.txt  sitemap.xml  .nojekyll  (CNAME once CUSTOM_DOMAIN is set)
 A page whose path is also a folder (/collections, /blogs/resources) is written twice,
 as collections.html and collections/index.html, so it loads however Pages resolves it.
-docs/images/, docs/fonts/ and docs/favicon.png are never touched by this script.
+docs/images/, docs/fonts/, docs/videos/ and docs/favicon.png are never touched by this script.
 """
+import datetime
 import hashlib
 import html
 import json
@@ -50,13 +55,20 @@ BRAND = "OSHASCORM.ORG"
 PHONE = "1-866-429-6742"
 PHONE_TEL = "+18664296742"
 EMAIL = "info@oshascorm.org"
+LOGIN_URL = "https://hazwoper-osha.com/login"
 SAMPLE_SCORM_URL = "https://1drv.ms/u/c/ac63876456a07d06/IQC1d7DNuuTnS4RgtDAB9ZQQAQ5KN8BxVgBwsd1S7ipzUp4?e=M5Daub"
+INTRO_VIDEO = "/videos/oshascorm-intro.mp4"
 SOCIAL = [
     ("LinkedIn", "https://www.linkedin.com/company/hazwoper-osha"),
     ("YouTube", "https://www.youtube.com/@hazwoper-osha"),
     ("Facebook", "https://www.facebook.com/HazwoperOsha"),
     ("Instagram", "https://www.instagram.com/hazwoper_osha_training/"),
 ]
+# Typeform forms the Shopify theme opened (ljweb.typeform.com): the quote / "Tailor for my
+# team" form, also embedded on the contact page, and the bundle / one-time purchase form.
+TF_QUOTE = "LH12ugbu"
+TF_BUNDLE = "iE0yB15i"
+TYPEFORM_JS = "https://embed.typeform.com/next/embed.js"
 GENERATED = ["assets", "products", "collections", "pages", "policies", "blogs", "cart", "checkout", "search"]
 
 with open(os.path.join(HERE, "catalog.json"), encoding="utf-8") as f:
@@ -65,6 +77,8 @@ IMAGES = {}
 if os.path.exists(os.path.join(HERE, "images.json")):
     with open(os.path.join(HERE, "images.json")) as f:
         IMAGES = json.load(f)
+with open(os.path.join(HERE, "payment_icons.json"), encoding="utf-8") as f:
+    PAYMENT_ICONS = json.load(f)
 
 esc = html.escape
 
@@ -87,6 +101,11 @@ def hours_label(h):
     if h is None:
         return ""
     return ("%g" % h) + (" Hour" if h == 1 else " Hours")
+
+
+def hours_dec(h):
+    """Shopify's product cards and pages: '2.0 Hours', '40.0 Hours'."""
+    return "" if h is None else "%.1f Hours" % h
 
 
 # ------------------------------------------------------------------ pricing
@@ -133,7 +152,9 @@ def per_seat(tier):
 
 
 def price_from(tiers):
-    return min(per_seat(t) for t in tiers)
+    """Shopify's "Prices From": the per-seat price of the largest seat tier, even where a
+    middle tier works out cheaper per seat (Arc Flash: $43.99 at 200 seats, $39.19 at 25)."""
+    return per_seat(tiers[-1])
 
 
 # ------------------------------------------------------------------ data
@@ -141,24 +162,41 @@ PRODUCTS = CAT["products"]
 LIBRARY = CAT["library"]
 COLLECTIONS = [c for c in CAT["collections"] if c["products"]]
 COLL_BY_HANDLE = {c["handle"]: c for c in CAT["collections"]}
-COLL_BY_TITLE = {c["title"].lower(): c for c in CAT["collections"]}
 PROD_BY_HANDLE = {p["handle"]: p for p in PRODUCTS}
 for p in PRODUCTS:
     p["_tiers"] = product_tiers(p)
 for x in LIBRARY:
     x["_tiers"] = library_tiers(x["base_price"], x["seats"])
-NAV_COLLECTIONS = sorted([c for c in COLLECTIONS if c["handle"] != "best-selling-courses"],
-                         key=lambda c: c["title"].lower())
-LIB_CATEGORIES = sorted({x["category"] for x in LIBRARY})
+DISCIPLINES = sorted([c for c in COLLECTIONS if c["handle"] != "best-selling-courses"], key=lambda c: c["title"].lower())
+# The Discipline filter on Shopify used the product metafield's wording, which differs here.
+DISCIPLINE_LABEL = {"epa-regulated-trainings": "EPA Regulated Training"}
+BEST_SELLING = [h for h in COLL_BY_HANDLE["best-selling-courses"]["products"] if h in PROD_BY_HANDLE]
+# Collections that have landing sections (banner, image with text, "who requires") use the
+# wide layout with the filter bar on top; the rest use the sidebar layout.
+LANDING_TYPES = ("image_banner", "image_with_text", "multicolumn")
 
 
-def cat_slug(name):
-    return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+def best_rank():
+    """Best-selling order across the store: the Best Selling collection first, then newest."""
+    order = BEST_SELLING + [p["handle"] for p in sorted(PRODUCTS, key=lambda p: p.get("created_at") or "", reverse=True)
+                            if p["handle"] not in BEST_SELLING]
+    return {h: i for i, h in enumerate(order)}
+
+
+BEST_RANK = best_rank()
 
 
 def fix_links(h):
     """Make links into the old store relative, so they stay on whichever domain serves the site."""
-    h = re.sub(r'href="https?://(www\.)?oshascorm\.org(/[^"]*)?"', lambda m: 'href="%s"' % (m.group(2) or "/"), h)
+    return re.sub(r'href="https?://(www\.)?oshascorm\.org(/[^"]*)?"', lambda m: 'href="%s"' % (m.group(2) or "/"), h or "")
+
+
+def close_tags(h):
+    """Close <li>/<ul> left open in Shopify metafield HTML."""
+    if h.count("<ul") > h.count("</ul>"):
+        if h.count("<li") > h.count("</li>"):
+            h += "</li>"
+        h += "</ul>"
     return h
 
 
@@ -197,93 +235,121 @@ def write_data_asset(name, js):
 
 
 # ------------------------------------------------------------------ icons (inline SVG)
+OUTLINE = {
+    "phone": '<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/>',
+    "mail": '<rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/>',
+    "search": '<circle cx="11" cy="11" r="7"/><path d="m20.5 20.5-4.5-4.5"/>',
+    "account": '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/>',
+    "cart": '<path d="M5 8h14l-1.2 13H6.2L5 8z"/><path d="M9 10V6.5a3 3 0 0 1 6 0V10"/>',
+    "clock": '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/>',
+    "check": '<path d="m5 12.5 4.5 4.5L19 7.5"/>',
+    "caret": '<path d="m3 1.5 7 7 7-7"/>',
+    "arrow": '<path d="M4 12h15M13 6l6 6-6 6"/>',
+    "prev": '<path d="m15 18-6-6 6-6"/>',
+    "next": '<path d="m9 18 6-6-6-6"/>',
+    "menu": '<path d="M3 6h18M3 12h18M3 18h18"/>',
+    "close": '<path d="M6 6l12 12M18 6 6 18"/>',
+}
+SOLID = {
+    "play": '<path d="M8 5v14l11-7z"/>',
+    "LinkedIn": '<path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3V9.5zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4V9.5z"/>',
+    "YouTube": '<path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/>',
+    "Facebook": '<path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.2h2.8V22h3.4z"/>',
+    "Instagram": '<path d="M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.5-3.2a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4zM12 2c2.7 0 3 0 4.1.1 1.1 0 1.8.2 2.4.5.7.3 1.2.6 1.8 1.2.6.6.9 1.1 1.2 1.8.2.6.4 1.3.5 2.4V12c0 2.7 0 3-.1 4.1 0 1.1-.2 1.8-.5 2.4-.3.7-.6 1.2-1.2 1.8-.6.6-1.1.9-1.8 1.2-.6.2-1.3.4-2.4.5H12c-2.7 0-3 0-4.1-.1-1.1 0-1.8-.2-2.4-.5a4.9 4.9 0 0 1-1.8-1.2 4.9 4.9 0 0 1-1.2-1.8c-.2-.6-.4-1.3-.5-2.4V12c0-2.7 0-3 .1-4.1 0-1.1.2-1.8.5-2.4.3-.7.6-1.2 1.2-1.8.6-.6 1.1-.9 1.8-1.2.6-.2 1.3-.4 2.4-.5H12zm0 2c-2.7 0-3 0-4 .1-1 0-1.5.2-1.8.3-.5.2-.8.4-1.1.7-.3.3-.6.7-.7 1.1-.1.4-.3.9-.3 1.8V12c0 2.7 0 3 .1 4 0 1 .2 1.5.3 1.8.2.5.4.8.7 1.1.3.3.7.6 1.1.7.4.1.9.3 1.8.3H12c2.7 0 3 0 4-.1 1 0 1.5-.2 1.8-.3.5-.2.8-.4 1.1-.7.3-.3.6-.7.7-1.1.1-.4.3-.9.3-1.8V12c0-2.7 0-3-.1-4 0-1-.2-1.5-.3-1.8a3 3 0 0 0-.7-1.1 3 3 0 0 0-1.1-.7c-.4-.1-.9-.3-1.8-.3H12z"/>',
+}
+# The SCORM delivery steps' icons, as the Shopify block drew them.
+STEP_ICONS = [
+    '<path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>',
+    '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
+    '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>',
+    '<path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="7.5 4.21 12 6.81 16.5 4.21"/><polyline points="7.5 19.79 7.5 14.6 3 12"/><polyline points="21 12 16.5 14.6 16.5 19.79"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/>',
+    '<path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/><circle cx="12" cy="12" r="3"/>',
+]
+FLAGS = {
+    "us": '<svg viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" fill="#fff"/><g fill="#b22234">%s</g><rect width="9" height="7.5" fill="#3c3b6e"/></svg>' % "".join(
+        '<rect y="%.2f" width="20" height="1.08"/>' % (i * 2.154) for i in range(7)),
+    "es": '<svg viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" fill="#c60b1e"/><rect y="3.5" width="20" height="7" fill="#ffc400"/></svg>',
+}
+
+
 def icon(name, size=20):
-    paths = {
-        "phone": '<path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/>',
-        "mail": '<path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.4V17h16V7.4l-8 5.3-8-5.3zM5.2 7l6.8 4.5L18.8 7H5.2z"/>',
-        "search": '<path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.1l4.8 4.8-1.4 1.4-4.8-4.8A7.5 7.5 0 1 1 10.5 3zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11z"/>',
-        "cart": '<path d="M7 18a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm10 0a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM1 2h3.3l.9 2H21a1 1 0 0 1 .9 1.4l-3.6 7a2 2 0 0 1-1.8 1.1H8.1l-1 1.8V16h12v2H7a2 2 0 0 1-1.7-3l1.4-2.5L3 4H1V2z"/>',
-        "menu": '<path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/>',
-        "close": '<path d="M6.4 5 12 10.6 17.6 5 19 6.4 13.4 12l5.6 5.6-1.4 1.4L12 13.4 6.4 19 5 17.6 10.6 12 5 6.4 6.4 5z"/>',
-        "clock": '<path d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20zm0 2a8 8 0 1 0 0 16 8 8 0 0 0 0-16zm1 3v4.6l3.4 2-1 1.7L11 12.7V7h2z"/>',
-        "check": '<path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z"/>',
-        "chev": '<path d="M7 10l5 5 5-5H7z"/>',
-        "LinkedIn": '<path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3V9.5zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4V9.5z"/>',
-        "YouTube": '<path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/>',
-        "Facebook": '<path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.2h2.8V22h3.4z"/>',
-        "Instagram": '<path d="M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.5-3.2a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4zM12 2c2.7 0 3 0 4.1.1 1.1 0 1.8.2 2.4.5.7.3 1.2.6 1.8 1.2.6.6.9 1.1 1.2 1.8.2.6.4 1.3.5 2.4V12c0 2.7 0 3-.1 4.1 0 1.1-.2 1.8-.5 2.4-.3.7-.6 1.2-1.2 1.8-.6.6-1.1.9-1.8 1.2-.6.2-1.3.4-2.4.5H12c-2.7 0-3 0-4.1-.1-1.1 0-1.8-.2-2.4-.5a4.9 4.9 0 0 1-1.8-1.2 4.9 4.9 0 0 1-1.2-1.8c-.2-.6-.4-1.3-.5-2.4V12c0-2.7 0-3 .1-4.1 0-1.1.2-1.8.5-2.4.3-.7.6-1.2 1.2-1.8.6-.6 1.1-.9 1.8-1.2.6-.2 1.3-.4 2.4-.5H12zm0 2c-2.7 0-3 0-4 .1-1 0-1.5.2-1.8.3-.5.2-.8.4-1.1.7-.3.3-.6.7-.7 1.1-.1.4-.3.9-.3 1.8V12c0 2.7 0 3 .1 4 0 1 .2 1.5.3 1.8.2.5.4.8.7 1.1.3.3.7.6 1.1.7.4.1.9.3 1.8.3H12c2.7 0 3 0 4-.1 1 0 1.5-.2 1.8-.3.5-.2.8-.4 1.1-.7.3-.3.6-.7.7-1.1.1-.4.3-.9.3-1.8V12c0-2.7 0-3-.1-4 0-1-.2-1.5-.3-1.8a3 3 0 0 0-.7-1.1 3 3 0 0 0-1.1-.7c-.4-.1-.9-.3-1.8-.3H12z"/>',
-    }
+    if name in OUTLINE:
+        vb = "0 0 20 10" if name == "caret" else "0 0 24 24"
+        return ('<svg class="icon icon-%s" width="%d" height="%d" viewBox="%s" aria-hidden="true" focusable="false" fill="none" '
+                'stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">%s</svg>') % (
+            name, size, size if name != "caret" else size // 2, vb, OUTLINE[name])
     return '<svg class="icon icon-%s" width="%d" height="%d" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor">%s</svg>' % (
-        name.lower(), size, size, paths[name])
+        name.lower(), size, size, SOLID[name])
+
+
+def social_links(size):
+    return "".join('<a href="%s" rel="noopener" target="_blank" aria-label="%s">%s</a>' % (u, n, icon(n, size)) for n, u in SOCIAL)
 
 
 # ------------------------------------------------------------------ layout
-def header():
-    coll_links = "".join('<li><a href="/collections/%s/">%s</a></li>' % (c["handle"], esc(c["title"])) for c in NAV_COLLECTIONS)
-    social = "".join('<a href="%s" rel="noopener" target="_blank" aria-label="%s">%s</a>' % (u, n, icon(n, 16)) for n, u in SOCIAL)
+NAV = [("home", "/", "Home"), ("catalog", "/collections", "Catalog"), ("library", "/collections/all", "Safety Courses Library"),
+       ("resources", "/blogs/resources", "Resources"), ("contact", "/pages/contact", "Contact Us"), ("faq", "/pages/faq", "FAQs")]
+NAV_BY_PATH = {href: key for key, href, _ in NAV}
+LOGO = "https://oshascorm.org/cdn/shop/files/LOGO_copy.jpg?v=1717086070"
+
+
+def header(active):
+    links = "".join('<li><a href="%s"%s><span>%s</span></a></li>' % (href, ' aria-current="page"' if key == active else "", label)
+                    for key, href, label in NAV)
     return """<a class="skip-link" href="#main">Skip to content</a>
-<div class="util-bar"><div class="page-width util-inner">
-  <div class="util-contact"><a href="tel:%(tel)s">%(phone_icon)s<span>%(phone)s</span></a><a href="mailto:%(email)s">%(mail_icon)s<span>%(email)s</span></a></div>
-  <div class="util-right"><a class="util-link" href="/collections/all/">Safety Courses Library</a><span class="util-social">%(social)s</span></div>
+<div class="utility-bar"><div class="page-width utility-inner">
+  <div class="utility-contact"><a href="tel:%(tel)s">%(phone_icon)s<span>%(phone)s</span></a><a href="mailto:%(email)s">%(mail_icon)s<span>%(email)s</span></a></div>
+  <div class="utility-right"><a class="utility-link" href="/collections/all"%(lib_current)s>Safety Courses Library</a><div class="utility-social">%(social)s</div></div>
 </div></div>
 <header class="site-header"><div class="page-width header-inner">
-  <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Menu">%(menu)s</button>
-  <a class="logo" href="/" aria-label="%(brand)s home"><img src="%(logo)s" alt="OSHA SCORM" width="200" height="32"></a>
-  <nav class="main-nav" id="mainNav" aria-label="Main">
-    <ul>
-      <li><a href="/">Home</a></li>
-      <li class="has-menu"><button class="menu-btn" aria-expanded="false">Catalog %(chev)s</button>
-        <div class="mega"><ul>%(colls)s</ul><a class="mega-all" href="/collections/">All categories &rarr;</a></div></li>
-      <li><a href="/collections/all/">Safety Courses Library</a></li>
-      <li><a href="/pages/courses-directory/">Courses Directory</a></li>
-      <li><a href="/blogs/resources/">Resources</a></li>
-      <li><a href="/pages/contact/">Contact Us</a></li>
-      <li><a href="/pages/faq/">FAQs</a></li>
-    </ul>
-  </nav>
+  <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Menu">%(menu)s</button>
+  <a class="logo" href="/"><img src="%(logo)s" alt="OSHA SCORM" width="200" height="32"></a>
+  <nav class="main-nav" id="mainNav" aria-label="Main"><ul>%(links)s</ul></nav>
   <div class="header-icons">
-    <a href="/search/" aria-label="Search">%(search)s</a>
-    <a href="/cart/" class="cart-link" aria-label="Cart">%(cart)s<span class="cart-count" data-cart-count hidden>0</span></a>
+    <a href="/search" data-search-toggle aria-label="Search">%(search)s</a>
+    <a href="%(login)s" rel="noopener" aria-label="Log in">%(account)s</a>
+    <a href="/cart" aria-label="Cart">%(cart)s<span class="cart-count" data-cart-count hidden>0</span></a>
   </div>
-</div></header>""" % {
+</div>
+<div class="search-drawer" id="searchDrawer" hidden><div class="page-width"><form action="/search" role="search">
+  <input type="search" name="q" placeholder="Search" aria-label="Search"><button class="button" type="submit">Search</button>
+  <button type="button" class="close" data-search-close aria-label="Close search">%(close)s</button></form></div></div>
+</header>""" % {
         "tel": PHONE_TEL, "phone": PHONE, "email": EMAIL, "phone_icon": icon("phone", 18), "mail_icon": icon("mail", 18),
-        "social": social, "menu": icon("menu", 24), "brand": BRAND, "logo": img("https://oshascorm.org/cdn/shop/files/LOGO_copy.jpg?v=1717086070"),
-        "chev": icon("chev", 18), "colls": coll_links, "search": icon("search", 22), "cart": icon("cart", 22),
+        "lib_current": ' aria-current="page"' if active == "library" else "", "social": social_links(18), "menu": icon("menu", 24),
+        "logo": img(LOGO), "links": links, "search": icon("search", 22), "login": LOGIN_URL, "account": icon("account", 22),
+        "cart": icon("cart", 24), "close": icon("close", 22),
     }
 
 
 def footer():
-    social = "".join('<a href="%s" rel="noopener" target="_blank" aria-label="%s">%s</a>' % (u, n, icon(n, 18)) for n, u in SOCIAL)
+    payments = "".join('<li>%s</li>' % svg for svg in PAYMENT_ICONS.values())
     return """<footer class="site-footer"><div class="page-width">
-  <div class="footer-grid">
-    <div class="footer-about">
-      <img class="footer-logo" src="%(logo)s" alt="OSHA SCORM" width="200" height="32" loading="lazy">
-      <p><strong>Disclaimer:</strong> OSHASCORM.org is a private company offering OSHA safety training courses in SCORM format. Our courses are compatible with SCORM-supported Learning Management Systems (LMS), but we are not affiliated with the official OSHA website at <a href="https://www.osha.gov/laws-regs" rel="noopener">www.osha.gov</a>.</p>
-      <h3>Subsidiary Partnership</h3>
-      <p>OSHASCORM.org operates as a subsidiary of <a href="https://ictraining.us/" rel="noopener">Industrial Certified Training, LLC</a>, a company specializing in workplace safety training. We partner with <a href="https://hazwoper-osha.com/" rel="noopener">HAZWOPER OSHA Training, LLC</a> to provide a comprehensive selection of OSHA compliance courses.</p>
-      <div class="footer-badges">
-        <a href="https://www.bbb.org/us/ca/los-angeles/profile/online-education/hazwoper-osha-training-1216-1424720" rel="noopener"><img src="%(bbb)s" alt="BBB A+ rating" height="48" loading="lazy"></a>
-        <a href="https://www.iacet.org/affiliates/accredited-providers-list/accredited-provider-overview/?providerID=131618" rel="noopener"><img src="%(iacet)s" alt="IACET Accredited Provider" height="48" loading="lazy"></a>
-      </div>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <img class="footer-logo" src="%(logo)s" alt="OSHA SCORM" width="280" height="45" loading="lazy">
+      <div class="footer-description"><p><strong>Disclaimer:</strong> OSHASCORM.org is a private company offering OSHA safety training courses in SCORM format. Our courses are compatible with SCORM-supported Learning Management Systems (LMS), but we are not affiliated with the official OSHA website at <a href="https://www.osha.gov/laws-regs" target="_blank" rel="noopener">https://www.osha.gov</a></p>
+      <p class="sub-title">Subsidiary Partnership</p>
+      <p>OSHASCORM.org operates as a subsidiary of <a href="https://ictraining.us/" target="_blank" rel="noopener">Industrial Certified Training, LLC</a>, a company specializing in workplace safety training. We partner with <a href="https://hazwoper-osha.com/" target="_blank" rel="noopener">HAZWOPER OSHA Training, LLC</a> to provide a comprehensive selection of OSHA compliance courses.</p></div>
     </div>
-    <div><h3>Company</h3><ul>
-      <li><a href="/pages/contact/">Contact Us</a></li><li><a href="/pages/faq/">FAQs</a></li><li><a href="/pages/about/">About Us</a></li>
-      <li><a href="/pages/return-policy/">Return Policy</a></li><li><a href="/pages/terms-of-service/">Terms of Service</a></li>
-      <li><a href="/pages/courses-directory/">Courses Directory</a></li></ul></div>
-    <div><h3>Policies</h3><ul>
-      <li><a href="/policies/refund-policy/">Refund policy</a></li><li><a href="/policies/terms-of-service/">Terms of service</a></li>
-      <li><a href="/policies/shipping-policy/">Shipping policy</a></li><li><a href="/policies/contact-information/">Contact information</a></li>
-      <li><a href="/policies/privacy-policy/">Privacy policy</a></li></ul></div>
-    <div><h3>Get in touch</h3><ul>
-      <li><a href="tel:%(tel)s">%(phone)s</a></li><li><a href="mailto:%(email)s">%(email)s</a></li></ul>
-      <div class="footer-social">%(social)s</div></div>
+    <div class="footer-right">
+      <div class="footer-social">%(social)s</div>
+      <ul class="footer-logos">
+        <li><a href="https://www.bbb.org/us/ca/los-angeles/profile/online-education/hazwoper-osha-training-1216-1424720" target="_blank" rel="noopener"><img src="%(bbb)s" alt="BBB Accredited Business, A+ rating" height="60" loading="lazy"></a></li>
+        <li><a href="https://www.iacet.org/affiliates/accredited-providers-list/accredited-provider-overview/?providerID=131618" target="_blank" rel="noopener"><img src="%(iacet)s" alt="IACET Accredited Provider" height="60" loading="lazy"></a></li>
+      </ul>
+    </div>
   </div>
-  <div class="footer-bottom">&copy; 2026 OSHA SCORM.ORG, All rights reserved.</div>
+  <div class="footer-bottom">
+    <ul class="footer-links"><li><a href="/pages/contact">Contact Us</a></li><li><a href="/pages/faq">FAQs</a></li><li><a href="/pages/about">About Us</a></li><li><a href="/pages/return-policy">Return Policy</a></li><li><a href="/pages/terms-of-service">Terms of Service</a></li></ul>
+    <ul class="payment-icons" aria-label="Payment methods">%(payments)s</ul>
+    <div class="copyright"><span>&copy; 2026 <a href="/" style="color:inherit">OSHA SCORM.ORG</a>, All rights reserved.</span><a href="/policies/refund-policy">Refund policy</a><a href="/policies/terms-of-service">Terms of service</a><a href="/policies/shipping-policy">Shipping policy</a><a href="/policies/contact-information">Contact information</a><a href="/policies/privacy-policy">Privacy policy</a></div>
+    <a href="/pages/courses-directory" class="visually-hidden" tabindex="-1">Courses Directory</a>
+  </div>
 </div></footer>""" % {
-        "logo": img("https://oshascorm.org/cdn/shop/files/LOGO_copy.jpg?v=1717086070"),
+        "logo": img(LOGO), "social": social_links(18), "payments": payments,
         "bbb": img("https://oshascorm.org/cdn/shop/files/CornerStone-Services-Better-Business-Bureau-A-Rating_png_eac7ae05-5b3b-4b92-9cb5-7d1c05ae9bba.webp?v=1749975372"),
         "iacet": img("https://oshascorm.org/cdn/shop/files/IACET-small_ceec1b41-1428-4f50-a620-613018b046f2.webp?v=1749975373"),
-        "tel": PHONE_TEL, "phone": PHONE, "email": EMAIL, "social": social,
     }
 
 
@@ -297,7 +363,7 @@ def shopify_urls(text):
 
 
 SELF_LINK_RE = re.compile(r'href="https://(?:www\.)?oshascorm\.org(/(?:products|collections|pages|policies|blogs|cart|checkout|search)[^"]*|/?)"')
-ROOT_URL_RE = re.compile(r'((?:href|src|action)=")/(?!/)')
+ROOT_URL_RE = re.compile(r'((?:href|src|srcset|action|poster)=")/(?!/)')
 
 
 def based(text):
@@ -313,7 +379,7 @@ def out_file(path):
     return os.path.join(SITE, path if path.endswith(".html") else path + ".html")
 
 
-def page(path, title, description, body, scripts=("site.js",), jsonld=None, image=None, noindex=False, in_sitemap=True):
+def page(path, title, description, body, scripts=("site.js",), jsonld=None, image=None, noindex=False, in_sitemap=True, typeform=False):
     """Write docs/<path>.html (path '' = home, or a .html filename)."""
     canonical = SITE_URL + ("/" + path.strip("/") if path.strip("/") else "/")
     if path.endswith(".html"):
@@ -326,6 +392,9 @@ def page(path, title, description, body, scripts=("site.js",), jsonld=None, imag
     for block in (jsonld or []):
         ld += '<script type="application/ld+json">%s</script>\n' % json.dumps(block, ensure_ascii=False).replace("</", "<\\/")
     js = "".join('<script src="%s" defer></script>' % ASSET_URLS[s] for s in scripts)
+    if typeform:
+        js += '<script src="%s" defer></script>' % TYPEFORM_JS
+    active = NAV_BY_PATH.get("/" + path.strip("/").rstrip("/") if path.strip("/") else "/")
     doc = """<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -359,7 +428,7 @@ def page(path, title, description, body, scripts=("site.js",), jsonld=None, imag
         "title": esc(full_title), "desc": esc((description or "")[:300]), "canonical": canonical, "brand": BRAND,
         "robots": '<meta name="robots" content="noindex">\n' if noindex or PREVIEW else "",
         "ogimg": '<meta property="og:image" content="%s">\n' % og_img if og_img else "",
-        "css": ASSET_URLS["site.css"], "ld": ld, "header": header(), "footer": footer(), "body": body,
+        "css": ASSET_URLS["site.css"], "ld": ld, "header": header(active), "footer": footer(), "body": body,
         "config": ASSET_URLS["config.js"], "cart": ASSET_URLS["cart.js"], "js": js,
     }
     out = out_file(path)
@@ -388,59 +457,139 @@ def breadcrumb_ld(items):
     return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": els}
 
 
-# ------------------------------------------------------------------ cards
+def plain(h, n=300):
+    t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", h or ""))).strip()
+    return t[:n].rsplit(" ", 1)[0] + "…" if len(t) > n else t
+
+
+# ------------------------------------------------------------------ shared pieces
 PLACEHOLDER = "/images/placeholder.svg"
 
 
-def product_card(p):
+def carousel(items_html, cls="", label="Slides"):
+    return ('<div class="carousel %s" data-carousel><ul class="carousel-track" aria-label="%s">%s</ul>'
+            '<div class="carousel-buttons"><button type="button" data-prev aria-label="Previous slide">%s</button>'
+            '<button type="button" data-next aria-label="Next slide">%s</button></div></div>') % (cls, esc(label), items_html, icon("prev", 16), icon("next", 16))
+
+
+def rating_html(r):
+    if not r:
+        return ""
+    return ('<div class="rating"><span class="rating-num" aria-hidden="true">(%.1f)</span><span class="stars" style="--r:%s" aria-hidden="true">'
+            '&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="visually-hidden">Rated %.1f out of 5 stars</span></div>') % (r, r, r)
+
+
+def duration_html(h, dec=True, strong=False):
+    if h is None:
+        return ""
+    label = hours_dec(h) if dec else hours_label(h)
+    return '<div class="duration">Course Duration: %s %s</div>' % (icon("clock", 18), "<strong>%s</strong>" % label if strong else label)
+
+
+def card_price(tiers):
+    lo, hi = price_from(tiers), per_seat(tiers[0])
+    save = cents(tiers[0][2] - tiers[0][1])
+    out = '<p class="card-price">Prices From $%s to $%s Per Seat' % (money(lo), money(hi))
+    if save > 0:  # Shopify printed "You save $-82.00" for a few; a negative saving is left out here
+        out += '<small class="card-save">You save <strong>$%s</strong> <em>over minimum seat pricing</em></small>' % money(save)
+    return out + "</p>"
+
+
+def product_card(p, attrs=""):
     image = img(p["images"][0]) if p["images"] else None
-    tiers = p["_tiers"]
-    return """<li class="card"><a href="/products/%(h)s/">
-  <div class="card-media">%(img)s</div>
-  <div class="card-body"><h3 class="card-title">%(t)s</h3>
-  <p class="card-price">From <strong>$%(from)s</strong> per seat</p>
-  <p class="card-meta">%(dur)s%(seats)s</p></div></a></li>""" % {
-        "h": p["handle"], "t": esc(p["title"]),
-        "img": '<img src="%s" alt="" loading="lazy" width="600" height="400">' % image if image else '<img src="%s" alt="" loading="lazy" width="600" height="400" class="ph">' % PLACEHOLDER,
-        "from": money(price_from(tiers)),
-        "dur": ('%s %s' % (icon("clock", 14), hours_label(p["duration_hours"]))) if p["duration_hours"] else "",
-        "seats": '<span>%d&ndash;%d seats</span>' % (tiers[0][0], tiers[-1][0]),
+    return """<li class="card"%(attrs)s><a href="/products/%(h)s">
+  <div class="card-media"><img src="%(img)s" alt="" loading="lazy" width="600" height="400"></div>
+  <div class="card-info"><h3 class="card-title">%(t)s</h3>%(price)s%(rating)s%(dur)s</div></a></li>""" % {
+        "attrs": attrs, "h": p["handle"], "t": esc(p["title"]), "img": image or PLACEHOLDER,
+        "price": card_price(p["_tiers"]), "rating": rating_html(p.get("rating")), "dur": duration_html(p["duration_hours"]),
     }
 
 
-def library_card(x):
-    image = img(x["image"])
-    return """<li class="card"><a href="/pages/courses/%(h)s/">
-  <div class="card-media">%(img)s</div>
-  <div class="card-body"><h3 class="card-title">%(t)s</h3>
-  <p class="card-price">From <strong>$%(from)s</strong> per seat</p>
-  <p class="card-meta">%(dur)s</p></div></a></li>""" % {
-        "h": x["handle"], "t": esc(x["title"]),
-        "img": '<img src="%s" alt="" loading="lazy" width="600" height="400">' % (image or PLACEHOLDER),
-        "from": money(price_from(x["_tiers"])),
-        "dur": ('%s %s' % (icon("clock", 14), hours_label(x["duration_hours"]))) if x["duration_hours"] else "",
-    }
+def faq_items(items):
+    return "".join('<details><summary><h3>%s</h3>%s</summary><div class="faq-body rte">%s</div></details>' % (
+        esc(f["q"]), icon("caret", 16), fix_links(f["html"])) for f in items)
 
 
 # ------------------------------------------------------------------ course page (product + library share it)
-GUARANTEE = """<div class="guarantee">
-  <h3>Be certain with our <span>360&deg; Guarantee&reg;</span></h3>
-  <p class="guarantee-sub">You're covered from every angle.</p>
-  <dl>
-    <dt>Guaranteed delivery</dt><dd>We promise on-time delivery within 24 hours after successful payment. If we miss the deadline, your order is free.</dd>
-    <dt>Guaranteed value</dt><dd>If you find a lower price elsewhere within 30 days of purchase, let us know, and we'll refund the difference and then some.</dd>
-    <dt>Guaranteed happiness</dt><dd>If you're not 100%% satisfied with your order, we'll work with you to make it right or refund your money&mdash;your choice.</dd>
-  </dl>
-  <p class="guarantee-sign"><img src="%s" alt="" width="120" height="40" loading="lazy"> Kevin Taylor, General Manager</p>
-</div>""" % img("https://oshascorm.org/cdn/shop/files/kevinsig_small.gif?v=6048")
-
-
 def key_details_html(kd):
     if not kd:
         return ""
-    rows = "".join('<li><span class="kd-icon">%s</span><div><strong>%s:</strong> <span>%s</span></div></li>' % (
-        icon("check", 14), esc(d["label"]), esc(d["text"])) for d in kd)
-    return '<div class="key-details"><h2 class="kd-title">Key Details</h2><ul>%s</ul></div>' % rows
+    rows = []
+    for d in kd:
+        text = esc(d["text"])
+        if d["label"].lower() == "guarantee":
+            text = '<button type="button" class="money-back" data-open-modal="guaranteeModal">%s</button>' % text
+        rows.append('<li><span class="kd-icon">%s</span><strong>%s:</strong><span class="kd-text">%s</span></li>' % (
+            icon("check", 13), esc(d["label"]), text))
+    return '<div class="key-details"><h2>Key Details</h2><ul>%s</ul></div>' % "".join(rows)
+
+
+GUARANTEE_MODAL = """<div class="modal" id="guaranteeModal" hidden role="dialog" aria-modal="true" aria-label="360 degree guarantee">
+  <div class="modal-box guarantee-box"><button type="button" class="modal-close" data-close-modal aria-label="Close">&times;</button>
+    <div class="gb-media"><img src="%(logo)s" alt="OSHA SCORM" width="200" height="32" loading="lazy"><img src="%(person)s" alt="" width="240" height="300" loading="lazy"></div>
+    <div class="gb-text">
+      <h3 class="sm">Be certain with our</h3><h3>360&deg; Guarantee&reg;</h3><h3 class="sm">You're covered from every angle.</h3>
+      <h4><strong>Guaranteed</strong> delivery</h4><p>We promise on-time delivery within 24 hours after successful payment. If we miss the deadline, your order is free.</p>
+      <h4><strong>Guaranteed</strong> value</h4><p>If you find a lower price elsewhere within 30 days of purchase, let us know, and we'll refund the difference and then some.</p>
+      <h4><strong>Guaranteed</strong> happiness</h4><p>If you're not 100%% satisfied with your order, we'll work with you to make it right or refund your money&mdash;your choice.</p>
+      <div class="sig"><img src="%(sig)s" alt="Kevin Taylor's signature" width="120" height="40" loading="lazy"><span>Kevin Taylor, General Manager</span></div>
+    </div>
+  </div>
+</div>""" % {"logo": img(LOGO), "person": img("https://oshascorm.org/cdn/shop/files/OSHA_employee.webp?v=1720074265"),
+             "sig": img("https://oshascorm.org/cdn/shop/files/kevinsig_small.gif?v=6048")}
+
+
+def tf_attrs(form_id, title, hidden=True):
+    return ('data-tf-popup="%s" data-tf-opacity="100" data-tf-size="100" data-tf-iframe-props="title=%s" '
+            'data-tf-transitive-search-params data-tf-medium="snippet"%s') % (
+        form_id, esc(title), ' data-tf-hidden="utm_source=OSHASCORM"' if hidden else "")
+
+
+def langs_html(langs):
+    if not langs:
+        return ""
+    parts = []
+    for name in langs:
+        flag = FLAGS["es"] if name.lower().startswith(("espa", "span")) else FLAGS["us"] if name.lower().startswith("english") else ""
+        parts.append("<strong>%s%s</strong>" % (flag, esc(name)))
+    return '<div class="langs" role="group" aria-label="Available languages"><span>Available in:</span> %s</div>' % ' <span aria-hidden="true">|</span> '.join(parts)
+
+
+def buy_box(key, title, tiers, duration, langs, lms_link=None, dec=True):
+    t0 = tiers[0]
+    save = cents(t0[2] - t0[1])
+    less = ('<p class="less-seats"><a href="%s" rel="noopener">Click Here</a> <strong>if you require less than %d seats</strong></p>' % (
+        lms_link, t0[0])) if lms_link else ""
+    return """<div class="facts">%(dur)s%(langs)s</div>
+<div class="picker" data-picker data-key="%(key)s" data-title="%(title)s" data-tiers="%(data)s">
+  <div class="picker-label"><strong>Select Training Seats (Per year):</strong><small>Drag the slider to select the number of employees you want to train annually</small></div>
+  <div class="picker-slider"><input type="range" class="seat-slider" min="1" max="%(n)d" value="1" step="1" aria-label="Number of training seats" data-range>
+    <a href="#" class="need-more" %(tf_quote)s>need more?</a></div>
+  <div class="seat-boxes">
+    <div><span class="lbl">Seats</span><span class="val" data-seats>%(seats)d</span></div>
+    <div><span class="lbl">Cost per Seat</span><span class="val"><span data-per>$%(per)s</span>/Seat</span></div>
+  </div>
+  <div class="subtotal" role="status">
+    <span class="lbl">Subtotal:</span>
+    <div class="amounts"><s data-reg%(reg_hide)s>$%(reg)s USD</s><span class="total" data-total>$%(total)s USD</span>
+      <span class="saved" data-save-row%(save_hide)s>You save <strong data-save>$%(save)s</strong> <em>over minimum seat pricing</em></span></div>
+  </div>
+  <div class="buy-buttons">
+    <button type="button" class="tf-btn" %(tf_quote)s>Tailor for My team</button>
+    <button type="button" class="button buy-now" data-buy-now>Buy Now</button>
+    <button type="button" class="tf-btn" %(tf_bundle1)s>Buy Multiple Courses</button>
+    <button type="button" class="tf-btn" %(tf_bundle2)s>A One-time Purchase</button>
+  </div>
+  %(less)s
+  <p class="sample">To ensure compatibility, feel free to <a href="%(sample)s" target="_blank" rel="noopener">download our free sample SCORM 1.2 package</a> and test it within your own LMS.</p>
+</div>""" % {
+        "dur": ('<div class="duration">Course Duration: %s %s</div>' % (icon("clock", 20), hours_dec(duration) if dec else hours_label(duration))) if duration is not None else "",
+        "langs": langs_html(langs), "key": key, "title": esc(title), "data": esc(json.dumps(tiers)), "n": len(tiers),
+        "tf_quote": tf_attrs(TF_QUOTE, "Industrial Certified Training, LLC"),
+        "tf_bundle1": tf_attrs(TF_BUNDLE, "Bundle/one time SCORM", hidden=False), "tf_bundle2": tf_attrs(TF_BUNDLE, "Bundle/one time SCORM", hidden=False),
+        "seats": t0[0], "per": money(per_seat(t0)), "reg": money(t0[2]), "total": money(t0[1]), "save": money(save),
+        "reg_hide": "" if save > 0 else " hidden", "save_hide": "" if save > 0 else " hidden", "less": less, "sample": SAMPLE_SCORM_URL,
+    }
 
 
 def tabs_html(tabs, fallback_html=""):
@@ -455,39 +604,49 @@ def tabs_html(tabs, fallback_html=""):
             tid, tid, "true" if i == 0 else "false", "" if i == 0 else ' tabindex="-1"', esc(t["title"])))
         panes.append('<div class="tab-panel rte" role="tabpanel" id="%s" aria-labelledby="%s-btn"%s>%s</div>' % (
             tid, tid, "" if i == 0 else " hidden", fix_links(t["html"])))
-    return '<section class="course-tabs page-width"><div class="tabs" role="tablist">%s</div>%s</section>' % ("".join(btns), "".join(panes))
+    return '<section class="product-tabs"><div class="tab-buttons" role="tablist">%s</div>%s</section>' % ("".join(btns), "".join(panes))
 
 
-def seat_picker(key, title, tiers, lms_link=None, need_more_subject=None):
-    data = esc(json.dumps(tiers))
-    pills = "".join('<label class="pill"><input type="radio" name="seats" value="%d"%s><span>%d</span></label>' % (
-        t[0], " checked" if i == 0 else "", t[0]) for i, t in enumerate(tiers))
-    t0 = tiers[0]
-    quote = "/pages/contact/?topic=quote&course=" + key.split(":", 1)[1]
-    less = ('<p class="less-seats"><a href="%s" rel="noopener">Click here</a> if you require less than %d seats.</p>' % (lms_link, tiers[0][0])) if lms_link else (
-        '<p class="less-seats">Need fewer than %d seats? <a href="%s">Contact us</a>.</p>' % (tiers[0][0], quote))
-    return """<div class="seat-picker" data-key="%(key)s" data-title="%(title)s" data-tiers="%(data)s">
-  <p class="sp-label"><strong>Select Training Seats (Per year):</strong><br><small>Drag the slider to select the number of employees you want to train annually</small></p>
-  <div class="sp-slider"><input type="range" min="1" max="%(n)d" value="1" step="1" aria-label="Number of seats" class="sp-range"><a class="need-more" href="%(quote)s">need more?</a></div>
-  <fieldset class="sp-pills"><legend>Seats</legend>%(pills)s</fieldset>
-  <div class="sp-prices">
-    <p class="sp-per">Cost per seat <strong><span data-sp-per>$%(per)s</span>/Seat</strong></p>
-    <p class="sp-sub">Subtotal: <s data-sp-reg>$%(reg)s USD</s> <strong data-sp-total>$%(total)s USD</strong></p>
-    <p class="sp-save" data-sp-save-row%(savehide)s>You save <strong data-sp-save>$%(save)s</strong> over minimum seat pricing</p>
+def reviews_html(reviews):
+    if not reviews:
+        return ""
+    slides = []
+    for r in reviews:
+        photo = img(r.get("image"))
+        slides.append('<li class="review"><p class="review-text">%s</p><div class="review-who">%s<h3>%s</h3></div></li>' % (
+            esc(r["text"]), '<img src="%s" alt="" width="60" height="60" loading="lazy">' % photo if photo else "", esc(r.get("name") or "")))
+    return '<section class="product-reviews"><h2>Customer Reviews</h2>%s</section>' % carousel("".join(slides), "three", "Customer reviews")
+
+
+def related_products(exclude, first=()):
+    picks = []
+    for h in list(first) + BEST_SELLING:
+        if h != exclude and h in PROD_BY_HANDLE and h not in picks:
+            picks.append(h)
+        if len(picks) == 4:
+            break
+    return '<section class="related"><h2>You may also like</h2><ul class="product-grid">%s</ul></section>' % "".join(
+        product_card(PROD_BY_HANDLE[h]) for h in picks)
+
+
+def course_page(url, crumbs, title, image, kd, box, tabs, after, seo_title, desc, jsonld):
+    body = """<div class="page-width">%(crumbs)s
+<section class="product">
+  <div class="product-media">
+    <div class="media-box"><img src="%(img)s" alt="%(title)s" width="900" height="643"></div>
+    %(kd)s
   </div>
-  <div class="sp-actions">
-    <a class="btn btn-outline" href="%(quote)s">Tailor for My Team</a>
-    <button type="button" class="btn btn-secondary" data-add-to-cart>Add to Cart</button>
-    <button type="button" class="btn btn-primary" data-buy-now>Buy Now</button>
+  <div class="product-info">
+    <h1>%(title)s</h1>
+    %(box)s
   </div>
-  <p class="sp-added" data-sp-added hidden role="status"></p>
-  %(less)s
-  <p class="sample">To ensure compatibility, feel free to <a href="%(sample)s" rel="noopener" target="_blank">download our free sample SCORM 1.2 package</a> and test it within your own LMS.</p>
-</div>""" % {
-        "key": key, "title": esc(title), "data": data, "n": len(tiers), "pills": pills, "quote": quote,
-        "per": money(per_seat(t0)), "reg": money(t0[2]), "total": money(t0[1]), "save": money(t0[2] - t0[1]),
-        "savehide": "" if t0[2] > t0[1] else " hidden", "less": less, "sample": SAMPLE_SCORM_URL,
-    }
+</section>
+%(tabs)s
+%(after)s
+</div>
+%(modal)s""" % {"crumbs": breadcrumbs(crumbs), "img": image or PLACEHOLDER, "title": esc(title), "kd": key_details_html(kd),
+                "box": box, "tabs": tabs, "after": after, "modal": GUARANTEE_MODAL}
+    page(url, seo_title or title, desc, body, image=image, jsonld=jsonld, typeform=True)
 
 
 def offer_ld(name, url, tiers, image, description, sku=None):
@@ -509,299 +668,309 @@ def offer_ld(name, url, tiers, image, description, sku=None):
     return d
 
 
-def plain(h, n=300):
-    t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", h or ""))).strip()
-    return t[:n].rsplit(" ", 1)[0] + "…" if len(t) > n else t
+def product_collection(p):
+    handles = [h for h in p["collections"] if h != "best-selling-courses" and h in COLL_BY_HANDLE] or [
+        h for h in p["collections"] if h in COLL_BY_HANDLE]
+    return COLL_BY_HANDLE[handles[0]] if handles else None
 
 
 def build_product(p):
-    url = "/products/%s/" % p["handle"]
+    url = "/products/%s" % p["handle"]
     image = img(p["images"][0]) if p["images"] else None
-    cat = p.get("category")
-    coll = COLL_BY_TITLE.get((cat or "").lower())
-    if not coll:
-        handles = [h for h in p["collections"] if h != "best-selling-courses"] or p["collections"]
-        coll = COLL_BY_HANDLE.get(handles[0]) if handles else None
-    crumbs = ([(coll["title"], "/collections/%s/" % coll["handle"])] if coll else []) + [(p["title"], None)]
-    langs = " | ".join(esc(l) for l in p["languages"]) if p["languages"] else ""
-    related = []
-    if coll:
-        related = [PROD_BY_HANDLE[h] for h in coll["products"] if h != p["handle"] and h in PROD_BY_HANDLE][:4]
+    coll = product_collection(p)
+    # Shopify's breadcrumb names the product's first collection A-Z, Best Selling Courses included.
+    first = next((COLL_BY_HANDLE[h] for h in p["collections"] if h in COLL_BY_HANDLE), None)
+    crumbs = ([(first["title"], "/collections/%s" % first["handle"])] if first else []) + [(p["title"], None)]
     desc = p.get("seo_description") or plain(p["description_html"], 160)
-    body = """<div class="page-width">%(crumbs)s</div>
-<section class="course page-width">
-  <div class="course-media">
-    %(img)s
-    %(kd)s
-  </div>
-  <div class="course-info">
-    <h1>%(title)s</h1>
-    <div class="course-facts">%(dur)s%(langs)s</div>
-    %(picker)s
-    %(guarantee)s
-  </div>
-</section>
-%(tabs)s
-%(related)s""" % {
-        "crumbs": breadcrumbs(crumbs),
-        "img": '<img class="course-hero" src="%s" alt="%s" width="900" height="600">' % (image, esc(p["title"])) if image else '<img class="course-hero ph" src="%s" alt="" width="900" height="600">' % PLACEHOLDER,
-        "kd": key_details_html(p["key_details"]),
-        "title": esc(p["title"]),
-        "dur": ('<p class="fact">Course Duration: %s <strong>%s</strong></p>' % (icon("clock", 16), hours_label(p["duration_hours"]))) if p["duration_hours"] else "",
-        "langs": ('<p class="fact">Available in: <strong>%s</strong></p>' % langs) if langs else "",
-        "picker": seat_picker("p:" + p["handle"], p["title"], p["_tiers"], lms_link=p.get("hazwoper_url")),
-        "guarantee": GUARANTEE,
-        "tabs": tabs_html(p["tabs"], p["description_html"]),
-        "related": ('<section class="related page-width"><h2>You may also like</h2><ul class="grid">%s</ul></section>' % "".join(product_card(r) for r in related)) if related else "",
-    }
-    page(url, p.get("seo_title") or p["title"], desc, body, scripts=("site.js",), image=image,
-         jsonld=[offer_ld(p["title"], url, p["_tiers"], image, desc, p.get("sku")), breadcrumb_ld([(c[0], c[1]) for c in crumbs])])
+    same = [h for h in (coll["products"] if coll else []) if h != p["handle"]]
+    after = reviews_html(p.get("reviews")) + related_products(p["handle"], same)
+    course_page(url, crumbs, p["title"], image, p["key_details"],
+                buy_box("p:" + p["handle"], p["title"], p["_tiers"], p["duration_hours"], p["languages"], p.get("hazwoper_url")),
+                tabs_html(p["tabs"], p["description_html"]), after, p.get("seo_title"), desc,
+                [offer_ld(p["title"], url, p["_tiers"], image, desc, p.get("sku")), breadcrumb_ld(crumbs)])
 
 
-def build_library_page(x, related):
-    url = "/pages/courses/%s/" % x["handle"]
+def build_library_page(x):
+    url = "/pages/courses/%s" % x["handle"]
     image = img(x["image"])
-    crumbs = [(x["category"], "/pages/courses-directory/?category=" + cat_slug(x["category"])), (x["title"], None)]
-    langs = " | ".join(esc(l) for l in x["languages"]) if x["languages"] else ""
+    crumbs = [(x["category"], "/pages/courses-directory"), (x["title"], None)]
     desc = x.get("seo_description") or plain(x["tabs"][0]["html"] if x["tabs"] else "", 160)
-    body = """<div class="page-width">%(crumbs)s</div>
-<section class="course page-width">
-  <div class="course-media">
-    <img class="course-hero" src="%(img)s" alt="%(title)s" width="900" height="600">
-    %(kd)s
-  </div>
-  <div class="course-info">
-    <h1>%(title)s</h1>
-    <div class="course-facts">%(dur)s%(langs)s</div>
-    %(picker)s
-    %(guarantee)s
-  </div>
-</section>
-%(tabs)s
-%(related)s""" % {
-        "crumbs": breadcrumbs(crumbs), "img": image or PLACEHOLDER, "title": esc(x["title"]),
-        "kd": key_details_html(x["key_details"]),
-        "dur": ('<p class="fact">Course Duration: %s <strong>%s</strong></p>' % (icon("clock", 16), hours_label(x["duration_hours"]))) if x["duration_hours"] else "",
-        "langs": ('<p class="fact">Available in: <strong>%s</strong></p>' % langs) if langs else "",
-        "picker": seat_picker("l:" + x["handle"], x["title"], x["_tiers"]),
-        "guarantee": GUARANTEE, "tabs": tabs_html(x["tabs"]),
-        "related": ('<section class="related page-width"><h2>More %s courses</h2><ul class="grid">%s</ul></section>' % (
-            esc(x["category"]), "".join(library_card(r) for r in related))) if related else "",
-    }
-    page(url, x.get("seo_title") or x["title"], desc, body, image=image,
-         jsonld=[offer_ld(x["title"], url, x["_tiers"], image, desc), breadcrumb_ld(crumbs)])
+    course_page(url, crumbs, x["title"], image, x["key_details"],
+                buy_box("l:" + x["handle"], x["title"], x["_tiers"], x["duration_hours"], x["languages"], dec=False),
+                tabs_html(x["tabs"]), related_products(None), x.get("seo_title"), desc,
+                [offer_ld(x["title"], url, x["_tiers"], image, desc), breadcrumb_ld(crumbs)])
 
 
 # ------------------------------------------------------------------ listing pages
-def build_collection(c, products, title=None, description_html=None, path=None):
-    path = path or "/collections/%s/" % c["handle"]
-    title = title or c["title"]
-    filters = ""
-    if path == "/collections/all/":
-        opts = "".join('<option value="%s">%s</option>' % (cc["handle"], esc(cc["title"])) for cc in NAV_COLLECTIONS)
-        filters = '<label class="filter">Discipline <select data-filter-collection><option value="">All</option>%s</select></label>' % opts
+SORTS = [("manual", "Featured"), ("best-selling", "Best selling"), ("title-ascending", "Alphabetically, A-Z"),
+         ("title-descending", "Alphabetically, Z-A"), ("price-ascending", "Price, low to high"),
+         ("price-descending", "Price, high to low"), ("created-ascending", "Date, old to new"), ("created-descending", "Date, new to old")]
+
+
+def sort_select(default):
+    opts = "".join('<option value="%s"%s>%s</option>' % (v, " selected" if v == default else "", l) for v, l in SORTS)
+    return '<div class="sortbar"><label>Sort by: <select data-sort>%s</select></label><span class="count" data-count></span></div>' % opts
+
+
+def price_filter(products):
+    top = max(t[1] for p in products for t in p["_tiers"])
+    return ('<p class="price-note">The highest price is $%s</p><div class="price-range"><span>$</span>'
+            '<input type="number" min="0" inputmode="decimal" placeholder="From" aria-label="Price from" data-price-min>'
+            '<span>$</span><input type="number" min="0" inputmode="decimal" placeholder="To" aria-label="Price to" data-price-max></div>') % money(top)
+
+
+def landing_html(c):
+    out, has_h1 = [], False
+    for s in c.get("landing", []):
+        if s["type"] == "image_banner":
+            bg = img(s["images"][0]) if s["images"] else None
+            btns = "".join('<a class="button" href="#collection-products-grid">%s</a>' % esc(t) for t, _ in s["buttons"])
+            out.append('<section class="image-banner">%s<div class="page-width"><div class="box"><h1>%s</h1>%s%s</div></div></section>' % (
+                '<div class="bg"><img src="%s" alt="" width="1400" height="560" fetchpriority="high"></div>' % bg if bg else "",
+                esc(s["heading"]), fix_links(s["html"]), btns))
+            has_h1 = True
+        elif s["type"] == "image_with_text":
+            pic = img(s["images"][0]) if s["images"] else None
+            out.append('<section class="image-with-text"><div class="page-width"><div class="iwt">%s<div class="iwt-text"><h2>%s</h2>%s</div></div></div></section>' % (
+                '<img src="%s" alt="" width="700" height="560" loading="lazy">' % pic if pic else "<div></div>", esc(s["heading"]), fix_links(s["html"])))
+        elif s["type"] == "multicolumn":
+            cols = "".join('<li class="mc-card">%s</li>' % close_tags(fix_links(col)) for col in s["columns"])
+            out.append('<section class="multicolumn landing-columns"><div class="page-width"><h2>%s</h2><ul class="mc-grid">%s</ul></div></section>' % (
+                esc(s["heading"]), cols))
+    return "".join(out), has_h1
+
+
+def build_collection(c, products, title, path, default_sort, with_disciplines=False):
+    """A collection page. "Best selling" follows the collection's own order (Shopify's), or for
+    /collections/all the store-wide order in BEST_RANK."""
+    landing, has_h1 = landing_html(c)
+    wide = any(s["type"] in LANDING_TYPES for s in c.get("landing", []))
     items = []
-    for p in products:
-        card = product_card(p)
-        attrs = ' data-title="%s" data-price="%.2f" data-colls="%s" data-created="%s"' % (
-            esc(p["title"].lower()), price_from(p["_tiers"]), " ".join(p["collections"]), p.get("created_at") or "")
-        items.append(card.replace('<li class="card">', '<li class="card"%s>' % attrs, 1))
-    body = """<div class="page-width">%(crumbs)s
-<header class="collection-head"><h1>%(title)s</h1>%(desc)s</header>
-<div class="toolbar" data-listing>
-  %(filters)s
-  <label class="filter">Sort by <select data-sort>
-    <option value="">Featured</option><option value="az">Alphabetically, A-Z</option><option value="za">Alphabetically, Z-A</option>
-    <option value="low">Price, low to high</option><option value="high">Price, high to low</option>
-    <option value="new">Date, new to old</option><option value="old">Date, old to new</option></select></label>
-  <span class="count" data-count>%(n)d products</span>
+    for i, p in enumerate(products):
+        attrs = ' data-title="%s" data-price="%.2f" data-prices="%s" data-best="%d" data-featured="%d" data-created="%s" data-colls="%s"' % (
+            esc(p["title"].lower()), min(t[1] for t in p["_tiers"]), " ".join("%.2f" % t[1] for t in p["_tiers"]),
+            BEST_RANK.get(p["handle"], 9999) if with_disciplines else i, i, p.get("created_at") or "", " ".join(p["collections"]))
+        items.append(product_card(p, attrs))
+    search = ('<form action="/search" role="search"><input class="facet-search" type="search" name="q" '
+              'placeholder="Search All Courses..." aria-label="Search all courses"></form>')
+    disciplines = ""
+    if with_disciplines:
+        rows = "".join('<li%s><label><input type="checkbox" value="%s" data-facet-coll> %s (%d)</label></li>' % (
+            " data-extra hidden" if i >= 10 else "", d["handle"], esc(DISCIPLINE_LABEL.get(d["handle"], d["title"])),
+            sum(1 for p in products if d["handle"] in p["collections"])) for i, d in enumerate(DISCIPLINES))
+        disciplines = '<details open><summary><span>Discipline</span>%s</summary><ul class="facet-list">%s</ul>%s</details>' % (
+            icon("caret", 10), rows, '<button type="button" class="show-more" data-show-more>+ Show more</button>' if len(DISCIPLINES) > 10 else "")
+    grid = '<ul class="product-grid%s" id="collection-products-grid" data-grid data-per-page="%d">%s</ul><nav class="pagination-wrap" aria-label="Pagination" data-pagination></nav>' % (
+        "" if wide else " cols-3", 16 if wide else 15, "".join(items))
+    heading = "" if has_h1 else '<h1 class="collection-title"><span class="visually-hidden">Collection: </span>%s</h1>' % esc(title)
+    if wide:
+        listing = """<div class="page-width collection-full" data-listing>%(heading)s
+<div class="facets-top"><h2 class="facets-label">Filter:</h2>%(search)s
+  <div class="filter-row"><div class="left"><span>Filter:</span><details><summary>Price %(caret)s</summary><div class="price-pop">%(price)s</div></details></div>%(sort)s</div>
 </div>
-<ul class="grid" data-grid>%(items)s</ul>
-</div>""" % {
-        "crumbs": breadcrumbs([(title, None)]), "title": esc(title),
-        "desc": '<div class="rte collection-desc">%s</div>' % fix_links(description_html) if description_html else "",
-        "filters": filters, "n": len(products), "items": "".join(items),
-    }
-    page(path, title, plain(description_html or "", 160) or "%s – SCORM safety training packages for your LMS." % title, body,
-         jsonld=[breadcrumb_ld([(title, None)])])
+%(grid)s
+</div>""" % {"heading": heading, "search": search, "caret": icon("caret", 10), "price": price_filter(products), "sort": sort_select(default_sort), "grid": grid}
+    else:
+        listing = """<div class="page-width" data-listing>%(heading)s
+<div class="collection-layout">
+  <aside class="facets"><h2 class="facets-label">Filter:</h2>%(search)s%(disciplines)s
+    <details open><summary><span>Price</span>%(caret)s</summary>%(price)s</details>
+  </aside>
+  <div class="collection-main">%(sort)s%(grid)s</div>
+</div>
+</div>""" % {"heading": heading, "search": search, "disciplines": disciplines, "caret": icon("caret", 10),
+             "price": price_filter(products), "sort": sort_select(default_sort), "grid": grid}
+    desc = plain(c.get("description_html") or "", 160) or plain(" ".join(s.get("html", "") for s in c.get("landing", [])), 160) or \
+        "%s – SCORM safety training packages for your LMS." % title
+    page(path, title, desc, landing + listing, jsonld=[breadcrumb_ld([(title, None)])])
 
 
 def build_collections_index():
     cards = []
-    for c in sorted(COLLECTIONS, key=lambda c: c["title"].lower()):
+    for c in DISCIPLINES:
         image = img(c.get("image"))
         if not image:
             first = next((PROD_BY_HANDLE[h] for h in c["products"] if h in PROD_BY_HANDLE and PROD_BY_HANDLE[h]["images"]), None)
             image = img(first["images"][0]) if first else None
-        cards.append('<li class="card"><a href="/collections/%s/"><div class="card-media">%s</div><div class="card-body"><h3 class="card-title">%s</h3><p class="card-meta">%d courses</p></div></a></li>' % (
-            c["handle"], '<img src="%s" alt="" loading="lazy" width="600" height="400">' % (image or PLACEHOLDER), esc(c["title"]), len(c["products"])))
-    body = '<div class="page-width">%s<header class="collection-head"><h1>Catalog</h1><p>Browse SCORM safety training by discipline, or see the <a href="/collections/all/">full course list</a> and the <a href="/pages/courses-directory/">%d-course library</a>.</p></header><ul class="grid">%s</ul></div>' % (
-        breadcrumbs([("Catalog", None)]), len(LIBRARY), "".join(cards))
-    page("/collections/", "Catalog", "SCORM safety training packages by discipline: HAZWOPER, DOT Hazmat, OSHA construction and general industry, NFPA 70E, ELDT, and more.", body)
+        cards.append('<li class="card collection-card"><a href="/collections/%s"><div class="card-media"><img src="%s" alt="" loading="lazy" width="600" height="400"></div>'
+                     '<div class="card-info"><h2 class="card-title">%s<span class="arrow" aria-hidden="true">&rarr;</span></h2></div></a></li>' % (
+                         c["handle"], image or PLACEHOLDER, esc(c["title"])))
+    body = '<div class="page-width" style="padding-bottom:50px"><h1 class="collection-title" style="margin-bottom:25px">Collections</h1><ul class="product-grid">%s</ul></div>' % "".join(cards)
+    page("/collections", "Collections", "SCORM safety training packages by discipline: HAZWOPER, DOT Hazmat, OSHA construction and general industry, NFPA 70E, ELDT, and more.", body)
 
 
 def build_directory():
-    groups = []
-    for cat in LIB_CATEGORIES:
-        items = sorted([x for x in LIBRARY if x["category"] == cat], key=lambda x: x["title"].lower())
-        rows = "".join('<li data-title="%s"><a href="/pages/courses/%s/">%s</a><span class="dir-meta">%s · from $%s/seat</span></li>' % (
-            esc(x["title"].lower()), x["handle"], esc(x["title"]), hours_label(x["duration_hours"]), money(price_from(x["_tiers"]))) for x in items)
-        groups.append('<section class="dir-group" id="%s" data-category="%s"><h2>%s <span>(%d)</span></h2><ul>%s</ul></section>' % (
-            cat_slug(cat), cat_slug(cat), esc(cat), len(items), rows))
-    opts = "".join('<option value="%s">%s</option>' % (cat_slug(c), esc(c)) for c in LIB_CATEGORIES)
-    body = """<div class="page-width">%(crumbs)s
-<header class="collection-head"><h1>Courses Directory</h1>
-<p>%(n)d SCORM 1.2 &amp; SCORM 2004 courses, licensed per seat per year. Pick a course to choose your seat count.</p></header>
-<div class="toolbar dir-toolbar" data-directory>
-  <label class="filter grow">Find a course <input type="search" placeholder="Search %(n)d courses" data-dir-search></label>
-  <label class="filter">Category <select data-dir-category><option value="">All categories</option>%(opts)s</select></label>
-  <span class="count" data-dir-count>%(n)d courses</span>
-</div>
-<div class="directory">%(groups)s</div>
-<p class="dir-empty" data-dir-empty hidden>No courses match. Try fewer words, or <a href="/pages/contact/">ask us</a> &mdash; we have 1,500+ titles.</p>
-</div>""" % {"crumbs": breadcrumbs([("Courses Directory", None)]), "n": len(LIBRARY), "opts": opts, "groups": "".join(groups)}
-    page("/pages/courses-directory/", "Courses Directory", "Directory of %d SCORM safety and compliance training courses by category, with per-seat pricing." % len(LIBRARY), body)
+    cards = "".join('<li class="dir-card"><a href="/pages/courses/%s"><h2>%s</h2><p class="dir-price">Prices From $%s Per Seat</p>%s</a></li>' % (
+        x["handle"], esc(x["title"]), money(x["base_price"]), duration_html(x["duration_hours"], dec=False, strong=True)) for x in LIBRARY)
+    body = """<div class="page-width dir-wide directory-page"><h1>Courses Library</h1>
+<ul class="dir-grid" data-grid data-per-page="50">%s</ul><nav class="pagination-wrap" aria-label="Pagination" data-pagination></nav></div>""" % cards
+    page("/pages/courses-directory", "Courses Directory", "Directory of %d SCORM safety and compliance training courses, with per-seat pricing." % len(LIBRARY), body)
 
 
 # ------------------------------------------------------------------ home
+HOME_COLUMNS = [
+    ("Training Providers & Course Resellers", "<p><br/>You run a training business or LMS and want ready-to-sell compliance courses without building content from scratch.<br/><br/>Our SCORM packages allow you to <strong>expand your catalog instantly</strong> and deliver OSHA, DOT, and EPA training under your own brand or licensing model.<br/><br/></p>"),
+    ("Corporate L&D & HR Teams", "<p><br/>If you manage employee training and compliance internally, our SCORM courses integrate directly into your LMS.<br/><br/>Assign training, track completion, and ensure your workforce stays compliant with <strong>OSHA and regulatory requirements</strong>.<br/><br/></p>"),
+    ("LMS Owners", "<p><br/>If you operate an LMS and need plug-and-play content, our SCORM packages are fully compatible with major platforms.<br/><br/>Simply upload, assign, and start tracking learner progress immediately.<br/><br/></p>"),
+]
+HOME_FEATURES = [
+    ("https://oshascorm.org/cdn/shop/files/paper.png?v=1753366414", "Ready-to-Deploy", "<p><br/>We offer one of the <strong>largest libraries</strong> of SCORM-compliant safety training courses covering HAZWOPER, RCRA, OSHA, DOT, HAZMAT, MSHA, NFPA 70E and more — all <strong>prepackaged and ready for upload</strong> into any Learning Management System. Perfect for companies needing fast, scalable compliance solutions.<br/><br/></p>"),
+    ("https://oshascorm.org/cdn/shop/files/man.png?v=1753366414", "Fully White-Labeled", "<p><br/>Every course comes with <strong>white-labeling options</strong>, enabling businesses to <strong>brand trainings as their own</strong> while ensuring OSHA compliance. Plus, courses include <strong>quizzes, tracking features, and completion certificates</strong> to support audits and employee records.<br/><br/></p>"),
+    ("https://oshascorm.org/cdn/shop/files/Layer_2.png?v=1753366414", "SCORM Compatibility (1.2 & 2004)", "<p><br/>Whether you use Moodle, TalentLMS, Blackboard, or any SCORM-based LMS, OSHASCORM.org provides <strong>enterprise-level licensing</strong> with <strong>seamless SCORM 1.2 and 2004 integration</strong>, ongoing updates, and bulk licensing support for HR, Safety, and Training departments.<br/><br/></p>"),
+]
+HOME_STEPS = [
+    ("Select Courses", "Choose from our compliance library with real-time pricing."),
+    ("Set Seat Count - Place your Order", "Select learner seats — licensed per user per year and place your order"),
+    ("Receive Your SCORM Package (ZIP File)", "After purchase, your course is delivered as a SCORM 1.2 / SCORM 2004 ZIP file via Email"),
+    ("Upload to Your LMS", "Upload the SCORM ZIP file directly into your LMS. No technical setup or customization is required."),
+    ("Assign & Track Learner Progress", "Once uploaded, you can assign the course to learners and track progress."),
+]
+HOME_SERIES = [("hazwoper-training-29-cfr-1910-120", "https://oshascorm.org/cdn/shop/collections/40-hour.webp?v=1781031263"),
+               ("rcra-hazardous-waste-management", "https://oshascorm.org/cdn/shop/collections/hazardous_waste.webp?v=1781031264"),
+               ("nfpa-70e-electrical-arc-flash-safety", "https://oshascorm.org/cdn/shop/collections/electrical-safety.webp?v=1781031264"),
+               ("osha-construction-safety-training-series", "https://oshascorm.org/cdn/shop/collections/asbestos.webp?v=1781031265"),
+               ("ammonia-refrigeration-training", "https://oshascorm.org/cdn/shop/collections/ammonia-refrigeration-basics-and-safety-awareness.jpg?v=1781031264"),
+               ("hazmat-training-dot-iata-imdg-transportation", "https://oshascorm.org/cdn/shop/collections/dot-general-awareness.webp?v=1781031264")]
+HOME_REVIEWS = [
+    ("Kelvin Sidaway", "Managing Director", "Kelvin_Sidaway_73772dc1-b652-44ef-afb5-95703e3900ce.jpg?v=1721760057", "Industrial Certified Training's vast library of 1500+ SCORM-compliant courses is a game-changer for safety and compliance. Their user-friendly platform and proactive customer support make managing our training programs a breeze. We've seen significant improvements in employee knowledge and confidence since implementing their OSHA, DOT, EPA, and HAZMAT courses."),
+    ("Tamara Parris", "International HSE/Risk Leader", "Tamara_Parris_a4ebd190-a7c1-4bc1-8737-97bcaa288a3e.jpg?v=1721760058", "Industrial Certified Training's pre-built SCORM courses have revolutionized our training efficiency. Their QHSSE content is engaging and informative, leading to improved employee performance. We appreciate their dedicated customer support team who has been a valuable resource."),
+    ("Daryl Kellenberger", "Global Vice President", "Daryl_Kellenberger_628aa2c5-e75d-401b-9f97-62d68b578ab5.jpg?v=1721760058", "Industrial Certified Training has exceeded our expectations in providing top-notch HSSE and HSSEQ training. Their SCORM-compatible courses are easy to implement and have made a measurable impact on our safety performance. The customer support team is knowledgeable and always goes the extra mile."),
+    ("Craig Paton", "Corporate Safety Director", "Craig_Paton.jpg?v=1721759341", "Industrial Certified Training has been instrumental in enhancing our safety culture. Their comprehensive range of SCORM-based OHS, HSE, EHS, and SHE courses ensures our workforce is fully prepared. The platform's easy integration and exceptional customer support have streamlined our training process."),
+    ("Heather Beach", "Director HSE Compliance", "Heather_Beach_151c9f78-ec53-4ebf-8cc9-f82d9aa7070f.jpg?v=1721760059", "As a partner in safety, Industrial Certified Training has been invaluable. Their extensive library of SCORM-based courses, including OSHA, DOT, EPA, and HAZMAT, ensures our compliance and protects our workforce. Their proactive customer support fosters a strong partnership."),
+    ("Steven Harris", "Division Manager", "Steven_Harris_14808c85-90ba-433f-8379-30659db2edfa.jpg?v=1721760891", "Industrial Certified Training offers a comprehensive solution for our training needs. Their 1500+ SCORM courses cover OSHA, DOT, EPA, HAZMAT, and other essential topics. The platform's ease of use and exceptional customer support make it a top choice for organizations seeking efficient and effective training."),
+]
+HOME_LOGOS = [("fbi-logo.svg?v=1713947091", "FBI"), ("us-army-logo.svg?v=1713947091", "U.S. Army"), ("water-meter.svg?v=1713947091", "Water utility"),
+              ("nasa-logo.svg?v=1713947089", "NASA"), ("us-sailors-logo.svg?v=1713947089", "U.S. Navy"), ("pfizer-logo.svg?v=1713947087", "Pfizer")]
+HERO = "https://oshascorm.org/cdn/shop/files/safety_scorm_d24e94bd-7610-4bf9-8c33-40e88916285f_1.webp?v=1749627612"
+
+
+MOBILE_SLIDE1 = "https://oshascorm.org/cdn/shop/files/AdobeStock_543734675.jpg?v=1721864130"
+
+
 def build_home():
-    H = lambda u: img(u)
-    best = [PROD_BY_HANDLE[h] for h in COLL_BY_HANDLE["best-selling-courses"]["products"] if h in PROD_BY_HANDLE][:8]
-    series = [("hazwoper-training-29-cfr-1910-120", "https://oshascorm.org/cdn/shop/collections/40-hour.webp?v=1781031263"),
-              ("rcra-hazardous-waste-management", "https://oshascorm.org/cdn/shop/collections/hazardous_waste.webp?v=1781031264"),
-              ("nfpa-70e-electrical-arc-flash-safety", "https://oshascorm.org/cdn/shop/collections/electrical-safety.webp?v=1781031264"),
-              ("osha-construction-safety-training-series", "https://oshascorm.org/cdn/shop/collections/asbestos.webp?v=1781031265"),
-              ("ammonia-refrigeration-training", "https://oshascorm.org/cdn/shop/collections/ammonia-refrigeration-basics-and-safety-awareness.jpg?v=1781031264"),
-              ("hazmat-training-dot-iata-imdg-transportation", "https://oshascorm.org/cdn/shop/collections/dot-general-awareness.webp?v=1781031264")]
-    series_html = "".join('<li class="card series"><a href="/collections/%s/"><div class="card-media"><img src="%s" alt="" loading="lazy" width="600" height="400"></div><div class="card-body"><h3 class="card-title">%s</h3></div></a></li>' % (
-        h, H(u), esc(COLL_BY_HANDLE[h]["title"])) for h, u in series)
-    reviews = [
-        ("Kelvin Sidaway", "Managing Director", "Kelvin_Sidaway_73772dc1-b652-44ef-afb5-95703e3900ce.jpg?v=1721760057", "Industrial Certified Training's vast library of 1500+ SCORM-compliant courses is a game-changer for safety and compliance. Their user-friendly platform and proactive customer support make managing our training programs a breeze. We've seen significant improvements in employee knowledge and confidence since implementing their OSHA, DOT, EPA, and HAZMAT courses."),
-        ("Tamara Parris", "International HSE/Risk Leader", "Tamara_Parris_a4ebd190-a7c1-4bc1-8737-97bcaa288a3e.jpg?v=1721760058", "Industrial Certified Training's pre-built SCORM courses have revolutionized our training efficiency. Their QHSSE content is engaging and informative, leading to improved employee performance. We appreciate their dedicated customer support team who has been a valuable resource."),
-        ("Daryl Kellenberger", "Global Vice President", "Daryl_Kellenberger_628aa2c5-e75d-401b-9f97-62d68b578ab5.jpg?v=1721760058", "Industrial Certified Training has exceeded our expectations in providing top-notch HSSE and HSSEQ training. Their SCORM-compatible courses are easy to implement and have made a measurable impact on our safety performance. The customer support team is knowledgeable and always goes the extra mile."),
-        ("Craig Paton", "Corporate Safety Director", "Craig_Paton.jpg?v=1721759341", "Industrial Certified Training has been instrumental in enhancing our safety culture. Their comprehensive range of SCORM-based OHS, HSE, EHS, and SHE courses ensures our workforce is fully prepared. The platform's easy integration and exceptional customer support have streamlined our training process."),
-        ("Heather Beach", "Director HSE Compliance", "Heather_Beach_151c9f78-ec53-4ebf-8cc9-f82d9aa7070f.jpg?v=1721760059", "As a partner in safety, Industrial Certified Training has been invaluable. Their extensive library of SCORM-based courses, including OSHA, DOT, EPA, and HAZMAT, ensures our compliance and protects our workforce. Their proactive customer support fosters a strong partnership."),
-        ("Steven Harris", "Division Manager", "Steven_Harris_14808c85-90ba-433f-8379-30659db2edfa.jpg?v=1721760891", "Industrial Certified Training offers a comprehensive solution for our training needs. Their 1500+ SCORM courses cover OSHA, DOT, EPA, HAZMAT, and other essential topics. The platform's ease of use and exceptional customer support make it a top choice for organizations seeking efficient and effective training."),
+    H = img
+    slides = [
+        # Slide 1 shows a different picture below 750px, as Shopify's <picture> does.
+        ("https://oshascorm.org/cdn/shop/files/AdobeStock_867181340_copy.webp?v=1779201340", True, "h1",
+         "Empower your workforce with OSHA-compliant SCORM trainings designed for corporate LMS platforms",
+         "<p>Our courses help organizations ensure workplace safety, regulatory compliance, and standardized employee training through ready-to-deploy SCORM packages into your LMS</p>"),
+        ("https://oshascorm.org/cdn/shop/files/AdobeStock_924889218_copy.jpg?v=1737952306", False, "h2",
+         "Benefits of SCORM for OSHA Training",
+         "<p><strong>Convenient, Flexible, and Cost-Effective OSHA Online Training. </strong>Streamline your safety compliance with SCORM-based eLearning solutions that offer easy tracking, comprehensive reporting, and effective training outcomes.</p>"),
+        ("https://oshascorm.org/cdn/shop/files/OSHA_SCORM_slide3_61541fb5-07df-4f26-8c49-72728df830cf_1.webp?v=1749626734", False, "h2",
+         "Trusted OSHA Training, Designed for Success",
+         "<p>Join countless organizations that trust our OSHA SCORM packages to deliver high-quality, engaging, and effective training to their employees.</p>"),
     ]
-    reviews_html = "".join('<li class="review"><blockquote>%s</blockquote><div class="review-who"><img src="%s" alt="" width="56" height="56" loading="lazy"><div><strong>%s</strong><span>%s</span></div></div></li>' % (
-        esc(q), H("https://oshascorm.org/cdn/shop/files/" + f), esc(n), esc(r)) for n, r, f, q in reviews)
-    logos = ["fbi-logo.svg?v=1713947091", "us-army-logo.svg?v=1713947091", "water-meter.svg?v=1713947091", "nasa-logo.svg?v=1713947089",
-             "us-sailors-logo.svg?v=1713947089", "pfizer-logo.svg?v=1713947087"]
-    logos_html = "".join('<li><img src="%s" alt="" height="56" loading="lazy"></li>' % H("https://oshascorm.org/cdn/shop/files/" + l) for l in logos)
-    faq_html = "".join('<details><summary>%s</summary><div class="rte">%s</div></details>' % (esc(f["q"]), fix_links(f["html"])) for f in CAT.get("home_faq", []))
-    steps = [("Select Courses", "Choose from our compliance library with real-time pricing."),
-             ("Set Seat Count &amp; Place Your Order", "Select learner seats &mdash; licensed per user per year &mdash; and place your order."),
-             ("Receive Your SCORM Package (ZIP File)", "After purchase, your course is delivered as a SCORM 1.2 / SCORM 2004 ZIP file via email."),
-             ("Upload to Your LMS", "Upload the SCORM ZIP file directly into your LMS. No technical setup or customization is required."),
-             ("Assign &amp; Track Learner Progress", "Once uploaded, you can assign the course to learners and track progress.")]
-    steps_html = "".join('<li><span class="step-n">%d</span><h3>%s</h3><p>%s</p></li>' % (i + 1, t, d) for i, (t, d) in enumerate(steps))
-    body = """<section class="hero">
-  <div class="hero-media"><img src="%(hero)s" alt="Safety SCORM training sign" width="1400" height="700" fetchpriority="high"></div>
-  <div class="hero-band"><div class="page-width">
-    <h1>Empower your workforce with OSHA-compliant SCORM trainings designed for corporate LMS platforms</h1>
-    <p>Our courses help organizations ensure workplace safety, regulatory compliance, and standardized employee training through ready-to-deploy SCORM packages into your LMS.</p>
-    <a class="btn btn-light" href="/collections/">Enroll Now</a>
-  </div></div>
+    slides_html = []
+    for i, (bg, dim, tag, heading, text) in enumerate(slides):
+        video = ""
+        if i == 0:
+            video = ('<div class="video-poster"><img src="%s" alt="Safety SCORM training" width="750" height="422">'
+                     '<a class="play-button" href="%s" data-video aria-label="Play video">%s</a></div>') % (H(HERO), INTRO_VIDEO, icon("play", 30))
+        slides_html.append("""<div class="slide" role="group" aria-roledescription="slide" aria-label="%(n)d of 3"%(hidden)s>
+  <div class="slide-media%(dim)s"><picture>%(mobile)s<img src="%(bg)s" alt="" width="1400" height="625"%(prio)s></picture></div>
+  <div class="page-width slide-content"><div class="slide-text"><%(tag)s%(cls)s>%(heading)s</%(tag)s>%(text)s<a class="button" href="/collections">ENROLL NOW</a></div>%(video)s</div>
+</div>""" % {"n": i + 1, "hidden": "" if i == 0 else ' aria-hidden="true"', "dim": " dim" if dim else "", "bg": H(bg),
+             "mobile": '<source media="(max-width: 749px)" srcset="%s">' % H(MOBILE_SLIDE1) if i == 0 else "",
+             "prio": ' fetchpriority="high"' if i == 0 else ' loading="lazy"', "tag": tag, "cls": "" if i == 0 else ' class="small-h"',
+             "heading": esc(heading), "text": text, "video": video})
+    dots = "".join('<button type="button" aria-label="Show slide %d"%s></button>' % (i + 1, ' aria-current="true"' if i == 0 else "") for i in range(3))
+    columns = "".join('<li class="mc-card"><h3>%s</h3><div class="rte">%s</div></li>' % (esc(t), h) for t, h in HOME_COLUMNS)
+    features = "".join('<li class="mc-card"><img class="mc-icon" src="%s" alt="" width="56" height="56" loading="lazy"><h3>%s</h3><div class="rte">%s</div></li>' % (
+        H(u), esc(t), h) for u, t, h in HOME_FEATURES)
+    steps = "".join('<li class="step"><span class="step-n">%d</span><div class="step-icon"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">%s</svg></div><h3>%s</h3><p>%s</p></li>' % (
+        i + 1, STEP_ICONS[i], esc(t), esc(d)) for i, (t, d) in enumerate(HOME_STEPS))
+    series = "".join('<li class="series-card"><a href="/collections/%s"><img src="%s" alt="" width="700" height="467" loading="lazy"><div class="overlay"><h3>%s%s</h3></div></a></li>' % (
+        h, H(u), esc(COLL_BY_HANDLE[h]["title"]), icon("arrow", 30)) for h, u in HOME_SERIES)
+    best = "".join(product_card(PROD_BY_HANDLE[h]) for h in BEST_SELLING[:8])
+    reviews = "".join('<li class="review"><p class="review-text">%s</p><div class="review-who"><img src="%s" alt="" width="60" height="60" loading="lazy"><div><h3>%s</h3><span>%s</span></div></div></li>' % (
+        esc(q), H("https://oshascorm.org/cdn/shop/files/" + f), esc(n), esc(r)) for n, r, f, q in HOME_REVIEWS)
+    logos = "".join('<li class="logo-slide"><img src="%s" alt="%s" width="100" height="100" loading="lazy"></li>' % (
+        H("https://oshascorm.org/cdn/shop/files/" + f), esc(a)) for f, a in HOME_LOGOS)
+    body = """<section class="slideshow" data-slideshow aria-roledescription="carousel" aria-label="Home slider">
+<div class="slides">%(slides)s</div>
+<div class="slide-dots">%(dots)s</div>
 </section>
-<section class="benefits page-width">
-  <div><h2>Benefits of SCORM for OSHA Training</h2><p>Convenient, Flexible, and Cost-Effective OSHA Online Training. Streamline your safety compliance with SCORM-based eLearning solutions that offer easy tracking, comprehensive reporting, and effective training outcomes.</p></div>
-  <div><h2>Trusted OSHA Training, Designed for Success</h2><p>Join countless organizations that trust our OSHA SCORM packages to deliver high-quality, engaging, and effective training to their employees.</p></div>
-</section>
-<section class="section alt"><div class="page-width">
+<section class="multicolumn"><div class="page-width">
   <h2 class="section-title">Who Is This For</h2>
-  <ul class="columns three">
-    <li><h3>Training Providers &amp; Course Resellers</h3><p>You run a training business or LMS and want ready-to-sell compliance courses without building content from scratch.</p><p>Our SCORM packages allow you to expand your catalog instantly and deliver OSHA, DOT, and EPA training under your own brand or licensing model.</p></li>
-    <li><h3>Corporate L&amp;D &amp; HR Teams</h3><p>If you manage employee training and compliance internally, our SCORM courses integrate directly into your LMS.</p><p>Assign training, track completion, and ensure your workforce stays compliant with OSHA and regulatory requirements.</p></li>
-    <li><h3>LMS Owners</h3><p>If you operate an LMS and need plug-and-play content, our SCORM packages are fully compatible with major platforms.</p><p>Simply upload, assign, and start tracking learner progress immediately.</p></li>
-  </ul>
-  <p class="center"><a class="btn btn-primary" href="/collections/all/">Explore Trainings</a></p>
+  <ul class="mc-grid">%(columns)s</ul>
+  <div class="section-cta"><a class="button button--wide" href="/collections/all">Explore Trainings</a></div>
 </div></section>
-<section class="section"><div class="page-width">
-  <h2 class="section-title">How SCORM Delivery Works</h2>
-  <p class="section-sub">Simple, LMS-Ready Training in 5 Steps</p>
+<section class="steps-section">
+  <h2>How SCORM Delivery Works</h2>
+  <p class="steps-sub">Simple, LMS-Ready Training in 5 Steps</p>
   <ol class="steps">%(steps)s</ol>
-</div></section>
-<section class="section alt"><div class="page-width">
+</section>
+<section class="multicolumn"><div class="page-width">
   <h2 class="section-title">Built for Safety. Designed for Scalability.</h2>
-  <ul class="columns three icon-cols">
-    <li><img src="%(i1)s" alt="" width="64" height="64" loading="lazy"><h3>Ready-to-Deploy</h3><p>We offer one of the largest libraries of SCORM-compliant safety training courses covering HAZWOPER, RCRA, OSHA, DOT, HAZMAT, MSHA, NFPA 70E and more &mdash; all prepackaged and ready for upload into any Learning Management System. Perfect for companies needing fast, scalable compliance solutions.</p></li>
-    <li><img src="%(i2)s" alt="" width="64" height="64" loading="lazy"><h3>Fully White-Labeled</h3><p>Every course comes with white-labeling options, enabling businesses to brand trainings as their own while ensuring OSHA compliance. Plus, courses include quizzes, tracking features, and completion certificates to support audits and employee records.</p></li>
-    <li><img src="%(i3)s" alt="" width="64" height="64" loading="lazy"><h3>SCORM Compatibility (1.2 &amp; 2004)</h3><p>Whether you use Moodle, TalentLMS, Blackboard, or any SCORM-based LMS, OSHASCORM.org provides enterprise-level licensing with seamless SCORM 1.2 and 2004 integration, ongoing updates, and bulk licensing support for HR, Safety, and Training departments.</p></li>
-  </ul>
-  <p class="center"><a class="btn btn-outline" href="/pages/faq/">Read our frequently asked questions</a></p>
+  <ul class="mc-grid">%(features)s</ul>
+  <div class="section-cta"><a class="button button--wide" href="/pages/faq">Read our Frequently Asked Questions</a></div>
 </div></section>
-<section class="section"><div class="page-width">
+<section class="section" style="padding:60px 0 36px"><div class="page-width">
   <h2 class="section-title">Industrial Training and Compliance Series</h2>
-  <ul class="grid three">%(series)s</ul>
-  <p class="center"><a class="btn btn-outline" href="/collections/">View all</a></p>
-</div></section>
-<section class="section alt"><div class="page-width">
-  <h2 class="section-title">Best Selling Safety Courses</h2>
-  <ul class="grid">%(best)s</ul>
-  <p class="center"><a class="btn btn-outline" href="/collections/best-selling-courses/">View all</a></p>
+  <ul class="series-grid">%(series)s</ul>
+  <div class="section-cta"><a class="button button--wide" href="/collections">View all</a></div>
 </div></section>
 <section class="section"><div class="page-width">
-  <h2 class="section-title">Customer Reviews</h2>
-  <ul class="reviews">%(reviews)s</ul>
+  <h2 class="section-title" style="margin-bottom:25px">Best Selling Safety Courses</h2>
+  %(best)s
+</div></section>
+<section class="section"><div class="page-width">
+  <h2 class="section-title" style="margin-bottom:20px">Customer Reviews</h2>
+  %(reviews)s
 </div></section>
 <section class="cta"><div class="page-width cta-inner">
-  <div><h2>Ready to be Trained?</h2><p>Pick your courses and seat count. Your SCORM package arrives by email within 24 hours of your order.</p><a class="btn btn-light" href="/collections/">Enroll Now</a></div>
-  <img src="%(cta)s" alt="" width="520" height="360" loading="lazy">
+  <div class="cta-text"><h2>Ready to be Trained</h2><p>If so, start by creating an account and you&rsquo;ll be on your way to certification!</p><a class="button button--dark" href="/collections">Enroll Now</a></div>
+  <img src="%(cta)s" alt="" width="520" height="420" loading="lazy">
 </div></section>
-<section class="section"><div class="page-width">
+<section class="logos-section"><div class="page-width">
   <h2 class="section-title">Trusted by Organizations</h2>
-  <p class="section-sub">Become a member of our community, along with thousands of businesses of all sizes.</p>
-  <ul class="logos">%(logos)s</ul>
+  <p class="section-sub" style="margin-top:0">Become a member of our community, along with thousands of businesses of all sizes.</p>
+  %(logos)s
 </div></section>
-<section class="section alt"><div class="page-width narrow">
-  <h2 class="section-title">FAQ</h2>
+<section class="faq-section">
+  <h2>FAQ</h2>
   <div class="faq">%(faq)s</div>
-  <p class="center"><a class="btn btn-outline" href="/pages/faq/">Read More</a></p>
-</div></section>""" % {
-        "hero": H("https://oshascorm.org/cdn/shop/files/safety_scorm_d24e94bd-7610-4bf9-8c33-40e88916285f_1.webp?v=1749627612"),
-        "steps": steps_html, "series": series_html, "best": "".join(product_card(p) for p in best),
-        "i1": H("https://oshascorm.org/cdn/shop/files/paper.png?v=1753366414"), "i2": H("https://oshascorm.org/cdn/shop/files/man.png?v=1753366414"),
-        "i3": H("https://oshascorm.org/cdn/shop/files/Layer_2.png?v=1753366414"), "reviews": reviews_html,
+  <div class="faq-more"><a class="button" href="/pages/faq">Read More</a></div>
+</section>""" % {
+        "slides": "".join(slides_html), "dots": dots, "columns": columns, "steps": steps, "features": features, "series": series,
+        "best": carousel(best, "", "Best selling safety courses"), "reviews": carousel(reviews, "three", "Customer reviews"),
         "cta": H("https://oshascorm.org/cdn/shop/files/ChatGPT_Image_Sep_7_2026_09_05_47_PM_1.png?v=1788797252"),
-        "logos": logos_html, "faq": faq_html,
+        "logos": carousel(logos, "five", "Organizations that trust us"), "faq": faq_items(CAT.get("home_faq", [])),
     }
     org = {"@context": "https://schema.org", "@type": "Organization", "name": "OSHA SCORM", "url": SITE_URL + "/",
-           "logo": SITE_URL + H("https://oshascorm.org/cdn/shop/files/LOGO_copy.jpg?v=1717086070"), "email": EMAIL, "telephone": PHONE,
+           "logo": SITE_URL + H(LOGO), "email": EMAIL, "telephone": PHONE,
            "parentOrganization": {"@type": "Organization", "name": "Industrial Certified Training, LLC", "url": "https://ictraining.us/"},
            "sameAs": [u for _, u in SOCIAL]}
     site = {"@context": "https://schema.org", "@type": "WebSite", "name": BRAND, "url": SITE_URL + "/",
-            "potentialAction": {"@type": "SearchAction", "target": SITE_URL + "/search/?q={search_term_string}", "query-input": "required name=search_term_string"}}
+            "potentialAction": {"@type": "SearchAction", "target": SITE_URL + "/search?q={search_term_string}", "query-input": "required name=search_term_string"}}
     page("", "Safety Training SCORM Packages", "OSHA, DOT, EPA and HAZWOPER safety training as SCORM 1.2 and SCORM 2004 packages for your LMS. Seat-based licensing, delivered within 24 hours.",
-         body, jsonld=[org, site], image=H("https://oshascorm.org/cdn/shop/files/safety_scorm_d24e94bd-7610-4bf9-8c33-40e88916285f_1.webp?v=1749627612"))
+         body, jsonld=[org, site], image=H(HERO))
 
 
 # ------------------------------------------------------------------ simple pages
-CONTACT_FORM = """<form class="contact-form" id="contactForm" novalidate>
-  <div class="field-row"><label>Name<input name="name" autocomplete="name" required></label><label>Email<input type="email" name="email" autocomplete="email" required></label></div>
-  <div class="field-row"><label>Phone<input type="tel" name="phone" autocomplete="tel"></label><label>Company<input name="company" autocomplete="organization"></label></div>
-  <label>Topic<select name="topic"><option value="general">General question</option><option value="quote">Quote: more seats, white-label, or enterprise license</option><option value="demo">Free sample / demo SCORM package</option><option value="order">An existing order</option></select></label>
-  <label>Course (optional)<input name="course" list="courseList"></label>
-  <label>Message<textarea name="message" rows="6" required></textarea></label>
-  <button class="btn btn-primary" type="submit">Send message</button>
-  <p class="form-note">This opens your email app with the message addressed to <a href="mailto:%(email)s">%(email)s</a>. You can also call <a href="tel:%(tel)s">%(phone)s</a>.</p>
-</form>""" % {"email": EMAIL, "tel": PHONE_TEL, "phone": PHONE}
-
-
 def build_simple_pages():
     pages = CAT["pages"]
-    for handle in ("about", "faq", "return-policy", "terms-of-service"):
+    for handle in ("about", "return-policy", "terms-of-service"):
         pg = pages[handle]
-        body = '<div class="page-width narrow">%s<h1>%s</h1><div class="rte">%s</div></div>' % (
-            breadcrumbs([(pg["title"], None)]), esc(pg["title"]), fix_links(pg["html"]))
-        page("/pages/%s/" % handle, pg["title"], plain(pg["html"], 160), body)
+        body = '<div class="page-width page-body"><h1 class="page-title">%s</h1><div class="rte">%s</div></div>' % (esc(pg["title"]), fix_links(pg["html"]))
+        page("/pages/%s" % handle, pg["title"], plain(pg["html"], 160), body)
     pg = pages["contact"]
-    body = '<div class="page-width narrow">%s<h1>Contact Us</h1><div class="rte">%s</div>%s</div>' % (
-        breadcrumbs([("Contact Us", None)]), fix_links(pg["html"]), CONTACT_FORM)
-    page("/pages/contact/", "Contact Us", "Contact OSHASCORM.org about SCORM safety training packages, quotes, white-label licensing and LMS support. Call %s or email %s." % (PHONE, EMAIL), body)
+    body = """<div class="page-width page-body"><h1 class="page-title">Contact US</h1><div class="rte">%s</div>
+<div class="contact-form" style="max-width:none"><div data-tf-widget="%s" data-tf-opacity="100" data-tf-iframe-props="title=Industrial Certified Training, LLC" data-tf-transitive-search-params data-tf-medium="snippet" data-tf-hidden="utm_source=OSHASCORM" style="width:100%%;height:600px;"></div></div></div>""" % (
+        fix_links(pg["html"]), TF_QUOTE)
+    page("/pages/contact", "Contact Us", "Contact OSHASCORM.org about SCORM safety training packages, quotes, white-label licensing and LMS support. Call %s or email %s." % (PHONE, EMAIL),
+         body, typeform=True)
+    groups = CAT.get("faq_groups") or []
+    faq_body = "".join('<h2>%s</h2><div class="faq">%s</div>' % (esc(g["heading"]), faq_items(g["items"])) for g in groups)
+    all_items = [it for g in groups for it in g["items"]]
+    ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": it["q"], "acceptedAnswer": {"@type": "Answer", "text": plain(it["html"], 1000)}} for it in all_items]}
+    page("/pages/faq", "Frequently Asked Questions (FAQ)", "Answers about SCORM packages from OSHASCORM.org: licensing per seat, delivery, LMS setup, SCORM versions and compliance.",
+         '<div class="page-width faq-page"><h1>FAQs</h1>%s</div>' % faq_body, jsonld=[ld] if all_items else None)
     for key, pol in CAT["policies"].items():
-        body = '<div class="page-width narrow">%s<h1>%s</h1><div class="rte">%s</div></div>' % (
-            breadcrumbs([(pol["title"], None)]), esc(pol["title"]), fix_links(pol["html"]))
-        page("/policies/%s/" % key, pol["title"], plain(pol["html"], 160), body)
+        body = '<div class="page-width page-body" style="max-width:830px"><h1 class="page-title">%s</h1><div class="rte">%s</div></div>' % (esc(pol["title"]), fix_links(pol["html"]))
+        page("/policies/%s" % key, pol["title"], plain(pol["html"], 160), body)
 
 
 def build_blog():
@@ -810,38 +979,49 @@ def build_blog():
     for a in arts:
         image = img(a.get("image"))
         date = (a.get("date") or "")[:10]
-        cards.append('<li class="card"><a href="/blogs/resources/%s/"><div class="card-media">%s</div><div class="card-body"><h3 class="card-title">%s</h3><p class="card-meta"><time datetime="%s">%s</time></p><p>%s</p></div></a></li>' % (
-            a["handle"], '<img src="%s" alt="" loading="lazy" width="600" height="400">' % (image or PLACEHOLDER), esc(a["title"]), date, date,
-            esc(plain(a.get("seo_description") or a["html"], 140))))
-        body = '<article class="page-width narrow article">%s<h1>%s</h1><p class="article-date"><time datetime="%s">%s</time></p>%s<div class="rte">%s</div></article>' % (
-            breadcrumbs([("Resources", "/blogs/resources/"), (a["title"], None)]), esc(a["title"]), date, date,
+        try:
+            nice = datetime.date.fromisoformat(date).strftime("%B %d, %Y").replace(" 0", " ")
+        except ValueError:
+            nice = date
+        cards.append('<li class="article-card"><a href="/blogs/resources/%s"><div class="card-media"><img src="%s" alt="" loading="lazy" width="600" height="400"></div>'
+                     '<div class="ac-body"><h2>%s</h2><time datetime="%s">%s</time><p>%s</p></div></a></li>' % (
+                         a["handle"], image or PLACEHOLDER, esc(a["title"]), date, nice, esc(plain(a.get("seo_description") or a["html"], 140))))
+        body = '<article class="page-width article">%s<h1>%s</h1><p class="article-date"><time datetime="%s">%s</time></p>%s<div class="rte">%s</div></article>' % (
+            breadcrumbs([("Resources", "/blogs/resources"), (a["title"], None)]), esc(a["title"]), date, nice,
             '<img class="article-hero" src="%s" alt="" width="1200" height="630">' % image if image else "", fix_links(a["html"]))
         ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": a["title"], "datePublished": a.get("date"),
-              "url": SITE_URL + "/blogs/resources/%s/" % a["handle"], "publisher": {"@type": "Organization", "name": "OSHA SCORM"}}
+              "url": SITE_URL + "/blogs/resources/%s" % a["handle"], "publisher": {"@type": "Organization", "name": "OSHA SCORM"}}
         if image:
             ld["image"] = SITE_URL + image
-        page("/blogs/resources/%s/" % a["handle"], a["title"], a.get("seo_description") or plain(a["html"], 160), body, image=image,
-             jsonld=[ld, breadcrumb_ld([("Resources", "/blogs/resources/"), (a["title"], None)])])
-    body = '<div class="page-width">%s<header class="collection-head"><h1>Resources</h1><p>Guides to SCORM, OSHA training requirements, and running safety training in your LMS.</p></header><ul class="grid three">%s</ul></div>' % (
-        breadcrumbs([("Resources", None)]), "".join(cards))
-    page("/blogs/resources/", "Resources", "Guides to SCORM, OSHA training requirements, and running safety training in your LMS.", body)
+        page("/blogs/resources/%s" % a["handle"], a["title"], a.get("seo_description") or plain(a["html"], 160), body, image=image,
+             jsonld=[ld, breadcrumb_ld([("Resources", "/blogs/resources"), (a["title"], None)])])
+    body = '<div class="page-width"><h1 class="blog-title">Safety Training and SCORM Resources</h1><ul class="blog-grid">%s</ul></div>' % "".join(cards)
+    page("/blogs/resources", "Safety Training and SCORM Resources | OSHASCORM.org", "Guides to SCORM, OSHA training requirements, and running safety training in your LMS.", body)
 
 
 def build_cart_checkout_search():
-    body = """<div class="page-width">%s
-<h1>Your cart</h1>
-<div class="cart" data-cart-page>
-  <div class="cart-lines" data-cart-lines><p class="muted">Loading your cart&hellip;</p></div>
-  <aside class="cart-summary" data-cart-summary hidden>
-    <p class="row"><span>Subtotal</span><strong data-cart-subtotal></strong></p>
-    <p class="row save" data-cart-save-row hidden><span>You save</span><strong data-cart-save></strong></p>
-    <p class="muted small">Seat licenses are per learner, per year. Your SCORM package (ZIP) is emailed within 24 hours of your order.</p>
-    <a class="btn btn-primary btn-block" href="/checkout/">Check out</a>
-    <a class="btn btn-outline btn-block" href="/collections/all/">Continue shopping</a>
-  </aside>
+    body = """<div class="page-width cart-page" data-cart-page>
+<div class="empty-cart" data-cart-empty hidden>
+  <h1>Your cart is empty</h1>
+  <a class="button" href="/collections/all">Continue shopping</a>
+  <h2>Have an account?</h2>
+  <p><a href="%s" rel="noopener">Log in</a> to check out faster.</p>
 </div>
-</div>""" % breadcrumbs([("Cart", None)])
-    page("/cart/", "Your cart", "Your SCORM course cart.", body, scripts=("catalog.js", "site.js"), noindex=True)
+<div data-cart-full hidden>
+  <h1>Your cart</h1>
+  <div class="cart">
+    <div class="cart-lines" data-cart-lines></div>
+    <aside class="cart-summary" data-cart-summary>
+      <p class="row"><span>Subtotal</span><strong data-cart-subtotal></strong></p>
+      <p class="row" data-cart-save-row hidden><span>You save</span><strong data-cart-save></strong></p>
+      <p class="small">Seat licenses are per learner, per year. Your SCORM package (ZIP) is emailed within 24 hours of your order.</p>
+      <a class="button btn-block" href="/checkout">Check out</a>
+      <a class="btn btn-outline btn-block" href="/collections/all">Continue shopping</a>
+    </aside>
+  </div>
+</div>
+</div>""" % LOGIN_URL
+    page("/cart", "Your Shopping Cart", "Your SCORM course cart.", body, scripts=("catalog.js", "site.js"), noindex=True)
 
     body = """<div class="page-width checkout-page">
 <header class="checkout-header"><h1>Checkout</h1><p class="muted" id="modeNote"></p></header>
@@ -873,30 +1053,30 @@ def build_cart_checkout_search():
       <p class="muted small">Card details go straight to Stripe and never touch this site.</p>
     </section>
     <div class="alert" id="checkoutError" role="alert" hidden></div>
-    <button type="submit" class="btn btn-primary btn-block btn-lg" id="submitBtn"><span class="btn-text">Send order request</span><span class="btn-spinner" hidden>Working&hellip;</span></button>
+    <button type="submit" class="button btn-block btn-lg" id="submitBtn"><span class="btn-text">Send order request</span><span class="btn-spinner" hidden>Working&hellip;</span></button>
     <p class="muted small" id="submitNote"></p>
   </div>
   <aside class="checkout-summary">
-    <h2>Order summary <a href="/cart/" class="small">Edit cart</a></h2>
+    <h2>Order summary <a href="/cart">Edit cart</a></h2>
     <div data-co-lines></div>
     <p class="row"><span>Regular price</span><s data-co-regular></s></p>
-    <p class="row save" data-co-save-row hidden><span>Seat-tier savings</span><strong data-co-save></strong></p>
+    <p class="row" data-co-save-row hidden><span>Seat-tier savings</span><strong data-co-save></strong></p>
     <p class="row total"><span>Total (USD)</span><strong data-co-total></strong></p>
     <p class="muted small">Licensed per learner, per year. Sales tax, if any, is added on the invoice.</p>
   </aside>
 </form>
 <section class="done" id="doneView" hidden tabindex="-1"></section>
 </div>"""
-    page("/checkout/", "Checkout", "Complete your SCORM package order.", body, scripts=("catalog.js", "site.js", "checkout.js"), noindex=True)
+    page("/checkout", "Checkout", "Complete your SCORM package order.", body, scripts=("catalog.js", "site.js", "checkout.js"), noindex=True)
 
-    body = """<div class="page-width narrow">%s<h1>Search</h1>
-<form class="search-form" action="/search/" role="search"><input type="search" name="q" id="searchInput" placeholder="Search %d courses" aria-label="Search courses" autofocus><button class="btn btn-primary">Search</button></form>
-<p class="muted" id="searchCount"></p><ul class="search-results" id="searchResults"></ul></div>""" % (breadcrumbs([("Search", None)]), len(PRODUCTS) + len(LIBRARY))
-    page("/search/", "Search", "Search SCORM safety training courses.", body, scripts=("search.js", "site.js"), noindex=True)
+    body = """<div class="page-width search-page"><h1>Search results</h1>
+<form class="search-form" action="/search" role="search"><input type="search" name="q" id="searchInput" placeholder="Search %d courses" aria-label="Search courses" autofocus><button class="button">Search</button></form>
+<p class="muted" id="searchCount"></p><ul class="search-results" id="searchResults"></ul></div>""" % (len(PRODUCTS) + len(LIBRARY))
+    page("/search", "Search", "Search SCORM safety training courses.", body, scripts=("search.js", "site.js"), noindex=True)
 
 
 def build_404():
-    body = '<div class="page-width narrow center notfound"><h1>Page not found</h1><p>The page you were looking for does not exist. Try the <a href="/pages/courses-directory/">Courses Directory</a> or <a href="/search/">search</a>.</p><form class="search-form" action="/search/"><input type="search" name="q" placeholder="Search courses" aria-label="Search courses"><button class="btn btn-primary">Search</button></form></div>'
+    body = '<div class="page-width notfound"><h1>Page not found</h1><p>The page you were looking for does not exist.</p><a class="button" href="/collections/all">Continue shopping</a></div>'
     page("404.html", "Page not found", "Page not found.", body, noindex=True)
 
 
@@ -910,10 +1090,10 @@ def build_data_assets():
     for x in LIBRARY:
         items["l:" + x["handle"]] = {"t": x["title"], "u": "/pages/courses/%s" % x["handle"], "i": img(x["image"]) or "", "s": "",
                                      "m": 0, "h": x["duration_hours"] or 0, "tiers": x["_tiers"]}
-    write_data_asset("catalog.js", "/* generated by scripts/oshascorm/build.py */\nwindow.OSC_ITEMS=%s;\n" % json.dumps(items, separators=(",", ":"), ensure_ascii=False))
-    idx = [[p["title"], "/products/%s" % p["handle"], "Course", p.get("category") or "", round(price_from(p["_tiers"]), 2), p["duration_hours"] or 0] for p in PRODUCTS]
+    write_data_asset("catalog.js", "/* generated by scripts/build.py */\nwindow.OSC_ITEMS=%s;\n" % json.dumps(items, separators=(",", ":"), ensure_ascii=False))
+    idx = [[p["title"], "/products/%s" % p["handle"], "Course", (product_collection(p) or {}).get("title", ""), round(price_from(p["_tiers"]), 2), p["duration_hours"] or 0] for p in PRODUCTS]
     idx += [[x["title"], "/pages/courses/%s" % x["handle"], "Library", x["category"], round(price_from(x["_tiers"]), 2), x["duration_hours"] or 0] for x in LIBRARY]
-    write_data_asset("search.js", "/* generated by scripts/oshascorm/build.py */\nwindow.OSC_SEARCH=%s;\n%s" % (
+    write_data_asset("search.js", "/* generated by scripts/build.py */\nwindow.OSC_SEARCH=%s;\n%s" % (
         json.dumps(idx, separators=(",", ":"), ensure_ascii=False), SEARCH_JS))
 
 
@@ -989,18 +1169,15 @@ def main():
     build_data_assets()
     build_home()
     build_collections_index()
-    all_products = sorted(PRODUCTS, key=lambda p: p.get("created_at") or "", reverse=True)
-    build_collection({"handle": "all"}, all_products, title="Safety Courses Library", path="/collections/all/")
+    build_collection({"handle": "all"}, sorted(PRODUCTS, key=lambda p: p["title"].lower()), "Safety Courses Library",
+                     "/collections/all", "title-ascending", with_disciplines=True)
     for c in COLLECTIONS:
-        build_collection(c, [PROD_BY_HANDLE[h] for h in c["products"] if h in PROD_BY_HANDLE], description_html=c.get("description_html"))
+        build_collection(c, [PROD_BY_HANDLE[h] for h in c["products"] if h in PROD_BY_HANDLE], c["title"],
+                         "/collections/%s" % c["handle"], "best-selling")
     for p in PRODUCTS:
         build_product(p)
-    by_cat = {}
     for x in LIBRARY:
-        by_cat.setdefault(x["category"], []).append(x)
-    for x in LIBRARY:
-        related = [r for r in by_cat[x["category"]] if r["handle"] != x["handle"]][:4]
-        build_library_page(x, related)
+        build_library_page(x)
     build_directory()
     build_simple_pages()
     build_blog()

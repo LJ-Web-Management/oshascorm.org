@@ -78,6 +78,19 @@ node scripts/test_lms_order.js --item norm-worker-safety-training --seats 25 --e
 node scripts/test_lms_order.js --item norm-worker-safety-training --seats 25 --email you+test@example.com --send   # live: creates a user + pending order, no charge
 ```
 
+With `--send` the script also reads the returned PaymentIntent (publishable key + client
+secret, read-only, as checkout does) and says whether its amount matches. Tokens and client
+secrets are never printed.
+
+**Live test, 5 Dec 2026** (NORM Worker Safety, 25 seats, `oshascorm-api-test@example.com`):
+`add_new_user` returned `checkout_token` (the JWT) and user 32111; `add_order` with the Bearer
+token accepted `order_type: "scorm"` and created LMS order **84847**; but the PaymentIntent asks
+**$4,364.75** (LMS price $174.59 × 25) instead of the **$4,274.76** seat-tier total. So (a) works
+and (b) does not yet: the API ignores `unit_price` / `line_total` / `expected_total`. Card mode
+stays off until hazwoper-osha.com charges the seat-tier total; with it on today, the amount
+guard would stop every order whose tier price differs from the LMS price. Order 84847 is a test
+(pending, never charged) and can be deleted in the LMS admin.
+
 ## LMS course ids
 
 `products[].lms_id` comes from each Shopify product's "Click here if you require less than 10
@@ -94,6 +107,12 @@ checkout service); 82 of them have a public course page on hazwoper-osha.com. Ad
 product in `catalog.json` to make it card-eligible.
 
 ## Re-importing from Shopify
+
+Extra scrapers in `scripts/import/` fill what products.json lacks: `scrape_reviews.py`
+(per-product review carousels and ratings), `scrape_collections.py` (collection landing
+sections), `scrape_faq.py` (the grouped `/pages/faq` accordions → `faq_groups`) and
+`scrape_card_images.py` (thumbnails for the 33 products whose only Shopify media is a video).
+Run `scripts/fetch_images.py` after any of them.
 
 While the Shopify store is live, `import/extract.py` and `import/map_lms.py` rebuild
 `catalog.json` from a scrape (products.json, collections, pages, and the product, library, blog
