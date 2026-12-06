@@ -150,6 +150,46 @@ for x in CAT["library"]:
     x["_tiers"] = lms_tiers(x["lms_price"], x["seats"]) if x.get("lms_price") else []
 PRODUCTS = [p for p in CAT["products"] if p["_tiers"]]
 LIBRARY = [x for x in CAT["library"] if x["_tiers"]]
+# Published courses carry the LMS course name everywhere on the site (cards, page, cart,
+# checkout, search, structured data), and where a course's own text names it ("The OSHA
+# Lockout Tagout (LOTO) Training course is ...") under any of its old names (a product and
+# a library entry can share one LMS course), that name becomes the LMS one too.
+# Shopify's title stays in catalog.json; its seo_title was that title cut at 70 characters
+# plus the brand, so page() builds "<LMS name> – brand".
+def lms_renamer(olds, new):
+    """Replace any old name in text or HTML, spaces and dashes counting alike. When the LMS
+    name only adds a suffix the text already has ("OSHA 40-Hour HAZWOPER Training — 29 CFR
+    1910.120(e)"), the suffix is not doubled.
+    A name inside a longer one ("Cal/OSHA 40-Hour ...") is left alone."""
+    sep = "[\\s\\-\u2013\u2014]"  # spaces and dashes count alike ("40-Hour" = "40 Hour")
+
+    def loose(t, gap):
+        return gap.join(re.escape(w) for w in re.split(sep + "+", t) if w)
+    alts = []
+    for old in sorted({o for o in olds if o != new}, key=len, reverse=True):
+        m = re.match(loose(old, sep + "+"), new)
+        tail = "(?:%s*%s)?" % (sep, loose(new[m.end():], sep + "*")) if m and new[m.end():].strip() else ""
+        alts += [loose(old, sep + "+") + tail, loose(esc(old, quote=False), sep + "+") + tail]
+    if not alts:
+        return lambda text, is_html=True: text
+    rx = re.compile(r"(?<![\w/])(?:%s)(?!\w)" % "|".join(alts))
+    return lambda text, is_html=True: rx.sub(lambda m: esc(new, quote=False) if is_html else new, text) if text else text
+
+
+OLD_NAMES = {}
+for x in PRODUCTS + LIBRARY:
+    OLD_NAMES.setdefault(x["lms_id"], set()).add(x["title"].strip())
+for x in PRODUCTS + LIBRARY:
+    new = " ".join(x["lms_name"].split())
+    rename = lms_renamer(OLD_NAMES[x["lms_id"]], new)
+    for t in x.get("tabs") or []:
+        t["html"] = rename(t["html"])
+    if x.get("description_html"):
+        x["description_html"] = rename(x["description_html"])
+    if x.get("seo_description"):
+        x["seo_description"] = rename(x["seo_description"], is_html=False)
+    x["title"] = new
+    x.pop("seo_title", None)
 HIDDEN = [("product", p["handle"]) for p in CAT["products"] if not p["_tiers"]] + \
          [("library", x["handle"]) for x in CAT["library"] if not x["_tiers"]]
 PROD_BY_HANDLE = {p["handle"]: p for p in PRODUCTS}

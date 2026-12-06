@@ -10,12 +10,12 @@ charges that price, so the page total must equal it). This script:
 1. reads every course page the LMS lists in its sitemap (/online-courses/<slug>), plus each
    product's own LMS link, and takes the course record (id, name, sku, list price) and the
    "Bulk Buying" box (per-seat price by seat count) from each page;
-2. links products and course-library entries to an LMS course, strictly: the product's LMS
-   link, the same page slug, the same course name, or an entry in LINKS below;
+2. links products and course-library entries to an LMS course, strictly: an entry in LINKS
+   below, the same page slug, the product's LMS link, or the same course name;
 3. writes, per linked course,
        "lms_id", "lms_name", "lms_sku", "lms_url",
        "lms_price": {"base": 179.99, "bulk": [[1, 1, 179.99], [2, 10, 178.19], ...], "checked": "..."}
-   and removes them from anything no longer linked.
+   and removes them from anything no longer linked. The site shows lms_name as the course title.
 
 build.py publishes only courses with lms_price; the rest stay in catalog.json, hidden, until
 the LMS has them. Near-miss names are printed for review, never linked automatically.
@@ -180,11 +180,11 @@ def main():
             c = None
             if key in LINKS:
                 c = courses.get(LINKS[key])
+            if not c:  # the same page slug beats Shopify's link, which sent Cal/OSHA Spill to the OSHA course
+                c = courses.get(x["handle"]) or courses.get(x["handle"].replace("cal-osha-", "calosha-", 1))
             if not c and kind == "p" and x.get("lms_id") and x.get("hazwoper_url"):
                 found = courses.get(x["hazwoper_url"].rstrip("/").rsplit("/", 1)[-1])
                 c = found if found and found["id"] == int(x["lms_id"]) else None
-            if not c:
-                c = courses.get(x["handle"]) or courses.get(x["handle"].replace("cal-osha-", "calosha-", 1))
             if not c:
                 c = by_name.get(name_key(x["title"]))
             link(x, c)

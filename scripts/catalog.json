@@ -2281,52 +2281,52 @@
    ],
    "rating": 4.3,
    "video_media": true,
-   "lms_id": 542,
-   "lms_name": "OSHA Spill Prevention and Response Safety Training",
-   "lms_sku": "OSHA-SPR-TRN",
-   "lms_url": "https://hazwoper-osha.com/online-courses/osha-spill-prevention-and-response-safety-training",
+   "lms_id": 518,
+   "lms_name": "Cal/OSHA Spill Prevention and Response Safety Training",
+   "lms_sku": "OSHA-SPR-Training",
+   "lms_url": "https://hazwoper-osha.com/online-courses/cal-osha-spill-prevention-and-response-safety-training",
    "lms_price": {
-    "base": 29.99,
+    "base": 39.99,
     "bulk": [
      [
       1,
       1,
-      29.99
+      39.99
      ],
      [
       2,
       10,
-      29.69
+      39.59
      ],
      [
       11,
       20,
-      29.39
+      39.19
      ],
      [
       21,
       50,
-      29.09
+      38.79
      ],
      [
       51,
       100,
-      28.49
+      37.99
      ],
      [
       101,
       250,
-      27.89
+      37.19
      ],
      [
       251,
       500,
-      27.59
+      36.79
      ],
      [
       501,
       1000,
-      26.99
+      35.99
      ]
     ],
     "checked": "2026-12-05"
@@ -9148,7 +9148,7 @@
    "lms_id": 322,
    "lms_name": "OSHA Personal Protective Equipment (PPE) Training",
    "lms_sku": "0PPET",
-   "lms_url": "https://hazwoper-osha.com/online-courses/osha-personal-protective-equipment-training-new",
+   "lms_url": "https://hazwoper-osha.com/online-courses/osha-personal-protective-equipment-training",
    "lms_price": {
     "base": 39.99,
     "bulk": [

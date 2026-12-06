@@ -108,13 +108,22 @@ and offers the order as a request.
 
 `scripts/import/scrape_lms_prices.py` reads every course page in the LMS sitemap (plus each
 product's own LMS link), saves them to `scripts/import/lms_courses.json`, and links each product
-and library course to one, strictly: the product's LMS link (when its course id matches), the
-same page slug, the same course name, or a hand-checked entry in the script's `LINKS` (names
-worded differently, Cal/OSHA `calosha-` slugs, and two products Shopify linked to the wrong LMS
-course). It prints near-miss names without linking them. `--cached` re-links from the saved
-index without re-reading the LMS.
+and library course to one, strictly, in this order: a hand-checked entry in the script's
+`LINKS` (names worded differently, Cal/OSHA `calosha-` slugs, and two products Shopify linked to
+the wrong LMS course), the same page slug, the product's LMS link (when its course id matches),
+or the same course name. The same slug wins over Shopify's link because Shopify sent Cal/OSHA
+Spill Prevention to the federal OSHA course. It prints near-miss names without linking them.
+`--cached` re-links from the saved index without re-reading the LMS.
 
-As of 5 Dec 2026: 120 of 121 products and 129 of 721 library courses are linked. Not linked,
+Published courses use the LMS course name (`lms_name`) everywhere: card, page heading, browser
+title, breadcrumb, cart, checkout, search, structured data, and A–Z sorting. Where a course's own
+description names it under an old name (its Shopify title, or the old title of the product or
+library entry that shares its LMS course), the build swaps in the LMS name, treating spaces
+and dashes alike and without doubling a suffix the text already has. Shopify's `title` and
+`seo_title` stay in `catalog.json` but are not shown. Mentions of other courses, and customer
+reviews, are left as written.
+
+As of 6 Dec 2026: 120 of 121 products and 129 of 721 library courses are linked. Not linked,
 so hidden:
 
 - `osha-competent-person-for-fall-protection-training-refresher`: the LMS has only the full
