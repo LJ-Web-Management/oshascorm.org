@@ -1,0 +1,8284 @@
+{
+ "courses": {
+  "24-hour-hazwoper-tsd-operations-p": {
+   "slug": "24-hour-hazwoper-tsd-operations-p",
+   "id": 135,
+   "name": "OSHA 24-Hour HAZWOPER - RCRA TSD Operations Training",
+   "sku": "24TSDF-NP",
+   "price": {
+    "base": 229.99,
+    "bulk": [
+     [
+      1,
+      1,
+      229.99
+     ],
+     [
+      2,
+      10,
+      227.69
+     ],
+     [
+      11,
+      20,
+      225.39
+     ],
+     [
+      21,
+      50,
+      223.09
+     ],
+     [
+      51,
+      100,
+      218.49
+     ],
+     [
+      101,
+      250,
+      213.89
+     ],
+     [
+      251,
+      500,
+      211.59
+     ],
+     [
+      501,
+      1000,
+      206.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "40-hour-em-385-1-1-training": {
+   "slug": "40-hour-em-385-1-1-training",
+   "id": 377,
+   "name": "EM 385-1-1 40 Hour Training",
+   "sku": "EM385-1-1-40HR-TRAINING",
+   "price": {
+    "base": 349.99,
+    "bulk": [
+     [
+      1,
+      1,
+      349.99
+     ],
+     [
+      2,
+      10,
+      346.49
+     ],
+     [
+      11,
+      20,
+      342.99
+     ],
+     [
+      21,
+      50,
+      339.49
+     ],
+     [
+      51,
+      100,
+      332.49
+     ],
+     [
+      101,
+      250,
+      325.49
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "8-hour-hazwoper-incident-command-training": {
+   "slug": "8-hour-hazwoper-incident-command-training",
+   "id": 259,
+   "name": "OSHA 8 Hour HAZWOPER (q) Incident Command Training",
+   "sku": "8hrHAZ(q)-Player",
+   "price": {
+    "base": 199.99,
+    "bulk": [
+     [
+      1,
+      1,
+      199.99
+     ],
+     [
+      2,
+      10,
+      197.99
+     ],
+     [
+      11,
+      20,
+      195.99
+     ],
+     [
+      21,
+      50,
+      193.99
+     ],
+     [
+      51,
+      100,
+      189.99
+     ],
+     [
+      101,
+      250,
+      185.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "8-hour-hazwoper-tsd-operations-p": {
+   "slug": "8-hour-hazwoper-tsd-operations-p",
+   "id": 138,
+   "name": "OSHA 8 Hour HAZWOPER Annual Refresher - RCRA TSD Operations Training",
+   "sku": "8hrTSDF-NP",
+   "price": {
+    "base": 89.99,
+    "bulk": [
+     [
+      1,
+      1,
+      89.99
+     ],
+     [
+      2,
+      10,
+      89.09
+     ],
+     [
+      11,
+      20,
+      88.19
+     ],
+     [
+      21,
+      50,
+      87.29
+     ],
+     [
+      51,
+      100,
+      85.49
+     ],
+     [
+      101,
+      250,
+      83.69
+     ],
+     [
+      251,
+      500,
+      82.79
+     ],
+     [
+      501,
+      1000,
+      80.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "aerial-scissor-lift-training": {
+   "slug": "aerial-scissor-lift-training",
+   "id": 249,
+   "name": "OSHA Aerial - Scissor and Boom Lift Safety Training",
+   "sku": "ASLT",
+   "price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "aerialscissor-lift-training": {
+   "slug": "aerialscissor-lift-training",
+   "id": 249,
+   "name": "OSHA Aerial - Scissor and Boom Lift Safety Training",
+   "sku": "ASLT",
+   "price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "ammonia-refrigeration-basics-and-safety-awareness-training": {
+   "slug": "ammonia-refrigeration-basics-and-safety-awareness-training",
+   "id": 263,
+   "name": "Ammonia Refrigeration Basics and Safety Awareness Training",
+   "sku": "ARBT",
+   "price": {
+    "base": 89.99,
+    "bulk": [
+     [
+      1,
+      1,
+      89.99
+     ],
+     [
+      2,
+      10,
+      89.09
+     ],
+     [
+      11,
+      20,
+      88.19
+     ],
+     [
+      21,
+      50,
+      87.29
+     ],
+     [
+      51,
+      100,
+      85.49
+     ],
+     [
+      101,
+      250,
+      83.69
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "arc-flash-safety-training-nfpa-70e": {
+   "slug": "arc-flash-safety-training-nfpa-70e",
+   "id": 1165,
+   "name": "OSHA Arc Flash Safety Training (NFPA 70E 2027)",
+   "sku": "ARC-NFPA 70E (2027)",
+   "price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ],
+     [
+      251,
+      500,
+      45.99
+     ],
+     [
+      501,
+      1000,
+      44.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "asbestos-awareness-training": {
+   "slug": "asbestos-awareness-training",
+   "id": 128,
+   "name": "OSHA Asbestos Awareness Training",
+   "sku": "AWT-NP",
+   "price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ],
+     [
+      251,
+      500,
+      45.99
+     ],
+     [
+      501,
+      1000,
+      44.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "authorized-gas-tester-training": {
+   "slug": "authorized-gas-tester-training",
+   "id": 534,
+   "name": "Authorized Gas Tester Training",
+   "sku": "AG-TT",
+   "price": {
+    "base": 339.99,
+    "bulk": [
+     [
+      1,
+      1,
+      339.99
+     ],
+     [
+      2,
+      10,
+      336.59
+     ],
+     [
+      11,
+      20,
+      333.19
+     ],
+     [
+      21,
+      50,
+      329.79
+     ],
+     [
+      51,
+      100,
+      322.99
+     ],
+     [
+      101,
+      250,
+      316.19
+     ],
+     [
+      251,
+      500,
+      312.79
+     ],
+     [
+      501,
+      1000,
+      305.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "back-safety-and-injury-prevention-training": {
+   "slug": "back-safety-and-injury-prevention-training",
+   "id": 296,
+   "name": "Back Safety and Injury Prevention Training",
+   "sku": "BSIPT",
+   "price": {
+    "base": 29.99,
+    "bulk": [
+     [
+      1,
+      1,
+      29.99
+     ],
+     [
+      2,
+      10,
+      29.69
+     ],
+     [
+      11,
+      20,
+      29.39
+     ],
+     [
+      21,
+      50,
+      29.09
+     ],
+     [
+      51,
+      100,
+      28.49
+     ],
+     [
+      101,
+      250,
+      27.89
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "basic-incident-command-system-for-initial-response-ics-200-training": {
+   "slug": "basic-incident-command-system-for-initial-response-ics-200-training",
+   "id": 550,
+   "name": "Basic Incident Command System for Initial Response (ICS 200) Training",
+   "sku": "TRN-ICS200-BIR",
+   "price": {
+    "base": 79.99,
+    "bulk": [
+     [
+      1,
+      1,
+      79.99
+     ],
+     [
+      2,
+      10,
+      79.19
+     ],
+     [
+      11,
+      20,
+      78.39
+     ],
+     [
+      21,
+      50,
+      77.59
+     ],
+     [
+      51,
+      100,
+      75.99
+     ],
+     [
+      101,
+      250,
+      74.39
+     ],
+     [
+      251,
+      500,
+      73.59
+     ],
+     [
+      501,
+      1000,
+      71.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "bloodborne-pathogens-training": {
+   "slug": "bloodborne-pathogens-training",
+   "id": 132,
+   "name": "OSHA Bloodborne Pathogens Training",
+   "sku": "BP",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "cal-osha-24-hour-hazwoper-training": {
+   "slug": "cal-osha-24-hour-hazwoper-training",
+   "id": 496,
+   "name": "Cal/OSHA 24-Hour HAZWOPER Training",
+   "sku": "Cal/OSHA 24-hr",
+   "price": {
+    "base": 189.99,
+    "bulk": [
+     [
+      1,
+      1,
+      189.99
+     ],
+     [
+      2,
+      10,
+      188.09
+     ],
+     [
+      11,
+      20,
+      186.19
+     ],
+     [
+      21,
+      50,
+      184.29
+     ],
+     [
+      51,
+      100,
+      180.49
+     ],
+     [
+      101,
+      250,
+      176.69
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "cal-osha-8-hour-hazwoper-refresher-training": {
+   "slug": "cal-osha-8-hour-hazwoper-refresher-training",
+   "id": 490,
+   "name": "Cal/OSHA 8-Hour HAZWOPER Refresher Training",
+   "sku": "CAL-HAZWOPER-REF-8HR",
+   "price": {
+    "base": 149.99,
+    "bulk": [
+     [
+      1,
+      1,
+      149.99
+     ],
+     [
+      2,
+      10,
+      148.49
+     ],
+     [
+      11,
+      20,
+      146.99
+     ],
+     [
+      21,
+      50,
+      145.49
+     ],
+     [
+      51,
+      100,
+      142.49
+     ],
+     [
+      101,
+      250,
+      139.49
+     ],
+     [
+      251,
+      500,
+      137.99
+     ],
+     [
+      501,
+      1000,
+      134.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "cal-osha-heat-illness-prevention-training-for-construction": {
+   "slug": "cal-osha-heat-illness-prevention-training-for-construction",
+   "id": 449,
+   "name": "Cal/OSHA Heat Illness Prevention Training for Construction",
+   "sku": "Cal-OSHA-Heat-Illness",
+   "price": {
+    "base": 47.99,
+    "bulk": [
+     [
+      1,
+      1,
+      47.99
+     ],
+     [
+      2,
+      10,
+      47.51
+     ],
+     [
+      11,
+      20,
+      47.03
+     ],
+     [
+      21,
+      50,
+      46.55
+     ],
+     [
+      51,
+      100,
+      45.59
+     ],
+     [
+      101,
+      250,
+      44.63
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "cal-osha-heat-illness-prevention-training-general-industry": {
+   "slug": "cal-osha-heat-illness-prevention-training-general-industry",
+   "id": 673,
+   "name": "Cal/OSHA Heat Illness Prevention Training (General Industry)",
+   "sku": "CO-HILP",
+   "price": {
+    "base": 47.99,
+    "bulk": [
+     [
+      1,
+      1,
+      47.99
+     ],
+     [
+      2,
+      10,
+      47.51
+     ],
+     [
+      11,
+      20,
+      47.03
+     ],
+     [
+      21,
+      50,
+      46.55
+     ],
+     [
+      51,
+      100,
+      45.59
+     ],
+     [
+      101,
+      250,
+      44.63
+     ],
+     [
+      251,
+      500,
+      44.15
+     ],
+     [
+      501,
+      1000,
+      43.19
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "cal-osha-incident-investigation-train-the-trainer-mastery": {
+   "slug": "cal-osha-incident-investigation-train-the-trainer-mastery",
+   "id": 619,
+   "name": "CAL/OSHA Incident Investigation: Train-the-Trainer Mastery",
+   "sku": "CAL/OSHA",
+   "price": {
+    "base": 899.99,
+    "bulk": [
+     [
+      1,
+      1,
+      899.99
+     ],
+     [
+      2,
+      10,
+      890.99
+     ],
+     [
+      11,
+      20,
+      881.99
+     ],
+     [
+      21,
+      50,
+      872.99
+     ],
+     [
+      51,
+      100,
+      854.99
+     ],
+     [
+      101,
+      250,
+      836.99
+     ],
+     [
+      251,
+      500,
+      827.99
+     ],
+     [
+      501,
+      1000,
+      809.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "cal-osha-spill-prevention-and-response-safety-training": {
+   "slug": "cal-osha-spill-prevention-and-response-safety-training",
+   "id": 518,
+   "name": "Cal/OSHA Spill Prevention and Response Safety Training",
+   "sku": "OSHA-SPR-Training",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "cal-osha-workplace-violence-prevention-plan-training": {
+   "slug": "cal-osha-workplace-violence-prevention-plan-training",
+   "id": 672,
+   "name": "Cal/OSHA Workplace Violence Prevention Plan Training",
+   "sku": "OW-ST",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "cal-wildfire-smoke-safety-and-emergency-training": {
+   "slug": "cal-wildfire-smoke-safety-and-emergency-training",
+   "id": 448,
+   "name": "Cal/OSHA Wildfire Smoke Safety and Emergency Training",
+   "sku": "CalWildfire",
+   "price": {
+    "base": 47.99,
+    "bulk": [
+     [
+      1,
+      1,
+      47.99
+     ],
+     [
+      2,
+      10,
+      47.51
+     ],
+     [
+      11,
+      20,
+      47.03
+     ],
+     [
+      21,
+      50,
+      46.55
+     ],
+     [
+      51,
+      100,
+      46.07
+     ],
+     [
+      101,
+      250,
+      45.59
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "cal40-new": {
+   "slug": "cal40-new",
+   "id": 351,
+   "name": "Cal/OSHA 40-Hour HAZWOPER Training (2026)",
+   "sku": "CAL/40Hr-NewPlayer",
+   "price": {
+    "base": 229.99,
+    "bulk": [
+     [
+      1,
+      1,
+      229.99
+     ],
+     [
+      2,
+      10,
+      227.69
+     ],
+     [
+      11,
+      20,
+      225.39
+     ],
+     [
+      21,
+      50,
+      223.09
+     ],
+     [
+      51,
+      100,
+      218.49
+     ],
+     [
+      101,
+      250,
+      213.89
+     ],
+     [
+      251,
+      500,
+      211.59
+     ],
+     [
+      501,
+      1000,
+      206.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "california-rcra-and-dtsc-hazardous-waste-training": {
+   "slug": "california-rcra-and-dtsc-hazardous-waste-training",
+   "id": 1182,
+   "name": "California RCRA and DTSC Hazardous Waste Training",
+   "sku": "CRDHWT",
+   "price": {
+    "base": 155.99,
+    "bulk": [
+     [
+      1,
+      1,
+      155.99
+     ],
+     [
+      2,
+      10,
+      154.43
+     ],
+     [
+      11,
+      20,
+      152.87
+     ],
+     [
+      21,
+      50,
+      151.31
+     ],
+     [
+      51,
+      100,
+      148.19
+     ],
+     [
+      101,
+      250,
+      145.07
+     ],
+     [
+      251,
+      500,
+      143.51
+     ],
+     [
+      501,
+      1000,
+      140.39
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "calosha-active-shooter-workplace-violence-awareness-training": {
+   "slug": "calosha-active-shooter-workplace-violence-awareness-training",
+   "id": 681,
+   "name": "Cal/OSHA Active Shooter and Workplace Violence Awareness Training",
+   "sku": "CAS-WVT",
+   "price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ],
+     [
+      251,
+      500,
+      45.99
+     ],
+     [
+      501,
+      1000,
+      44.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "calosha-chemical-handling-safety-training": {
+   "slug": "calosha-chemical-handling-safety-training",
+   "id": 682,
+   "name": "Cal/OSHA Chemical Handling Safety Training",
+   "sku": "CCH-ST",
+   "price": {
+    "base": 55.99,
+    "bulk": [
+     [
+      1,
+      1,
+      55.99
+     ],
+     [
+      2,
+      10,
+      55.43
+     ],
+     [
+      11,
+      20,
+      54.87
+     ],
+     [
+      21,
+      50,
+      54.31
+     ],
+     [
+      51,
+      100,
+      53.19
+     ],
+     [
+      101,
+      250,
+      52.07
+     ],
+     [
+      251,
+      500,
+      51.51
+     ],
+     [
+      501,
+      1000,
+      50.39
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "calosha-compressed-gas-cylinder-safety-training": {
+   "slug": "calosha-compressed-gas-cylinder-safety-training",
+   "id": 684,
+   "name": "Cal/OSHA Compressed Gas Cylinder Safety Training",
+   "sku": "CCG-ST",
+   "price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ],
+     [
+      251,
+      500,
+      45.99
+     ],
+     [
+      501,
+      1000,
+      44.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "calosha-fire-safety-emergency-evacuation-training": {
+   "slug": "calosha-fire-safety-emergency-evacuation-training",
+   "id": 686,
+   "name": "Cal/OSHA Fire Safety & Emergency Evacuation Training",
+   "sku": "CFS-EET",
+   "price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ],
+     [
+      251,
+      500,
+      45.99
+     ],
+     [
+      501,
+      1000,
+      44.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "calosha-hazard-communication-hazcom-with-ghs-training": {
+   "slug": "calosha-hazard-communication-hazcom-with-ghs-training",
+   "id": 688,
+   "name": "Cal/OSHA Hazard Communication (HazCom) with GHS Training",
+   "sku": "CHC-HT",
+   "price": {
+    "base": 59.99,
+    "bulk": [
+     [
+      1,
+      1,
+      59.99
+     ],
+     [
+      2,
+      10,
+      59.39
+     ],
+     [
+      11,
+      20,
+      58.79
+     ],
+     [
+      21,
+      50,
+      58.19
+     ],
+     [
+      51,
+      100,
+      56.99
+     ],
+     [
+      101,
+      250,
+      55.79
+     ],
+     [
+      251,
+      500,
+      55.19
+     ],
+     [
+      501,
+      1000,
+      53.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "calosha-personal-protective-equipment-ppe-training": {
+   "slug": "calosha-personal-protective-equipment-ppe-training",
+   "id": 696,
+   "name": "Cal/OSHA Personal Protective Equipment (PPE) Training",
+   "sku": "CPPE-T",
+   "price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ],
+     [
+      251,
+      500,
+      45.99
+     ],
+     [
+      501,
+      1000,
+      44.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "calosha-supervisor-safety-responsibilities-training": {
+   "slug": "calosha-supervisor-safety-responsibilities-training",
+   "id": 701,
+   "name": "Cal/OSHA Supervisor Safety Responsibilities Training",
+   "sku": "CSS-RT",
+   "price": {
+    "base": 79.99,
+    "bulk": [
+     [
+      1,
+      1,
+      79.99
+     ],
+     [
+      2,
+      10,
+      79.19
+     ],
+     [
+      11,
+      20,
+      78.39
+     ],
+     [
+      21,
+      50,
+      77.59
+     ],
+     [
+      51,
+      100,
+      75.99
+     ],
+     [
+      101,
+      250,
+      74.39
+     ],
+     [
+      251,
+      500,
+      73.59
+     ],
+     [
+      501,
+      1000,
+      71.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "cdl-eldt-class-b-to-class-a-upgrade-new": {
+   "slug": "cdl-eldt-class-b-to-class-a-upgrade-new",
+   "id": 316,
+   "name": "CDL Entry Level Driver Training (ELDT) – Class B to Class A Upgrade",
+   "sku": "ELDTB-AUpgrade",
+   "price": {
+    "base": 129.99,
+    "bulk": [
+     [
+      1,
+      1,
+      129.99
+     ],
+     [
+      2,
+      10,
+      128.69
+     ],
+     [
+      11,
+      20,
+      127.39
+     ],
+     [
+      21,
+      50,
+      126.09
+     ],
+     [
+      51,
+      100,
+      123.49
+     ],
+     [
+      101,
+      250,
+      120.89
+     ],
+     [
+      251,
+      500,
+      119.59
+     ],
+     [
+      501,
+      1000,
+      116.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "cdl-entry-level-driver-training-eldt-class-a": {
+   "slug": "cdl-entry-level-driver-training-eldt-class-a",
+   "id": 304,
+   "name": "CDL Entry Level Driver Training (ELDT) - Class A",
+   "sku": "ELDTClassA",
+   "price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ],
+     [
+      251,
+      500,
+      147.19
+     ],
+     [
+      501,
+      1000,
+      143.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "cdl-entry-level-driver-training-eldt-class-b-new": {
+   "slug": "cdl-entry-level-driver-training-eldt-class-b-new",
+   "id": 309,
+   "name": "CDL Entry Level Driver Training (ELDT) - Class B",
+   "sku": "CDL ELDT C-B",
+   "price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ],
+     [
+      251,
+      500,
+      147.19
+     ],
+     [
+      501,
+      1000,
+      143.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "cdl-entry-level-driver-training-eldt-hazmat-and-tank-vehicle-x-endorsement": {
+   "slug": "cdl-entry-level-driver-training-eldt-hazmat-and-tank-vehicle-x-endorsement",
+   "id": 493,
+   "name": "CDL Entry Level Driver Training (ELDT) - Hazmat and Tanker (X) Endorsement",
+   "sku": "X Endorsment",
+   "price": {
+    "base": 129.99,
+    "bulk": [
+     [
+      1,
+      1,
+      129.99
+     ],
+     [
+      2,
+      10,
+      128.69
+     ],
+     [
+      11,
+      20,
+      127.39
+     ],
+     [
+      21,
+      50,
+      126.09
+     ],
+     [
+      51,
+      100,
+      123.49
+     ],
+     [
+      101,
+      250,
+      120.89
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "cdl-entry-level-driver-training-eldt-hazmat-h-endorsement": {
+   "slug": "cdl-entry-level-driver-training-eldt-hazmat-h-endorsement",
+   "id": 281,
+   "name": "CDL Entry Level Driver Training (ELDT) - HAZMAT (H) Endorsement",
+   "sku": "ELDTHEndorsement",
+   "price": {
+    "base": 79.99,
+    "bulk": [
+     [
+      1,
+      1,
+      79.99
+     ],
+     [
+      2,
+      10,
+      79.19
+     ],
+     [
+      11,
+      20,
+      78.39
+     ],
+     [
+      21,
+      50,
+      77.59
+     ],
+     [
+      51,
+      100,
+      75.99
+     ],
+     [
+      101,
+      250,
+      74.39
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "cdl-entry-level-driver-training-eldt-passenger-p-endorsement": {
+   "slug": "cdl-entry-level-driver-training-eldt-passenger-p-endorsement",
+   "id": 293,
+   "name": "CDL Entry Level Driver Training (ELDT) - Passenger (P) Endorsement",
+   "sku": "ELDTPEndorsement",
+   "price": {
+    "base": 79.99,
+    "bulk": [
+     [
+      1,
+      1,
+      79.99
+     ],
+     [
+      2,
+      10,
+      79.19
+     ],
+     [
+      11,
+      20,
+      78.39
+     ],
+     [
+      21,
+      50,
+      77.59
+     ],
+     [
+      51,
+      100,
+      75.99
+     ],
+     [
+      101,
+      250,
+      74.39
+     ],
+     [
+      251,
+      500,
+      73.59
+     ],
+     [
+      501,
+      1000,
+      71.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "cdl-entry-level-driver-training-eldt-school-bus-s-endorsement": {
+   "slug": "cdl-entry-level-driver-training-eldt-school-bus-s-endorsement",
+   "id": 299,
+   "name": "CDL Entry Level Driver Training (ELDT) - School Bus (S) Endorsement",
+   "sku": "CELDTSBS",
+   "price": {
+    "base": 79.99,
+    "bulk": [
+     [
+      1,
+      1,
+      79.99
+     ],
+     [
+      2,
+      10,
+      79.19
+     ],
+     [
+      11,
+      20,
+      78.39
+     ],
+     [
+      21,
+      50,
+      77.59
+     ],
+     [
+      51,
+      100,
+      75.99
+     ],
+     [
+      101,
+      250,
+      74.39
+     ],
+     [
+      251,
+      500,
+      73.59
+     ],
+     [
+      501,
+      1000,
+      71.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "cdl-entry-level-driver-training-eldt-tanker-n-endorsement": {
+   "slug": "cdl-entry-level-driver-training-eldt-tanker-n-endorsement",
+   "id": 499,
+   "name": "CDL Entry Level Driver Training (ELDT) Tanker (N) Endorsement",
+   "sku": "CDL-ELDT-N",
+   "price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "competent-person-for-excavation-trenching-and-shoring": {
+   "slug": "competent-person-for-excavation-trenching-and-shoring",
+   "id": 411,
+   "name": "OSHA Competent Person for Excavation, Trenching, and Shoring Training",
+   "sku": "OSHA-CP-ETS-TRN",
+   "price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "comprehensive-h2s-training": {
+   "slug": "comprehensive-h2s-training",
+   "id": 354,
+   "name": "Comprehensive Hydrogen Sulfide (H2S) Safety Training for the Oil & Gas Industry",
+   "sku": "ch2st",
+   "price": {
+    "base": 199.99,
+    "bulk": [
+     [
+      1,
+      1,
+      199.99
+     ],
+     [
+      2,
+      10,
+      197.99
+     ],
+     [
+      11,
+      20,
+      195.99
+     ],
+     [
+      21,
+      50,
+      193.99
+     ],
+     [
+      51,
+      100,
+      189.99
+     ],
+     [
+      101,
+      250,
+      185.99
+     ],
+     [
+      251,
+      500,
+      183.99
+     ],
+     [
+      501,
+      1000,
+      179.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "confined-space-awareness-training-for-construction-industry": {
+   "slug": "confined-space-awareness-training-for-construction-industry",
+   "id": 100,
+   "name": "OSHA Confined Space Awareness Training",
+   "sku": "CSAT",
+   "price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "design-and-operation-of-ammonia-evaporators-condensers-and-controls-training": {
+   "slug": "design-and-operation-of-ammonia-evaporators-condensers-and-controls-training",
+   "id": 278,
+   "name": "Design and Operation of Ammonia Evaporators, Condensers, and Controls Training",
+   "sku": "DOAECC",
+   "price": {
+    "base": 79.99,
+    "bulk": [
+     [
+      1,
+      1,
+      79.99
+     ],
+     [
+      2,
+      10,
+      79.19
+     ],
+     [
+      11,
+      20,
+      78.39
+     ],
+     [
+      21,
+      50,
+      77.59
+     ],
+     [
+      51,
+      100,
+      75.99
+     ],
+     [
+      101,
+      250,
+      74.39
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "dot-hazmat-carrier-requirements-air-iata": {
+   "slug": "dot-hazmat-carrier-requirements-air-iata",
+   "id": 160,
+   "name": "DOT Hazmat Carrier Requirements: Air/IATA",
+   "sku": "DOT-Air",
+   "price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ],
+     [
+      251,
+      500,
+      45.99
+     ],
+     [
+      501,
+      1000,
+      44.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "dot-hazmat-carrier-requirements-highway": {
+   "slug": "dot-hazmat-carrier-requirements-highway",
+   "id": 159,
+   "name": "DOT Hazmat Carrier Requirements: Highway",
+   "sku": "DOT-Highway",
+   "price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ],
+     [
+      251,
+      500,
+      45.99
+     ],
+     [
+      501,
+      1000,
+      44.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "dot-hazmat-carrier-requirements-rail": {
+   "slug": "dot-hazmat-carrier-requirements-rail",
+   "id": 161,
+   "name": "DOT Hazmat Carrier Requirements: Rail",
+   "sku": "DOT-Rail",
+   "price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ],
+     [
+      251,
+      500,
+      45.99
+     ],
+     [
+      501,
+      1000,
+      44.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "dot-hazmat-carrier-requirements-vessel": {
+   "slug": "dot-hazmat-carrier-requirements-vessel",
+   "id": 162,
+   "name": "DOT Hazmat Carrier Requirements: Vessel",
+   "sku": "DOT-Vessel",
+   "price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ],
+     [
+      251,
+      500,
+      45.99
+     ],
+     [
+      501,
+      1000,
+      44.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "dot-hazmat-function-specific-training-labeling": {
+   "slug": "dot-hazmat-function-specific-training-labeling",
+   "id": 157,
+   "name": "DOT Hazmat Function Specific Training: Labeling",
+   "sku": "DOT-Label",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "dot-hazmat-function-specific-training-markings": {
+   "slug": "dot-hazmat-function-specific-training-markings",
+   "id": 156,
+   "name": "DOT Hazmat Function Specific Training: Markings",
+   "sku": "DOT-Mark",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "dot-hazmat-function-specific-training-packaging": {
+   "slug": "dot-hazmat-function-specific-training-packaging",
+   "id": 155,
+   "name": "DOT Hazmat Function Specific Training: Packaging",
+   "sku": "DOT-Pack",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "dot-hazmat-function-specific-training-placarding": {
+   "slug": "dot-hazmat-function-specific-training-placarding",
+   "id": 158,
+   "name": "DOT Hazmat Function Specific Training: Placarding",
+   "sku": "DOT-Placard",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "dot-hazmat-function-specific-training-security-awareness": {
+   "slug": "dot-hazmat-function-specific-training-security-awareness",
+   "id": 163,
+   "name": "DOT Hazmat Function Specific Training: Security Awareness",
+   "sku": "DOT-SA",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "dot-hazmat-function-specific-training-shipping-papers": {
+   "slug": "dot-hazmat-function-specific-training-shipping-papers",
+   "id": 154,
+   "name": "DOT Hazmat Function Specific Training: Shipping Papers",
+   "sku": "DOT-SP",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "dot-hazmat-function-specific-training-the-hazmat-table": {
+   "slug": "dot-hazmat-function-specific-training-the-hazmat-table",
+   "id": 153,
+   "name": "DOT Hazmat Function Specific Training: The Hazmat Table",
+   "sku": "DOT-HT",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "dot-hazmat-ground-shipper-certification-training": {
+   "slug": "dot-hazmat-ground-shipper-certification-training",
+   "id": 666,
+   "name": "DOT HAZMAT Ground Shipper Certification Training",
+   "sku": "DOT_GROUNDTRANSPORT",
+   "price": {
+    "base": 229.99,
+    "bulk": [
+     [
+      1,
+      1,
+      229.99
+     ],
+     [
+      2,
+      10,
+      227.69
+     ],
+     [
+      11,
+      20,
+      225.39
+     ],
+     [
+      21,
+      50,
+      223.09
+     ],
+     [
+      51,
+      100,
+      218.49
+     ],
+     [
+      101,
+      250,
+      213.89
+     ],
+     [
+      251,
+      500,
+      211.59
+     ],
+     [
+      501,
+      1000,
+      206.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "dot-hazmat-transportation-advanced-general-awareness-training": {
+   "slug": "dot-hazmat-transportation-advanced-general-awareness-training",
+   "id": 139,
+   "name": "DOT Hazmat Transportation 10-Hour Advanced General Awareness Training",
+   "sku": "DOT",
+   "price": {
+    "base": 290.99,
+    "bulk": [
+     [
+      1,
+      1,
+      290.99
+     ],
+     [
+      2,
+      10,
+      288.08
+     ],
+     [
+      11,
+      20,
+      285.17
+     ],
+     [
+      21,
+      50,
+      282.26
+     ],
+     [
+      51,
+      100,
+      276.44
+     ],
+     [
+      101,
+      250,
+      270.62
+     ],
+     [
+      251,
+      500,
+      267.71
+     ],
+     [
+      501,
+      1000,
+      261.89
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "dot-hazmat-transportation-general-awareness-training": {
+   "slug": "dot-hazmat-transportation-general-awareness-training",
+   "id": 152,
+   "name": "DOT Hazmat Transportation: General Awareness Training",
+   "sku": "DOT4Hr",
+   "price": {
+    "base": 99.99,
+    "bulk": [
+     [
+      1,
+      1,
+      99.99
+     ],
+     [
+      2,
+      10,
+      98.99
+     ],
+     [
+      11,
+      20,
+      97.99
+     ],
+     [
+      21,
+      50,
+      96.99
+     ],
+     [
+      51,
+      100,
+      94.99
+     ],
+     [
+      101,
+      250,
+      92.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "dot-hazmat-transportation-general-awareness-with-function-specific-training-in-packaging-and-labeling": {
+   "slug": "dot-hazmat-transportation-general-awareness-with-function-specific-training-in-packaging-and-labeling",
+   "id": 431,
+   "name": "DOT Hazmat Transportation: General Awareness with Function-Specific Training in Packaging & Labeling",
+   "sku": "DOT5Hr",
+   "price": {
+    "base": 158.99,
+    "bulk": [
+     [
+      1,
+      1,
+      158.99
+     ],
+     [
+      2,
+      10,
+      157.4
+     ],
+     [
+      11,
+      20,
+      155.81
+     ],
+     [
+      21,
+      50,
+      154.22
+     ],
+     [
+      51,
+      100,
+      151.04
+     ],
+     [
+      101,
+      250,
+      147.86
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "dot-hazmat-transportation-supervisor-training-for-highway": {
+   "slug": "dot-hazmat-transportation-supervisor-training-for-highway",
+   "id": 455,
+   "name": "DOT HAZMAT Transportation Supervisor Training for Highway",
+   "sku": "DHTSTH",
+   "price": {
+    "base": 219.99,
+    "bulk": [
+     [
+      1,
+      1,
+      219.99
+     ],
+     [
+      2,
+      10,
+      217.79
+     ],
+     [
+      11,
+      20,
+      215.59
+     ],
+     [
+      21,
+      50,
+      213.39
+     ],
+     [
+      51,
+      100,
+      208.99
+     ],
+     [
+      101,
+      250,
+      204.59
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "dot-reasonable-suspicion-drug-and-alcohol-testing-for-managers-and-supervisors-training": {
+   "slug": "dot-reasonable-suspicion-drug-and-alcohol-testing-for-managers-and-supervisors-training",
+   "id": 662,
+   "name": "DOT Reasonable Suspicion Drug and Alcohol Testing for Managers and Supervisors Training",
+   "sku": "DRSDA",
+   "price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ],
+     [
+      251,
+      500,
+      45.99
+     ],
+     [
+      501,
+      1000,
+      44.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "drug-and-alcohol-abuse-prevention-training-for-construction-workers": {
+   "slug": "drug-and-alcohol-abuse-prevention-training-for-construction-workers",
+   "id": 386,
+   "name": "Drug and Alcohol Abuse Prevention Training for Construction Workers",
+   "sku": "DAAPCW",
+   "price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "dust-disturbance-and-mitigation-awareness-training": {
+   "slug": "dust-disturbance-and-mitigation-awareness-training",
+   "id": 464,
+   "name": "Dust Disturbance and Mitigation Awareness Training",
+   "sku": "DustDisturbance",
+   "price": {
+    "base": 47.99,
+    "bulk": [
+     [
+      1,
+      1,
+      47.99
+     ],
+     [
+      2,
+      10,
+      47.51
+     ],
+     [
+      11,
+      20,
+      47.03
+     ],
+     [
+      21,
+      50,
+      46.55
+     ],
+     [
+      51,
+      100,
+      46.07
+     ],
+     [
+      101,
+      250,
+      45.59
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "electrical-safety-training-nfpa-70e": {
+   "slug": "electrical-safety-training-nfpa-70e",
+   "id": 1164,
+   "name": "OSHA Electrical Safety Training (NFPA 70E 2027)",
+   "sku": "ES-NFPA",
+   "price": {
+    "base": 59.99,
+    "bulk": [
+     [
+      1,
+      1,
+      59.99
+     ],
+     [
+      2,
+      10,
+      59.39
+     ],
+     [
+      11,
+      20,
+      58.79
+     ],
+     [
+      21,
+      50,
+      58.19
+     ],
+     [
+      51,
+      100,
+      56.99
+     ],
+     [
+      101,
+      250,
+      55.79
+     ],
+     [
+      251,
+      500,
+      55.19
+     ],
+     [
+      501,
+      1000,
+      53.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "em-385-1-1-16-hour-training-for-workers": {
+   "slug": "em-385-1-1-16-hour-training-for-workers",
+   "id": 442,
+   "name": "EM 385-1-1 16-Hour Training for Workers",
+   "sku": "EM385-16HR",
+   "price": {
+    "base": 114.99,
+    "bulk": [
+     [
+      1,
+      1,
+      114.99
+     ],
+     [
+      2,
+      10,
+      113.84
+     ],
+     [
+      11,
+      20,
+      112.69
+     ],
+     [
+      21,
+      50,
+      111.54
+     ],
+     [
+      51,
+      100,
+      109.24
+     ],
+     [
+      101,
+      250,
+      106.94
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "em-385-1-1-24-hour-training": {
+   "slug": "em-385-1-1-24-hour-training",
+   "id": 437,
+   "name": "EM 385-1-1 24 Hour Training",
+   "sku": "EM385-24Hr",
+   "price": {
+    "base": 239.99,
+    "bulk": [
+     [
+      1,
+      1,
+      239.99
+     ],
+     [
+      2,
+      10,
+      237.59
+     ],
+     [
+      11,
+      20,
+      235.19
+     ],
+     [
+      21,
+      50,
+      232.79
+     ],
+     [
+      51,
+      100,
+      227.99
+     ],
+     [
+      101,
+      250,
+      223.19
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "em-385-1-1-8-hour-refresher-training-for-site-safety-and-health-officers-sshos": {
+   "slug": "em-385-1-1-8-hour-refresher-training-for-site-safety-and-health-officers-sshos",
+   "id": 432,
+   "name": "EM 385-1-1 8 Hour Refresher Training for Site Safety and Health Officers (SSHOs)",
+   "sku": "EM385-8HR-REF",
+   "price": {
+    "base": 99.99,
+    "bulk": [
+     [
+      1,
+      1,
+      99.99
+     ],
+     [
+      2,
+      10,
+      98.99
+     ],
+     [
+      11,
+      20,
+      97.99
+     ],
+     [
+      21,
+      50,
+      96.99
+     ],
+     [
+      51,
+      100,
+      94.99
+     ],
+     [
+      101,
+      250,
+      92.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "em-385-1-1-8-hour-refresher-training-for-workers": {
+   "slug": "em-385-1-1-8-hour-refresher-training-for-workers",
+   "id": 447,
+   "name": "EM 385-1-1 8-Hour Refresher Training For Workers",
+   "sku": "EM385-8HR-REF-WRK",
+   "price": {
+    "base": 99.99,
+    "bulk": [
+     [
+      1,
+      1,
+      99.99
+     ],
+     [
+      2,
+      10,
+      98.99
+     ],
+     [
+      11,
+      20,
+      97.99
+     ],
+     [
+      21,
+      50,
+      96.99
+     ],
+     [
+      51,
+      100,
+      94.99
+     ],
+     [
+      101,
+      250,
+      92.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "epa-spill-prevention-control-and-countermeasure-spcc-training": {
+   "slug": "epa-spill-prevention-control-and-countermeasure-spcc-training",
+   "id": 558,
+   "name": "EPA Spill Prevention, Control, and Countermeasure (SPCC) Training",
+   "sku": "SPCC-EPA-TRN",
+   "price": {
+    "base": 42.99,
+    "bulk": [
+     [
+      1,
+      1,
+      42.99
+     ],
+     [
+      2,
+      10,
+      42.56
+     ],
+     [
+      11,
+      20,
+      42.13
+     ],
+     [
+      21,
+      50,
+      41.7
+     ],
+     [
+      51,
+      100,
+      40.84
+     ],
+     [
+      101,
+      250,
+      39.98
+     ],
+     [
+      251,
+      500,
+      39.55
+     ],
+     [
+      501,
+      1000,
+      38.69
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "ergonomics-safety-training": {
+   "slug": "ergonomics-safety-training",
+   "id": 269,
+   "name": "Ergonomics Safety Training",
+   "sku": "EST",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "essentials-of-ammonia-positive-displacement-compressors-training": {
+   "slug": "essentials-of-ammonia-positive-displacement-compressors-training",
+   "id": 267,
+   "name": "Essentials of Ammonia Positive Displacement Compressors Training",
+   "sku": "APDC",
+   "price": {
+    "base": 79.99,
+    "bulk": [
+     [
+      1,
+      1,
+      79.99
+     ],
+     [
+      2,
+      10,
+      79.19
+     ],
+     [
+      11,
+      20,
+      78.39
+     ],
+     [
+      21,
+      50,
+      77.59
+     ],
+     [
+      51,
+      100,
+      75.99
+     ],
+     [
+      101,
+      250,
+      74.39
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "fire-safety-training": {
+   "slug": "fire-safety-training",
+   "id": 222,
+   "name": "OSHA Fire Safety Training for Workplace Safety",
+   "sku": "FIRE SAFETY",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "first-aid-cpr-and-aed-safety-awareness-training": {
+   "slug": "first-aid-cpr-and-aed-safety-awareness-training",
+   "id": 474,
+   "name": "First Aid, CPR, and AED Safety Training",
+   "sku": "FAC-ASA",
+   "price": {
+    "base": 34.99,
+    "bulk": [
+     [
+      1,
+      1,
+      34.99
+     ],
+     [
+      2,
+      10,
+      34.64
+     ],
+     [
+      11,
+      20,
+      34.29
+     ],
+     [
+      21,
+      50,
+      33.94
+     ],
+     [
+      51,
+      100,
+      33.24
+     ],
+     [
+      101,
+      250,
+      32.54
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "forklift-safety-training": {
+   "slug": "forklift-safety-training",
+   "id": 248,
+   "name": "OSHA Forklift Safety Training",
+   "sku": "FST",
+   "price": {
+    "base": 59.99,
+    "bulk": [
+     [
+      1,
+      1,
+      59.99
+     ],
+     [
+      2,
+      10,
+      59.39
+     ],
+     [
+      11,
+      20,
+      58.79
+     ],
+     [
+      21,
+      50,
+      58.19
+     ],
+     [
+      51,
+      100,
+      56.99
+     ],
+     [
+      101,
+      250,
+      55.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "general-safety-and-health-training-for-construction": {
+   "slug": "general-safety-and-health-training-for-construction",
+   "id": 450,
+   "name": "General Safety and Health Provisions Training for Construction",
+   "sku": "GenSafetySubpartC_Construction",
+   "price": {
+    "base": 47.99,
+    "bulk": [
+     [
+      1,
+      1,
+      47.99
+     ],
+     [
+      2,
+      10,
+      47.51
+     ],
+     [
+      11,
+      20,
+      47.03
+     ],
+     [
+      21,
+      50,
+      46.55
+     ],
+     [
+      51,
+      100,
+      46.07
+     ],
+     [
+      101,
+      250,
+      45.59
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "hazardous-waste-manifest-training": {
+   "slug": "hazardous-waste-manifest-training",
+   "id": 374,
+   "name": "Hazardous Waste Manifest Training",
+   "sku": "IHWM",
+   "price": {
+    "base": 58.99,
+    "bulk": [
+     [
+      1,
+      1,
+      58.99
+     ],
+     [
+      2,
+      10,
+      58.4
+     ],
+     [
+      11,
+      20,
+      57.81
+     ],
+     [
+      21,
+      50,
+      57.22
+     ],
+     [
+      51,
+      100,
+      56.63
+     ],
+     [
+      101,
+      250,
+      56.04
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "hipaa-general-awareness-training-new": {
+   "slug": "hipaa-general-awareness-training-new",
+   "id": 368,
+   "name": "HIPAA General Awareness Training",
+   "sku": "hipaagat",
+   "price": {
+    "base": 59.99,
+    "bulk": [
+     [
+      1,
+      1,
+      59.99
+     ],
+     [
+      2,
+      10,
+      59.39
+     ],
+     [
+      11,
+      20,
+      58.79
+     ],
+     [
+      21,
+      50,
+      58.19
+     ],
+     [
+      51,
+      100,
+      56.99
+     ],
+     [
+      101,
+      250,
+      55.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "hydrogen-sulfide-awareness-training": {
+   "slug": "hydrogen-sulfide-awareness-training",
+   "id": 89,
+   "name": "OSHA Hydrogen Sulfide (H2S) Awareness Training",
+   "sku": "H2S",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "introduction-to-the-incident-command-system-ics-100-training": {
+   "slug": "introduction-to-the-incident-command-system-ics-100-training",
+   "id": 548,
+   "name": "Introduction to the Incident Command System (ICS 100) Training",
+   "sku": "ICS-100",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "lead-awareness-training-for-construction-industry": {
+   "slug": "lead-awareness-training-for-construction-industry",
+   "id": 95,
+   "name": "OSHA Lead Awareness Training",
+   "sku": "Lead01",
+   "price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      44.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "lithium-batteries-awareness-training": {
+   "slug": "lithium-batteries-awareness-training",
+   "id": 212,
+   "name": "Lithium Batteries Awareness Training",
+   "sku": "LB:GAT",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "mold-awareness-prevention-and-remediation-training-for-property-management-teams": {
+   "slug": "mold-awareness-prevention-and-remediation-training-for-property-management-teams",
+   "id": 372,
+   "name": "Mold Awareness, Prevention, and Remediation Training for Property Management Teams",
+   "sku": "MOLD-PMR-TRNG",
+   "price": {
+    "base": 229.99,
+    "bulk": [
+     [
+      1,
+      1,
+      229.99
+     ],
+     [
+      2,
+      10,
+      227.69
+     ],
+     [
+      11,
+      20,
+      225.39
+     ],
+     [
+      21,
+      50,
+      223.09
+     ],
+     [
+      51,
+      100,
+      220.79
+     ],
+     [
+      101,
+      250,
+      218.49
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "mold-inspector-certification-for-prevention-remediation-and-removal-training": {
+   "slug": "mold-inspector-certification-for-prevention-remediation-and-removal-training",
+   "id": 237,
+   "name": "Mold Inspector Certification for Prevention, Remediation, and Removal Training",
+   "sku": "MIT",
+   "price": {
+    "base": 329.99,
+    "bulk": [
+     [
+      1,
+      1,
+      329.99
+     ],
+     [
+      2,
+      10,
+      326.69
+     ],
+     [
+      11,
+      20,
+      313.49
+     ],
+     [
+      21,
+      50,
+      296.99
+     ],
+     [
+      51,
+      100,
+      280.49
+     ],
+     [
+      101,
+      250,
+      263.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "mold-prevention-and-remediation-awareness-training": {
+   "slug": "mold-prevention-and-remediation-awareness-training",
+   "id": 218,
+   "name": "Mold Prevention and Remediation Awareness Training",
+   "sku": "Mold",
+   "price": {
+    "base": 59.99,
+    "bulk": [
+     [
+      1,
+      1,
+      59.99
+     ],
+     [
+      2,
+      10,
+      59.39
+     ],
+     [
+      11,
+      20,
+      58.79
+     ],
+     [
+      21,
+      50,
+      58.19
+     ],
+     [
+      51,
+      100,
+      56.99
+     ],
+     [
+      101,
+      250,
+      55.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "motor-vehicles-and-mechanized-equipment-training-for-construction": {
+   "slug": "motor-vehicles-and-mechanized-equipment-training-for-construction",
+   "id": 451,
+   "name": "Motor Vehicles and Mechanized Equipment Training for Construction",
+   "sku": "MVME_Subpart0_Construction",
+   "price": {
+    "base": 47.99,
+    "bulk": [
+     [
+      1,
+      1,
+      47.99
+     ],
+     [
+      2,
+      10,
+      47.51
+     ],
+     [
+      11,
+      20,
+      47.03
+     ],
+     [
+      21,
+      50,
+      46.55
+     ],
+     [
+      51,
+      100,
+      46.07
+     ],
+     [
+      101,
+      250,
+      45.59
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "msha-part-46-8-hour-refresher-training": {
+   "slug": "msha-part-46-8-hour-refresher-training",
+   "id": 446,
+   "name": "MSHA Part 46 8-Hour Refresher Training",
+   "sku": "MSHA46Refresher",
+   "price": {
+    "base": 194.99,
+    "bulk": [
+     [
+      1,
+      1,
+      194.99
+     ],
+     [
+      2,
+      10,
+      193.04
+     ],
+     [
+      11,
+      20,
+      191.09
+     ],
+     [
+      21,
+      50,
+      189.14
+     ],
+     [
+      51,
+      100,
+      185.24
+     ],
+     [
+      101,
+      250,
+      181.34
+     ],
+     [
+      251,
+      500,
+      179.39
+     ],
+     [
+      501,
+      1000,
+      175.49
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "msha-part-46-new-miner-general-safety-and-health-training": {
+   "slug": "msha-part-46-new-miner-general-safety-and-health-training",
+   "id": 443,
+   "name": "MSHA Part 46 New Miner General Safety and Health Training (Part 2)",
+   "sku": "MSHA46NewMiner4HrP2",
+   "price": {
+    "base": 109.99,
+    "bulk": [
+     [
+      1,
+      1,
+      109.99
+     ],
+     [
+      2,
+      10,
+      108.89
+     ],
+     [
+      11,
+      20,
+      107.79
+     ],
+     [
+      21,
+      50,
+      106.69
+     ],
+     [
+      51,
+      100,
+      105.59
+     ],
+     [
+      101,
+      250,
+      104.49
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "msha-part-46-new-miner-site-entry-training-part-1": {
+   "slug": "msha-part-46-new-miner-site-entry-training-part-1",
+   "id": 444,
+   "name": "MSHA Part 46 New Miner Site Entry Training (Part 1)",
+   "sku": "MSHAPart46NMPart1",
+   "price": {
+    "base": 109.99,
+    "bulk": [
+     [
+      1,
+      1,
+      109.99
+     ],
+     [
+      2,
+      10,
+      108.89
+     ],
+     [
+      11,
+      20,
+      107.79
+     ],
+     [
+      21,
+      50,
+      106.69
+     ],
+     [
+      51,
+      100,
+      105.59
+     ],
+     [
+      101,
+      250,
+      104.49
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "national-flagger-and-traffic-control-for-construction-sites-certification-training": {
+   "slug": "national-flagger-and-traffic-control-for-construction-sites-certification-training",
+   "id": 535,
+   "name": "National Flagger and Traffic Control for Construction Sites Certification Training",
+   "sku": "National-Flagger-and-Traffic-Control",
+   "price": {
+    "base": 89.99,
+    "bulk": [
+     [
+      1,
+      1,
+      89.99
+     ],
+     [
+      2,
+      10,
+      89.09
+     ],
+     [
+      11,
+      20,
+      88.19
+     ],
+     [
+      21,
+      50,
+      87.29
+     ],
+     [
+      51,
+      100,
+      85.49
+     ],
+     [
+      101,
+      250,
+      83.69
+     ],
+     [
+      251,
+      500,
+      82.79
+     ],
+     [
+      501,
+      1000,
+      80.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "norm-worker-safety-training": {
+   "slug": "norm-worker-safety-training",
+   "id": 576,
+   "name": "NORM Worker Safety Training",
+   "sku": "NWT",
+   "price": {
+    "base": 179.99,
+    "bulk": [
+     [
+      1,
+      1,
+      179.99
+     ],
+     [
+      2,
+      10,
+      178.19
+     ],
+     [
+      11,
+      20,
+      176.39
+     ],
+     [
+      21,
+      50,
+      174.59
+     ],
+     [
+      51,
+      100,
+      170.99
+     ],
+     [
+      101,
+      250,
+      167.39
+     ],
+     [
+      251,
+      500,
+      165.59
+     ],
+     [
+      501,
+      1000,
+      161.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-10-hour-construction-industry-outreach-training": {
+   "slug": "osha-10-hour-construction-industry-outreach-training",
+   "id": 337,
+   "name": "OSHA 10-Hour Construction Industry Outreach Training  with DOL Card",
+   "sku": "OSHA 10 Hours",
+   "price": {
+    "base": 89.99,
+    "bulk": [
+     [
+      1,
+      1,
+      89.99
+     ],
+     [
+      2,
+      10,
+      89.09
+     ],
+     [
+      11,
+      20,
+      88.19
+     ],
+     [
+      21,
+      50,
+      87.29
+     ],
+     [
+      51,
+      100,
+      85.49
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-10-hour-general-industry-outreach-training": {
+   "slug": "osha-10-hour-general-industry-outreach-training",
+   "id": 435,
+   "name": "OSHA 10-Hour General Industry Outreach Training with DOL Card",
+   "sku": "OSHA10-outreach-GI-CS",
+   "price": {
+    "base": 89.99,
+    "bulk": [
+     [
+      1,
+      1,
+      89.99
+     ],
+     [
+      2,
+      10,
+      89.09
+     ],
+     [
+      11,
+      12,
+      88.19
+     ],
+     [
+      13,
+      14,
+      87.29
+     ],
+     [
+      15,
+      16,
+      86.39
+     ],
+     [
+      17,
+      18,
+      85.49
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-10-hour-outreach-training-for-construction-industry": {
+   "slug": "osha-10-hour-outreach-training-for-construction-industry",
+   "id": 478,
+   "name": "OSHA 10-Hour Outreach Training for Construction Industry with DOL Card",
+   "sku": "OSHA10-Outreach-CI-CS",
+   "price": {
+    "base": 89.99,
+    "bulk": [
+     [
+      1,
+      1,
+      89.99
+     ],
+     [
+      2,
+      10,
+      89.09
+     ],
+     [
+      11,
+      20,
+      88.19
+     ],
+     [
+      21,
+      50,
+      87.29
+     ],
+     [
+      51,
+      100,
+      86.39
+     ],
+     [
+      101,
+      250,
+      85.49
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-24-hour-hazwoper-online": {
+   "slug": "osha-24-hour-hazwoper-online",
+   "id": 137,
+   "name": "OSHA 24 Hour HAZWOPER Training - 29 CFR 1910.120 (e)",
+   "sku": "24hrHAZ-NP",
+   "price": {
+    "base": 169.99,
+    "bulk": [
+     [
+      1,
+      1,
+      169.99
+     ],
+     [
+      2,
+      10,
+      168.29
+     ],
+     [
+      11,
+      20,
+      166.59
+     ],
+     [
+      21,
+      50,
+      164.89
+     ],
+     [
+      51,
+      100,
+      161.49
+     ],
+     [
+      101,
+      250,
+      158.09
+     ],
+     [
+      251,
+      500,
+      156.39
+     ],
+     [
+      501,
+      1000,
+      152.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-30-hour-construction-industry-outreach-training": {
+   "slug": "osha-30-hour-construction-industry-outreach-training",
+   "id": 318,
+   "name": "OSHA 30-Hour Construction Industry Outreach Training with DOL Card",
+   "sku": "30HOUR-CIOT",
+   "price": {
+    "base": 189.99,
+    "bulk": [
+     [
+      1,
+      1,
+      189.99
+     ],
+     [
+      2,
+      10,
+      188.09
+     ],
+     [
+      11,
+      20,
+      186.19
+     ],
+     [
+      21,
+      50,
+      184.29
+     ],
+     [
+      51,
+      100,
+      180.49
+     ],
+     [
+      101,
+      250,
+      176.69
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-30-hour-outreach-training-for-construction-industry-spanish": {
+   "slug": "osha-30-hour-outreach-training-for-construction-industry-spanish",
+   "id": 482,
+   "name": "OSHA 30-Hour Outreach Training for Construction Industry with DOL Card (Spanish)",
+   "sku": "OSHA30-Outreach-CI-Spa-CS",
+   "price": {
+    "base": 189.99,
+    "bulk": [
+     [
+      1,
+      1,
+      189.99
+     ],
+     [
+      2,
+      10,
+      188.09
+     ],
+     [
+      11,
+      20,
+      186.19
+     ],
+     [
+      21,
+      50,
+      184.29
+     ],
+     [
+      51,
+      100,
+      182.39
+     ],
+     [
+      101,
+      250,
+      180.49
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-30-hour-outreach-training-for-construction-industry-with-dol-card-en": {
+   "slug": "osha-30-hour-outreach-training-for-construction-industry-with-dol-card-en",
+   "id": 480,
+   "name": "OSHA 30-Hour Outreach Training for Construction Industry with DOL Card (English)",
+   "sku": "OSHA30-Outreach-CI-Eng-CS",
+   "price": {
+    "base": 189.99,
+    "bulk": [
+     [
+      1,
+      1,
+      189.99
+     ],
+     [
+      2,
+      10,
+      188.09
+     ],
+     [
+      11,
+      20,
+      186.19
+     ],
+     [
+      21,
+      50,
+      184.29
+     ],
+     [
+      51,
+      100,
+      182.39
+     ],
+     [
+      101,
+      250,
+      180.49
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-300-recordkeeping-and-reporting-training": {
+   "slug": "osha-300-recordkeeping-and-reporting-training",
+   "id": 260,
+   "name": "OSHA 300 Recordkeeping and Reporting Training",
+   "sku": "RK&R",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-4-hour-hazwoper-first-responder-awareness-level-training": {
+   "slug": "osha-4-hour-hazwoper-first-responder-awareness-level-training",
+   "id": 654,
+   "name": "OSHA 4-Hour HAZWOPER First Responder Awareness Level Training",
+   "sku": "OH-FRALT-4 HOUR",
+   "price": {
+    "base": 61.99,
+    "bulk": [
+     [
+      1,
+      1,
+      61.99
+     ],
+     [
+      2,
+      10,
+      61.37
+     ],
+     [
+      11,
+      20,
+      60.75
+     ],
+     [
+      21,
+      50,
+      60.13
+     ],
+     [
+      51,
+      100,
+      58.89
+     ],
+     [
+      101,
+      250,
+      57.65
+     ],
+     [
+      251,
+      500,
+      57.03
+     ],
+     [
+      501,
+      1000,
+      55.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-40-hour-hazwoper-online": {
+   "slug": "osha-40-hour-hazwoper-online",
+   "id": 123,
+   "name": "OSHA 40 Hour HAZWOPER Training - 29 CFR 1910.120 (e)",
+   "sku": "40Hr-NewPlayer",
+   "price": {
+    "base": 249.99,
+    "bulk": [
+     [
+      1,
+      1,
+      249.99
+     ],
+     [
+      2,
+      10,
+      237.49
+     ],
+     [
+      11,
+      15,
+      234.99
+     ],
+     [
+      16,
+      20,
+      232.49
+     ],
+     [
+      21,
+      50,
+      224.99
+     ],
+     [
+      51,
+      100,
+      212.49
+     ],
+     [
+      101,
+      250,
+      199.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-8-hour-hazwoper-and-safe-ammonia-handling-refresher-training": {
+   "slug": "osha-8-hour-hazwoper-and-safe-ammonia-handling-refresher-training",
+   "id": 357,
+   "name": "OSHA 8-Hour HAZWOPER and Safe Ammonia Handling Refresher Training",
+   "sku": "HAZ-8H-AMM-REF",
+   "price": {
+    "base": 89.99,
+    "bulk": [
+     [
+      1,
+      1,
+      89.99
+     ],
+     [
+      2,
+      10,
+      89.09
+     ],
+     [
+      11,
+      20,
+      88.19
+     ],
+     [
+      21,
+      50,
+      87.29
+     ],
+     [
+      51,
+      100,
+      85.49
+     ],
+     [
+      101,
+      250,
+      83.69
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-8-hour-hazwoper-refresher-online": {
+   "slug": "osha-8-hour-hazwoper-refresher-online",
+   "id": 112,
+   "name": "OSHA 8 Hour HAZWOPER Refresher Training - 29 CFR 1910.120 (e)",
+   "sku": "8hrHAZ(S)-Player",
+   "price": {
+    "base": 59.99,
+    "bulk": [
+     [
+      1,
+      1,
+      59.99
+     ],
+     [
+      2,
+      10,
+      59.39
+     ],
+     [
+      11,
+      20,
+      58.79
+     ],
+     [
+      21,
+      50,
+      58.19
+     ],
+     [
+      51,
+      100,
+      56.99
+     ],
+     [
+      101,
+      250,
+      55.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-8-hour-hazwoper-supervisor-online-training": {
+   "slug": "osha-8-hour-hazwoper-supervisor-online-training",
+   "id": 133,
+   "name": "OSHA 8 Hour HAZWOPER Supervisor Training",
+   "sku": "8hrSup-NP",
+   "price": {
+    "base": 69.99,
+    "bulk": [
+     [
+      1,
+      1,
+      69.99
+     ],
+     [
+      2,
+      10,
+      69.29
+     ],
+     [
+      11,
+      20,
+      68.59
+     ],
+     [
+      21,
+      50,
+      67.89
+     ],
+     [
+      51,
+      100,
+      66.49
+     ],
+     [
+      101,
+      250,
+      65.09
+     ],
+     [
+      251,
+      500,
+      64.39
+     ],
+     [
+      501,
+      1000,
+      62.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-8-hour-hazwoper-supervisor-training-refresher": {
+   "slug": "osha-8-hour-hazwoper-supervisor-training-refresher",
+   "id": 134,
+   "name": "OSHA 8 Hour HAZWOPER Supervisor Refresher Training",
+   "sku": "8SupRef-NP",
+   "price": {
+    "base": 69.99,
+    "bulk": [
+     [
+      1,
+      1,
+      69.99
+     ],
+     [
+      2,
+      10,
+      69.29
+     ],
+     [
+      11,
+      20,
+      68.59
+     ],
+     [
+      21,
+      50,
+      67.89
+     ],
+     [
+      51,
+      100,
+      66.49
+     ],
+     [
+      101,
+      250,
+      65.09
+     ],
+     [
+      251,
+      500,
+      64.39
+     ],
+     [
+      501,
+      1000,
+      62.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-air-monitoring-and-gas-detection-training": {
+   "slug": "osha-air-monitoring-and-gas-detection-training",
+   "id": 664,
+   "name": "OSHA Air Monitoring and Gas Detection Training",
+   "sku": "OAM-GDT",
+   "price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ],
+     [
+      251,
+      500,
+      45.99
+     ],
+     [
+      501,
+      1000,
+      44.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-ansi-lockout-tagout-loto-certificate-training": {
+   "slug": "osha-ansi-lockout-tagout-loto-certificate-training",
+   "id": 572,
+   "name": "OSHA-ANSI Lockout/Tagout (LOTO) Certificate Training",
+   "sku": "OALT-LCT",
+   "price": {
+    "base": 129.99,
+    "bulk": [
+     [
+      1,
+      1,
+      129.99
+     ],
+     [
+      2,
+      10,
+      128.69
+     ],
+     [
+      11,
+      20,
+      127.39
+     ],
+     [
+      21,
+      50,
+      126.09
+     ],
+     [
+      51,
+      100,
+      123.49
+     ],
+     [
+      101,
+      250,
+      120.89
+     ],
+     [
+      251,
+      500,
+      119.59
+     ],
+     [
+      501,
+      1000,
+      116.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-benzene-awareness-training": {
+   "slug": "osha-benzene-awareness-training",
+   "id": 569,
+   "name": "OSHA Benzene Awareness Training",
+   "sku": "OB-AT",
+   "price": {
+    "base": 29.99,
+    "bulk": [
+     [
+      1,
+      1,
+      29.99
+     ],
+     [
+      2,
+      10,
+      29.69
+     ],
+     [
+      11,
+      20,
+      29.39
+     ],
+     [
+      21,
+      50,
+      29.09
+     ],
+     [
+      51,
+      100,
+      28.49
+     ],
+     [
+      101,
+      250,
+      27.89
+     ],
+     [
+      251,
+      500,
+      27.59
+     ],
+     [
+      501,
+      1000,
+      26.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-cadmium-awareness-training": {
+   "slug": "osha-cadmium-awareness-training",
+   "id": 489,
+   "name": "OSHA Cadmium Awareness Training",
+   "sku": "CAD-AWR-TRN",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-cold-stress-awareness-training": {
+   "slug": "osha-cold-stress-awareness-training",
+   "id": 462,
+   "name": "OSHA Cold Stress Awareness Training",
+   "sku": "OSHAColdStress",
+   "price": {
+    "base": 47.99,
+    "bulk": [
+     [
+      1,
+      1,
+      47.99
+     ],
+     [
+      2,
+      10,
+      47.51
+     ],
+     [
+      11,
+      20,
+      47.03
+     ],
+     [
+      21,
+      50,
+      46.55
+     ],
+     [
+      51,
+      100,
+      46.07
+     ],
+     [
+      101,
+      250,
+      45.59
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-competent-person-for-basic-rigging-and-inspection-training": {
+   "slug": "osha-competent-person-for-basic-rigging-and-inspection-training",
+   "id": 406,
+   "name": "OSHA Competent Person for Basic Rigging and Inspection Training",
+   "sku": "OSHA-RIG-CP-BRIT-001",
+   "price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-competent-person-for-confined-spaces-training": {
+   "slug": "osha-competent-person-for-confined-spaces-training",
+   "id": 399,
+   "name": "OSHA Competent Person for Confined Spaces Training",
+   "sku": "OSHA-CPCST",
+   "price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-competent-person-for-fall-protection-training-new": {
+   "slug": "osha-competent-person-for-fall-protection-training-new",
+   "id": 353,
+   "name": "OSHA Competent Person for Fall Protection Training",
+   "sku": "CPFallProtection",
+   "price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-competent-person-for-silica-training-new": {
+   "slug": "osha-competent-person-for-silica-training-new",
+   "id": 365,
+   "name": "OSHA Competent Person for Silica Training",
+   "sku": "CPST",
+   "price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-competent-person-for-swing-stage-suspended-scaffold-training": {
+   "slug": "osha-competent-person-for-swing-stage-suspended-scaffold-training",
+   "id": 422,
+   "name": "OSHA Competent Person for Swing Stage (Suspended) Scaffold Training",
+   "sku": "OSHA-CP-SSST",
+   "price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-compressed-gas-cylinder-safety-training": {
+   "slug": "osha-compressed-gas-cylinder-safety-training",
+   "id": 486,
+   "name": "OSHA Compressed Gas Cylinder Safety Training",
+   "sku": "OCGC-ST",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-concrete-and-masonry-awareness-training": {
+   "slug": "osha-concrete-and-masonry-awareness-training",
+   "id": 463,
+   "name": "OSHA Concrete and Masonry Awareness Training",
+   "sku": "ConcreteMasonry",
+   "price": {
+    "base": 47.99,
+    "bulk": [
+     [
+      1,
+      1,
+      47.99
+     ],
+     [
+      2,
+      10,
+      47.51
+     ],
+     [
+      11,
+      20,
+      47.03
+     ],
+     [
+      21,
+      50,
+      46.55
+     ],
+     [
+      51,
+      100,
+      46.07
+     ],
+     [
+      101,
+      250,
+      45.59
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-confined-space-supervisor-training": {
+   "slug": "osha-confined-space-supervisor-training",
+   "id": 419,
+   "name": "OSHA Confined Space Supervisor Training",
+   "sku": "OC-SST",
+   "price": {
+    "base": 69.99,
+    "bulk": [
+     [
+      1,
+      1,
+      69.99
+     ],
+     [
+      2,
+      10,
+      69.29
+     ],
+     [
+      11,
+      20,
+      68.59
+     ],
+     [
+      21,
+      50,
+      67.89
+     ],
+     [
+      51,
+      100,
+      66.49
+     ],
+     [
+      101,
+      250,
+      65.09
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-driving-safety-training": {
+   "slug": "osha-driving-safety-training",
+   "id": 521,
+   "name": "OSHA Driving Safety Training",
+   "sku": "OSHA-DRV-SFT",
+   "price": {
+    "base": 59.99,
+    "bulk": [
+     [
+      1,
+      1,
+      59.99
+     ],
+     [
+      2,
+      10,
+      59.39
+     ],
+     [
+      11,
+      20,
+      58.79
+     ],
+     [
+      21,
+      50,
+      58.19
+     ],
+     [
+      51,
+      100,
+      56.99
+     ],
+     [
+      101,
+      250,
+      55.79
+     ],
+     [
+      251,
+      500,
+      55.19
+     ],
+     [
+      501,
+      1000,
+      53.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-electrical-and-arc-flash-safety-training": {
+   "slug": "osha-electrical-and-arc-flash-safety-training",
+   "id": 1160,
+   "name": "OSHA Electrical and Arc Flash Safety Training (NFPA 70E 2027)",
+   "sku": "OE-AFST",
+   "price": {
+    "base": 99.99,
+    "bulk": [
+     [
+      1,
+      1,
+      99.99
+     ],
+     [
+      2,
+      10,
+      98.99
+     ],
+     [
+      11,
+      20,
+      97.99
+     ],
+     [
+      21,
+      50,
+      96.99
+     ],
+     [
+      51,
+      100,
+      94.99
+     ],
+     [
+      101,
+      250,
+      92.99
+     ],
+     [
+      251,
+      500,
+      91.99
+     ],
+     [
+      501,
+      1000,
+      89.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-emergency-action-plan-training": {
+   "slug": "osha-emergency-action-plan-training",
+   "id": 287,
+   "name": "OSHA Emergency Action Plans Training",
+   "sku": "EAPT",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-excavation-trenching-and-shoring-safety-training": {
+   "slug": "osha-excavation-trenching-and-shoring-safety-training",
+   "id": 415,
+   "name": "OSHA Excavation, Trenching, and Shoring Safety Training",
+   "sku": "ET&S",
+   "price": {
+    "base": 59.99,
+    "bulk": [
+     [
+      1,
+      1,
+      59.99
+     ],
+     [
+      2,
+      10,
+      59.39
+     ],
+     [
+      11,
+      20,
+      58.79
+     ],
+     [
+      21,
+      50,
+      58.19
+     ],
+     [
+      51,
+      100,
+      56.99
+     ],
+     [
+      101,
+      250,
+      55.79
+     ],
+     [
+      251,
+      500,
+      55.19
+     ],
+     [
+      501,
+      1000,
+      53.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-eye-and-face-protection-for-construction-training": {
+   "slug": "osha-eye-and-face-protection-for-construction-training",
+   "id": 716,
+   "name": "OSHA Eye and Face Protection for Construction Training",
+   "sku": "OEAFPFCT",
+   "price": {
+    "base": 29.99,
+    "bulk": [
+     [
+      1,
+      1,
+      29.99
+     ],
+     [
+      2,
+      10,
+      29.69
+     ],
+     [
+      11,
+      20,
+      29.39
+     ],
+     [
+      21,
+      50,
+      29.09
+     ],
+     [
+      51,
+      100,
+      28.49
+     ],
+     [
+      101,
+      250,
+      27.89
+     ],
+     [
+      251,
+      500,
+      27.59
+     ],
+     [
+      501,
+      1000,
+      26.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-fall-protection-safety-training": {
+   "slug": "osha-fall-protection-safety-training",
+   "id": 485,
+   "name": "OSHA Fall Protection Safety Training",
+   "sku": "OSHA-FPST",
+   "price": {
+    "base": 59.99,
+    "bulk": [
+     [
+      1,
+      1,
+      59.99
+     ],
+     [
+      2,
+      10,
+      59.39
+     ],
+     [
+      11,
+      20,
+      58.79
+     ],
+     [
+      21,
+      50,
+      58.19
+     ],
+     [
+      51,
+      100,
+      56.99
+     ],
+     [
+      101,
+      250,
+      55.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-flammable-and-combustible-liquids-awareness-training": {
+   "slug": "osha-flammable-and-combustible-liquids-awareness-training",
+   "id": 477,
+   "name": "OSHA Flammable and Combustible Liquids Awareness Training",
+   "sku": "OSHA FCLA",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-focus-four-struck-by-hazards-prevention-for-construction-training": {
+   "slug": "osha-focus-four-struck-by-hazards-prevention-for-construction-training",
+   "id": 655,
+   "name": "OSHA Focus Four Struck-By Hazards Prevention for Construction Training",
+   "sku": "OFFSBFPFC",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-full-body-harness-training": {
+   "slug": "osha-full-body-harness-training",
+   "id": 614,
+   "name": "OSHA Full Body Harness Training",
+   "sku": "OSHA-BHT",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-ground-fault-protection-gfci-safety-training-nfpa-70e-2024": {
+   "slug": "osha-ground-fault-protection-gfci-safety-training-nfpa-70e-2024",
+   "id": 528,
+   "name": "OSHA Ground Fault Protection/GFCI Safety Training (NFPA 70E 2024)",
+   "sku": "OGFP-STN",
+   "price": {
+    "base": 59.99,
+    "bulk": [
+     [
+      1,
+      1,
+      59.99
+     ],
+     [
+      2,
+      10,
+      59.39
+     ],
+     [
+      11,
+      20,
+      58.79
+     ],
+     [
+      21,
+      50,
+      58.19
+     ],
+     [
+      51,
+      100,
+      56.99
+     ],
+     [
+      101,
+      250,
+      55.79
+     ],
+     [
+      251,
+      500,
+      55.19
+     ],
+     [
+      501,
+      1000,
+      53.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-hand-and-power-tools-safety-training-new": {
+   "slug": "osha-hand-and-power-tools-safety-training-new",
+   "id": 343,
+   "name": "OSHA Hand and Power Tools Safety Training",
+   "sku": "OHPT-001",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-hazard-communication-with-ghs": {
+   "slug": "osha-hazard-communication-with-ghs",
+   "id": 97,
+   "name": "Hazard Communication (HazCom) with the Globally Harmonized System (GHS) Training",
+   "sku": "GHS",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-hazwoper-and-rcra-hazardous-waste-management-technician-safety-training": {
+   "slug": "osha-hazwoper-and-rcra-hazardous-waste-management-technician-safety-training",
+   "id": 346,
+   "name": "OSHA HAZWOPER and RCRA Hazardous Waste Management Technician Safety Training",
+   "sku": "40Hr-NewPlayer",
+   "price": {
+    "base": 349.99,
+    "bulk": [
+     [
+      1,
+      1,
+      349.99
+     ],
+     [
+      2,
+      10,
+      346.49
+     ],
+     [
+      11,
+      20,
+      342.99
+     ],
+     [
+      21,
+      50,
+      339.49
+     ],
+     [
+      51,
+      100,
+      332.49
+     ],
+     [
+      101,
+      250,
+      325.49
+     ],
+     [
+      251,
+      500,
+      321.99
+     ],
+     [
+      501,
+      1000,
+      314.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-hexavalent-chromium-awareness-training": {
+   "slug": "osha-hexavalent-chromium-awareness-training",
+   "id": 246,
+   "name": "OSHA Hexavalent Chromium Awareness Training",
+   "sku": "HCA",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-hexavalent-chromium-safety-and-remediation-training": {
+   "slug": "osha-hexavalent-chromium-safety-and-remediation-training",
+   "id": 516,
+   "name": "OSHA Hexavalent Chromium Safety and Remediation Training",
+   "sku": "OHC-RT",
+   "price": {
+    "base": 149.99,
+    "bulk": [
+     [
+      1,
+      1,
+      149.99
+     ],
+     [
+      2,
+      10,
+      148.49
+     ],
+     [
+      11,
+      20,
+      146.99
+     ],
+     [
+      21,
+      50,
+      145.49
+     ],
+     [
+      51,
+      100,
+      142.49
+     ],
+     [
+      101,
+      250,
+      139.49
+     ],
+     [
+      251,
+      500,
+      137.99
+     ],
+     [
+      501,
+      1000,
+      134.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-hot-work-safety-for-construction-training": {
+   "slug": "osha-hot-work-safety-for-construction-training",
+   "id": 575,
+   "name": "OSHA Hot Work Safety for Construction Training",
+   "sku": "OHW-DFCT",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-hot-work-safety-for-general-industry-training": {
+   "slug": "osha-hot-work-safety-for-general-industry-training",
+   "id": 580,
+   "name": "OSHA Hot Work Safety for General Industry Training",
+   "sku": "OHW-DFCT",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-hydrogen-sulfide-h2s-awareness-training-2-year": {
+   "slug": "osha-hydrogen-sulfide-h2s-awareness-training-2-year",
+   "id": 290,
+   "name": "OSHA Hydrogen Sulfide (H2S) Training (International)",
+   "sku": "H2S(2Y)",
+   "price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ],
+     [
+      251,
+      500,
+      45.99
+     ],
+     [
+      501,
+      1000,
+      44.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-incident-investigation-training-new": {
+   "slug": "osha-incident-investigation-training-new",
+   "id": 317,
+   "name": "OSHA Incident Investigation Training",
+   "sku": "OIIT",
+   "price": {
+    "base": 29.99,
+    "bulk": [
+     [
+      1,
+      1,
+      29.99
+     ],
+     [
+      2,
+      10,
+      29.69
+     ],
+     [
+      11,
+      20,
+      29.39
+     ],
+     [
+      21,
+      50,
+      29.09
+     ],
+     [
+      51,
+      100,
+      28.49
+     ],
+     [
+      101,
+      250,
+      27.89
+     ],
+     [
+      251,
+      500,
+      27.59
+     ],
+     [
+      501,
+      1000,
+      26.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-incipient-firefighting-training": {
+   "slug": "osha-incipient-firefighting-training",
+   "id": 658,
+   "name": "OSHA Incipient Firefighting Training",
+   "sku": "OIFT",
+   "price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ],
+     [
+      251,
+      500,
+      45.99
+     ],
+     [
+      501,
+      1000,
+      44.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-job-hazard-analysis-training": {
+   "slug": "osha-job-hazard-analysis-training",
+   "id": 347,
+   "name": "OSHA Job Hazard Analysis Training",
+   "sku": "OSHA-JHA",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-ladder-and-stairway-safety-training": {
+   "slug": "osha-ladder-and-stairway-safety-training",
+   "id": 501,
+   "name": "OSHA Ladder and Stairway Safety Training",
+   "sku": "OL-SST",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-lockout-tagout-loto-training": {
+   "slug": "osha-lockout-tagout-loto-training",
+   "id": 1163,
+   "name": "OSHA Lockout Tagout Safety Training (NFPA 70E 2027)",
+   "sku": "LOTO",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-machine-guarding-safety-training-new": {
+   "slug": "osha-machine-guarding-safety-training-new",
+   "id": 362,
+   "name": "OSHA Machine Guarding Safety Training",
+   "sku": "mgst",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-motorized-mobile-platforms-safety-awareness-training": {
+   "slug": "osha-motorized-mobile-platforms-safety-awareness-training",
+   "id": 465,
+   "name": "OSHA Motorized Mobile Platforms Safety Awareness Training",
+   "sku": "MotorizedPlatforms",
+   "price": {
+    "base": 47.99,
+    "bulk": [
+     [
+      1,
+      1,
+      47.99
+     ],
+     [
+      2,
+      10,
+      47.51
+     ],
+     [
+      11,
+      20,
+      47.03
+     ],
+     [
+      21,
+      50,
+      46.55
+     ],
+     [
+      51,
+      100,
+      46.07
+     ],
+     [
+      101,
+      250,
+      45.59
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-noise-exposure-and-hearing-conservation-training": {
+   "slug": "osha-noise-exposure-and-hearing-conservation-training",
+   "id": 519,
+   "name": "OSHA Noise Exposure and Hearing Conservation Training",
+   "sku": "OSHA-NOISE-HC-TRN",
+   "price": {
+    "base": 29.99,
+    "bulk": [
+     [
+      1,
+      1,
+      29.99
+     ],
+     [
+      2,
+      10,
+      29.69
+     ],
+     [
+      11,
+      20,
+      29.39
+     ],
+     [
+      21,
+      50,
+      29.09
+     ],
+     [
+      51,
+      100,
+      28.49
+     ],
+     [
+      101,
+      250,
+      27.89
+     ],
+     [
+      251,
+      500,
+      27.59
+     ],
+     [
+      501,
+      1000,
+      26.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-pallet-jack-safety-training": {
+   "slug": "osha-pallet-jack-safety-training",
+   "id": 470,
+   "name": "Pallet Jack (Manual, Electric) Online Training",
+   "sku": "OPJ-ST",
+   "price": {
+    "base": 69.99,
+    "bulk": [
+     [
+      1,
+      1,
+      69.99
+     ],
+     [
+      2,
+      10,
+      69.29
+     ],
+     [
+      11,
+      20,
+      68.59
+     ],
+     [
+      21,
+      50,
+      67.89
+     ],
+     [
+      51,
+      100,
+      66.49
+     ],
+     [
+      101,
+      250,
+      65.09
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-permit-required-confined-space-entry-training": {
+   "slug": "osha-permit-required-confined-space-entry-training",
+   "id": 407,
+   "name": "OSHA Permit-Required Confined Space Entry Training",
+   "sku": "CSAT",
+   "price": {
+    "base": 59.99,
+    "bulk": [
+     [
+      1,
+      1,
+      59.99
+     ],
+     [
+      2,
+      10,
+      59.39
+     ],
+     [
+      11,
+      20,
+      58.19
+     ],
+     [
+      21,
+      50,
+      56.99
+     ],
+     [
+      51,
+      100,
+      56.39
+     ],
+     [
+      101,
+      250,
+      55.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-personal-protective-equipment-training": {
+   "slug": "osha-personal-protective-equipment-training",
+   "id": 322,
+   "name": "OSHA Personal Protective Equipment (PPE) Training",
+   "sku": "0PPET",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-personal-protective-equipment-training-new": {
+   "slug": "osha-personal-protective-equipment-training-new",
+   "id": 322,
+   "name": "OSHA Personal Protective Equipment (PPE) Training",
+   "sku": "0PPET",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-powered-mobile-equipment-safety-training": {
+   "slug": "osha-powered-mobile-equipment-safety-training",
+   "id": 524,
+   "name": "OSHA Powered Mobile Equipment Safety Training",
+   "sku": "OSHA-PMES",
+   "price": {
+    "base": 139.99,
+    "bulk": [
+     [
+      1,
+      1,
+      139.99
+     ],
+     [
+      2,
+      10,
+      138.59
+     ],
+     [
+      11,
+      20,
+      137.19
+     ],
+     [
+      21,
+      50,
+      135.79
+     ],
+     [
+      51,
+      100,
+      132.99
+     ],
+     [
+      101,
+      250,
+      130.19
+     ],
+     [
+      251,
+      500,
+      128.79
+     ],
+     [
+      501,
+      1000,
+      125.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-process-safety-management-training": {
+   "slug": "osha-process-safety-management-training",
+   "id": 300,
+   "name": "OSHA Process Safety Management Training",
+   "sku": "OPSMT",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-qualified-person-for-scaffolding-safety-training": {
+   "slug": "osha-qualified-person-for-scaffolding-safety-training",
+   "id": 393,
+   "name": "OSHA Qualified Person for Scaffolding Safety Training",
+   "sku": "OSHA-SCAF-QP-TRN",
+   "price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ],
+     [
+      251,
+      500,
+      147.19
+     ],
+     [
+      501,
+      1000,
+      143.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-respiratory-protection-safety-training": {
+   "slug": "osha-respiratory-protection-safety-training",
+   "id": 517,
+   "name": "OSHA Respiratory Protection Safety Training",
+   "sku": "OSHA-RPS-Training",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-scaffolding-erection-and-inspection-training-for-competent-person": {
+   "slug": "osha-scaffolding-erection-and-inspection-training-for-competent-person",
+   "id": 244,
+   "name": "OSHA Scaffolding Erection and Inspection Training for Competent Person",
+   "sku": "ED",
+   "price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-scba-awareness-and-safe-use-training": {
+   "slug": "osha-scba-awareness-and-safe-use-training",
+   "id": 459,
+   "name": "OSHA SCBA Awareness and Safe Use Training",
+   "sku": "OSASUT",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-silica-awareness-online-training": {
+   "slug": "osha-silica-awareness-online-training",
+   "id": 166,
+   "name": "OSHA Silica Awareness Training",
+   "sku": "SAT",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-slips-trips-and-falls-prevention-training": {
+   "slug": "osha-slips-trips-and-falls-prevention-training",
+   "id": 670,
+   "name": "OSHA Slips, Trips, and Falls Prevention Training",
+   "sku": "OSTFPT",
+   "price": {
+    "base": 29.99,
+    "bulk": [
+     [
+      1,
+      1,
+      29.99
+     ],
+     [
+      2,
+      10,
+      29.69
+     ],
+     [
+      11,
+      20,
+      29.39
+     ],
+     [
+      21,
+      50,
+      29.09
+     ],
+     [
+      51,
+      100,
+      28.49
+     ],
+     [
+      101,
+      250,
+      27.89
+     ],
+     [
+      251,
+      500,
+      27.59
+     ],
+     [
+      501,
+      1000,
+      26.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-spill-prevention-and-response-safety-training": {
+   "slug": "osha-spill-prevention-and-response-safety-training",
+   "id": 542,
+   "name": "OSHA Spill Prevention and Response Safety Training",
+   "sku": "OSHA-SPR-TRN",
+   "price": {
+    "base": 29.99,
+    "bulk": [
+     [
+      1,
+      1,
+      29.99
+     ],
+     [
+      2,
+      10,
+      29.69
+     ],
+     [
+      11,
+      20,
+      29.39
+     ],
+     [
+      21,
+      50,
+      29.09
+     ],
+     [
+      51,
+      100,
+      28.49
+     ],
+     [
+      101,
+      250,
+      27.89
+     ],
+     [
+      251,
+      500,
+      27.59
+     ],
+     [
+      501,
+      1000,
+      26.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-steel-erection-safety-training": {
+   "slug": "osha-steel-erection-safety-training",
+   "id": 416,
+   "name": "OSHA Steel Erection Safety Training",
+   "sku": "SAF-TRN-STEEL-OSHA",
+   "price": {
+    "base": 59.99,
+    "bulk": [
+     [
+      1,
+      1,
+      59.99
+     ],
+     [
+      2,
+      10,
+      59.39
+     ],
+     [
+      11,
+      20,
+      58.79
+     ],
+     [
+      21,
+      50,
+      58.19
+     ],
+     [
+      51,
+      100,
+      56.99
+     ],
+     [
+      101,
+      250,
+      55.79
+     ],
+     [
+      251,
+      500,
+      55.19
+     ],
+     [
+      501,
+      1000,
+      53.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-toxic-and-hazardous-substances-safety-training": {
+   "slug": "osha-toxic-and-hazardous-substances-safety-training",
+   "id": 458,
+   "name": "OSHA Toxic and Hazardous Substances Safety Training",
+   "sku": "OSHAToxicHazSubsGI",
+   "price": {
+    "base": 79.99,
+    "bulk": [
+     [
+      1,
+      1,
+      79.99
+     ],
+     [
+      2,
+      10,
+      79.19
+     ],
+     [
+      11,
+      20,
+      78.39
+     ],
+     [
+      21,
+      50,
+      77.59
+     ],
+     [
+      51,
+      100,
+      76.79
+     ],
+     [
+      101,
+      250,
+      75.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-warehouse-safety-training": {
+   "slug": "osha-warehouse-safety-training",
+   "id": 559,
+   "name": "OSHA Warehouse Safety Training",
+   "sku": "OW-ST",
+   "price": {
+    "base": 133.99,
+    "bulk": [
+     [
+      1,
+      1,
+      133.99
+     ],
+     [
+      2,
+      10,
+      132.65
+     ],
+     [
+      11,
+      20,
+      131.31
+     ],
+     [
+      21,
+      50,
+      129.97
+     ],
+     [
+      51,
+      100,
+      127.29
+     ],
+     [
+      101,
+      250,
+      124.61
+     ],
+     [
+      251,
+      500,
+      123.27
+     ],
+     [
+      501,
+      1000,
+      120.59
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-workplace-violence-prevention-training": {
+   "slug": "osha-workplace-violence-prevention-training",
+   "id": 549,
+   "name": "OSHA Workplace Violence Prevention Training",
+   "sku": "OWV-PT",
+   "price": {
+    "base": 29.99,
+    "bulk": [
+     [
+      1,
+      1,
+      29.99
+     ],
+     [
+      2,
+      10,
+      29.69
+     ],
+     [
+      11,
+      20,
+      29.39
+     ],
+     [
+      21,
+      50,
+      29.09
+     ],
+     [
+      51,
+      100,
+      28.49
+     ],
+     [
+      101,
+      250,
+      27.89
+     ],
+     [
+      251,
+      500,
+      27.59
+     ],
+     [
+      501,
+      1000,
+      26.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "osha-workzone-traffic-control-awareness-training": {
+   "slug": "osha-workzone-traffic-control-awareness-training",
+   "id": 469,
+   "name": "OSHA Workzone Traffic Control Awareness Training",
+   "sku": "OSHAWorkzoneAwarrness",
+   "price": {
+    "base": 52.99,
+    "bulk": [
+     [
+      1,
+      1,
+      52.99
+     ],
+     [
+      2,
+      10,
+      52.46
+     ],
+     [
+      11,
+      20,
+      51.93
+     ],
+     [
+      21,
+      50,
+      51.4
+     ],
+     [
+      51,
+      100,
+      50.87
+     ],
+     [
+      101,
+      250,
+      50.34
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "pandemic-awareness-preparedness-and-response-training": {
+   "slug": "pandemic-awareness-preparedness-and-response-training",
+   "id": 84,
+   "name": "Pandemic Awareness, Preparedness, and Response Training",
+   "sku": "pandemic",
+   "price": {
+    "base": 19.99,
+    "bulk": [
+     [
+      1,
+      1,
+      19.99
+     ],
+     [
+      2,
+      10,
+      19.79
+     ],
+     [
+      11,
+      20,
+      19.59
+     ],
+     [
+      21,
+      50,
+      19.39
+     ],
+     [
+      51,
+      100,
+      18.99
+     ],
+     [
+      101,
+      250,
+      18.59
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "purging-and-piping-strategies-for-ammonia-refrigeration-systems-training": {
+   "slug": "purging-and-piping-strategies-for-ammonia-refrigeration-systems-training",
+   "id": 283,
+   "name": "Purging and Piping Strategies for Ammonia Refrigeration Systems Training",
+   "sku": "PPSARS",
+   "price": {
+    "base": 59.99,
+    "bulk": [
+     [
+      1,
+      1,
+      59.99
+     ],
+     [
+      2,
+      10,
+      59.39
+     ],
+     [
+      11,
+      20,
+      58.79
+     ],
+     [
+      21,
+      50,
+      58.19
+     ],
+     [
+      51,
+      100,
+      56.99
+     ],
+     [
+      101,
+      250,
+      55.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "qualified-swppp-practitioner-qsp-training": {
+   "slug": "qualified-swppp-practitioner-qsp-training",
+   "id": 440,
+   "name": "Qualified SWPPP Practitioner (QSP) Training",
+   "sku": "QSP-Training",
+   "price": {
+    "base": 379.99,
+    "bulk": [
+     [
+      1,
+      1,
+      379.99
+     ],
+     [
+      2,
+      10,
+      376.19
+     ],
+     [
+      11,
+      20,
+      372.39
+     ],
+     [
+      21,
+      50,
+      368.59
+     ],
+     [
+      51,
+      100,
+      360.99
+     ],
+     [
+      101,
+      250,
+      353.39
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "qualified-swppp-preparer-training": {
+   "slug": "qualified-swppp-preparer-training",
+   "id": 543,
+   "name": "Qualified SWPPP Preparer Training",
+   "sku": "QSW-PT",
+   "price": {
+    "base": 379.99,
+    "bulk": [
+     [
+      1,
+      1,
+      379.99
+     ],
+     [
+      2,
+      10,
+      376.19
+     ],
+     [
+      11,
+      20,
+      372.39
+     ],
+     [
+      21,
+      50,
+      368.59
+     ],
+     [
+      51,
+      100,
+      360.99
+     ],
+     [
+      101,
+      250,
+      353.39
+     ],
+     [
+      251,
+      500,
+      349.59
+     ],
+     [
+      501,
+      1000,
+      341.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "radiofrequency-rf-safety-and-hazard-awareness-training": {
+   "slug": "radiofrequency-rf-safety-and-hazard-awareness-training",
+   "id": 466,
+   "name": "Radiofrequency (RF) Safety and Hazard Awareness Training",
+   "sku": "RadiofrequencyAwareness",
+   "price": {
+    "base": 47.99,
+    "bulk": [
+     [
+      1,
+      1,
+      47.99
+     ],
+     [
+      2,
+      10,
+      47.51
+     ],
+     [
+      11,
+      20,
+      47.03
+     ],
+     [
+      21,
+      50,
+      46.55
+     ],
+     [
+      51,
+      100,
+      46.07
+     ],
+     [
+      101,
+      250,
+      45.59
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "rcra-hazardous-waste-generator-refresher-training": {
+   "slug": "rcra-hazardous-waste-generator-refresher-training",
+   "id": 181,
+   "name": "RCRA Hazardous Waste Generator Refresher Training",
+   "sku": "RCRA-Ref",
+   "price": {
+    "base": 124.99,
+    "bulk": [
+     [
+      1,
+      1,
+      124.99
+     ],
+     [
+      2,
+      10,
+      123.74
+     ],
+     [
+      11,
+      20,
+      122.49
+     ],
+     [
+      21,
+      50,
+      121.24
+     ],
+     [
+      51,
+      100,
+      118.74
+     ],
+     [
+      101,
+      250,
+      116.24
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "rcra-hazwoper-waste-generator": {
+   "slug": "rcra-hazwoper-waste-generator",
+   "id": 114,
+   "name": "RCRA Hazardous Waste Generator Training",
+   "sku": "RCRA-2",
+   "price": {
+    "base": 134.99,
+    "bulk": [
+     [
+      1,
+      1,
+      134.99
+     ],
+     [
+      2,
+      10,
+      133.64
+     ],
+     [
+      11,
+      20,
+      132.29
+     ],
+     [
+      21,
+      50,
+      130.94
+     ],
+     [
+      51,
+      100,
+      128.24
+     ],
+     [
+      101,
+      250,
+      125.54
+     ],
+     [
+      251,
+      500,
+      124.19
+     ],
+     [
+      501,
+      1000,
+      121.49
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "rigging-safety-awareness-training": {
+   "slug": "rigging-safety-awareness-training",
+   "id": 467,
+   "name": "Rigging Safety Awareness Training",
+   "sku": "RiggingAwareness",
+   "price": {
+    "base": 47.99,
+    "bulk": [
+     [
+      1,
+      1,
+      47.99
+     ],
+     [
+      2,
+      10,
+      47.51
+     ],
+     [
+      11,
+      20,
+      47.03
+     ],
+     [
+      21,
+      50,
+      46.55
+     ],
+     [
+      51,
+      100,
+      46.07
+     ],
+     [
+      101,
+      250,
+      45.59
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "scaffolding-safety-training": {
+   "slug": "scaffolding-safety-training",
+   "id": 96,
+   "name": "OSHA Scaffolding Safety Training",
+   "sku": "Lead01-1",
+   "price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "shipping-lithium-batteries-excepted-cells-and-batteries": {
+   "slug": "shipping-lithium-batteries-excepted-cells-and-batteries",
+   "id": 214,
+   "name": "Shipping Lithium Batteries: Excepted Cells and Batteries (U.S. DOT, ICAO/IATA, IMO/IMDG)",
+   "sku": "SLB:EC&B",
+   "price": {
+    "base": 169.99,
+    "bulk": [
+     [
+      1,
+      1,
+      169.99
+     ],
+     [
+      2,
+      10,
+      168.29
+     ],
+     [
+      11,
+      20,
+      166.59
+     ],
+     [
+      21,
+      50,
+      164.89
+     ],
+     [
+      51,
+      100,
+      161.49
+     ],
+     [
+      101,
+      250,
+      158.09
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "shipping-lithium-batteries-fully-regulated-and-excepted-cells-and-batteries": {
+   "slug": "shipping-lithium-batteries-fully-regulated-and-excepted-cells-and-batteries",
+   "id": 192,
+   "name": "Shipping Lithium Batteries: Fully Regulated and Excepted Cells and Batteries Training (U.S. DOT, ICAO/IATA, IMO/IMDG)",
+   "sku": "SHIP-LI-GAT",
+   "price": {
+    "base": 299.99,
+    "bulk": [
+     [
+      1,
+      1,
+      299.99
+     ],
+     [
+      2,
+      10,
+      296.99
+     ],
+     [
+      11,
+      20,
+      293.99
+     ],
+     [
+      21,
+      50,
+      290.99
+     ],
+     [
+      51,
+      100,
+      284.99
+     ],
+     [
+      101,
+      250,
+      278.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "shipping-lithium-batteries-fully-regulated-cells-and-batteries": {
+   "slug": "shipping-lithium-batteries-fully-regulated-cells-and-batteries",
+   "id": 213,
+   "name": "Shipping Lithium Batteries: Fully Regulated Cells and Batteries (U.S. DOT, ICAO/IATA, IMO/IMDG)",
+   "sku": "SLB:FRC&B",
+   "price": {
+    "base": 169.99,
+    "bulk": [
+     [
+      1,
+      1,
+      169.99
+     ],
+     [
+      2,
+      10,
+      168.29
+     ],
+     [
+      11,
+      20,
+      166.59
+     ],
+     [
+      21,
+      50,
+      164.89
+     ],
+     [
+      51,
+      100,
+      161.49
+     ],
+     [
+      101,
+      250,
+      158.09
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "stop-work-authority-training": {
+   "slug": "stop-work-authority-training",
+   "id": 665,
+   "name": "Stop Work Authority Training",
+   "sku": "swat",
+   "price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ],
+     [
+      251,
+      500,
+      45.99
+     ],
+     [
+      501,
+      1000,
+      44.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "welding-cutting-and-brazing-for-construction": {
+   "slug": "welding-cutting-and-brazing-for-construction",
+   "id": 226,
+   "name": "OSHA Welding, Cutting, and Brazing for Construction Training",
+   "sku": "WCBC",
+   "price": {
+    "base": 29.99,
+    "bulk": [
+     [
+      1,
+      1,
+      29.99
+     ],
+     [
+      2,
+      10,
+      29.69
+     ],
+     [
+      11,
+      20,
+      29.39
+     ],
+     [
+      21,
+      50,
+      29.09
+     ],
+     [
+      51,
+      100,
+      28.49
+     ],
+     [
+      101,
+      250,
+      27.89
+     ],
+     [
+      251,
+      500,
+      27.59
+     ],
+     [
+      501,
+      1000,
+      26.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  },
+  "wildfire-smoke-safety-awareness-training": {
+   "slug": "wildfire-smoke-safety-awareness-training",
+   "id": 468,
+   "name": "Wildfire Smoke Safety Awareness Training",
+   "sku": "Wildfireallindustries",
+   "price": {
+    "base": 47.99,
+    "bulk": [
+     [
+      1,
+      1,
+      47.99
+     ],
+     [
+      2,
+      10,
+      47.51
+     ],
+     [
+      11,
+      20,
+      47.03
+     ],
+     [
+      21,
+      50,
+      46.55
+     ],
+     [
+      51,
+      100,
+      46.07
+     ],
+     [
+      101,
+      250,
+      45.59
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
+  }
+ },
+ "unreadable": [
+  "ammonia-refrigeration-systems-training",
+  "bloodborne-pathogens-healthcare-safety",
+  "cal-osha-construction-industry",
+  "cal-osha-general-industry",
+  "cal-osha-hazwoper-e-training",
+  "cal-osha-training",
+  "competent-person-training",
+  "confined-space-construction",
+  "confined-space-permits-general-industry",
+  "confined-space-training",
+  "core-safety-programs",
+  "customize-courses",
+  "dot-carrier-requirements",
+  "dot-hazmat-core",
+  "dot-hazmat-function-specific-49",
+  "dot-hazmat-training",
+  "dot-iata-imdg-shipping-lithium-batteries-series",
+  "em385-1-1-training",
+  "entry-level-driver-training-eldt-for-cdl",
+  "environmental-weather",
+  "environmental-weather-health",
+  "epa",
+  "equipment-lifts-scaffolding",
+  "equipment-tools-material-handling",
+  "ergonomics-training",
+  "excavation-trenching-shoring",
+  "hazard-communication-hazcom-ghs-training",
+  "hazardous-substances-exposures",
+  "hazcom-and-h2s-training",
+  "hazwoper-e-p-q-training",
+  "healthcare-industry-training",
+  "hipaa-compliance-training",
+  "hipaa-training",
+  "hydrogen-sulfide-h2s-training",
+  "in-person-training",
+  "incident-command-system",
+  "ladder-fall-general",
+  "lifts-scaffolding-working-at-height",
+  "mold-inspection-remediation-certification",
+  "msha-training",
+  "nfpa-70e-electrical-arc-flash-safety-training",
+  "nyc-site-safety-training",
+  "osha-10-30-outreach-training",
+  "osha-10-general-industry-outreach-training-course-spanish",
+  "osha-10-hour-general-industry-outreach-training-1",
+  "osha-30-hour-construction-industry-outreach-training-pure-safety",
+  "osha-construction-series",
+  "osha-construction-series-spanish",
+  "osha-general-series",
+  "osha-safety-training",
+  "outreach-for-new-york",
+  "radiation-series",
+  "rcra-training",
+  "respiratory-scba",
+  "respiratory-scba-1",
+  "silica-lead-asbestos-hex-chrome",
+  "spill-prevention",
+  "storm-water-planning-for-construction",
+  "train-the-trainer-programs",
+  "welding-steel-concrete"
+ ]
+}

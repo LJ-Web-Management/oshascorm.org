@@ -20,13 +20,18 @@ the rebuilt `docs/` with the change; Pages serves exactly what is committed.
 
 | Shopify | Here | Count |
 |---|---|---|
-| Products, sold in seat tiers (10–200, nine go to 500) | `/products/<handle>` | 121 |
+| Products, sold in seat tiers (10–200, some to 500) | `/products/<handle>` | 120 shown of 121 |
 | Collections (one empty Shopify collection left out) | `/collections/<handle>`, `/collections/all`, `/collections` | 22 |
-| Course library (metaobject pages, formula pricing) | `/pages/courses/<handle>`, `/pages/courses-directory` | 721 |
+| Course library (metaobject pages) | `/pages/courses/<handle>`, `/pages/courses-directory` | 129 shown of 721 |
 | Pages | `/pages/about`, `contact`, `faq`, `return-policy`, `terms-of-service` | 5 |
 | Policies | `/policies/privacy-policy`, `refund-policy`, `terms-of-service`, `shipping-policy`, `contact-information` | 5 |
 | Blog | `/blogs/resources`, 6 articles | 7 |
 | Cart, checkout, search | `/cart`, `/checkout`, `/search` | |
+
+**Only courses that exist in the hazwoper-osha.com LMS are published.** The others (1 product,
+592 library courses) stay in `catalog.json` with everything they need, but get no page, card,
+listing, search entry or sitemap URL until the LMS has them (see "LMS course ids"). Their
+Shopify URLs return the 404 page.
 
 URLs, canonicals and the sitemap use Shopify's exact paths (no trailing slash), so existing
 links and search rankings carry over when the domain moves. Images and the Poppins font are
@@ -34,22 +39,17 @@ copied into `docs/images` and `docs/fonts`; no page loads anything from Shopify.
 
 ## Prices
 
-- **Products with an LMS course (116)**: priced the way hazwoper-osha.com's `add_order`
-  charges, so card checkout's total is the amount charged. Each LMS course page has a "Bulk
-  Buying" box (list price less 1% at 2-10 seats, 2% at 11-20, 3% at 21-50, 5% at 51-100, 7% at
-  101-250, 8% at 251-500 for most courses; a few courses differ). `scripts/import/scrape_lms_prices.py`
-  copies it into `products[].lms_price`; `product_tiers()` in `build.py` makes each tier
-  per-seat price x seats, with list price x seats as the struck-through regular price. A tier
-  past the end of a course's table is left out (OSHA 10-Hour Construction: 150 and 200 seats).
-  Re-run the scraper when LMS prices change. Since 5 Dec 2026, replacing the Shopify prices
-  (which capped every course at $12,000 for 200 seats).
-- **Products without an LMS course (5, listed below)**: the Shopify variant price
-  (`products[].variants`, `price` and `compare_at`); these go by order request.
-- **Course library**: computed from each course's `base_price` with the formula the Shopify
-  library page ran (`library_tiers()` in `scripts/build.py`): a 10-seat starting discount by price band,
-  then a straight line down to the 200-seat subtotal, capped at $12,000. The per-seat price is
-  rounded to the cent and the tier total is per-seat × seats, so the total shown is exactly the
-  amount charged. (Shopify displayed the unrounded subtotal, a few cents off on some tiers.)
+Every published course is priced exactly as hazwoper-osha.com's `add_order` charges it, so
+card checkout's total is the amount charged. Each LMS course page has a "Bulk Buying" box: list
+price less 1% at 2-10 seats, 2% at 11-20, 3% at 21-50, 5% at 51-100, 7% at 101-250, 8% at
+251-500 for most courses (a few courses differ). `scripts/import/scrape_lms_prices.py` copies the
+list price and that table into each course's `lms_price`; `lms_tiers()` in `build.py` makes
+every seat tier per-seat price x seats, with list price x seats as the struck-through regular
+price. A seat tier past the end of a course's table is left out (OSHA 10-Hour Construction:
+150 and 200 seats). Re-run the scraper when LMS prices change, then rebuild.
+
+The Shopify prices (`products[].variants[].price`, which capped every course at $12,000 for 200
+seats) and library `base_price` stay in `catalog.json` for reference; nothing uses them.
 
 ## Checkout: how it connects to hazwoper-osha.com
 
@@ -73,8 +73,8 @@ packages (`scripts/assets/checkout.js`):
 - `'request'`: checkout writes the full order (courses, seat tiers, prices,
   LMS course ids, SKUs, SCORM version, LMS, contact) into an email to info@oshascorm.org. Nothing
   is charged; the team invoices and sends the SCORM ZIP. This needs no backend change.
-- `'card'` (**the setting since 5 Dec 2026**): the flow above. Carts containing a course
-  without an LMS id (every library course, and five products, below) still go by request.
+- `'card'` (**the setting since 5 Dec 2026**): the flow above, for every published course
+  (all have an LMS course id). A cart with anything else would go by request.
 
 To check what `add_order` does with an order (accepts it, the amount it charges), run a dry
 run, then, only when needed, one live test order. The open question is delivery: whether
@@ -106,22 +106,29 @@ and offers the order as a request.
 
 ## LMS course ids
 
-`products[].lms_id` comes from each Shopify product's "Click here if you require less than 10
-seats" link to `hazwoper-osha.com/online-courses/<slug>` (the course record in that page). 116 of
-121 products are mapped. Not mapped:
+`scripts/import/scrape_lms_prices.py` reads every course page in the LMS sitemap (plus each
+product's own LMS link), saves them to `scripts/import/lms_courses.json`, and links each product
+and library course to one, strictly: the product's LMS link (when its course id matches), the
+same page slug, the same course name, or a hand-checked entry in the script's `LINKS` (names
+worded differently, Cal/OSHA `calosha-` slugs, and two products Shopify linked to the wrong LMS
+course). It prints near-miss names without linking them. `--cached` re-links from the saved
+index without re-reading the LMS.
 
-- `osha-respiratory-protection-safety-training`: Shopify linked it to LMS 222, OSHA Fire Safety
-- `osha-driving-safety-training`: Shopify linked it to LMS 248, OSHA Forklift Safety
-- `osha-ladder-safety-training`, `osha-competent-person-for-fall-protection-training-refresher`,
-  `dot-hazmat-carrier-requirements-vessel`: no link on Shopify
+As of 5 Dec 2026: 120 of 121 products and 129 of 721 library courses are linked. Not linked,
+so hidden:
 
-The 721 library courses have no LMS ids (Shopify sold them by name through a separate Vercel
-checkout service); 82 of them have a public course page on hazwoper-osha.com. Add `lms_id` to a
-product in `catalog.json` to make it card-eligible.
+- `osha-competent-person-for-fall-protection-training-refresher`: the LMS has only the full
+  course (Competent Person for Fall Protection, LMS 353), no refresher.
+- 592 library courses with no LMS course. Close candidates that were left unlinked because the
+  match is not certain: Cal/OSHA RCRA Hazardous Waste (LMS has "California RCRA and DTSC Hazardous
+  Waste", 1182), OSHA Electrical Safety (NFPA 70E 2024) (LMS has the 2027 edition), OSHA 8-Hour
+  HAZWOPER & Incident Command Refresher (LMS has the (q) Incident Command course, 259). Add a
+  `LINKS` entry and run the script with `--cached` to publish one.
 
 ## Re-importing from Shopify
 
-Extra scrapers in `scripts/import/` fill what products.json lacks: `scrape_reviews.py`
+Extra scrapers in `scripts/import/` fill what products.json lacks (`scrape_lms_prices.py`,
+above, is the price source): `scrape_reviews.py`
 (per-product review carousels and ratings), `scrape_collections.py` (collection landing
 sections), `scrape_faq.py` (the grouped `/pages/faq` accordions → `faq_groups`) and
 `scrape_card_images.py` (thumbnails for the 33 products whose only Shopify media is a video).

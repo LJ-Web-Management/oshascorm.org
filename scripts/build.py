@@ -109,40 +109,6 @@ def hours_dec(h):
 
 
 # ------------------------------------------------------------------ pricing
-def library_tiers(base, seats_list):
-    """Seat tiers for a course-library page, using the formula the Shopify library page ran
-    (10-seat starting discount by price band, a straight line down to the 200-seat subtotal,
-    capped at $12,000). Each tier is [seats, total, regular]: total = per-seat price
-    (rounded to the cent) x seats, so the total shown is exactly the amount charged."""
-    def start_rate(b):
-        if b >= 300:
-            return 0.25
-        if b >= 150:
-            return 0.20
-        if b >= 50:
-            return 0.15
-        return 0.10
-
-    lo, hi, cap = 10, 200, 12000
-    start = base * lo * (1 - start_rate(base))
-    if base * hi > cap:
-        end = cap
-    else:
-        rate = 0.40
-        if base < 20:
-            rate = 0.25
-        elif base >= 100:
-            rate = 0.50
-        end = base * hi * (1 - rate)
-    slope = (end - start) / (hi - lo)
-    out = []
-    for s in seats_list:
-        subtotal = start + slope * (s - lo)
-        per = cents(subtotal / s)
-        out.append([s, cents(per * s), cents(base * s)])
-    return out
-
-
 def lms_per_seat(lp, seats):
     """The LMS per-seat price for a seat count, from the course page's bulk table, or None."""
     for lo, hi, per in lp["bulk"]:
@@ -151,21 +117,16 @@ def lms_per_seat(lp, seats):
     return None
 
 
-def product_tiers(p):
-    """[[seats, total, regular], ...] for a product's seat tiers.
-
-    A product with an LMS course is priced the way hazwoper-osha.com's add_order charges it:
-    the bulk-table per-seat price x seats (regular = list price x seats), so card checkout's
-    amount check passes. A tier past the end of the LMS table is left out, since what the LMS
-    charges there is unknown. Products without an LMS course keep their Shopify prices."""
-    lp = p.get("lms_price")
-    if not lp:
-        return [[v["seats"], v["price"], v["compare_at"] or v["price"]] for v in p["variants"]]
+def lms_tiers(lp, seats_list):
+    """[[seats, total, regular], ...], priced the way hazwoper-osha.com's add_order charges:
+    the LMS bulk-table per-seat price x seats (regular = LMS list price x seats), so the total
+    on the page is the card charge. A seat count past the end of the LMS table is left out,
+    since what the LMS charges there is unknown."""
     out = []
-    for v in p["variants"]:
-        per = lms_per_seat(lp, v["seats"])
+    for s in seats_list:
+        per = lms_per_seat(lp, s)
         if per is not None:
-            out.append([v["seats"], cents(per * v["seats"]), cents(lp["base"] * v["seats"])])
+            out.append([s, cents(per * s), cents(lp["base"] * s)])
     return out
 
 
@@ -180,15 +141,20 @@ def price_from(tiers):
 
 
 # ------------------------------------------------------------------ data
-PRODUCTS = CAT["products"]
-LIBRARY = CAT["library"]
-COLLECTIONS = [c for c in CAT["collections"] if c["products"]]
-COLL_BY_HANDLE = {c["handle"]: c for c in CAT["collections"]}
+# Only courses that exist in the hazwoper-osha.com LMS are published, at the LMS price
+# (scripts/import/scrape_lms_prices.py links them). The rest stay in catalog.json, hidden:
+# no page, card, listing, search entry or sitemap URL, until the LMS has them.
+for x in CAT["products"]:
+    x["_tiers"] = lms_tiers(x["lms_price"], [v["seats"] for v in x["variants"]]) if x.get("lms_price") else []
+for x in CAT["library"]:
+    x["_tiers"] = lms_tiers(x["lms_price"], x["seats"]) if x.get("lms_price") else []
+PRODUCTS = [p for p in CAT["products"] if p["_tiers"]]
+LIBRARY = [x for x in CAT["library"] if x["_tiers"]]
+HIDDEN = [("product", p["handle"]) for p in CAT["products"] if not p["_tiers"]] + \
+         [("library", x["handle"]) for x in CAT["library"] if not x["_tiers"]]
 PROD_BY_HANDLE = {p["handle"]: p for p in PRODUCTS}
-for p in PRODUCTS:
-    p["_tiers"] = product_tiers(p)
-for x in LIBRARY:
-    x["_tiers"] = library_tiers(x["base_price"], x["seats"])
+COLLECTIONS = [c for c in CAT["collections"] if any(h in PROD_BY_HANDLE for h in c["products"])]
+COLL_BY_HANDLE = {c["handle"]: c for c in CAT["collections"]}
 DISCIPLINES = sorted([c for c in COLLECTIONS if c["handle"] != "best-selling-courses"], key=lambda c: c["title"].lower())
 # The Discipline filter on Shopify used the product metafield's wording, which differs here.
 DISCIPLINE_LABEL = {"epa-regulated-trainings": "EPA Regulated Training"}
@@ -707,7 +673,7 @@ def build_product(p):
     same = [h for h in (coll["products"] if coll else []) if h != p["handle"]]
     after = reviews_html(p.get("reviews")) + related_products(p["handle"], same)
     course_page(url, crumbs, p["title"], image, p["key_details"],
-                buy_box("p:" + p["handle"], p["title"], p["_tiers"], p["duration_hours"], p["languages"], p.get("hazwoper_url")),
+                buy_box("p:" + p["handle"], p["title"], p["_tiers"], p["duration_hours"], p["languages"], p.get("lms_url")),
                 tabs_html(p["tabs"], p["description_html"]), after, p.get("seo_title"), desc,
                 [offer_ld(p["title"], url, p["_tiers"], image, desc, p.get("sku")), breadcrumb_ld(crumbs)])
 
@@ -823,7 +789,7 @@ def build_collections_index():
 
 def build_directory():
     cards = "".join('<li class="dir-card"><a href="/pages/courses/%s"><h2>%s</h2><p class="dir-price">Prices From $%s Per Seat</p>%s</a></li>' % (
-        x["handle"], esc(x["title"]), money(x["base_price"]), duration_html(x["duration_hours"], dec=False, strong=True)) for x in LIBRARY)
+        x["handle"], esc(x["title"]), money(price_from(x["_tiers"])), duration_html(x["duration_hours"], dec=False, strong=True)) for x in LIBRARY)
     body = """<div class="page-width dir-wide directory-page"><h1>Courses Library</h1>
 <ul class="dir-grid" data-grid data-per-page="50">%s</ul><nav class="pagination-wrap" aria-label="Pagination" data-pagination></nav></div>""" % cards
     page("/pages/courses-directory", "Courses Directory", "Directory of %d SCORM safety and compliance training courses, with per-seat pricing." % len(LIBRARY), body)
@@ -1107,11 +1073,11 @@ def build_data_assets():
     items = {}
     for p in PRODUCTS:
         image = img(p["images"][0]) if p["images"] else None
-        items["p:" + p["handle"]] = {"t": p["title"], "u": "/products/%s" % p["handle"], "i": image or "", "s": p.get("sku") or "",
-                                     "m": p.get("lms_id") or 0, "h": p["duration_hours"] or 0, "tiers": p["_tiers"]}
+        items["p:" + p["handle"]] = {"t": p["title"], "u": "/products/%s" % p["handle"], "i": image or "", "s": p.get("lms_sku") or p.get("sku") or "",
+                                     "m": p["lms_id"], "h": p["duration_hours"] or 0, "tiers": p["_tiers"]}
     for x in LIBRARY:
-        items["l:" + x["handle"]] = {"t": x["title"], "u": "/pages/courses/%s" % x["handle"], "i": img(x["image"]) or "", "s": "",
-                                     "m": 0, "h": x["duration_hours"] or 0, "tiers": x["_tiers"]}
+        items["l:" + x["handle"]] = {"t": x["title"], "u": "/pages/courses/%s" % x["handle"], "i": img(x["image"]) or "", "s": x.get("lms_sku") or "",
+                                     "m": x["lms_id"], "h": x["duration_hours"] or 0, "tiers": x["_tiers"]}
     write_data_asset("catalog.js", "/* generated by scripts/build.py */\nwindow.OSC_ITEMS=%s;\n" % json.dumps(items, separators=(",", ":"), ensure_ascii=False))
     idx = [[p["title"], "/products/%s" % p["handle"], "Course", (product_collection(p) or {}).get("title", ""), round(price_from(p["_tiers"]), 2), p["duration_hours"] or 0] for p in PRODUCTS]
     idx += [[x["title"], "/pages/courses/%s" % x["handle"], "Library", x["category"], round(price_from(x["_tiers"]), 2), x["duration_hours"] or 0] for x in LIBRARY]
@@ -1210,6 +1176,8 @@ def main():
     print("built docs/ for %s: %d pages in sitemap (%d products, %d library courses, %d collections)" % (
         "https://" + CUSTOM_DOMAIN if CUSTOM_DOMAIN else "https://lj-web-management.github.io" + BASE + "/ (preview, noindex)",
         len(set(SITEMAP)), len(PRODUCTS), len(LIBRARY), len(COLLECTIONS)))
+    print("hidden (in catalog.json, not in the LMS): %d products, %d library courses" % (
+        sum(1 for k, _ in HIDDEN if k == "product"), sum(1 for k, _ in HIDDEN if k == "library")))
 
 
 if __name__ == "__main__":
