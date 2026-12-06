@@ -1,0 +1,22 @@
+{
+  "handle": "how-to-upload-scorm-to-canvas",
+  "title": "How to Upload a SCORM Package to Canvas",
+  "seo_description": "Use the Canvas SCORM integration to import a package as an assignment or page, then verify grades with a real student enrollment.",
+  "category": "LMS upload guides",
+  "target_query": "how to upload scorm package to canvas",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "how-to-upload-scorm-to-lms",
+    "scorm-score-not-reporting",
+    "scorm-pop-up-blocked"
+  ],
+  "sources": [
+    {
+      "title": "Canvas: import SCORM as an assignment",
+      "url": "https://community.instructure.com/en/instructure/kb/articles/660683-unknown"
+    }
+  ],
+  "html": "<p>Canvas uses its SCORM integration to import packages. If your institution has enabled it, open <strong>SCORM</strong> in Course Navigation, upload the ZIP, and select the appropriate assignment or page option. Uploading a ZIP to Files alone does not create a tracked SCORM assignment.</p>\n<h2>Confirm the integration is available</h2>\n<p>The SCORM LTI must be enabled at the account level. If you cannot see SCORM, check the course navigation settings and contact your Canvas administrator. Course-level editing permission by itself does not install the integration.</p>\n<p>Before import, decide whether the material needs a graded assignment or is intended as a content page. A page can be suitable for reference material, while a tracked assessment needs a grade path that you test explicitly.</p>\n<h2>Import and place the package</h2>\n<ol><li>Open the destination Canvas course and choose SCORM in Course Navigation.</li><li>Select Upload and provide the published SCORM ZIP.</li><li>After processing, choose the supported import type that matches your intended activity.</li><li>Review the generated assignment or page, including its title, points where applicable, and availability.</li><li>Add the resulting item to the relevant module and publish it when testing is complete.</li></ol>\n<p>Follow your institution's supported workflow if the integration presents different labels. Do not substitute an iframe pointing at an extracted ZIP unless your administrator has deliberately designed and tested that delivery method.</p>\n<h2>Check student access and grade return</h2>\n<p>Use a genuine test student enrollment where your institution permits it. Preview and student-view tools may not reproduce every external-tool behavior. Open the activity from the published module, finish it, exit normally, and inspect the Canvas gradebook.</p>\n<p>For a scored package, test an easily recognized result such as 60%, then check how it maps to the assignment's points. Confirm that a failing result does not satisfy a module requirement that should demand a pass. Also test relaunching an unfinished attempt.</p>\n<h2>When students see a blank launch</h2>\n<p>Check whether the integration opens a new window and whether the browser blocked it. Capture the launch time, browser, course item, and visible error for your administrator. If the course loads but the grade never arrives, compare the package's own completion and score output with the integration's assignment settings. Re-uploading the same ZIP without identifying that mismatch usually leaves the underlying problem in place.</p>"
+}

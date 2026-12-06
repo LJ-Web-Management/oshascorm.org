@@ -1,0 +1,22 @@
+{
+  "handle": "how-to-upload-scorm-to-learnupon",
+  "title": "How to Upload a SCORM Package to LearnUpon",
+  "seo_description": "Add SCORM content to a LearnUpon module, review scoring and attempt options, and preserve the original ZIP for future updates.",
+  "category": "LMS upload guides",
+  "target_query": "how to upload scorm to learnupon",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "scorm-attempts-and-retakes",
+    "update-scorm-without-losing-progress",
+    "test-scorm-package-checklist"
+  ],
+  "sources": [
+    {
+      "title": "LearnUpon: add SCORM content to modules",
+      "url": "https://support.learnupon.com/hc/en-us/articles/360002470137-Add-SCORM-content-to-modules"
+    }
+  ],
+  "html": "<p>In LearnUpon, open the course's Content tab and choose <strong>Add SCORM or Tin Can &gt; Upload File</strong>. Select the published ZIP, let LearnUpon process it, and save. Keep your original ZIP separately: LearnUpon's guidance warns that the imported file cannot simply be downloaded again for editing or use in another LMS.</p>\n<h2>Prepare a controlled upload</h2>\n<p>Confirm the SCORM version your course was published in and compare it with LearnUpon's documented support. Use a course that is limited to testers while you configure the module.</p>\n<p>Before starting, write a short expected-results sheet. Include the pass mark, whether a score should appear, how many retries are allowed, and whether learners should resume an incomplete attempt. These are course-policy decisions as well as technical settings.</p>\n<h2>Configure the imported module</h2>\n<ol><li>From Courses, select the destination course and open Content.</li><li>Upload the SCORM ZIP using the SCORM or Tin Can action.</li><li>After processing, open the module's More menu and choose Edit.</li><li>Confirm the module title and add instructions for learners.</li><li>Review mastery score, attempts, and score-overwrite choices in Advanced Settings.</li><li>Save and test before making the course available more widely.</li></ol>\n<p>LearnUpon recommends keeping its default completion setting, <em>LMSFinish is received</em>, unless support advises otherwise. Treat that as a platform-specific recommendation; it is not a universal rule for configuring every LMS.</p>\n<h2>Check retry and score policy</h2>\n<p>A learner who fails and then passes may produce different records depending on whether the LMS keeps the latest score or the best one. Test the exact policy you selected. Use clearly different results so you can recognize which attempt is represented in the report.</p>\n<p>Also check a learner who closes an unfinished course and returns. Confirm that the learner can continue without accidentally consuming a fresh graded attempt.</p>\n<h2>Archive the release</h2>\n<p>Save the original delivery ZIP, authoring source if you own it, export settings, and test evidence in your own controlled storage. A future correction should start from those files rather than an assumption that the LMS can reconstruct the project.</p>\n<p>When updating a production module, use LearnUpon's replacement or new-course-version workflow deliberately. Test existing registrations and keep historical completion records before changing the content used by an active cohort.</p>"
+}

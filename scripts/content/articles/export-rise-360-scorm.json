@@ -1,0 +1,22 @@
+{
+  "handle": "export-rise-360-scorm",
+  "title": "How to Export Rise 360 to SCORM",
+  "seo_description": "Export a Rise 360 course for LMS delivery, select tracking and reporting settings, and check completion and resume after import.",
+  "category": "Creating SCORM content",
+  "target_query": "articulate rise scorm export",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "how-to-upload-scorm-to-lms",
+    "scorm-completed-vs-passed",
+    "scorm-course-not-saving-progress"
+  ],
+  "sources": [
+    {
+      "title": "Articulate: publish and share courses in Rise 360",
+      "url": "https://community.articulate.com/kb/rise-360-product-tutorials/publish--share-courses-in-rise-360/1210897"
+    }
+  ],
+  "html": "<p>Export your Rise 360 course for LMS delivery and choose the SCORM version supported by the destination. Use the resulting ZIP for import. A web export or shared review link serves a different delivery purpose and should not be substituted for the LMS package.</p>\n<h2>Choose what the LMS should track</h2>\n<p>Review the course's available tracking choices before export. Depending on its design, you may track course progress, a quiz result, or a designated Storyline block. Match the choice to what learners are actually required to accomplish.</p>\n<p>For example, if policy requires passing a final quiz, make sure the tracked quiz is that assessment. If the course only needs review of its lessons, do not imply that a completion record demonstrates a scored evaluation.</p>\n<h2>Export and upload</h2>\n<ol><li>Open the current Rise course and finish the content and settings review.</li><li>Open the publishing or export tools and choose LMS distribution.</li><li>Select the supported SCORM version and edition.</li><li>Set the tracking method and reporting option offered for the course.</li><li>Export the ZIP and save a labeled copy in your release archive.</li><li>Upload it through the destination LMS's SCORM importer.</li></ol>\n<p>Publishing labels can change, so consult Articulate's current guide if your screen differs. Keep the chosen settings with the exported file rather than relying on memory at the next update.</p>\n<h2>Verify the learner journey</h2>\n<p>Launch from an enrolled learner account. Complete the required lessons or quiz, exit, and inspect the LMS result. Test a failing assessment separately so you can see whether the LMS distinguishes finished content from successful assessment.</p>\n<p>Next, stop an attempt midway and return. Verify the lesson location and relevant interaction state. Repeat on a phone if mobile learning is part of the rollout, including captions, scrolling, and returning to the LMS after exit.</p>\n<h2>Check updates carefully</h2>\n<p>Keep the approved delivery ZIP before exporting a revised course. Changing lessons, quizzes, or tracking choices can affect existing attempts even when the title stays the same.</p>\n<p>Test the replacement with fresh and in-progress registrations before using the LMS's update workflow. If a substantial revision requires workers to train again, create a deliberate new assignment or course version and retain the earlier completion records. An invisible content replacement is a poor substitute for a documented retraining decision.</p>"
+}

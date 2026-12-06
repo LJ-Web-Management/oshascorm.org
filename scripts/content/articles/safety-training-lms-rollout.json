@@ -1,0 +1,26 @@
+{
+  "handle": "safety-training-lms-rollout",
+  "title": "How to Roll Out SCORM Safety Training in Your LMS",
+  "seo_description": "Plan a safety-training rollout from role mapping and course acceptance through learner support, practical sign-off and completion reporting.",
+  "category": "Planning safety training",
+  "target_query": "safety training lms",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "safety-training-matrix-template",
+    "test-scorm-package-checklist",
+    "buy-off-the-shelf-scorm-courses"
+  ],
+  "sources": [
+    {
+      "title": "OSHA: training requirements and compliance guidance",
+      "url": "https://www.osha.gov/training/compliance"
+    },
+    {
+      "title": "OSHA: hands-on HAZWOPER training requirements",
+      "url": "https://www.osha.gov/laws-regs/standardinterpretations/2021-04-23-0"
+    }
+  ],
+  "html": "<p>Roll out SCORM safety training by connecting the online module to a defined training requirement, tested learner workflow, and complete evidence process. Uploading the course is one step. The rollout also needs role assignments, support, and ownership of any workplace instruction or practical evaluation.</p>\n<h2>Define the assignment</h2>\n<p>Use a training matrix to identify who needs the course and why. Confirm prerequisites, language, accessibility needs, devices, and the time workers will have available to study.</p>\n<p>Review the course scope with the safety lead. Identify the portions delivered online and the activities that must happen at the worksite. For training such as initial HAZWOPER, plan the required hands-on and field components explicitly rather than relying on the online completion alone.</p>\n<h2>Prepare the LMS release</h2>\n<ol><li>Import the approved package release into a restricted test course.</li><li>Test pass, fail, resume, retries, reports, and representative devices.</li><li>Configure learner groups, due dates, and completion rules from the approved policy.</li><li>Add clear instructions for launch, exit, support, and any next practical step.</li><li>Verify supervisor and manager access to the reports they need.</li><li>Archive the package, settings, and acceptance evidence.</li></ol>\n<p>If course licenses are limited by learner count or term, reconcile the planned cohort with the purchased entitlement before enrollment.</p>\n<h2>Pilot with a representative group</h2>\n<p>Choose a small group that reflects actual devices, locations, shifts, and language needs. Observe where workers need help: finding the assignment, opening a new window, using an interaction, or returning to the LMS.</p>\n<p>Check the resulting records promptly. A pilot is useful only if it examines stored outcomes as well as learner feedback. Resolve recurring barriers before enrolling the broader workforce.</p>\n<h2>Support the live cohort</h2>\n<p>Provide a support route that can identify the course version and learner attempt. Give supervisors a process for handling failed assessments, interrupted sessions, and required practical follow-up.</p>\n<p>Monitor overdue assignments and unusual results, but investigate before resetting attempts or issuing manual completions. Preserve the evidence behind administrative corrections.</p>\n<h2>Close the loop</h2>\n<p>Review completion, assessment results, and practical sign-off together. Retain the release identifier and dates so the organization can interpret the evidence later.</p>\n<p>After rollout, record content gaps and delivery problems for the next revision. Revisit assignments when tasks or hazards change and use a deliberate renewal policy. A stable SCORM player supports the program; continuing ownership keeps the training relevant to the work.</p>"
+}

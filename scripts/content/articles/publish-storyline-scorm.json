@@ -1,0 +1,22 @@
+{
+  "handle": "publish-storyline-scorm",
+  "title": "How to Publish Storyline 360 as SCORM",
+  "seo_description": "Choose Storyline LMS publishing settings, configure tracking and reporting, export the ZIP, and test the result in your LMS.",
+  "category": "Creating SCORM content",
+  "target_query": "articulate storyline scorm output",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "scorm-course-not-completing",
+    "scorm-score-not-reporting",
+    "test-scorm-package-checklist"
+  ],
+  "sources": [
+    {
+      "title": "Articulate: Storyline 360 user guide",
+      "url": "https://community.articulate.com/kb/user-guide-series/storyline-360-user-guide/1193854"
+    }
+  ],
+  "html": "<p>Publish a Storyline 360 course for LMS/LRS distribution, choose the SCORM format your LMS supports, and use the published ZIP for import. A <code>.story</code> file is editable source; it is not the file an LMS expects as a SCORM delivery package.</p>\n<h2>Set tracking before publishing</h2>\n<p>Decide which action should produce completion. Storyline supports tracking approaches such as slide viewing, quiz results, and completion triggers, depending on the course and publishing options. Select the approach that reflects the actual requirement.</p>\n<p>For a scored assessment, verify that the intended results slide includes the right questions and that learners can reach it. A beautifully designed quiz can display a score while the published course tracks a different result.</p>\n<h2>Publish the LMS package</h2>\n<ol><li>Open the current source project and review the player and navigation settings.</li><li>Choose Publish and the LMS/LRS destination.</li><li>Select the supported SCORM version and edition.</li><li>Open reporting and tracking settings, confirm the tracking method, and choose a status-reporting option appropriate for the LMS.</li><li>Publish to a clean local output directory.</li><li>Use the published output's ZIP option and import that ZIP into a test course.</li></ol>\n<p>The exact control labels can change between Storyline releases. Record your application version and the settings used for the approved package.</p>\n<h2>Check the reported outcome</h2>\n<p>Use an enrolled test learner to complete a passing and a failing assessment. Compare the visible score with the LMS score, then compare the final status with your course policy. “Completed” and “passed” may be handled differently by the destination player.</p>\n<p>Test a path that skips optional slides, follows a branch, or revisits the quiz. Completion should remain consistent with your intended requirement across all permitted routes.</p>\n<h2>Test resume near the end</h2>\n<p>Leave an interaction-heavy attempt partway through, exit normally, and relaunch it. Repeat after completing many lessons because a short opening-slide test may not reveal resume-data problems.</p>\n<p>If a package works in a comparison player but not the LMS, preserve the original ZIP and compare launch mode, SCORM format, and reporting settings. For future edits, retain the source project and all linked assets under the same release identifier as the tested ZIP.</p>"
+}

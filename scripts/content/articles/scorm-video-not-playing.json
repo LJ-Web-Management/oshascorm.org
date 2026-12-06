@@ -1,0 +1,26 @@
+{
+  "handle": "scorm-video-not-playing",
+  "title": "SCORM Video Not Playing: A Troubleshooting Checklist",
+  "seo_description": "Fix missing or stalled SCORM video by checking media requests, encoding, browser playback rules, network access and resume behavior.",
+  "category": "SCORM troubleshooting",
+  "target_query": "scorm video not playing",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "reduce-scorm-file-size",
+    "scorm-mobile-not-working",
+    "scorm-not-loading-blank-screen"
+  ],
+  "sources": [
+    {
+      "title": "TalentLMS: common SCORM errors",
+      "url": "https://help.talentlms.com/hc/en-us/articles/27101185563676-Common-SCORM-errors-in-TalentLMS-explained-and-how-to-resolve-them"
+    },
+    {
+      "title": "Docebo: uploading and managing SCORM training material",
+      "url": "https://help.docebo.com/hc/en-us/articles/360020128479-Uploading-and-managing-SCORM-as-training-material"
+    }
+  ],
+  "html": "<p>When a SCORM course loads but its video does not play, investigate the media separately from the SCORM connection. The course can initialize and save status correctly while a video request fails, an unsupported encoding stalls playback, or the browser waits for a user action.</p>\n<h2>Classify the symptom</h2>\n<p>Record whether the video area is blank, shows a play button, starts without sound, buffers indefinitely, or stops at a consistent time. Note the browser, device, network, and course version.</p>\n<p>Check whether the problem affects one video or every video. A single failed asset points toward its file or URL; failures across courses may indicate a network or browser policy.</p>\n<h2>Check delivery and playback</h2>\n<ol><li>Select Play manually to distinguish an autoplay restriction from a missing file.</li><li>Inspect the media request in a controlled browser test for access errors or missing paths.</li><li>Confirm the asset is present in the package or available from its external host.</li><li>Check filename case and paths after LMS extraction.</li><li>Verify the video encoding on the supported browser and device combinations.</li><li>Compare workplace-network playback with another permitted connection.</li></ol>\n<p>An MP4 extension describes a container; it does not guarantee that every contained video or audio codec is supported everywhere. Re-encode from the source using settings your authoring tool and target browsers support.</p>\n<h2>Review embedded services</h2>\n<p>For externally hosted video, check whether the player permits embedding in the LMS context and whether its domain is allowed on the workplace network. A video that plays on its own website can still fail when embedded.</p>\n<p>Use the LMS's supported launch recommendations. For example, Docebo documents a new-window recommendation for SCORM packages containing YouTube video. Apply relevant changes in a test course before changing a production cohort's settings.</p>\n<h2>Check completion after playback is repaired</h2>\n<p>Watch through the expected threshold and inspect the LMS result. Try pausing, seeking, exiting midway, and resuming. Make sure a failed playback does not silently grant completion and that a successful viewing is not lost when the learner returns to the LMS.</p>\n<p>Preserve captions and transcripts during any re-encoding or republishing. The technical fix should retain the instructional content and accessibility of the approved course.</p>\n<p>Send support the failing asset, browser, timestamp, and request error. Include a short comparison showing whether the same package works elsewhere; that makes it easier to distinguish a content issue from delivery policy.</p>"
+}

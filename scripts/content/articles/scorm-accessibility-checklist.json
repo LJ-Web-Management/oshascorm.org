@@ -1,0 +1,22 @@
+{
+  "handle": "scorm-accessibility-checklist",
+  "title": "SCORM Accessibility Checklist for Course Buyers and Administrators",
+  "seo_description": "Evaluate the accessibility of a SCORM course and LMS player through keyboard, screen-reader, media, zoom and assessment checks.",
+  "category": "Planning safety training",
+  "target_query": "scorm accessibility",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "scorm-mobile-not-working",
+    "convert-pdf-to-scorm",
+    "test-scorm-package-checklist"
+  ],
+  "sources": [
+    {
+      "title": "W3C: how to meet WCAG 2.2",
+      "url": "https://www.w3.org/WAI/WCAG22/quickref/"
+    }
+  ],
+  "html": "<p>SCORM compatibility does not establish accessibility. Evaluate both the course and the LMS player because learners navigate through both. Use a defined accessibility target and representative assistive-technology testing rather than relying on the authoring tool's feature list alone.</p>\n<h2>Set a clear review scope</h2>\n<p>Identify the course release, LMS/player configuration, supported browsers, and accessibility standard your organization applies. Ask the supplier for an accessibility conformance report and known limitations where available.</p>\n<p>Documentation supports the review, but it does not replace testing the purchased package. A course can use an accessible authoring tool while containing inaccessible diagrams, custom interactions, or uncaptioned media.</p>\n<h2>Run practical learner checks</h2>\n<ol><li>Navigate from LMS enrollment through course exit using only the keyboard.</li><li>Confirm visible focus, a logical sequence, and no keyboard traps.</li><li>Check headings, labels, instructions, and meaningful image descriptions with a screen reader.</li><li>Review captions, transcripts, and other appropriate alternatives for media.</li><li>Increase zoom and inspect text, controls, feedback, and diagrams for loss of content or function.</li><li>Test quizzes, errors, timing controls, and retry paths with the same care as instructional slides.</li></ol>\n<p>Check the complete workflow, including authentication and the return to the LMS. An accessible lesson can still be blocked by an unusable launch dialog.</p>\n<h2>Review interaction alternatives</h2>\n<p>Inspect hover-only content, drag-and-drop tasks, color-dependent instructions, and visual simulations. Where an interaction is essential to the learning objective, work with the supplier and accessibility lead on an effective equivalent experience.</p>\n<p>Avoid assuming that a separate PDF automatically provides equivalent learning. It may omit assessment, feedback, or the learner's ability to complete the required activity independently.</p>\n<h2>Record findings and remediation</h2>\n<p>For each issue, document the step, expected behavior, observed behavior, browser and assistive technology, and course version. Prioritize barriers that prevent access or completion, then verify the supplier's corrected release in the same environment.</p>\n<p>Keep known limitations and approved support arrangements available to administrators. Give learners a clear way to request assistance without requiring them to disclose more personal information than needed.</p>\n<p>Finally, retest after material content or player changes. Accessibility belongs in the release process alongside tracking and assessment checks, so a technically successful package update does not quietly reintroduce a barrier.</p>"
+}

@@ -1,0 +1,22 @@
+{
+  "handle": "how-to-upload-scorm-to-brightspace",
+  "title": "How to Upload a SCORM Package to Brightspace",
+  "seo_description": "Add SCORM content in Brightspace, choose grade and version-linking options, and confirm learner completion before publishing.",
+  "category": "LMS upload guides",
+  "target_query": "how to upload scorm to brightspace",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "update-scorm-without-losing-progress",
+    "scorm-score-not-reporting",
+    "test-scorm-package-checklist"
+  ],
+  "sources": [
+    {
+      "title": "Brightspace: import and manage SCORM",
+      "url": "https://community.d2l.com/brightspace/kb/articles/5387-add-a-scorm-or-xapi-package-to-the-content-tool"
+    }
+  ],
+  "html": "<p>In Brightspace's newer SCORM workflow, add the package through Content and the SCORM/xAPI object tools. After upload, choose the grading and version-linking behavior deliberately; a package can be reused across courses, so an update may affect more than the item you are currently editing.</p>\n<h2>Add the package to Content</h2>\n<ol><li>Open Content and select or create the destination module.</li><li>In the classic Content workflow, choose Upload/Create, then New SCORM Object/xAPI Object. Other content experiences may present Add Existing and SCORM/xAPI Object.</li><li>Upload the published ZIP and wait for processing.</li><li>Select the imported object and add it to the course.</li><li>Decide whether to create a grade item and review the grade calculation method.</li><li>Review properties and save the object in its intended location.</li></ol>\n<p>If the menu is missing, ask the administrator about your role permissions and the SCORM solution enabled for the course. Brightspace has more than one SCORM-player workflow, and instructions for the legacy player may not match the newer one.</p>\n<h2>Choose how versions are linked</h2>\n<p>Brightspace offers a choice between displaying a specific uploaded version and following the latest version. A fixed version is useful when you need a stable release for a cohort. Following the latest can simplify maintenance, but it requires an update process that checks where the object is used.</p>\n<p>Before selecting either, document who owns the package and who is allowed to publish replacements. Treat a widely reused safety module as a shared course asset, with release notes and a tested rollback copy.</p>\n<h2>Validate grades and completion</h2>\n<p>Launch as an enrolled test learner. Finish an attempt and inspect both the content completion indication and the grade item where one exists. Use a known assessment score so you can identify unexpected scaling or aggregation.</p>\n<p>Exit a second attempt halfway through and reopen it to verify bookmarking. Test the same path on a phone or tablet if those devices are part of your rollout.</p>\n<h2>Before replacing an existing package</h2>\n<p>Inventory other courses using the same object and check whether they follow updates. Test the replacement with fresh, in-progress, and completed registrations. Keeping a filename or title unchanged does not guarantee that the new content can read old resume data. Changes to lesson identifiers or course structure deserve particular care.</p>"
+}

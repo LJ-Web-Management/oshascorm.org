@@ -1,0 +1,26 @@
+{
+  "handle": "how-to-upload-scorm-to-talentlms",
+  "title": "How to Upload a SCORM Package to TalentLMS",
+  "seo_description": "Upload a SCORM 1.2 package to a TalentLMS course, set the unit behavior, and verify completion, scores and resume.",
+  "category": "LMS upload guides",
+  "target_query": "how to upload scorm file to talentlms",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "scorm-invalid-file-manifest-error",
+    "scorm-course-not-completing",
+    "scorm-suspend-data-limit"
+  ],
+  "sources": [
+    {
+      "title": "TalentLMS: supported eLearning protocols",
+      "url": "https://help.talentlms.com/hc/en-us/articles/9651360207132-How-to-work-with-the-supported-eLearning-protocols-SCORM-1-2-xAPI-and-cmi5-in-TalentLMS"
+    },
+    {
+      "title": "TalentLMS: common SCORM errors",
+      "url": "https://help.talentlms.com/hc/en-us/articles/27101185563676-Common-SCORM-errors-in-TalentLMS-explained-and-how-to-resolve-them"
+    }
+  ],
+  "html": "<p>TalentLMS supports SCORM 1.2. Publish or request that format, then add the ZIP as a SCORM unit inside the course. A SCORM 2004 export should not be treated as interchangeable with 1.2, even if the two packages look similar in a file browser.</p>\n<h2>Add a SCORM learning activity</h2>\n<ol><li>Open the course with instructor permissions and enter its editing tools.</li><li>Choose Add, then Learning Activities, and select SCORM | xAPI | cmi5 in the current interface.</li><li>Select the option to upload a SCORM, xAPI, or cmi5 ZIP file.</li><li>Choose the original published SCORM 1.2 ZIP and wait for the import to complete.</li><li>Review the unit title and available completion or display controls, then save.</li></ol>\n<p>The legacy interface has a different layout. Use the help page for your interface if the menu wording differs. The important distinction is adding a supported learning-protocol unit rather than attaching the ZIP as a document.</p>\n<h2>Check course rules as well as the unit</h2>\n<p>A course may contain several units. Finishing the SCORM unit will not necessarily finish the entire TalentLMS course if its rules require other activities. Write down which unit result you expect and which overall course result should follow it.</p>\n<p>If the package includes a final assessment, confirm its passing threshold and retry behavior with the supplier. Avoid adding a contradictory LMS rule that marks the unit complete merely on opening when your policy requires passing the assessment.</p>\n<h2>Test three learner states</h2>\n<p>Use a learner registration to test a pass, a fail, and a partial attempt. After each, inspect the LMS record instead of relying on the course's final congratulations screen. For the partial attempt, exit normally and return to check that the learner resumes in the expected place.</p>\n<p>SCORM 1.2 has a limited standard resume-data allowance. A long, interaction-heavy course deserves a test near the end as well as a quick test on the opening lesson.</p>\n<h2>If the file is invalid</h2>\n<p>Check the export standard, ZIP integrity, and the presence of <code>imsmanifest.xml</code> at the archive root. Keep the exact error text and upload time for support. If a correctly packaged sample works while the purchased course fails, send that comparison to the content supplier along with the original ZIP version.</p>"
+}

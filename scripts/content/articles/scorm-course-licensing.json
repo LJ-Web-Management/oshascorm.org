@@ -1,0 +1,22 @@
+{
+  "handle": "scorm-course-licensing",
+  "title": "SCORM Course Licensing: Per Seat, Annual and Unlimited Explained",
+  "seo_description": "Compare SCORM licensing terms for learners, hosting, renewal, updates and branding, and confirm exactly what a purchased ZIP permits.",
+  "category": "Planning safety training",
+  "target_query": "scorm license",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "buy-off-the-shelf-scorm-courses",
+    "scorm-expiration-recertification",
+    "choose-scorm-compatible-lms"
+  ],
+  "sources": [
+    {
+      "title": "Rustici Software: SCORM explained",
+      "url": "https://scorm.com/scorm-explained/"
+    }
+  ],
+  "html": "<p>SCORM is a technical delivery format, not a universal content license. Receiving a ZIP does not automatically grant unlimited users, perpetual access, editing rights, or permission to redistribute the course. The supplier's agreement determines those rights.</p>\n<h2>Understand the pricing unit</h2>\n<p>A per-seat license usually ties use to an agreed learner count, but suppliers may define a seat differently. Ask whether it means a named learner, an enrollment, an active user, or a completion. Confirm how reassignments, retries, contractors, and annual retraining are counted.</p>\n<p>“Unlimited” also needs a scope. It may refer to learners within one organization, one LMS, one time period, or a particular catalog. Obtain the actual terms rather than interpreting the word in isolation.</p>\n<h2>Check the license boundaries</h2>\n<ol><li>Identify the legal entity and workforce covered, including subsidiaries and external clients.</li><li>Confirm the number of learners and the allowed use period.</li><li>Confirm permitted LMS instances, staging environments, and migration overlap.</li><li>Ask whether updates and technical support are included.</li><li>Check branding, translation, and editing permissions.</li><li>Confirm what happens to access and records when the term ends.</li></ol>\n<p>Keep this checklist with the purchase record. It helps administrators avoid assigning a technically importable package beyond the rights actually purchased.</p>\n<h2>Separate package delivery from access control</h2>\n<p>Some suppliers deliver self-contained content; others use a hosted or dispatched component that checks access externally. Ask which model applies, what domains must be reachable, and how renewals affect an in-progress learner.</p>\n<p>Test the approved delivery model before broad rollout. Do not remove a license check or modify generated files to bypass an access restriction; resolve the entitlement with the supplier.</p>\n<h2>Apply the terms to renewals</h2>\n<p>At OSHASCORM.ORG, the store describes seat licenses as per learner, per year. Confirm the current order terms, seat count, delivery format, and renewal arrangements before purchase. <a href=\"/pages/contact\">Contact the team</a> if your deployment spans multiple systems or needs a different arrangement.</p>\n<p>Keep historical learning records according to your employer policy and the applicable terms. Access to a course and retention of evidence that someone completed an earlier release are separate administrative questions. Resolve both before a license ends or the content moves to a new LMS.</p>"
+}

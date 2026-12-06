@@ -1,0 +1,26 @@
+{
+  "handle": "scorm-course-not-completing",
+  "title": "SCORM Course Not Completing in the LMS: A Diagnostic Guide",
+  "seo_description": "Fix SCORM courses stuck in progress by comparing the completion trigger, reported status, score policy and surrounding LMS rules.",
+  "category": "SCORM troubleshooting",
+  "target_query": "scorm course not completing",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "scorm-completed-vs-passed",
+    "scorm-score-not-reporting",
+    "scorm-debug-log-guide"
+  ],
+  "sources": [
+    {
+      "title": "Rustici Software: SCORM run-time environment",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/"
+    },
+    {
+      "title": "Moodle: SCORM settings",
+      "url": "https://docs.moodle.org/502/en/SCORM_settings"
+    }
+  ],
+  "html": "<p>When a SCORM course stays “in progress,” check what the package actually reports and what the LMS requires. A learner reaching the final screen is not enough if the course never sends a completion result, sends the wrong status for the LMS rule, or leaves another required activity unfinished.</p>\n<h2>Identify the required trigger</h2>\n<p>Ask the author or supplier whether completion depends on lesson views, a quiz, a specific interaction, or a completion trigger. Reproduce that exact path with a test learner.</p>\n<p>Check branching and optional content. A course configured to require all slides may never complete for a learner whose valid branch skips some of them. An assessment-based course may track the wrong results slide or omit the final reporting action.</p>\n<h2>Compare status with the LMS rule</h2>\n<p>SCORM 1.2 reports a combined lesson status. SCORM 2004 separates completion and success. A learner can finish an assessment without passing it, so those outcomes should be interpreted deliberately.</p>\n<ol><li>Capture the package's reported status in a test log or detailed LMS report.</li><li>Check whether the LMS is waiting for completed, passed, a minimum score, or another condition.</li><li>Compare the score and passing threshold on both sides.</li><li>Check whether another lesson or activity is required for overall course completion.</li><li>Confirm the session saves successfully when the learner exits.</li></ol>\n<p>Do not mark every launch complete as a technical workaround if policy requires passing the assessment. That changes the meaning of the training record.</p>\n<h2>Test the exit path</h2>\n<p>Finish the course, use its exit control, and wait for the LMS to display the updated record. Compare that with closing the browser abruptly. If only the abrupt exit loses the result, investigate save and termination handling with the supplier.</p>\n<p>Also check whether an expired session or network interruption occurred before the final result. A final screen can remain visible after the connection needed to save has failed.</p>\n<h2>Repair and validate</h2>\n<p>Change one setting at a time in a test copy: tracking trigger, status mapping, assessment selection, or LMS completion rule. Retest pass, fail, and partial attempts.</p>\n<p>For affected production learners, use your organization's documented correction process and preserve evidence. A manual completion should state what was verified and who approved it, rather than silently replacing an unexplained failure with an unqualified pass.</p>"
+}

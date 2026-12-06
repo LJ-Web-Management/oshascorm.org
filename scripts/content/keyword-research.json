@@ -1,0 +1,1500 @@
+{
+  "researched_on": "2026-12-06",
+  "language": "en",
+  "methodology": "Public web search, English Google autocomplete, and primary vendor documentation. Targets are editorial query formulations. An exact autocomplete match is recorded only when returned verbatim; related suggestions support topic phrasing, not measured demand. No monthly search-volume data was available.",
+  "autocomplete_samples": [
+    {
+      "seed": "how to upload scorm",
+      "suggestions": [
+        "how to upload scorm file to lms",
+        "how to upload scorm package in moodle",
+        "how to upload scorm files",
+        "how to upload scorm file in cornerstone",
+        "how to upload scorm file to articulate",
+        "how to upload scorm package to canvas",
+        "how to upload scorm file to talentlms",
+        "how to upload scorm files to sharepoint",
+        "how to upload scorm file to workday",
+        "how to upload a scorm file to rise 360"
+      ]
+    },
+    {
+      "seed": "scorm not",
+      "suggestions": [
+        "scorm not working in chrome",
+        "scorm not loading",
+        "scorm not working",
+        "notebooklm scorm",
+        "scorm player not working in chrome",
+        "scorm player not working",
+        "cloud scorm not working",
+        "scorm package not loading",
+        "scorm package not playing",
+        "scorm api not found"
+      ]
+    },
+    {
+      "seed": "scorm package",
+      "suggestions": [
+        "scorm package",
+        "scorm package meaning",
+        "scorm package blocked",
+        "scorm package example",
+        "scorm package blocked safari",
+        "scorm package download free for moodle",
+        "scorm package download",
+        "scorm package moodle",
+        "scorm package creator",
+        "scorm package download free"
+      ]
+    },
+    {
+      "seed": "how to create scorm",
+      "suggestions": [
+        "how to create scorm files",
+        "how to create scorm content",
+        "how to create scorm package for moodle",
+        "how to create scorm courses",
+        "how to create scorm training",
+        "how to create scorm files free",
+        "how to create scorm with powerpoint",
+        "how to create scorm compliant content",
+        "how to make scorm",
+        "how to make scorm package"
+      ]
+    },
+    {
+      "seed": "convert to scorm",
+      "suggestions": [
+        "convert to scorm",
+        "convert to scorm format",
+        "convert to scorm free",
+        "convert scorm to pdf",
+        "convert scorm to mp4",
+        "convert scorm to powerpoint",
+        "convert scorm to pdf free",
+        "convert scorm to mp4 online free",
+        "convert scorm to html",
+        "convert scorm to xapi"
+      ]
+    },
+    {
+      "seed": "scorm completion",
+      "suggestions": [
+        "scorm completion status",
+        "scorm completion",
+        "scorm 2004 completion status",
+        "scorm 1.2 completion status",
+        "scorm cmi completion_status",
+        "scorm explained",
+        "scorm examples"
+      ]
+    },
+    {
+      "seed": "scorm score",
+      "suggestions": [
+        "scorm score",
+        "scorm score raw",
+        "mastery score scorm",
+        "scorm explained"
+      ]
+    },
+    {
+      "seed": "scorm resume",
+      "suggestions": []
+    },
+    {
+      "seed": "scorm suspend data",
+      "suggestions": [
+        "scorm suspend data",
+        "scorm suspend data limit",
+        "scorm cmi.suspend_data",
+        "scorm 1.2 suspend data",
+        "scorm explained"
+      ]
+    },
+    {
+      "seed": "scorm certificate",
+      "suggestions": [
+        "scorm certificate",
+        "what is a scorm course",
+        "what is scorm training"
+      ]
+    },
+    {
+      "seed": "scorm quiz",
+      "suggestions": [
+        "scorm quiz",
+        "scorm quiz maker",
+        "scorm quiz example",
+        "scorm quizzes",
+        "create scorm quiz",
+        "what is scorm",
+        "scorm examples",
+        "what does scorm stand for"
+      ]
+    },
+    {
+      "seed": "scorm tracking",
+      "suggestions": [
+        "scorm tracking",
+        "scorm progress tracking",
+        "scorm examples",
+        "scorm explained"
+      ]
+    },
+    {
+      "seed": "scorm file",
+      "suggestions": [
+        "scorm file",
+        "scorm file meaning",
+        "scorm file format",
+        "scorm file types",
+        "scorm file creator",
+        "scorm file example",
+        "scorm file extension",
+        "scorm file viewer",
+        "scorm file generator",
+        "scorm file creator free"
+      ]
+    },
+    {
+      "seed": "scorm lms",
+      "suggestions": [
+        "scorm lms",
+        "scorm lms meaning",
+        "scorm lms free",
+        "scorm lms open source",
+        "scorm lms example",
+        "scorm lms integration",
+        "scorm lms format",
+        "scorm lms platforms",
+        "scorm lms api",
+        "scorm lms software"
+      ]
+    },
+    {
+      "seed": "scorm accessibility",
+      "suggestions": [
+        "scorm accessibility",
+        "scorm examples"
+      ]
+    },
+    {
+      "seed": "scorm security",
+      "suggestions": [
+        "security awareness training scorm",
+        "scorm security",
+        "scorm security awareness",
+        "scorm cyber security",
+        "scorm cyber security training",
+        "adaptive security scorm",
+        "what is scorm"
+      ]
+    },
+    {
+      "seed": "scorm license",
+      "suggestions": [
+        "scorm license",
+        "scorm cloud license",
+        "what is a scorm course",
+        "what is scorm training",
+        "scorm examples"
+      ]
+    },
+    {
+      "seed": "scorm update",
+      "suggestions": [
+        "scorm update",
+        "is scorm outdated"
+      ]
+    },
+    {
+      "seed": "scorm migration",
+      "suggestions": []
+    },
+    {
+      "seed": "scorm mobile",
+      "suggestions": [
+        "scorm mobile",
+        "scorm examples"
+      ]
+    },
+    {
+      "seed": "scorm powerpoint",
+      "suggestions": [
+        "scorm powerpoint",
+        "scorm powerpoint plugin",
+        "powerpoint scorm converter",
+        "powerpoint scorm 変換"
+      ]
+    },
+    {
+      "seed": "scorm video",
+      "suggestions": [
+        "scorm videos",
+        "scorm video format",
+        "scorm video player",
+        "scorm video speed up",
+        "scorn video game",
+        "scorm video files",
+        "scorm video downloader",
+        "scorm video example",
+        "scorm video not playing",
+        "scorm video converter"
+      ]
+    },
+    {
+      "seed": "scorm pdf",
+      "suggestions": [
+        "scorm pdf",
+        "pdf scorm converter",
+        "scorm to pdf free",
+        "scorm to pdf online",
+        "scorm 1.2 specification pdf",
+        "scorm file to pdf",
+        "scorm package to pdf",
+        "scorm link to pdf",
+        "pdf para scorm",
+        "scorm player to pdf"
+      ]
+    },
+    {
+      "seed": "scorm storyline",
+      "suggestions": [
+        "scorm storyline",
+        "storyline 360 scorm",
+        "storyline scorm file",
+        "storyline scorm package",
+        "scorm articulate storyline",
+        "articulate storyline scorm output",
+        "articulate storyline scorm package"
+      ]
+    },
+    {
+      "seed": "scorm rise",
+      "suggestions": [
+        "scorm rise",
+        "scorm rise 360",
+        "rise scorm package",
+        "rise scorm file",
+        "scorm articulate rise",
+        "articulate rise scorm settings",
+        "articulate rise scorm export",
+        "articulate rise scorm file",
+        "articulate rise scorm package",
+        "articulate rise scorm 2004"
+      ]
+    },
+    {
+      "seed": "scorm captivate",
+      "suggestions": [
+        "scorm captivate",
+        "captivate scorm publish settings",
+        "captivate scorm export",
+        "scorm adobe captivate",
+        "adobe captivate scorm export",
+        "adobe captivate scorm example",
+        "adobe captivate scorm files",
+        "adobe captivate scorm 2004",
+        "adobe captivate scorm 1.2"
+      ]
+    },
+    {
+      "seed": "safety training lms",
+      "suggestions": [
+        "safety training lms",
+        "safety training learning management system",
+        "safety lms course",
+        "lms safety training login",
+        "lms safety training online",
+        "safety training solutions",
+        "safety training examples",
+        "safety training procedure"
+      ]
+    },
+    {
+      "seed": "safety training matrix",
+      "suggestions": [
+        "safety training matrix",
+        "safety training matrix template excel",
+        "safety training matrix example",
+        "safety training matrix template",
+        "safety training matrix format",
+        "safety training matrix for employees",
+        "safety training matrix excel",
+        "safety training matrix pdf",
+        "hse training matrix",
+        "hse training matrix template excel"
+      ]
+    },
+    {
+      "seed": "multilingual scorm",
+      "suggestions": []
+    },
+    {
+      "seed": "how to open scorm",
+      "suggestions": [
+        "how to open scorm files",
+        "how to open scorm files in mobile",
+        "how to open scorm zip file",
+        "how to open scorm format",
+        "how to open scorm package",
+        "how to open scorm file in articulate",
+        "how to use scorm",
+        "what is scorm and how does it work"
+      ]
+    },
+    {
+      "seed": "scorm not completing",
+      "suggestions": [
+        "scorm not working in chrome",
+        "scorm not working",
+        "scorm course not completing",
+        "scorm package not playing"
+      ]
+    },
+    {
+      "seed": "scorm not saving",
+      "suggestions": []
+    },
+    {
+      "seed": "scorm not reporting",
+      "suggestions": []
+    },
+    {
+      "seed": "scorm time",
+      "suggestions": [
+        "scorm timer",
+        "scorm run time",
+        "scorm examples",
+        "what is scorm training",
+        "how does scorm work"
+      ]
+    },
+    {
+      "seed": "scorm retake",
+      "suggestions": []
+    },
+    {
+      "seed": "scorm expiration",
+      "suggestions": []
+    },
+    {
+      "seed": "scorm sharepoint",
+      "suggestions": [
+        "scorm sharepoint",
+        "sharepoint scorm player",
+        "sharepoint scorm files"
+      ]
+    },
+    {
+      "seed": "scorm wordpress",
+      "suggestions": [
+        "scorm wordpress",
+        "scorm wordpress plugin",
+        "wordpress scorm player",
+        "scorm cloud wordpress plugin",
+        "what is scorm",
+        "what is scorm and how does it work"
+      ]
+    },
+    {
+      "seed": "scorm test",
+      "suggestions": [
+        "scorm testing",
+        "scorm tester",
+        "scorm testing tool",
+        "scorm test file",
+        "scorm tester online",
+        "scorm test package",
+        "scorm test suite",
+        "scorm test online",
+        "scorm test track",
+        "scorm testing site"
+      ]
+    },
+    {
+      "seed": "scorm blank",
+      "suggestions": []
+    },
+    {
+      "seed": "scorm popup",
+      "suggestions": [
+        "scorm pop up",
+        "scorm examples",
+        "scorm package example"
+      ]
+    },
+    {
+      "seed": "scorm invalid",
+      "suggestions": []
+    },
+    {
+      "seed": "scorm manifest",
+      "suggestions": [
+        "scorm manifest",
+        "scorm manifest file",
+        "scorm manifest xml",
+        "scorm manifest identifier",
+        "scorm 1.2 manifest structure",
+        "scorm 1.2 manifest",
+        "scorm examples"
+      ]
+    },
+    {
+      "seed": "scorm file size",
+      "suggestions": [
+        "scorm file size",
+        "scorm file size limit",
+        "average scorm file size",
+        "reduce scorm file size",
+        "cornerstone scorm file size limit",
+        "scorm cloud file size limit",
+        "what is a scorm file"
+      ]
+    },
+    {
+      "seed": "scorm translate",
+      "suggestions": [
+        "scorm translate",
+        "translate scorm files",
+        "what is scorm",
+        "what does scorm stand for",
+        "what is scorm and how does it work"
+      ]
+    },
+    {
+      "seed": "buy scorm courses",
+      "suggestions": [
+        "buy scorm courses",
+        "what is a scorm course",
+        "how to create a scorm course"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "handle": "buy-off-the-shelf-scorm-courses",
+      "target_query": "buy scorm courses",
+      "category": "Planning safety training",
+      "autocomplete_query": "buy scorm courses",
+      "returned_suggestions": [
+        "buy scorm courses",
+        "what is a scorm course",
+        "how to create a scorm course"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "Rustici Software: technical SCORM overview",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/"
+        },
+        {
+          "title": "OSHA: training requirements and compliance guidance",
+          "url": "https://www.osha.gov/training/compliance"
+        }
+      ]
+    },
+    {
+      "handle": "choose-scorm-compatible-lms",
+      "target_query": "scorm lms platforms",
+      "category": "Planning safety training",
+      "autocomplete_query": "scorm lms platforms",
+      "returned_suggestions": [
+        "scorm lms platforms",
+        "scorm lms software",
+        "scorm compliant lms platforms",
+        "what is scorm in lms"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "Rustici Software: technical SCORM overview",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/"
+        },
+        {
+          "title": "Rustici Software: SCORM run-time environment",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/"
+        }
+      ]
+    },
+    {
+      "handle": "convert-html-to-scorm",
+      "target_query": "convert html to scorm",
+      "category": "Creating SCORM content",
+      "autocomplete_query": "convert html to scorm",
+      "returned_suggestions": [
+        "convert html to scorm package",
+        "convert html to scorm",
+        "convert mp4 to scorm"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "Rustici Software: SCORM 1.2 developer overview",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/scorm-12-overview-for-developers/"
+        },
+        {
+          "title": "Rustici Software: SCORM 2004 developer overview",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/scorm-2004-overview-for-developers/"
+        }
+      ]
+    },
+    {
+      "handle": "convert-mp4-to-scorm",
+      "target_query": "convert mp4 to scorm",
+      "category": "Creating SCORM content",
+      "autocomplete_query": "convert mp4 to scorm",
+      "returned_suggestions": [
+        "convert mp4 to scorm free",
+        "convert mp4 to scorm 1.2",
+        "convert mp4 to scorm file",
+        "can you convert mp4 to scorm",
+        "how to convert mp4 video to scorm",
+        "convert mp4 to scorm",
+        "convert video to scorm"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "Rustici Software: technical SCORM overview",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/"
+        },
+        {
+          "title": "Rustici Software: SCORM run-time environment",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/"
+        }
+      ]
+    },
+    {
+      "handle": "convert-pdf-to-scorm",
+      "target_query": "pdf scorm converter",
+      "category": "Creating SCORM content",
+      "autocomplete_query": "pdf scorm converter",
+      "returned_suggestions": [
+        "pdf scorm converter",
+        "pdf to scorm converter online",
+        "pdf to scorm converter free",
+        "teachfloor pdf to scorm converter",
+        "how to convert scorm to ppt"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "Rustici Software: technical SCORM overview",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/"
+        },
+        {
+          "title": "W3C: how to meet WCAG 2.2",
+          "url": "https://www.w3.org/WAI/WCAG22/quickref/"
+        }
+      ]
+    },
+    {
+      "handle": "convert-powerpoint-to-scorm",
+      "target_query": "powerpoint scorm converter",
+      "category": "Creating SCORM content",
+      "autocomplete_query": "powerpoint scorm converter",
+      "returned_suggestions": [
+        "powerpoint scorm converter",
+        "ppt scorm converter free",
+        "ppt to scorm converter online free",
+        "ppt to scorm converter online",
+        "ppt to scorm converter open source",
+        "how to convert ppt to scorm",
+        "how to convert powerpoint to scorm file"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "Articulate: Storyline 360 user guide",
+          "url": "https://community.articulate.com/kb/user-guide-series/storyline-360-user-guide/1193854"
+        },
+        {
+          "title": "LearnUpon: add SCORM content to modules",
+          "url": "https://support.learnupon.com/hc/en-us/articles/360002470137-Add-SCORM-content-to-modules"
+        }
+      ]
+    },
+    {
+      "handle": "export-captivate-scorm",
+      "target_query": "captivate scorm publish settings",
+      "category": "Creating SCORM content",
+      "autocomplete_query": "captivate scorm publish settings",
+      "returned_suggestions": [
+        "captivate scorm publish settings"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "Adobe: create a SCORM package in Captivate",
+          "url": "https://helpx.adobe.com/captivate/help/how-to-create-scorm-package-adobe-captivate.html"
+        }
+      ]
+    },
+    {
+      "handle": "export-rise-360-scorm",
+      "target_query": "articulate rise scorm export",
+      "category": "Creating SCORM content",
+      "autocomplete_query": "articulate rise scorm export",
+      "returned_suggestions": [
+        "articulate rise scorm export",
+        "articulate rise course examples"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "Articulate: publish and share courses in Rise 360",
+          "url": "https://community.articulate.com/kb/rise-360-product-tutorials/publish--share-courses-in-rise-360/1210897"
+        }
+      ]
+    },
+    {
+      "handle": "host-scorm-on-sharepoint",
+      "target_query": "sharepoint scorm player",
+      "category": "Creating SCORM content",
+      "autocomplete_query": "sharepoint scorm player",
+      "returned_suggestions": [
+        "sharepoint scorm player",
+        "what is scorm player"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "Rustici Software: technical SCORM overview",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/"
+        },
+        {
+          "title": "Rustici Software: SCORM run-time environment",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/"
+        }
+      ]
+    },
+    {
+      "handle": "how-to-create-scorm-package",
+      "target_query": "how to create scorm files",
+      "category": "Creating SCORM content",
+      "autocomplete_query": "how to create scorm files",
+      "returned_suggestions": [
+        "how to create scorm files",
+        "how to create scorm files free",
+        "how to create scorm package",
+        "how to create scorm package for moodle",
+        "how to create a scorm file from powerpoint",
+        "how to create a scorm file from rise 360",
+        "how to create a scorm file from adobe captivate",
+        "how to create a scorm file from mp4",
+        "how to create a scorm file in camtasia",
+        "how to create a scorm file from powerpoint free"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "Rustici Software: technical SCORM overview",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/"
+        },
+        {
+          "title": "Rustici Software: SCORM 1.2 developer overview",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/scorm-12-overview-for-developers/"
+        }
+      ]
+    },
+    {
+      "handle": "how-to-open-scorm-file",
+      "target_query": "how to open scorm files",
+      "category": "Creating SCORM content",
+      "autocomplete_query": "how to open scorm files",
+      "returned_suggestions": [
+        "how to open scorm files",
+        "how to open scorm files in mobile",
+        "how to open scorm file in articulate",
+        "how to open scorm package",
+        "how to open scorm zip file",
+        "how to view scorm files"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "Rustici Software: technical SCORM overview",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/"
+        },
+        {
+          "title": "Rustici Software: importing and testing content",
+          "url": "https://support.scorm.com/hc/en-us/articles/206163436-Getting-Started-Importing-and-Testing-Content"
+        }
+      ]
+    },
+    {
+      "handle": "how-to-test-scorm-in-scorm-cloud",
+      "target_query": "how to test scorm in scorm cloud",
+      "category": "LMS upload guides",
+      "autocomplete_query": "how to test scorm in scorm cloud",
+      "returned_suggestions": [],
+      "exact_suggestion_returned": false,
+      "primary_references": [
+        {
+          "title": "Rustici Software: importing and testing content",
+          "url": "https://support.scorm.com/hc/en-us/articles/206163436-Getting-Started-Importing-and-Testing-Content"
+        },
+        {
+          "title": "Rustici Software: deciphering debug logs",
+          "url": "https://support.scorm.com/hc/en-us/articles/360000114973-Deciphering-Debug-Logs"
+        }
+      ]
+    },
+    {
+      "handle": "how-to-upload-scorm-to-absorb",
+      "target_query": "how to upload scorm to absorb lms",
+      "category": "LMS upload guides",
+      "autocomplete_query": "how to upload scorm to absorb lms",
+      "returned_suggestions": [],
+      "exact_suggestion_returned": false,
+      "primary_references": [
+        {
+          "title": "Absorb: third-party SCORM, AICC and Tin Can courses",
+          "url": "https://support.absorblms.com/hc/en-us/articles/4946744843539-Third-Party-Courses-SCORM-AICC-Tin-Can"
+        }
+      ]
+    },
+    {
+      "handle": "how-to-upload-scorm-to-blackboard",
+      "target_query": "how to upload scorm to blackboard",
+      "category": "LMS upload guides",
+      "autocomplete_query": "how to upload scorm to blackboard",
+      "returned_suggestions": [
+        "how to upload a scorm file to blackboard",
+        "how to upload scorm file to lms"
+      ],
+      "exact_suggestion_returned": false,
+      "primary_references": [
+        {
+          "title": "Blackboard: SCORM packages",
+          "url": "https://help.anthology.com/blackboard/instructor/en/course-and-content-management/add-content/scorm-packages.html"
+        }
+      ]
+    },
+    {
+      "handle": "how-to-upload-scorm-to-brightspace",
+      "target_query": "how to upload scorm to brightspace",
+      "category": "LMS upload guides",
+      "autocomplete_query": "how to upload scorm to brightspace",
+      "returned_suggestions": [],
+      "exact_suggestion_returned": false,
+      "primary_references": [
+        {
+          "title": "Brightspace: import and manage SCORM",
+          "url": "https://community.d2l.com/brightspace/kb/articles/5387-add-a-scorm-or-xapi-package-to-the-content-tool"
+        }
+      ]
+    },
+    {
+      "handle": "how-to-upload-scorm-to-canvas",
+      "target_query": "how to upload scorm package to canvas",
+      "category": "LMS upload guides",
+      "autocomplete_query": "how to upload scorm package to canvas",
+      "returned_suggestions": [
+        "how to upload scorm package to canvas",
+        "how to upload scorm to canvas",
+        "how to add scorm to canvas"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "Canvas: import SCORM as an assignment",
+          "url": "https://community.instructure.com/en/instructure/kb/articles/660683-unknown"
+        }
+      ]
+    },
+    {
+      "handle": "how-to-upload-scorm-to-docebo",
+      "target_query": "how to upload scorm to docebo",
+      "category": "LMS upload guides",
+      "autocomplete_query": "how to upload scorm to docebo",
+      "returned_suggestions": [],
+      "exact_suggestion_returned": false,
+      "primary_references": [
+        {
+          "title": "Docebo: uploading and managing SCORM training material",
+          "url": "https://help.docebo.com/hc/en-us/articles/360020128479-Uploading-and-managing-SCORM-as-training-material"
+        }
+      ]
+    },
+    {
+      "handle": "how-to-upload-scorm-to-learnupon",
+      "target_query": "how to upload scorm to learnupon",
+      "category": "LMS upload guides",
+      "autocomplete_query": "how to upload scorm to learnupon",
+      "returned_suggestions": [],
+      "exact_suggestion_returned": false,
+      "primary_references": [
+        {
+          "title": "LearnUpon: add SCORM content to modules",
+          "url": "https://support.learnupon.com/hc/en-us/articles/360002470137-Add-SCORM-content-to-modules"
+        }
+      ]
+    },
+    {
+      "handle": "how-to-upload-scorm-to-lms",
+      "target_query": "how to upload scorm file to lms",
+      "category": "LMS upload guides",
+      "autocomplete_query": "how to upload scorm file to lms",
+      "returned_suggestions": [
+        "how to upload scorm file to lms",
+        "can you upload scorm files to sharepoint",
+        "what is scorm file format"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "Rustici Software: technical SCORM overview",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/"
+        },
+        {
+          "title": "Rustici Software: SCORM run-time environment",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/"
+        }
+      ]
+    },
+    {
+      "handle": "how-to-upload-scorm-to-moodle",
+      "target_query": "how to upload scorm package in moodle",
+      "category": "LMS upload guides",
+      "autocomplete_query": "how to upload scorm package in moodle",
+      "returned_suggestions": [
+        "how to upload scorm package in moodle",
+        "what is a scorm package in moodle"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "Moodle: SCORM settings",
+          "url": "https://docs.moodle.org/502/en/SCORM_settings"
+        },
+        {
+          "title": "Moodle: SCORM FAQ",
+          "url": "https://docs.moodle.org/en/SCORM_FAQ"
+        }
+      ]
+    },
+    {
+      "handle": "how-to-upload-scorm-to-talentlms",
+      "target_query": "how to upload scorm file to talentlms",
+      "category": "LMS upload guides",
+      "autocomplete_query": "how to upload scorm file to talentlms",
+      "returned_suggestions": [
+        "how to upload scorm file to talentlms",
+        "how to upload scorm file to lms"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "TalentLMS: supported eLearning protocols",
+          "url": "https://help.talentlms.com/hc/en-us/articles/9651360207132-How-to-work-with-the-supported-eLearning-protocols-SCORM-1-2-xAPI-and-cmi5-in-TalentLMS"
+        },
+        {
+          "title": "TalentLMS: common SCORM errors",
+          "url": "https://help.talentlms.com/hc/en-us/articles/27101185563676-Common-SCORM-errors-in-TalentLMS-explained-and-how-to-resolve-them"
+        }
+      ]
+    },
+    {
+      "handle": "migrate-scorm-between-lms",
+      "target_query": "move scorm courses to new lms",
+      "category": "Tracking and administration",
+      "autocomplete_query": "move scorm courses to new lms",
+      "returned_suggestions": [],
+      "exact_suggestion_returned": false,
+      "primary_references": [
+        {
+          "title": "Rustici Software: technical SCORM overview",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/"
+        },
+        {
+          "title": "Rustici Software: attempt tracking in SCORM",
+          "url": "https://support.scorm.com/hc/en-us/articles/206166486-Attempt-Tracking-in-SCORM"
+        }
+      ]
+    },
+    {
+      "handle": "publish-storyline-scorm",
+      "target_query": "articulate storyline scorm output",
+      "category": "Creating SCORM content",
+      "autocomplete_query": "articulate storyline scorm output",
+      "returned_suggestions": [
+        "articulate storyline scorm output",
+        "what is articulate storyline"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "Articulate: Storyline 360 user guide",
+          "url": "https://community.articulate.com/kb/user-guide-series/storyline-360-user-guide/1193854"
+        }
+      ]
+    },
+    {
+      "handle": "reduce-scorm-file-size",
+      "target_query": "reduce scorm file size",
+      "category": "SCORM troubleshooting",
+      "autocomplete_query": "reduce scorm file size",
+      "returned_suggestions": [
+        "reduce scorm file size",
+        "how can i reduce the file size of an mp4",
+        "how to decrease file size of mp4",
+        "how do you reduce the file size"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "Rustici Software: technical SCORM overview",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/"
+        },
+        {
+          "title": "Adobe: create a SCORM package in Captivate",
+          "url": "https://helpx.adobe.com/captivate/help/how-to-create-scorm-package-adobe-captivate.html"
+        }
+      ]
+    },
+    {
+      "handle": "safety-training-lms-rollout",
+      "target_query": "safety training lms",
+      "category": "Planning safety training",
+      "autocomplete_query": "safety training lms",
+      "returned_suggestions": [
+        "safety training lms",
+        "safety training learning management system",
+        "safety lms course",
+        "lms safety training login",
+        "lms safety training online",
+        "safety training solutions",
+        "safety training examples",
+        "safety training procedure"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "OSHA: training requirements and compliance guidance",
+          "url": "https://www.osha.gov/training/compliance"
+        },
+        {
+          "title": "OSHA: hands-on HAZWOPER training requirements",
+          "url": "https://www.osha.gov/laws-regs/standardinterpretations/2021-04-23-0"
+        }
+      ]
+    },
+    {
+      "handle": "safety-training-matrix-template",
+      "target_query": "safety training matrix template",
+      "category": "Planning safety training",
+      "autocomplete_query": "safety training matrix template",
+      "returned_suggestions": [
+        "safety training matrix template excel",
+        "safety training matrix template",
+        "hse training matrix template",
+        "safety training schedule template",
+        "safety training matrix example",
+        "safety training matrix format",
+        "safety training matrix excel",
+        "hse training schedule template",
+        "hse training matrix sample",
+        "hse training matrix template excel"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "OSHA: training requirements and compliance guidance",
+          "url": "https://www.osha.gov/training/compliance"
+        },
+        {
+          "title": "OSHA: hands-on HAZWOPER training requirements",
+          "url": "https://www.osha.gov/laws-regs/standardinterpretations/2021-04-23-0"
+        }
+      ]
+    },
+    {
+      "handle": "scorm-accessibility-checklist",
+      "target_query": "scorm accessibility",
+      "category": "Planning safety training",
+      "autocomplete_query": "scorm accessibility",
+      "returned_suggestions": [
+        "scorm accessibility",
+        "scorm examples"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "W3C: how to meet WCAG 2.2",
+          "url": "https://www.w3.org/WAI/WCAG22/quickref/"
+        }
+      ]
+    },
+    {
+      "handle": "scorm-api-not-found",
+      "target_query": "scorm api not found",
+      "category": "SCORM troubleshooting",
+      "autocomplete_query": "scorm api not found",
+      "returned_suggestions": [
+        "scorm api not found"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "Rustici Software: SCORM run-time environment",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/"
+        },
+        {
+          "title": "Rustici Software: SCORM 1.2 developer overview",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/scorm-12-overview-for-developers/"
+        },
+        {
+          "title": "Rustici Software: SCORM 2004 developer overview",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/scorm-2004-overview-for-developers/"
+        }
+      ]
+    },
+    {
+      "handle": "scorm-attempts-and-retakes",
+      "target_query": "scorm attempts retakes",
+      "category": "Tracking and administration",
+      "autocomplete_query": "scorm attempts retakes",
+      "returned_suggestions": [],
+      "exact_suggestion_returned": false,
+      "primary_references": [
+        {
+          "title": "Rustici Software: attempt tracking in SCORM",
+          "url": "https://support.scorm.com/hc/en-us/articles/206166486-Attempt-Tracking-in-SCORM"
+        },
+        {
+          "title": "LearnUpon: add SCORM content to modules",
+          "url": "https://support.learnupon.com/hc/en-us/articles/360002470137-Add-SCORM-content-to-modules"
+        }
+      ]
+    },
+    {
+      "handle": "scorm-completed-vs-passed",
+      "target_query": "scorm completion status completed vs passed",
+      "category": "Tracking and administration",
+      "autocomplete_query": "scorm completion status completed vs passed",
+      "returned_suggestions": [],
+      "exact_suggestion_returned": false,
+      "primary_references": [
+        {
+          "title": "Rustici Software: SCORM run-time environment",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/"
+        },
+        {
+          "title": "Rustici Software: run-time reference chart",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/run-time-reference/"
+        }
+      ]
+    },
+    {
+      "handle": "scorm-course-certificates",
+      "target_query": "scorm certificate",
+      "category": "Tracking and administration",
+      "autocomplete_query": "scorm certificate",
+      "returned_suggestions": [
+        "scorm certificate",
+        "what is a scorm course",
+        "what is scorm training"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "Rustici Software: SCORM explained",
+          "url": "https://scorm.com/scorm-explained/"
+        },
+        {
+          "title": "OSHA: training requirements and compliance guidance",
+          "url": "https://www.osha.gov/training/compliance"
+        }
+      ]
+    },
+    {
+      "handle": "scorm-course-licensing",
+      "target_query": "scorm license",
+      "category": "Planning safety training",
+      "autocomplete_query": "scorm license",
+      "returned_suggestions": [
+        "scorm license",
+        "scorm cloud license",
+        "what is a scorm course",
+        "what is scorm training",
+        "scorm examples"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "Rustici Software: SCORM explained",
+          "url": "https://scorm.com/scorm-explained/"
+        }
+      ]
+    },
+    {
+      "handle": "scorm-course-not-completing",
+      "target_query": "scorm course not completing",
+      "category": "SCORM troubleshooting",
+      "autocomplete_query": "scorm course not completing",
+      "returned_suggestions": [
+        "scorm course not completing",
+        "what is a scorm course"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "Rustici Software: SCORM run-time environment",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/"
+        },
+        {
+          "title": "Moodle: SCORM settings",
+          "url": "https://docs.moodle.org/502/en/SCORM_settings"
+        }
+      ]
+    },
+    {
+      "handle": "scorm-course-not-saving-progress",
+      "target_query": "scorm progress tracking not saving",
+      "category": "SCORM troubleshooting",
+      "autocomplete_query": "scorm progress tracking not saving",
+      "returned_suggestions": [],
+      "exact_suggestion_returned": false,
+      "primary_references": [
+        {
+          "title": "Rustici Software: SCORM run-time environment",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/"
+        },
+        {
+          "title": "Rustici Software: attempt tracking in SCORM",
+          "url": "https://support.scorm.com/hc/en-us/articles/206166486-Attempt-Tracking-in-SCORM"
+        }
+      ]
+    },
+    {
+      "handle": "scorm-debug-log-guide",
+      "target_query": "scorm debug log",
+      "category": "Tracking and administration",
+      "autocomplete_query": "scorm debug log",
+      "returned_suggestions": [],
+      "exact_suggestion_returned": false,
+      "primary_references": [
+        {
+          "title": "Rustici Software: deciphering debug logs",
+          "url": "https://support.scorm.com/hc/en-us/articles/360000114973-Deciphering-Debug-Logs"
+        },
+        {
+          "title": "Rustici Software: run-time reference chart",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/run-time-reference/"
+        }
+      ]
+    },
+    {
+      "handle": "scorm-expiration-recertification",
+      "target_query": "scorm course expiration recertification",
+      "category": "Tracking and administration",
+      "autocomplete_query": "scorm course expiration recertification",
+      "returned_suggestions": [],
+      "exact_suggestion_returned": false,
+      "primary_references": [
+        {
+          "title": "Rustici Software: attempt tracking in SCORM",
+          "url": "https://support.scorm.com/hc/en-us/articles/206166486-Attempt-Tracking-in-SCORM"
+        },
+        {
+          "title": "OSHA: training requirements and compliance guidance",
+          "url": "https://www.osha.gov/training/compliance"
+        }
+      ]
+    },
+    {
+      "handle": "scorm-invalid-file-manifest-error",
+      "target_query": "invalid scorm file imsmanifest.xml not found",
+      "category": "SCORM troubleshooting",
+      "autocomplete_query": "invalid scorm file imsmanifest.xml not found",
+      "returned_suggestions": [],
+      "exact_suggestion_returned": false,
+      "primary_references": [
+        {
+          "title": "TalentLMS: common SCORM errors",
+          "url": "https://help.talentlms.com/hc/en-us/articles/27101185563676-Common-SCORM-errors-in-TalentLMS-explained-and-how-to-resolve-them"
+        },
+        {
+          "title": "Rustici Software: technical SCORM overview",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/"
+        }
+      ]
+    },
+    {
+      "handle": "scorm-mobile-not-working",
+      "target_query": "how to open scorm files in mobile",
+      "category": "SCORM troubleshooting",
+      "autocomplete_query": "how to open scorm files in mobile",
+      "returned_suggestions": [
+        "how to open scorm files in mobile",
+        "how to open scorm files",
+        "how to view scorm files"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "W3C: how to meet WCAG 2.2",
+          "url": "https://www.w3.org/WAI/WCAG22/quickref/"
+        },
+        {
+          "title": "Rustici Software: SCORM run-time environment",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/"
+        }
+      ]
+    },
+    {
+      "handle": "scorm-not-loading-blank-screen",
+      "target_query": "scorm not loading",
+      "category": "SCORM troubleshooting",
+      "autocomplete_query": "scorm not loading",
+      "returned_suggestions": [
+        "scorm not loading",
+        "scorm not working in chrome",
+        "scorm not working",
+        "scorm package not loading",
+        "scorm player not loading",
+        "scorm content not loading",
+        "scorm package not playing"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "TalentLMS: common SCORM errors",
+          "url": "https://help.talentlms.com/hc/en-us/articles/27101185563676-Common-SCORM-errors-in-TalentLMS-explained-and-how-to-resolve-them"
+        },
+        {
+          "title": "Rustici Software: deciphering debug logs",
+          "url": "https://support.scorm.com/hc/en-us/articles/360000114973-Deciphering-Debug-Logs"
+        }
+      ]
+    },
+    {
+      "handle": "scorm-pop-up-blocked",
+      "target_query": "scorm pop up blocked",
+      "category": "SCORM troubleshooting",
+      "autocomplete_query": "scorm pop up blocked",
+      "returned_suggestions": [
+        "scorm pop up blocker safari",
+        "scorm package pop up blocked",
+        "how to unblock scorm package",
+        "popup windows are blocked stopping this scorm package from playing",
+        "what does it mean when it says pop up blocked"
+      ],
+      "exact_suggestion_returned": false,
+      "primary_references": [
+        {
+          "title": "Moodle: SCORM settings",
+          "url": "https://docs.moodle.org/502/en/SCORM_settings"
+        },
+        {
+          "title": "Canvas: import SCORM as an assignment",
+          "url": "https://community.instructure.com/en/instructure/kb/articles/660683-unknown"
+        }
+      ]
+    },
+    {
+      "handle": "scorm-quiz-reporting",
+      "target_query": "scorm quiz reporting",
+      "category": "Tracking and administration",
+      "autocomplete_query": "scorm quiz reporting",
+      "returned_suggestions": [],
+      "exact_suggestion_returned": false,
+      "primary_references": [
+        {
+          "title": "Rustici Software: run-time reference chart",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/run-time-reference/"
+        },
+        {
+          "title": "Rustici Software: SCORM 2004 developer overview",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/scorm-2004-overview-for-developers/"
+        }
+      ]
+    },
+    {
+      "handle": "scorm-score-not-reporting",
+      "target_query": "scorm score not reporting to lms",
+      "category": "SCORM troubleshooting",
+      "autocomplete_query": "scorm score not reporting to lms",
+      "returned_suggestions": [],
+      "exact_suggestion_returned": false,
+      "primary_references": [
+        {
+          "title": "Rustici Software: run-time reference chart",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/run-time-reference/"
+        },
+        {
+          "title": "Rustici Software: deciphering debug logs",
+          "url": "https://support.scorm.com/hc/en-us/articles/360000114973-Deciphering-Debug-Logs"
+        }
+      ]
+    },
+    {
+      "handle": "scorm-security-checklist",
+      "target_query": "scorm security",
+      "category": "Planning safety training",
+      "autocomplete_query": "scorm security",
+      "returned_suggestions": [
+        "security awareness training scorm",
+        "scorm security",
+        "scorm security awareness",
+        "scorm cyber security",
+        "scorm cyber security training",
+        "adaptive security scorm",
+        "what is scorm"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "Rustici Software: technical SCORM overview",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/"
+        },
+        {
+          "title": "Rustici Software: SCORM run-time environment",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/"
+        }
+      ]
+    },
+    {
+      "handle": "scorm-suspend-data-limit",
+      "target_query": "scorm suspend data limit",
+      "category": "SCORM troubleshooting",
+      "autocomplete_query": "scorm suspend data limit",
+      "returned_suggestions": [
+        "scorm suspend data limit"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "Rustici Software: run-time reference chart",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/run-time-reference/"
+        },
+        {
+          "title": "Moodle: SCORM FAQ",
+          "url": "https://docs.moodle.org/en/SCORM_FAQ"
+        }
+      ]
+    },
+    {
+      "handle": "scorm-time-tracking",
+      "target_query": "scorm time tracking",
+      "category": "Tracking and administration",
+      "autocomplete_query": "scorm time tracking",
+      "returned_suggestions": [],
+      "exact_suggestion_returned": false,
+      "primary_references": [
+        {
+          "title": "Rustici Software: run-time reference chart",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/run-time-reference/"
+        },
+        {
+          "title": "Rustici Software: SCORM run-time environment",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/"
+        }
+      ]
+    },
+    {
+      "handle": "scorm-video-not-playing",
+      "target_query": "scorm video not playing",
+      "category": "SCORM troubleshooting",
+      "autocomplete_query": "scorm video not playing",
+      "returned_suggestions": [
+        "scorm video not playing",
+        "scorm package not playing"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "TalentLMS: common SCORM errors",
+          "url": "https://help.talentlms.com/hc/en-us/articles/27101185563676-Common-SCORM-errors-in-TalentLMS-explained-and-how-to-resolve-them"
+        },
+        {
+          "title": "Docebo: uploading and managing SCORM training material",
+          "url": "https://help.docebo.com/hc/en-us/articles/360020128479-Uploading-and-managing-SCORM-as-training-material"
+        }
+      ]
+    },
+    {
+      "handle": "test-scorm-package-checklist",
+      "target_query": "scorm testing checklist",
+      "category": "Tracking and administration",
+      "autocomplete_query": "scorm testing checklist",
+      "returned_suggestions": [],
+      "exact_suggestion_returned": false,
+      "primary_references": [
+        {
+          "title": "Rustici Software: importing and testing content",
+          "url": "https://support.scorm.com/hc/en-us/articles/206163436-Getting-Started-Importing-and-Testing-Content"
+        },
+        {
+          "title": "Rustici Software: deciphering debug logs",
+          "url": "https://support.scorm.com/hc/en-us/articles/360000114973-Deciphering-Debug-Logs"
+        }
+      ]
+    },
+    {
+      "handle": "translate-scorm-courses",
+      "target_query": "translate scorm files",
+      "category": "Planning safety training",
+      "autocomplete_query": "translate scorm files",
+      "returned_suggestions": [
+        "translate scorm files",
+        "what is scorm format",
+        "what is scorm"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "Rustici Software: technical SCORM overview",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/"
+        },
+        {
+          "title": "W3C: how to meet WCAG 2.2",
+          "url": "https://www.w3.org/WAI/WCAG22/quickref/"
+        }
+      ]
+    },
+    {
+      "handle": "update-scorm-without-losing-progress",
+      "target_query": "update scorm package without losing progress",
+      "category": "Tracking and administration",
+      "autocomplete_query": "update scorm package without losing progress",
+      "returned_suggestions": [],
+      "exact_suggestion_returned": false,
+      "primary_references": [
+        {
+          "title": "LearnUpon: replace a SCORM or xAPI module",
+          "url": "https://support.learnupon.com/hc/en-us/articles/360017832638-Replace-a-SCORM-or-Tin-Can-xAPI-module-in-a-course"
+        },
+        {
+          "title": "Brightspace: import and manage SCORM",
+          "url": "https://community.d2l.com/brightspace/kb/articles/5387-add-a-scorm-or-xapi-package-to-the-content-tool"
+        }
+      ]
+    },
+    {
+      "handle": "use-scorm-in-wordpress",
+      "target_query": "wordpress scorm player",
+      "category": "Creating SCORM content",
+      "autocomplete_query": "wordpress scorm player",
+      "returned_suggestions": [
+        "wordpress scorm player",
+        "what is scorm player"
+      ],
+      "exact_suggestion_returned": true,
+      "primary_references": [
+        {
+          "title": "LearnDash: SCORM and xAPI",
+          "url": "https://www.learndash.com/support/docs/reporting/scorm-xapi/"
+        },
+        {
+          "title": "Rustici Software: technical SCORM overview",
+          "url": "https://scorm.com/scorm-explained/technical-scorm/"
+        }
+      ]
+    }
+  ]
+}

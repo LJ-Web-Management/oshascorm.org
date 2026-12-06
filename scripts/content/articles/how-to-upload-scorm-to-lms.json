@@ -1,0 +1,26 @@
+{
+  "handle": "how-to-upload-scorm-to-lms",
+  "title": "How to Upload a SCORM Package to an LMS",
+  "seo_description": "Upload a SCORM ZIP to your LMS, configure completion and scoring, and verify the learner record before assigning training.",
+  "category": "LMS upload guides",
+  "target_query": "how to upload scorm file to lms",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "how-to-upload-scorm-to-moodle",
+    "test-scorm-package-checklist",
+    "scorm-course-not-completing"
+  ],
+  "sources": [
+    {
+      "title": "Rustici Software: technical SCORM overview",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/"
+    },
+    {
+      "title": "Rustici Software: SCORM run-time environment",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/"
+    }
+  ],
+  "html": "<p>Upload the published SCORM ZIP through your LMS's SCORM or eLearning-content importer, then test it with a learner account. Adding the ZIP as a downloadable attachment will not establish the tracking connection that records completion and scores.</p>\n<h2>Before you upload</h2>\n<p>Ask your LMS administrator which SCORM versions and editions the installed player supports. Get the published delivery ZIP from the course author or supplier; a Storyline project, Captivate source file, or folder of videos is not the same deliverable. Keep the original ZIP and its version label in your course archive.</p>\n<p>Write down your intended result: for example, pass the final assessment at 80%, report the score, and allow learners to resume an unfinished attempt. That gives you something concrete to verify after import.</p>\n<h2>Upload and configure the course</h2>\n<ol><li>Create a draft course or a test activity with access limited to your test group.</li><li>Choose the LMS's SCORM package, eLearning module, or third-party course option.</li><li>Select the original ZIP and wait for both upload and import processing to finish.</li><li>Review the launch mode, completion mapping, passing threshold, attempts, and gradebook association.</li><li>Add learner instructions explaining how to exit the player and return to the LMS.</li><li>Save, enroll a test learner, and launch from that learner's course page.</li></ol>\n<h2>Verify the record, not just the player</h2>\n<p>Complete one passing attempt and one failing attempt with separate test registrations. Check the actual report for status, score, and time. Stop a third attempt midway, exit normally, and relaunch it to check resume behavior.</p>\n<p>An administrator preview can behave differently from an enrolled learner session. A success message during import only confirms that the LMS accepted the package; it does not prove that your completion policy works.</p>\n<h2>If the ZIP is rejected</h2>\n<p>Inspect a copy of the archive. A normal SCORM delivery package includes <code>imsmanifest.xml</code> at its root. An extra wrapper folder, an unsupported SCORM edition, a damaged download, or an upload-size limit can prevent import. Request a corrected export rather than renaming a non-SCORM ZIP.</p>\n<p>Before releasing safety training, also identify any workplace instruction or practical assessment that must sit alongside the online module. A working SCORM connection verifies delivery and reporting, not the adequacy of the employer's entire training program.</p>"
+}

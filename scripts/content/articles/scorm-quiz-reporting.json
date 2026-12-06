@@ -1,0 +1,26 @@
+{
+  "handle": "scorm-quiz-reporting",
+  "title": "What Quiz Results Can SCORM Report to an LMS?",
+  "seo_description": "Plan SCORM quiz reporting across overall score, pass status and question interactions, and verify what your LMS actually exposes.",
+  "category": "Tracking and administration",
+  "target_query": "scorm quiz reporting",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "scorm-score-not-reporting",
+    "scorm-completed-vs-passed",
+    "scorm-attempts-and-retakes"
+  ],
+  "sources": [
+    {
+      "title": "Rustici Software: run-time reference chart",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/run-time-reference/"
+    },
+    {
+      "title": "Rustici Software: SCORM 2004 developer overview",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/scorm-2004-overview-for-developers/"
+    }
+  ],
+  "html": "<p>SCORM can report an overall assessment result and, when the content sends them, details about question interactions. The report you see depends on both the authoring tool's output and the LMS's reporting interface. A promise of “SCORM support” alone does not guarantee a question-by-question manager report.</p>\n<h2>Define the evidence you need</h2>\n<p>Decide whether you need only a score and pass status or also question identifiers, learner responses, correct-response information, and timing. Avoid collecting more employee detail than the training process needs.</p>\n<p>For safety training, distinguish knowledge-check data from practical competence. A quiz can support the learning record without replacing required demonstrations, evaluations, or site-specific instruction.</p>\n<h2>Check the course output</h2>\n<p>Ask the author which assessment is tracked and which interactions are exported. Practice questions, custom JavaScript quizzes, and imported activities may report differently from standard graded questions in the same tool.</p>\n<p>SCORM versions differ in their data models. For example, SCORM 2004 adds interaction capabilities beyond SCORM 1.2. Confirm the exact fields your LMS can store and expose rather than choosing a format on the assumption that every possible field will appear in its reports.</p>\n<h2>Run a recognizable reporting test</h2>\n<ol><li>Create a short test attempt with deliberately varied correct and incorrect answers.</li><li>Submit the assessment and exit normally.</li><li>Compare the course's displayed score with the LMS result.</li><li>Open the detailed interaction report, if available, and match question identifiers and responses.</li><li>Export the report and check whether the same detail is retained in the export.</li><li>Repeat a retry to see how the system separates attempts.</li></ol>\n<p>Use synthetic learner details and non-sensitive answers while testing. Diagnostic exports can include more information than the manager-facing screen.</p>\n<h2>Make reporting usable</h2>\n<p>Give questions stable identifiers in your source workflow where possible. An unexplained identifier such as “Q17” is less useful months later unless it can be matched to the exact course version.</p>\n<p>Keep an assessment map and release identifier with the approved package. When questions change, preserve the meaning of old results rather than relabeling them as if learners answered the new version.</p>\n<p>If a required report is unavailable, ask whether the missing detail was never sent, was not stored, or is simply absent from the interface. Those are different problems with different solutions.</p>"
+}

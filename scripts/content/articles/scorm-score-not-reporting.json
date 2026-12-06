@@ -1,0 +1,26 @@
+{
+  "handle": "scorm-score-not-reporting",
+  "title": "SCORM Score Not Reporting to the LMS: Causes and Fixes",
+  "seo_description": "Trace missing or incorrect SCORM scores from quiz tracking through runtime fields, grade scaling, attempts and LMS reports.",
+  "category": "SCORM troubleshooting",
+  "target_query": "scorm score not reporting to lms",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "scorm-quiz-reporting",
+    "scorm-completed-vs-passed",
+    "scorm-attempts-and-retakes"
+  ],
+  "sources": [
+    {
+      "title": "Rustici Software: run-time reference chart",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/run-time-reference/"
+    },
+    {
+      "title": "Rustici Software: deciphering debug logs",
+      "url": "https://support.scorm.com/hc/en-us/articles/360000114973-Deciphering-Debug-Logs"
+    }
+  ],
+  "html": "<p>If a quiz shows a score inside the course but the LMS shows nothing or the wrong number, trace the result from the assessment to the LMS report. The visible results screen and the transmitted SCORM score are separate parts of the workflow.</p>\n<h2>Check the assessment selected for tracking</h2>\n<p>Confirm that the published course tracks the intended quiz or results object. In a course with practice questions and a final assessment, the wrong selection can produce a missing score or a result from the wrong activity.</p>\n<p>Test with an obvious value, such as two correct answers out of five. Write down the displayed percentage, reported SCORM values, and LMS grade. This makes scaling errors easier to recognize than testing only a perfect result.</p>\n<h2>Inspect what the package sends</h2>\n<p>SCORM 1.2 commonly reports the raw score through <code>cmi.core.score.raw</code>. SCORM 2004 has score fields including <code>cmi.score.scaled</code> and raw-score values. Use the reference for the selected version when interpreting the log.</p>\n<ol><li>Confirm the course initializes successfully.</li><li>Find the score writes following assessment submission.</li><li>Check their return values and any accompanying errors.</li><li>Confirm the relevant status is reported and the session is saved.</li><li>Compare those values with the LMS's registration or attempt detail.</li></ol>\n<p>If no score is sent, investigate authoring and publishing. If a score is sent successfully, investigate how the LMS stores, aggregates, or displays it.</p>\n<h2>Check grade scaling and attempts</h2>\n<p>A percentage may be converted into assignment points. A 60% package result on a 20-point assignment should be interpreted in that context rather than compared directly as the number 60.</p>\n<p>Review whether the LMS shows the first, latest, highest, or average attempt. A learner may see a new quiz result while the course report intentionally retains an earlier or better result. Test that policy with clearly different scores across attempts.</p>\n<h2>Verify failure and review behavior</h2>\n<p>Check a failed attempt as well as a pass. Then reopen a completed course and confirm that review does not unexpectedly erase or replace the approved score.</p>\n<p>Provide support the ZIP version, expected score, actual report value, attempt identifier, and relevant log lines. Do not reset a production learner's attempt merely to experiment; reproduce the problem with a dedicated test registration first.</p>"
+}

@@ -1,0 +1,26 @@
+{
+  "handle": "scorm-invalid-file-manifest-error",
+  "title": "Fix “Invalid SCORM File” and Missing Manifest Errors",
+  "seo_description": "Diagnose rejected SCORM ZIPs by checking the manifest location, archive integrity, export format, paths and upload limits.",
+  "category": "SCORM troubleshooting",
+  "target_query": "invalid scorm file imsmanifest.xml not found",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "how-to-upload-scorm-to-lms",
+    "reduce-scorm-file-size",
+    "convert-html-to-scorm"
+  ],
+  "sources": [
+    {
+      "title": "TalentLMS: common SCORM errors",
+      "url": "https://help.talentlms.com/hc/en-us/articles/27101185563676-Common-SCORM-errors-in-TalentLMS-explained-and-how-to-resolve-them"
+    },
+    {
+      "title": "Rustici Software: technical SCORM overview",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/"
+    }
+  ],
+  "html": "<p>An “invalid SCORM file” or “manifest not found” error usually means the LMS cannot recognize the uploaded archive as the package it expects. Start with the ZIP structure and export format before changing course-completion settings; those settings matter only after import succeeds.</p>\n<h2>Check the archive root</h2>\n<p>Open a copy of the ZIP in an archive viewer. In a normal SCORM delivery ZIP, <code>imsmanifest.xml</code> sits at the top level alongside the course files or asset folders. If the first item is an outer folder containing the entire course, the LMS may be looking one level above the manifest.</p>\n<p>Distinguish that packaging mistake from an outer delivery bundle intentionally containing several separate course ZIPs. In that case, extract the bundle and import each course package individually.</p>\n<h2>Verify what was exported</h2>\n<ol><li>Confirm the file is published LMS output rather than an editable project archive.</li><li>Check the SCORM version and edition against the LMS's documented support.</li><li>Test whether the ZIP can be opened completely without an archive error.</li><li>Inspect the manifest filename, XML validity, and referenced launch file.</li><li>Compare file paths and letter case with the files actually included.</li><li>Check the LMS's compressed-file and extracted-package size limits.</li></ol>\n<p>Do not rename an xAPI package, PDF, or ordinary web ZIP to make it look like SCORM. Re-export from the authoring tool in the required format.</p>\n<h2>Use a clean comparison</h2>\n<p>Upload a known-good sample in a restricted course. If that fails too, investigate permissions, LMS configuration, or platform limits. If only the problem package fails, test the unchanged ZIP in a separate SCORM testing environment and preserve its import diagnostics.</p>\n<p>For a damaged download, get a fresh copy from the supplier and compare file size or checksum where available. A download that completed in your browser can still be the wrong file, such as an HTML error page saved under a ZIP filename.</p>\n<h2>Repair at the source</h2>\n<p>For authored content, fix the manifest or publishing configuration in the source workflow and publish again to a clean directory. For purchased content, send the supplier the exact error, LMS name, requested SCORM format, and package release.</p>\n<p>Keep the rejected ZIP and diagnostic record until the corrected package is accepted and tested. Successful import should be followed by launch, completion, score, and resume checks before assigning the course.</p>"
+}

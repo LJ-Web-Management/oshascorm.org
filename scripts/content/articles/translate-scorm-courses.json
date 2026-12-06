@@ -1,0 +1,26 @@
+{
+  "handle": "translate-scorm-courses",
+  "title": "How to Translate a SCORM Course for Multilingual Learners",
+  "seo_description": "Plan SCORM translation from editable source, review terminology and media, and test each language version for completion and reporting.",
+  "category": "Planning safety training",
+  "target_query": "translate scorm files",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "scorm-course-licensing",
+    "scorm-accessibility-checklist",
+    "test-scorm-package-checklist"
+  ],
+  "sources": [
+    {
+      "title": "Rustici Software: technical SCORM overview",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/"
+    },
+    {
+      "title": "W3C: how to meet WCAG 2.2",
+      "url": "https://www.w3.org/WAI/WCAG22/quickref/"
+    }
+  ],
+  "html": "<p>Translate a SCORM course from its editable source whenever possible, then publish and test the localized delivery package. A published ZIP contains generated content and runtime files; changing visible text inside it can miss hidden labels, break scripts, or leave the assessment and media in the original language.</p>\n<h2>Confirm rights and source access</h2>\n<p>Ask the owner whether translation and modification are permitted and whether the source project or a supported localization export is available. Confirm who will maintain translations when the original course changes.</p>\n<p>Choose the delivery model deliberately: separate language packages or a tested multilingual course. Separate packages can simplify review and assignments, while an integrated language selector requires careful checking of saved state and reporting.</p>\n<h2>Prepare the translation scope</h2>\n<ul><li>Instructional text, navigation, buttons, and feedback.</li><li>Quiz questions, answer choices, and result messages.</li><li>Captions, transcripts, narration, and text embedded in images.</li><li>Downloadable documents, examples, and workplace terminology.</li><li>Accessibility labels and screen-reader descriptions.</li><li>Learner instructions in the surrounding LMS.</li></ul>\n<p>Use a qualified reviewer familiar with the subject and audience. For safety content, check hazard terminology and action instructions carefully; a fluent translation that changes the intended procedure can undermine the lesson.</p>\n<h2>Review layout and learning meaning</h2>\n<p>Allow for text expansion, different fonts, reading direction where applicable, and language-specific number or date conventions. Check that buttons remain readable and quiz answers are not clipped.</p>\n<p>Preserve the assessment's intended meaning and difficulty. Rewriting a question during translation can change what is being tested, so include a subject-matter review rather than treating it as a formatting task.</p>\n<h2>Publish and test each version</h2>\n<ol><li>Publish using the supported SCORM format and a traceable language/release identifier.</li><li>Import the package into a test course with the correct learner-language settings.</li><li>Test a pass, fail, partial exit, and resume.</li><li>Check captions, keyboard navigation, and representative mobile layouts.</li><li>Verify that reports identify the language and release clearly enough for administration.</li></ol>\n<p>Do not assume the English package's successful test covers the localized output. Longer text, different assets, and changed identifiers can introduce separate failures.</p>\n<p>Keep a translation change log aligned with the source release. When the underlying course changes, review all affected languages before marking the catalog current, and decide whether learners need a new assignment under your training policy.</p>"
+}

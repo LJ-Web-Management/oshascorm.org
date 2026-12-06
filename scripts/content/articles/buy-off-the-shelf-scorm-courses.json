@@ -1,0 +1,26 @@
+{
+  "handle": "buy-off-the-shelf-scorm-courses",
+  "title": "How to Buy Off-the-Shelf SCORM Courses for Your LMS",
+  "seo_description": "Evaluate ready-made SCORM training with a sample package, clear license terms, course-scope review and practical LMS acceptance checks.",
+  "category": "Planning safety training",
+  "target_query": "buy scorm courses",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "scorm-course-licensing",
+    "test-scorm-package-checklist",
+    "safety-training-lms-rollout"
+  ],
+  "sources": [
+    {
+      "title": "Rustici Software: technical SCORM overview",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/"
+    },
+    {
+      "title": "OSHA: training requirements and compliance guidance",
+      "url": "https://www.osha.gov/training/compliance"
+    }
+  ],
+  "html": "<p>Before buying off-the-shelf SCORM courses, verify content fit, license scope, and performance in your own LMS. A catalog title and SCORM logo cannot establish whether a course covers your workers' tasks or reports the results your training process needs.</p>\n<h2>Review the instructional scope</h2>\n<p>Compare the syllabus, audience, objectives, language, assessment, and revision date with the work being performed. Ask what is included and which site-specific instruction or practical evaluation the employer must add.</p>\n<p>For safety training, review claims about approvals, official cards, and compliance carefully. Confirm the applicable program or standard through its primary source rather than treating a completion certificate as proof of every requirement.</p>\n<h2>Request the delivery details</h2>\n<ul><li>Supported SCORM versions and editions.</li><li>Expected completion trigger, pass mark, and retry behavior.</li><li>Supported browsers, devices, and accessibility information.</li><li>File size and externally hosted dependencies.</li><li>Delivery schedule, update process, and support contact.</li><li>License term, learner count, hosting rights, and renewal terms.</li></ul>\n<p>If you need editable source or white-label changes, ask explicitly. A published ZIP does not necessarily include the authoring project or modification rights.</p>\n<h2>Test a sample before broad assignment</h2>\n<p>Import an authorized sample into a restricted LMS course. Verify pass, fail, resume, score, and manager reporting with a real test enrollment. Check media on the workplace network and the devices learners will use.</p>\n<p>Write down the results and any vendor-specific settings required. A sample that launches successfully but cannot produce your required report needs further evaluation before purchase.</p>\n<h2>Plan ownership and maintenance</h2>\n<p>Assign an internal owner for content review, license counts, technical support, and future updates. Keep the approved ZIP and version identifier with the purchase terms and acceptance evidence.</p>\n<p>Ask how the supplier announces material revisions and whether a replacement is compatible with unfinished attempts. Decide who reviews changes and who determines whether workers must take the revised content.</p>\n<h2>Build the complete rollout</h2>\n<p>Map the course to employee roles and required complementary activities. Prepare learner instructions, a support route, and a completion-report review. This turns a purchased file into an administered training program.</p>\n<p>You can <a href=\"/collections/all\">browse the SCORM safety course catalog</a> to compare topics, then confirm your LMS format and licensing needs before placing a bulk order.</p>"
+}

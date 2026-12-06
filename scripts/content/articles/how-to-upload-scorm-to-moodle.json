@@ -1,0 +1,26 @@
+{
+  "handle": "how-to-upload-scorm-to-moodle",
+  "title": "How to Upload a SCORM Package to Moodle",
+  "seo_description": "Add a SCORM activity in Moodle, choose grading and attempt settings, and test completion and resume with an enrolled learner.",
+  "category": "LMS upload guides",
+  "target_query": "how to upload scorm package in moodle",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "how-to-upload-scorm-to-lms",
+    "scorm-completed-vs-passed",
+    "scorm-course-not-saving-progress"
+  ],
+  "sources": [
+    {
+      "title": "Moodle: SCORM settings",
+      "url": "https://docs.moodle.org/502/en/SCORM_settings"
+    },
+    {
+      "title": "Moodle: SCORM FAQ",
+      "url": "https://docs.moodle.org/en/SCORM_FAQ"
+    }
+  ],
+  "html": "<p>In Moodle, add a <strong>SCORM package</strong> activity and upload the published ZIP in the Package area. Moodle's standard SCORM activity supports SCORM 1.2; do not assume that a SCORM 2004 export will work because it opens in another player.</p>\n<h2>Add the activity</h2>\n<ol><li>Open the destination course with permission to edit activities and turn editing on.</li><li>Choose Add an activity or resource, then SCORM package.</li><li>Give the activity a learner-facing name and explain the completion requirement in its description.</li><li>Upload the original SCORM ZIP in the Package section without extracting it first.</li><li>Review Appearance, Grade, Attempts management, and Activity completion settings before saving.</li></ol>\n<p>Names and available controls vary with Moodle version and site configuration. If SCORM is missing from the activity chooser, ask the site administrator whether the module is enabled and whether your role can create it.</p>\n<h2>Match Moodle's rules to the package</h2>\n<p>Determine whether the course reports a score, a status, or both. Set the grading method and activity-completion conditions to reflect those outputs. A score-based rule cannot work reliably if the package only reports that the learner finished viewing its lessons.</p>\n<p>Review attempt handling deliberately. Starting a new attempt can reset the learning state, while reopening the existing attempt should let an unfinished learner continue. Avoid changing these settings during a live cohort without first testing the consequences.</p>\n<h2>Run a learner test</h2>\n<p>Use an enrolled test account. Finish the assessment, exit through the course's own controls, and inspect the SCORM report as the teacher. Verify the activity-completion indicator separately from the reported SCORM status and grade. Those are related records, but they need not update under the same rule.</p>\n<p>Next, leave another attempt partway through the lesson and return to it. Record the slide or lesson reached, the status before exit, and the point offered on resume. Repeat on a device representative of your workers.</p>\n<h2>Resolve common Moodle import problems</h2>\n<p>A manifest error often means the ZIP contains an extra outer directory or is an authoring project rather than published content. A large-file error may come from the course upload limit, Moodle's site limit, or the web server. For unexplained completion results, compare the package's reported status with Moodle's grade and completion configuration before replacing the content.</p>"
+}

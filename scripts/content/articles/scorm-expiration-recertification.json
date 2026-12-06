@@ -1,0 +1,26 @@
+{
+  "handle": "scorm-expiration-recertification",
+  "title": "SCORM Course Expiration and Recertification: How to Set Them Up",
+  "seo_description": "Separate access expiry from training renewal, use recurring LMS assignments, and preserve prior SCORM completion records.",
+  "category": "Tracking and administration",
+  "target_query": "scorm course expiration recertification",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "scorm-attempts-and-retakes",
+    "scorm-course-certificates",
+    "safety-training-matrix-template"
+  ],
+  "sources": [
+    {
+      "title": "Rustici Software: attempt tracking in SCORM",
+      "url": "https://support.scorm.com/hc/en-us/articles/206166486-Attempt-Tracking-in-SCORM"
+    },
+    {
+      "title": "OSHA: training requirements and compliance guidance",
+      "url": "https://www.osha.gov/training/compliance"
+    }
+  ],
+  "html": "<p>SCORM does not define one universal annual-expiration switch. Access limits may come from the content license or delivery service, while retraining schedules and recurring assignments usually belong to your LMS and training policy. Keep those concepts separate when configuring a renewal program.</p>\n<h2>Define what expires</h2>\n<p>Access expiry means the learner can no longer open the content. A due date means the assignment is expected by a certain date. A certificate renewal date describes when new training evidence is needed under your policy. They can coincide, but they are not interchangeable.</p>\n<p>Identify the source of each interval: an applicable requirement, a contract, an employer policy, or a supplier's license term. Do not label every safety topic “annual” without checking the relevant requirement and retraining triggers.</p>\n<h2>Configure a new training cycle</h2>\n<ol><li>Keep the earlier completion and its course version as historical evidence.</li><li>Use the LMS's recurring assignment, recertification, or new-course-version workflow.</li><li>Set the next due date and reminder schedule according to the approved policy.</li><li>Decide whether the new cycle requires the current course release or a designated refresher.</li><li>Confirm that the content license covers the renewal period and learner population.</li><li>Test with a learner who already completed the previous cycle.</li></ol>\n<p>Deleting old attempts to make the dashboard look current removes evidence and can create confusing reports. Use a deliberate reset only where the LMS workflow requires it and your records process preserves the prior result.</p>\n<h2>Test edge cases</h2>\n<p>Check a worker whose previous completion is recent, one whose renewal is overdue, and one who transfers to a different role. Verify how the LMS calculates dates and which course each worker receives.</p>\n<p>Also check what happens if the content license ends during an unfinished attempt. The learner needs a clear support route, and administrators need to know whether a replacement assignment is necessary.</p>\n<h2>Keep reports meaningful</h2>\n<p>Show the prior completion date, current cycle, next due date, and status separately where possible. A learner who completed last year's course should not disappear from the historical report just because this year's assignment is pending.</p>\n<p>For safety programs, record practical or site-specific elements alongside the online module when required. A recurring SCORM assignment can organize delivery, but the renewal policy must still reflect the actual work and applicable training obligations.</p>"
+}

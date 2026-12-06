@@ -1,0 +1,26 @@
+{
+  "handle": "safety-training-matrix-template",
+  "title": "Safety Training Matrix Template for LMS Administrators",
+  "seo_description": "Build a role-based safety training matrix that connects hazards, online courses, practical requirements, evidence and renewal triggers.",
+  "category": "Planning safety training",
+  "target_query": "safety training matrix template",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "safety-training-lms-rollout",
+    "scorm-expiration-recertification",
+    "scorm-course-certificates"
+  ],
+  "sources": [
+    {
+      "title": "OSHA: training requirements and compliance guidance",
+      "url": "https://www.osha.gov/training/compliance"
+    },
+    {
+      "title": "OSHA: hands-on HAZWOPER training requirements",
+      "url": "https://www.osha.gov/laws-regs/standardinterpretations/2021-04-23-0"
+    }
+  ],
+  "html": "<p>A safety training matrix connects employee roles and tasks with required instruction, evidence, and retraining triggers. Build it from the work and applicable requirements first, then map suitable LMS courses to it. A matrix made only from available catalog titles can leave important workplace activities uncovered.</p>\n<h2>Start with a blank structure</h2>\n<p>Use one row for each role, task, and training requirement combination. A worker who performs several tasks may need several rows. Include a responsible owner so unanswered scope questions do not become automatic course assignments.</p>\n<div class=\"table-scroll\"><table><caption>Training matrix fields to copy into your planning sheet</caption><thead><tr><th>Field</th><th>What to record</th></tr></thead><tbody><tr><td>Role and task</td><td>Who performs which work</td></tr><tr><td>Hazard or requirement</td><td>Source and applicability decision</td></tr><tr><td>Online component</td><td>Course title, release and LMS identifier</td></tr><tr><td>Additional instruction</td><td>Site-specific, hands-on or supervised elements</td></tr><tr><td>Evidence</td><td>Assessment, completion and practical sign-off records</td></tr><tr><td>Timing</td><td>Initial assignment and verified renewal or retraining trigger</td></tr><tr><td>Owner</td><td>Person responsible for review and approval</td></tr></tbody></table></div>\n<p><a href=\"/downloads/safety-training-matrix.csv\" download>Download the blank training matrix CSV</a> to adapt in your spreadsheet software. It contains planning fields, not a preselected list of legal requirements.</p>\n<h2>Populate it from real work</h2>\n<ol><li>List roles, locations, equipment, substances, and tasks with the responsible supervisors.</li><li>Identify applicable federal, state-plan, contractual, and employer requirements.</li><li>Have a qualified owner confirm the scope and timing for each requirement.</li><li>Select online content that covers the relevant instructional portion.</li><li>Assign any additional practical or site-specific activity and its assessor.</li><li>Define where the combined evidence will be retained.</li></ol>\n<p>For example, a HAZWOPER row needs more thought than selecting a course duration. The applicable worker category and required practical or field components must be addressed. OSHA's interpretation explains why computer-based instruction alone is insufficient for initial HAZWOPER training.</p>\n<h2>Translate the matrix into LMS rules</h2>\n<p>Map approved rows to learner groups, learning paths, assessments, and reminders. Keep completion, assessment success, and practical approval distinguishable in reports. Avoid setting a universal annual interval simply because the LMS makes that easy.</p>\n<h2>Review changes and exceptions</h2>\n<p>Update the matrix when tasks, hazards, equipment, responsibilities, or applicable requirements change. Track overdue work and approved exceptions with an owner and reason.</p>\n<p>Preserve earlier versions of the matrix so you can explain why a worker received a particular assignment at a particular time. Review it alongside course updates; a new content release should prompt a scope check rather than an automatic assumption that every existing training assignment remains adequate.</p>"
+}

@@ -1,0 +1,26 @@
+{
+  "handle": "use-scorm-in-wordpress",
+  "title": "How to Use SCORM Courses in WordPress",
+  "seo_description": "Deliver SCORM through a WordPress LMS integration with a real runtime player, learner identity and tested completion reporting.",
+  "category": "Creating SCORM content",
+  "target_query": "wordpress scorm player",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "choose-scorm-compatible-lms",
+    "scorm-security-checklist",
+    "test-scorm-package-checklist"
+  ],
+  "sources": [
+    {
+      "title": "LearnDash: SCORM and xAPI",
+      "url": "https://www.learndash.com/support/docs/reporting/scorm-xapi/"
+    },
+    {
+      "title": "Rustici Software: technical SCORM overview",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/"
+    }
+  ],
+  "html": "<p>To deliver tracked SCORM learning in WordPress, use an LMS integration or player that explicitly supports SCORM. Uploading the ZIP to the Media Library or embedding extracted HTML does not by itself create per-learner progress and assessment records.</p>\n<h2>Check the complete plugin combination</h2>\n<p>A WordPress LMS and a SCORM player may be separate components. For example, LearnDash documents third-party options for SCORM and xAPI rather than treating every uploaded ZIP as native course content.</p>\n<p>Confirm compatibility across the LMS plugin, SCORM integration, WordPress version, hosting environment, and supported SCORM edition. Ask whether the integration stores results locally or sends them to an external learning record service.</p>\n<h2>Build a restricted test course</h2>\n<ol><li>Install and configure the chosen integration using its current vendor instructions.</li><li>Create a test course with access limited to test accounts.</li><li>Import the published SCORM ZIP through the integration's importer.</li><li>Add the resulting module to the course or lesson using the supported block, shortcode, or lesson tool.</li><li>Configure how the SCORM result affects course completion and certificates.</li><li>Enroll a normal user and run the complete learner journey.</li></ol>\n<p>Use a staging environment when plugin installation or configuration could affect an existing training site. Keep a working backup and a record of the tested component versions.</p>\n<h2>Verify access and tracking</h2>\n<p>Test a pass, a fail, an interrupted session, and a resume. Check whether the integration's report and the WordPress LMS completion indicator agree. Where a certificate depends on a passing result, confirm that a failed or merely opened module cannot trigger it.</p>\n<p>Also test the course's direct asset URL in a signed-out session. Restricting the lesson page does not necessarily restrict every generated media and HTML file. Use the integration's supported protection mechanism and verify its effect.</p>\n<h2>Plan maintenance</h2>\n<p>Exclude authenticated learning sessions from inappropriate page caching according to the plugin vendor's guidance. Test after updates to the LMS, player, theme, and security plugins because each may affect scripts, cookies, or launch behavior.</p>\n<p>Archive original SCORM ZIPs and exported learning records outside the plugin's database. Before replacing a course, verify how the integration handles existing resume state and completed registrations. A dependable WordPress delivery system needs a maintenance process as well as a working first upload.</p>"
+}

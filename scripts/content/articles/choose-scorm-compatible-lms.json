@@ -1,0 +1,26 @@
+{
+  "handle": "choose-scorm-compatible-lms",
+  "title": "How to Choose a SCORM-Compatible LMS",
+  "seo_description": "Evaluate SCORM LMS support using real packages, required reports, version compatibility, update behavior and employee access needs.",
+  "category": "Planning safety training",
+  "target_query": "scorm lms platforms",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "test-scorm-package-checklist",
+    "migrate-scorm-between-lms",
+    "buy-off-the-shelf-scorm-courses"
+  ],
+  "sources": [
+    {
+      "title": "Rustici Software: technical SCORM overview",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/"
+    },
+    {
+      "title": "Rustici Software: SCORM run-time environment",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/"
+    }
+  ],
+  "html": "<p>Choose a SCORM-compatible LMS by testing the courses and reporting workflows you actually need. A feature list saying “supports SCORM” is a starting point. Ask which versions and editions are supported, what learner data is exposed, and how the player handles attempts and course updates.</p>\n<h2>Define the learning workload</h2>\n<p>List your course types: short reference modules, long assessments, video-heavy lessons, branching simulations, and multilingual content. Identify the devices and workplace networks learners will use.</p>\n<p>For safety training, also list the records held outside SCORM, such as supervisor evaluations or practical demonstrations. The LMS should make those requirements manageable alongside the online component.</p>\n<h2>Ask specific compatibility questions</h2>\n<ul><li>Which SCORM versions and editions can the installed player import and run?</li><li>What compressed, extracted, and individual-file size limits apply?</li><li>Can reports distinguish completion, success, score, and individual attempts?</li><li>Are question interactions available in the interface and exports?</li><li>What happens to unfinished progress when a package is replaced?</li><li>Can the organization export original content and historical records when leaving?</li></ul>\n<p>Ask for current documentation and a test environment. Avoid relying on an answer about a different product tier or optional integration that is not part of your proposed setup.</p>\n<h2>Run a representative pilot</h2>\n<p>Use a course you already own or an authorized supplier sample. Test a pass, a fail, a long partial session, a resume, and a deliberate new attempt. Check manager reports and exports, not only the player screen.</p>\n<p>Then test an update using a new release and review the behavior of fresh, unfinished, and completed registrations. If the LMS uses shared objects, check where a replacement propagates.</p>\n<h2>Evaluate administration and access</h2>\n<p>Verify enrollment, single sign-on if required, role-based reporting, recurring assignments, and certificate rules. Ask how contractors or workers without company email receive identities without sharing one account.</p>\n<p>Include accessibility and mobile checks in the pilot. A player can technically run a package while making its navigation difficult for part of the workforce.</p>\n<h2>Keep the decision evidence</h2>\n<p>Record the tested configuration, package versions, outcomes, and unresolved gaps. Compare vendors against the same cases so the decision reflects observable behavior. A slightly longer pilot is cheaper than discovering after rollout that your assessment result cannot be reported or your renewal records cannot be retained.</p>"
+}

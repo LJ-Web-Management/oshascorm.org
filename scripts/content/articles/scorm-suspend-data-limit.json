@@ -1,0 +1,26 @@
+{
+  "handle": "scorm-suspend-data-limit",
+  "title": "SCORM Suspend Data Limits and Resume Problems",
+  "seo_description": "Understand SCORM 1.2 and 2004 suspend-data allowances, how to detect failed state saves, and which remedies to test.",
+  "category": "SCORM troubleshooting",
+  "target_query": "scorm suspend data limit",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "scorm-course-not-saving-progress",
+    "publish-storyline-scorm",
+    "scorm-debug-log-guide"
+  ],
+  "sources": [
+    {
+      "title": "Rustici Software: run-time reference chart",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/run-time-reference/"
+    },
+    {
+      "title": "Moodle: SCORM FAQ",
+      "url": "https://docs.moodle.org/en/SCORM_FAQ"
+    }
+  ],
+  "html": "<p>SCORM suspend data stores information a course needs when a learner returns, such as completed interactions or internal variables. If the state grows beyond what the package and LMS can handle, the learner may return to an earlier point, lose answers, or restart despite an otherwise successful launch.</p>\n<h2>Know the version-specific allowance</h2>\n<p>The standard minimum supported sizes differ: SCORM 1.2 provides 4,096 characters; SCORM 2004 2nd Edition provides 4,000; and SCORM 2004 3rd and 4th Editions provide 64,000. Some players accept more, but content that relies on a private extension is less portable.</p>\n<p>Do not confuse suspend-data size with ZIP size. Compressing video can shrink an upload without reducing the serialized learning state saved during an attempt.</p>\n<h2>Look for evidence of the limit</h2>\n<ol><li>Reproduce the issue late in a course using a test registration.</li><li>Capture a runtime log and locate writes to <code>cmi.suspend_data</code>.</li><li>Check the state length and the API result, including errors or truncation symptoms.</li><li>Exit normally and inspect the state returned on the next launch.</li><li>Compare the failing attempt with a shorter attempt that resumes successfully.</li></ol>\n<p>Treat the data as course-owned state. It may be compressed or encoded, so manually removing characters can make it unreadable. Logs can contain learner information; handle them through your normal support process.</p>\n<h2>Choose a remedy the LMS supports</h2>\n<p>If the LMS supports an appropriate SCORM 2004 edition, republishing may offer a larger allowance. Test the new format fully, including status mapping and scores. Moodle's standard SCORM activity, for example, should not be assumed to support SCORM 2004 merely because the authoring tool offers it.</p>\n<p>When 1.2 is required, work with the author to reduce unnecessary saved state, simplify variable-heavy interactions, or split the course into manageable modules. Do not discard assessment evidence simply to make the state smaller.</p>\n<h2>Plan the transition</h2>\n<p>A newly published package may not understand state saved by the old release. Validate fresh, partially completed, and completed registrations before replacement. For a major restructuring, a new course version with preserved historical records can be clearer than forcing old state into the new design.</p>\n<p>After the change, repeat the long-session resume test. A successful opening-slide bookmark test alone does not demonstrate that the original limit has been resolved.</p>"
+}

@@ -1,0 +1,26 @@
+{
+  "handle": "convert-mp4-to-scorm",
+  "title": "How to Convert an MP4 Video to SCORM",
+  "seo_description": "Turn a video into tracked SCORM learning with a player, a clear viewing or quiz rule, and tested completion reporting.",
+  "category": "Creating SCORM content",
+  "target_query": "convert mp4 to scorm",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "scorm-video-not-playing",
+    "reduce-scorm-file-size",
+    "scorm-completed-vs-passed"
+  ],
+  "sources": [
+    {
+      "title": "Rustici Software: technical SCORM overview",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/"
+    },
+    {
+      "title": "Rustici Software: SCORM run-time environment",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/"
+    }
+  ],
+  "html": "<p>To convert an MP4 to SCORM, place the video in a SCORM-capable authoring tool or video wrapper, define how completion is earned, and publish an LMS ZIP. The video remains a media asset; the surrounding course supplies the learning interface and tracking logic.</p>\n<h2>Decide what “watched” should mean</h2>\n<p>Choose a rule your training policy can explain: reach the end, view a specified proportion, or pass a follow-up quiz. Check how the tool treats seeking, playback speed, revisiting the lesson, and resuming after exit.</p>\n<p>Reaching a playback threshold shows a recorded interaction with the video. It does not demonstrate practical competence. Where the subject needs demonstration or supervised practice, plan that separately.</p>\n<h2>Build the video lesson</h2>\n<ol><li>Prepare an appropriately compressed video and accurate captions.</li><li>Import the MP4 into the authoring tool and add a transcript or equivalent supporting content.</li><li>Set player controls and the completion rule.</li><li>Add knowledge checks if you need evidence beyond playback.</li><li>Select the SCORM version supported by the LMS and publish the ZIP.</li><li>Import the ZIP into a restricted test course.</li></ol>\n<p>An ordinary ZIP containing only the MP4 is not a tracked SCORM package. If the LMS already supports native video tracking that meets your needs, compare that simpler workflow before adding a wrapper.</p>\n<h2>Test seeking, resume, and mobile playback</h2>\n<p>Play part of the lesson, exit, and relaunch. Check whether both the video position and the LMS status are preserved. Then test seeking directly to the end: it should produce the result intended by your completion policy.</p>\n<p>On a phone, check captions, landscape and portrait layouts, and the route back to the LMS. Test on the connection workers use, especially if the package includes a large video rather than a streamed resource.</p>\n<h2>Manage size and hosting</h2>\n<p>Optimize the source media before publishing. Repeatedly recompressing the ZIP usually does little for an already compressed MP4. If using an externally hosted video, confirm access controls, playback permissions, and availability on the workplace network.</p>\n<p>Finally, inspect the LMS report after a genuine learner attempt. Confirm the status and any score you expect. A working play button is only the first part of acceptance; the lesson also needs to save the result you intend to use.</p>"
+}

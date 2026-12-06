@@ -1,0 +1,26 @@
+{
+  "handle": "host-scorm-on-sharepoint",
+  "title": "Can You Host SCORM Packages on SharePoint?",
+  "seo_description": "Understand the difference between storing a SCORM ZIP in SharePoint and delivering a tracked course through an LMS integration.",
+  "category": "Creating SCORM content",
+  "target_query": "sharepoint scorm player",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "how-to-open-scorm-file",
+    "choose-scorm-compatible-lms",
+    "scorm-security-checklist"
+  ],
+  "sources": [
+    {
+      "title": "Rustici Software: technical SCORM overview",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/"
+    },
+    {
+      "title": "Rustici Software: SCORM run-time environment",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/"
+    }
+  ],
+  "html": "<p>Storing a SCORM ZIP in a SharePoint document library is different from delivering it through a SCORM player. The library can hold the file, but tracked learning also needs a launch session, a runtime API, and a system that saves each learner's results.</p>\n<h2>Separate file storage from course delivery</h2>\n<p>First define the outcome. If employees only need to download a package for another LMS, a controlled document library may be appropriate. If they need to take the course and produce completion records, plan a learning-delivery integration.</p>\n<p>Extracting the ZIP and linking to its HTML launch page does not supply a SCORM runtime. It may also conflict with your organization's SharePoint scripting or file-serving controls. Do not relax tenant-wide security settings simply to make an extracted course load.</p>\n<h2>Evaluate a supported architecture</h2>\n<ul><li>Use an LMS with a supported SharePoint or Microsoft 365 integration.</li><li>Link authenticated users from SharePoint to an external course player that maintains learner registrations.</li><li>Use a vetted SharePoint learning solution that explicitly supports your SCORM version and required reports.</li></ul>\n<p>Ask the solution provider where course files live, where learner data is stored, how identity is mapped, and what happens when a user follows a direct course link outside SharePoint.</p>\n<h2>Test more than the launch</h2>\n<ol><li>Sign in as an ordinary employee with the intended access permissions.</li><li>Open the course from its SharePoint entry point.</li><li>Confirm that the player recognizes the learner and records a unique registration.</li><li>Finish a known assessment and inspect the reporting system.</li><li>Exit an incomplete attempt and return through SharePoint to verify resume.</li><li>Test access after the learner is removed from the authorized group.</li></ol>\n<p>A visible course page is not evidence that the identity, licensing, or reporting integration works. Verify each of those behaviors with the team that owns the learning records.</p>\n<h2>Choose the record of truth</h2>\n<p>Decide which system holds the official completion record before release. A page-view count, a SharePoint file-open event, and a passed assessment describe different events. Document the source of the report used for safety-training administration, along with the course version and any practical evaluation that must be recorded elsewhere.</p>"
+}

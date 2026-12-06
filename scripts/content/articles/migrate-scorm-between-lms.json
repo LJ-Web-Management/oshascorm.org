@@ -1,0 +1,26 @@
+{
+  "handle": "migrate-scorm-between-lms",
+  "title": "How to Move SCORM Courses to a New LMS",
+  "seo_description": "Migrate published SCORM packages and learner records as separate workstreams, validate status mapping, and plan a clear cutover.",
+  "category": "Tracking and administration",
+  "target_query": "move scorm courses to new lms",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "choose-scorm-compatible-lms",
+    "test-scorm-package-checklist",
+    "update-scorm-without-losing-progress"
+  ],
+  "sources": [
+    {
+      "title": "Rustici Software: technical SCORM overview",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/"
+    },
+    {
+      "title": "Rustici Software: attempt tracking in SCORM",
+      "url": "https://support.scorm.com/hc/en-us/articles/206166486-Attempt-Tracking-in-SCORM"
+    }
+  ],
+  "html": "<p>Moving a SCORM ZIP to a new LMS does not automatically move its learners, completion history, or unfinished attempts. Treat content migration and record migration as separate tasks, then verify how they reconnect in the destination system.</p>\n<h2>Inventory the content and rights</h2>\n<p>Collect the original delivery ZIPs, release identifiers, SCORM versions, supported-device notes, and license terms. Confirm that the license permits hosting in the new LMS and any temporary overlap during cutover.</p>\n<p>Do not assume every LMS lets you download an untouched copy of an imported package. Use your controlled release archive or request the original deliverable from the supplier.</p>\n<h2>Map records separately</h2>\n<p>Identify the learner ID, course ID, version, completion date, assessment result, and renewal dates you need to retain. Define how each old status maps to the new LMS's terminology.</p>\n<p>For unfinished attempts, ask whether both systems support transferring compatible runtime state. Even if both support SCORM, there is no general promise that one system's registration and resume state can be imported directly into the other.</p>\n<h2>Pilot the destination</h2>\n<ol><li>Import representative packages, including long courses and scored assessments.</li><li>Test launch, pass, fail, exit, resume, and post-completion review.</li><li>Import a small approved set of historical records using the destination's supported tools.</li><li>Compare source and destination reports for counts, dates, scores, and status meanings.</li><li>Check certificates, learning paths, recurring assignments, and manager access.</li><li>Confirm that archived evidence remains accessible if a detail cannot be migrated.</li></ol>\n<p>Use test records for the first technical checks, then validate any real-record pilot through your organization's normal access and privacy process.</p>\n<h2>Plan the cutover</h2>\n<p>Set a clear stop date for new starts in the old LMS and a plan for learners already in progress. Some organizations allow a finishing window; others create a documented restart in the new system. Choose based on technical capability and training needs rather than assuming progress will follow the ZIP.</p>\n<p>Preserve the old records in a readable format before retiring the previous platform. Keep a reconciliation report showing what moved, what stayed archived, and any exceptions.</p>\n<p>After cutover, monitor new completions and upcoming renewals. A course that launches successfully can still have an incorrect passing rule or renewal schedule, so verify the administrative outcomes as well as the media.</p>"
+}

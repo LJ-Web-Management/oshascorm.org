@@ -1,0 +1,26 @@
+{
+  "handle": "convert-pdf-to-scorm",
+  "title": "How to Convert a PDF to a SCORM Course",
+  "seo_description": "Build tracked learning around a PDF with accessible content, a completion rule and optional assessment, then publish a SCORM ZIP.",
+  "category": "Creating SCORM content",
+  "target_query": "pdf scorm converter",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "how-to-create-scorm-package",
+    "scorm-accessibility-checklist",
+    "scorm-quiz-reporting"
+  ],
+  "sources": [
+    {
+      "title": "Rustici Software: technical SCORM overview",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/"
+    },
+    {
+      "title": "W3C: how to meet WCAG 2.2",
+      "url": "https://www.w3.org/WAI/WCAG22/quickref/"
+    }
+  ],
+  "html": "<p>Converting a PDF to SCORM usually means placing the document inside a course that communicates with an LMS. A wrapper can record a defined completion action, but it does not automatically turn the PDF into interactive instruction or prove that the learner understood every page.</p>\n<h2>Choose a document or a learning module</h2>\n<p>If the PDF is simply a reference file, your LMS's native document activity may be sufficient. Use SCORM when you need a portable module with a deliberate sequence, assessment, or tracking behavior across LMS platforms.</p>\n<p>For a scanned or visually dense document, consider rebuilding the key instruction as structured course content. Pages rendered as pictures are hard to read on small screens and may be inaccessible to a screen reader.</p>\n<h2>Create the package</h2>\n<ol><li>Review the document's reading order, headings, text alternatives, and links.</li><li>Import it into an authoring tool that supports the required SCORM version, or rebuild its essential content there.</li><li>Add clear navigation and explain what the learner must do to finish.</li><li>Choose a completion trigger, such as an acknowledgment after review or a scored assessment.</li><li>Publish an LMS ZIP and archive the source PDF with the course project.</li></ol>\n<p>Avoid relying on elapsed time alone as proof of reading. A learner can leave the window open without reviewing the material, while another may understand it quickly using assistive technology.</p>\n<h2>Test the actual viewing experience</h2>\n<p>Open the module through an enrolled learner account. Check zoom, text selection, keyboard navigation, downloading where permitted, and returning from the document viewer to the course. Repeat on the smallest supported device.</p>\n<p>Then perform the completion action and inspect the LMS record. If the package contains a quiz, test both pass and fail outcomes. If it contains an acknowledgment, make sure the record describes acknowledgment rather than implying an assessment of competence.</p>\n<h2>Keep policy versions traceable</h2>\n<p>For a policy document, include a visible revision identifier and effective date. Save the exact PDF used in each published release so you can identify what a learner acknowledged.</p>\n<p>When a policy changes, decide whether the change requires a new assignment rather than silently replacing the document inside an already completed module. Preserve earlier completion records and test how an unfinished learner is handled when the content changes.</p>"
+}

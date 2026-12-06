@@ -1,0 +1,22 @@
+{
+  "handle": "how-to-upload-scorm-to-blackboard",
+  "title": "How to Upload a SCORM Package to Blackboard",
+  "seo_description": "Import SCORM content into Blackboard, review grading and availability, and validate attempts before making it visible to learners.",
+  "category": "LMS upload guides",
+  "target_query": "how to upload scorm to blackboard",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "test-scorm-package-checklist",
+    "scorm-quiz-reporting",
+    "scorm-attempts-and-retakes"
+  ],
+  "sources": [
+    {
+      "title": "Blackboard: SCORM packages",
+      "url": "https://help.anthology.com/blackboard/instructor/en/course-and-content-management/add-content/scorm-packages.html"
+    }
+  ],
+  "html": "<p>Add a SCORM package through Blackboard's course-content tools, then review its grading and player settings before releasing it. The exact controls depend on the course view and your institution's enabled tools, so first confirm whether your course uses Ultra or Original.</p>\n<h2>Prepare a test import</h2>\n<p>Keep the supplier's published ZIP intact. Record its version and expected passing rule, and create a hidden test item in the destination course. Avoid replacing a live item while learners are actively using it.</p>\n<p>For Ultra, use the plus menu in Course Content and choose the creation option for a SCORM package, then upload the ZIP. In Original, the equivalent workflow is available through the content area's Build Content tools when the SCORM option is enabled. Your institutional administrator can confirm the supported path for your course.</p>\n<h2>Review settings after processing</h2>\n<ol><li>Check the package title and learner instructions.</li><li>Confirm whether the item creates a gradebook column and how the package score maps to points.</li><li>Review availability, due dates, and any release conditions.</li><li>Inspect attempts and score handling, including whether a later attempt can replace an earlier result.</li><li>Choose the supported launch presentation and test it on the browsers your learners use.</li></ol>\n<p>Do not infer completion from a content item's visibility or from a successful upload. The package still needs to communicate the result expected by Blackboard's grading configuration.</p>\n<h2>Test the complete learner journey</h2>\n<p>Enroll a test learner using your institution's approved procedure. Launch from the content page, complete the course, and check the gradebook and attempt details. Try a passing score and a failing score using separate test attempts. Then test exiting halfway through and returning to the same attempt.</p>\n<p>If your course contains multiple learning objects, inspect the overall package result as well as individual object results. An individual quiz can show a score while the package's overall completion remains unfinished.</p>\n<h2>Keep a record of the configuration</h2>\n<p>Save the ZIP version, grading choices, launch mode, and test outcomes with the course release notes. This is particularly helpful when converting a course between Blackboard views or copying it to a new term. Recheck the imported SCORM item after conversion: content availability, gradebook behavior, and learner records should be verified in the new course rather than assumed to carry over unchanged.</p>"
+}

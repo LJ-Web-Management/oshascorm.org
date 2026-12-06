@@ -1,0 +1,26 @@
+{
+  "handle": "scorm-attempts-and-retakes",
+  "title": "How SCORM Attempts, Retries and Retakes Work",
+  "seo_description": "Distinguish quiz retries from LMS attempts, choose a score policy, and test resume and recertification without erasing history.",
+  "category": "Tracking and administration",
+  "target_query": "scorm attempts retakes",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "scorm-course-not-saving-progress",
+    "scorm-score-not-reporting",
+    "scorm-expiration-recertification"
+  ],
+  "sources": [
+    {
+      "title": "Rustici Software: attempt tracking in SCORM",
+      "url": "https://support.scorm.com/hc/en-us/articles/206166486-Attempt-Tracking-in-SCORM"
+    },
+    {
+      "title": "LearnUpon: add SCORM content to modules",
+      "url": "https://support.learnupon.com/hc/en-us/articles/360002470137-Add-SCORM-content-to-modules"
+    }
+  ],
+  "html": "<p>A quiz retry inside a course and a new LMS attempt are not necessarily the same event. An internal retry may reuse the current registration, while a new LMS attempt can reset the runtime data. Understanding that distinction prevents accidental progress loss and confusing assessment reports.</p>\n<h2>Define three different actions</h2>\n<ul><li><strong>Resume:</strong> continue unfinished work using the existing saved state.</li><li><strong>Retry:</strong> answer the assessment again under the course's retry rules.</li><li><strong>Retake:</strong> begin a new training attempt, often for a new assignment or renewal cycle.</li></ul>\n<p>Your LMS may use different labels. Document the intended behavior behind the label, especially if a learner-facing button offers “start again.”</p>\n<h2>Choose the score policy</h2>\n<p>Decide how many attempts are allowed and whether the recorded result should be the latest, highest, first, or another supported calculation. The authoring tool and LMS can each impose limits, so check both.</p>\n<p>For example, a course may allow unlimited internal retries while the LMS permits only one registration attempt. That can be intentional, but managers should understand which assessment result ends up in the report.</p>\n<h2>Test a full attempt sequence</h2>\n<ol><li>Start a test registration, leave it unfinished, and return to verify resume.</li><li>Fail an assessment and use the course's internal retry option.</li><li>Pass the retry and inspect the score and status in the LMS.</li><li>Reopen the completed course and check whether it enters review or permits a new attempt.</li><li>Start a deliberate new LMS attempt and inspect what happens to the earlier record.</li></ol>\n<p>Use clearly different scores at each stage. This exposes a hidden “highest score” or “latest score” policy more reliably than repeated perfect scores.</p>\n<h2>Preserve historical evidence</h2>\n<p>Do not reset completed production attempts simply to create a fresh annual assignment. Use the LMS's supported recurring-assignment or new-version workflow and retain prior completions according to your record policy.</p>\n<p>When supporting an affected learner, reproduce the issue with a test account before changing their attempt. Record any administrative reset, the reason, and the evidence retained.</p>\n<p>Finally, align certificate and learning-path rules with the selected policy. A failed first attempt followed by a passing retry should produce the outcome your organization deliberately chose, not whichever field happened to update last.</p>"
+}

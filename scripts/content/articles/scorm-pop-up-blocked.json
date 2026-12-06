@@ -1,0 +1,26 @@
+{
+  "handle": "scorm-pop-up-blocked",
+  "title": "SCORM Pop-Up Blocked: How to Restore Course Launch",
+  "seo_description": "Resolve blocked SCORM launch windows with a site-specific browser setting or supported LMS launch mode, then verify tracking.",
+  "category": "SCORM troubleshooting",
+  "target_query": "scorm pop up blocked",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "scorm-not-loading-blank-screen",
+    "scorm-api-not-found",
+    "scorm-mobile-not-working"
+  ],
+  "sources": [
+    {
+      "title": "Moodle: SCORM settings",
+      "url": "https://docs.moodle.org/502/en/SCORM_settings"
+    },
+    {
+      "title": "Canvas: import SCORM as an assignment",
+      "url": "https://community.instructure.com/en/instructure/kb/articles/660683-unknown"
+    }
+  ],
+  "html": "<p>A blocked SCORM pop-up can make a course appear unresponsive after the learner selects Launch. Look for a blocked-window indicator in the browser and confirm whether the LMS is configured to open the course in a new window. The fix should be specific to the training site and its supported launch workflow.</p>\n<h2>Confirm a window was actually blocked</h2>\n<p>Record what happens after a single launch click. A visible blocked-pop-up icon or browser message is useful evidence. An empty new tab or a course frame that never loads may be a different problem, such as a failed launch URL or script error.</p>\n<p>Avoid repeatedly clicking Launch. Multiple windows can create confusing concurrent sessions or cause learners to work in an older attempt window.</p>\n<h2>Restore the intended launch</h2>\n<ol><li>Close duplicate course windows while preserving any active work according to the LMS instructions.</li><li>If the browser shows a blocked-window message, allow pop-ups for the LMS site through its site-specific controls.</li><li>Return to the course enrollment and launch again from the LMS.</li><li>If your organization manages browser settings, ask IT to apply the appropriate training-site exception.</li><li>Where the LMS and package support it, test an in-page launch mode as an alternative.</li></ol>\n<p>Do not disable pop-up protection globally. Also avoid treating an arbitrary direct link to the extracted course as a replacement for the LMS launch session.</p>\n<h2>Check authentication and mobile behavior</h2>\n<p>If the new window opens a sign-in page or loops back to the course list, capture the route and ask the administrator to inspect the identity flow. Allowing a pop-up alone will not repair an expired session or an unsupported cross-site authentication path.</p>\n<p>On mobile, a player may open in a new tab rather than a desktop-style window. Test how the learner returns to the course list and whether the LMS app provides a supported external-browser option.</p>\n<h2>Verify the result after launch</h2>\n<p>Complete a short test attempt, exit through the course controls, and inspect the LMS record. Confirm that the score and completion are saved, then test a partial exit and resume.</p>\n<p>Give learners brief site-specific launch instructions and a support contact. Include the browser and exact blocked-window message in support reports. If the same package fails in one launch mode but works in another, retain that comparison for the administrator rather than changing every course's settings at once.</p>"
+}

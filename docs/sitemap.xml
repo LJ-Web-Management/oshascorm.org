@@ -2,10 +2,60 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://oshascorm.org/</loc></url>
   <url><loc>https://oshascorm.org/blogs/resources</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/buy-off-the-shelf-scorm-courses</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/choose-scorm-compatible-lms</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/convert-html-to-scorm</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/convert-mp4-to-scorm</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/convert-pdf-to-scorm</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/convert-powerpoint-to-scorm</loc></url>
   <url><loc>https://oshascorm.org/blogs/resources/does-osha-approve-online-safety-training</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/export-captivate-scorm</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/export-rise-360-scorm</loc></url>
   <url><loc>https://oshascorm.org/blogs/resources/hazwoper-24-vs-40-vs-8-hour</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/host-scorm-on-sharepoint</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/how-to-create-scorm-package</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/how-to-open-scorm-file</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/how-to-test-scorm-in-scorm-cloud</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/how-to-upload-scorm-to-absorb</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/how-to-upload-scorm-to-blackboard</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/how-to-upload-scorm-to-brightspace</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/how-to-upload-scorm-to-canvas</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/how-to-upload-scorm-to-docebo</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/how-to-upload-scorm-to-learnupon</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/how-to-upload-scorm-to-lms</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/how-to-upload-scorm-to-moodle</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/how-to-upload-scorm-to-talentlms</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/migrate-scorm-between-lms</loc></url>
   <url><loc>https://oshascorm.org/blogs/resources/osha-training-requirements-by-industry</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/publish-storyline-scorm</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/reduce-scorm-file-size</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/safety-training-lms-rollout</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/safety-training-matrix-template</loc></url>
   <url><loc>https://oshascorm.org/blogs/resources/scorm-1-2-vs-scorm-2004</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/scorm-accessibility-checklist</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/scorm-api-not-found</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/scorm-attempts-and-retakes</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/scorm-completed-vs-passed</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/scorm-course-certificates</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/scorm-course-licensing</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/scorm-course-not-completing</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/scorm-course-not-saving-progress</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/scorm-debug-log-guide</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/scorm-expiration-recertification</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/scorm-invalid-file-manifest-error</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/scorm-mobile-not-working</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/scorm-not-loading-blank-screen</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/scorm-pop-up-blocked</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/scorm-quiz-reporting</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/scorm-score-not-reporting</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/scorm-security-checklist</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/scorm-suspend-data-limit</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/scorm-time-tracking</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/scorm-video-not-playing</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/test-scorm-package-checklist</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/translate-scorm-courses</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/update-scorm-without-losing-progress</loc></url>
+  <url><loc>https://oshascorm.org/blogs/resources/use-scorm-in-wordpress</loc></url>
   <url><loc>https://oshascorm.org/blogs/resources/what-is-scorm</loc></url>
   <url><loc>https://oshascorm.org/blogs/resources/white-label-safety-training</loc></url>
   <url><loc>https://oshascorm.org/collections</loc></url>

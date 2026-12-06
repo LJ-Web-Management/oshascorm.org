@@ -1,0 +1,26 @@
+{
+  "handle": "how-to-test-scorm-in-scorm-cloud",
+  "title": "How to Test a SCORM Package in SCORM Cloud",
+  "seo_description": "Use SCORM Cloud as a comparison test for launch, completion, score and resume problems, then verify the same package in your LMS.",
+  "category": "LMS upload guides",
+  "target_query": "how to test scorm in scorm cloud",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "test-scorm-package-checklist",
+    "scorm-debug-log-guide",
+    "scorm-api-not-found"
+  ],
+  "sources": [
+    {
+      "title": "Rustici Software: importing and testing content",
+      "url": "https://support.scorm.com/hc/en-us/articles/206163436-Getting-Started-Importing-and-Testing-Content"
+    },
+    {
+      "title": "Rustici Software: deciphering debug logs",
+      "url": "https://support.scorm.com/hc/en-us/articles/360000114973-Deciphering-Debug-Logs"
+    }
+  ],
+  "html": "<p>SCORM Cloud can help you determine what a package reports outside your production LMS. Import the unchanged delivery ZIP, create a test registration, and check its runtime results. A pass there is useful evidence, but your final acceptance test still belongs in the LMS and browser environment learners will use.</p>\n<h2>Keep the comparison controlled</h2>\n<p>Use the same ZIP that fails in the production LMS. Record its filename, release number, and file checksum if your team uses one. Re-exporting the course before the comparison changes the test and can hide the original problem.</p>\n<p>Use training content you are authorized to upload to an external testing service. Avoid putting real employee records or confidential source documents into a test package merely to troubleshoot its player behavior.</p>\n<h2>Run the test</h2>\n<ol><li>Sign in to your authorized SCORM Cloud account and use the library's course-import workflow.</li><li>Upload the published ZIP and inspect any import warnings.</li><li>Create or use a dedicated test registration and launch the course normally.</li><li>Complete a known assessment result and exit using the course controls.</li><li>Inspect completion, success, score, and time in the registration details.</li><li>Create another test registration for an incomplete exit-and-resume test.</li></ol>\n<p>Account limits and available controls depend on your plan. Keep test users separate from production learners so the comparison does not become an unofficial employee training record.</p>\n<h2>Read the useful evidence</h2>\n<p>Check whether the package initializes, writes a result, saves state, and ends the session. Debug logs can distinguish a course that never sends a score from an LMS that receives it but maps it unexpectedly.</p>\n<p>For example, if the course displays 80% but the log has no score write, investigate authoring and export settings. If the log shows the score and status you expect, compare your production LMS's grade scaling, completion mapping, and attempt policy.</p>\n<h2>Bring the findings back to the LMS</h2>\n<p>Retest the original ZIP in the destination LMS with the same sequence of learner actions. Record differences in launch mode, SCORM edition, browser, network, and course settings. A package that succeeds in SCORM Cloud but fails elsewhere points toward an integration or environment difference; it does not prove that the destination LMS is defective.</p>\n<p>Share the smallest reproducible case and the relevant log excerpt with the supplier or administrator. Remove learner identifiers and session credentials from exported diagnostic material before sharing it.</p>"
+}

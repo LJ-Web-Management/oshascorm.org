@@ -1,0 +1,26 @@
+{
+  "handle": "convert-powerpoint-to-scorm",
+  "title": "How to Convert PowerPoint to SCORM",
+  "seo_description": "Convert a PowerPoint deck to a tracked SCORM course, preserve essential interactions, and test assessment and resume behavior.",
+  "category": "Creating SCORM content",
+  "target_query": "powerpoint scorm converter",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "how-to-create-scorm-package",
+    "publish-storyline-scorm",
+    "scorm-accessibility-checklist"
+  ],
+  "sources": [
+    {
+      "title": "Articulate: Storyline 360 user guide",
+      "url": "https://community.articulate.com/kb/user-guide-series/storyline-360-user-guide/1193854"
+    },
+    {
+      "title": "LearnUpon: add SCORM content to modules",
+      "url": "https://support.learnupon.com/hc/en-us/articles/360002470137-Add-SCORM-content-to-modules"
+    }
+  ],
+  "html": "<p>To convert PowerPoint to SCORM, import the presentation into an authoring tool or use a PowerPoint authoring add-in that publishes LMS packages. Choose the supported SCORM format and export the delivery ZIP. Saving a presentation as a slideshow, PDF, or video does not by itself create SCORM tracking.</p>\n<h2>Prepare the deck for self-paced learning</h2>\n<p>Review what the presenter used to explain aloud. A slide with three short bullets may need narration, worked examples, or supporting text when no instructor is present. Remove speaker-only cues and provide instructions for interactions.</p>\n<p>Check animations, fonts, video, and links after import. Conversion may flatten an effect or change its timing. Keep the original deck so you can compare important teaching moments against the converted version.</p>\n<h2>Add a meaningful completion rule</h2>\n<ol><li>Decide whether completion requires viewing selected slides, passing a quiz, or another explicit action.</li><li>Configure the authoring tool's tracking option to match that rule.</li><li>If using a quiz, set its pass mark and reporting result.</li><li>Define retries and how an unfinished learner should resume.</li><li>Publish for the LMS using the SCORM version the administrator requests.</li></ol>\n<p>Slide views and assessment results answer different questions. Choose the measure your policy needs and make the learner instructions consistent with it.</p>\n<h2>Check accessibility after conversion</h2>\n<p>Review heading structure, reading order, image descriptions, keyboard focus, and captions. Conversion is a starting point, not an accessibility check. Text that looked large during a classroom presentation can become small when the course player is displayed on a phone.</p>\n<p>Test at increased zoom and with keyboard-only navigation. Replace interactions that depend exclusively on hovering or dragging with usable alternatives where necessary.</p>\n<h2>Validate the exported package</h2>\n<p>Import the published ZIP into a test course. Complete a pass and a fail, then inspect the LMS score and status. Exit another attempt midway and relaunch it to check the resume point.</p>\n<p>If the assessment screen shows the expected score but the LMS does not, inspect the reporting configuration and the selected results slide. Rebuilding the ZIP repeatedly without changing those settings will not fix a missing reporting trigger.</p>\n<p>Store the deck, converted authoring source, export settings, and delivery ZIP under one release identifier. That makes the next content update reproducible.</p>"
+}

@@ -1,0 +1,26 @@
+{
+  "handle": "scorm-debug-log-guide",
+  "title": "How to Read a SCORM Debug Log",
+  "seo_description": "Read a SCORM log in sequence to find initialization, score and status writes, save errors, resume data and session termination.",
+  "category": "Tracking and administration",
+  "target_query": "scorm debug log",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "scorm-api-not-found",
+    "scorm-course-not-completing",
+    "scorm-score-not-reporting"
+  ],
+  "sources": [
+    {
+      "title": "Rustici Software: deciphering debug logs",
+      "url": "https://support.scorm.com/hc/en-us/articles/360000114973-Deciphering-Debug-Logs"
+    },
+    {
+      "title": "Rustici Software: run-time reference chart",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/run-time-reference/"
+    }
+  ],
+  "html": "<p>Read a SCORM debug log as a timeline of the course talking to the player. Start at initialization, then follow the values read and written, the returned results, and the end of the session. Searching only for the final status can miss an earlier failure that prevented normal tracking.</p>\n<h2>Capture a focused test</h2>\n<p>Use a dedicated test learner and record the exact course ZIP version. Reproduce one symptom with a short, written sequence of actions. Enable the LMS's supported SCORM debugging tool or use a comparison testing player; the available controls vary by platform.</p>\n<p>Logs can contain learner identifiers, answers, and saved course state. Keep the full capture in controlled support storage and remove credentials or unnecessary personal data from excerpts you share.</p>\n<h2>Follow the conversation</h2>\n<ol><li><strong>Initialization:</strong> did the course establish the session successfully?</li><li><strong>Entry reads:</strong> did it identify a fresh attempt, resume, or review state?</li><li><strong>State writes:</strong> did it save location and relevant suspend data?</li><li><strong>Assessment writes:</strong> did it send the expected score and interactions?</li><li><strong>Status writes:</strong> did it send completion and success values appropriate to its SCORM version?</li><li><strong>Saving and exit:</strong> did writes succeed and the session end normally?</li></ol>\n<p>For SCORM 1.2, calls use names such as <code>LMSInitialize</code>, <code>LMSSetValue</code>, and <code>LMSFinish</code>. SCORM 2004 uses corresponding names such as <code>Initialize</code>, <code>SetValue</code>, and <code>Terminate</code>.</p>\n<h2>Interpret results in context</h2>\n<p>A visible call is not proof that it succeeded. Check return values, error codes, and any diagnostic text. Look for the first failure and the learner action immediately before it.</p>\n<p>If a score is never sent, investigate the course's assessment reporting. If the expected score and status are written successfully but the report differs, investigate LMS mapping and attempt aggregation. If state writes fail near the end of a long session, inspect data length and session validity.</p>\n<h2>Send a reproducible support report</h2>\n<p>Include the expected result, observed result, package release, player, browser, timestamp, and the smallest relevant log excerpt. State whether the same unchanged ZIP succeeds in another player.</p>\n<p>After a correction, repeat the original sequence and inspect both the new log and the stored LMS record. A cleaner log is useful, but the final question is whether the learner result is now retained correctly.</p>"
+}

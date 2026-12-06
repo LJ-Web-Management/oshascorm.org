@@ -1,0 +1,26 @@
+{
+  "handle": "scorm-time-tracking",
+  "title": "How SCORM Tracks Time Spent in a Course",
+  "seo_description": "Understand SCORM session time and total time, test how your LMS reports them, and avoid treating elapsed time as proof of attention.",
+  "category": "Tracking and administration",
+  "target_query": "scorm time tracking",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "scorm-debug-log-guide",
+    "scorm-course-not-saving-progress",
+    "safety-training-lms-rollout"
+  ],
+  "sources": [
+    {
+      "title": "Rustici Software: run-time reference chart",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/run-time-reference/"
+    },
+    {
+      "title": "Rustici Software: SCORM run-time environment",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/"
+    }
+  ],
+  "html": "<p>SCORM can report time for a learning session, and an LMS can maintain accumulated time across sessions. The number is useful for administration, but its meaning depends on how the course measures time and how the LMS records it. An open browser window is not reliable evidence of active attention.</p>\n<h2>Distinguish session time from total time</h2>\n<p>Session time describes the current learning session. Total time represents accumulated time under the player's tracking rules. The field names and time formats differ between SCORM 1.2 and SCORM 2004, so use the reference for the package's version when inspecting logs.</p>\n<p>The LMS may also display its own duration or attendance metric. A report labeled “time spent” should state whether it uses SCORM-reported time, player activity, or another platform calculation.</p>\n<h2>Design a controlled measurement</h2>\n<ol><li>Start a fresh test registration and note the launch time.</li><li>Work through the course for a short, known interval.</li><li>Exit using the course's intended controls and inspect the session and total-time values.</li><li>Relaunch, study for another interval, and exit again.</li><li>Check whether the total adds both sessions as expected.</li><li>Compare a normal exit with a controlled interrupted session.</li></ol>\n<p>Also test pausing media, leaving the tab in the background, and allowing an idle period if those behaviors matter to your reporting policy. Record the observed behavior instead of assuming that all authoring tools count time the same way.</p>\n<h2>Investigate missing or inflated time</h2>\n<p>Missing time can come from a failed save, an expired LMS session, or content that does not report duration correctly. Inflated totals can come from idle windows, concurrent sessions, or an unexpected attempt aggregation rule.</p>\n<p>Check the relevant writes and error results in a runtime log. Avoid manually adjusting production records merely to match a rough estimate; preserve the source values and follow a documented correction process.</p>\n<h2>Use duration appropriately</h2>\n<p>Use time to identify unusual patterns, help troubleshoot, or understand course workload. Pair it with completion, assessment, and other required evidence.</p>\n<p>If a training program has a required instructional duration, confirm the applicable rules and delivery method with the responsible training professional. A SCORM timer by itself does not establish that every instructional, participation, or practical requirement has been met.</p>"
+}

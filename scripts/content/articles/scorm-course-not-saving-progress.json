@@ -1,0 +1,26 @@
+{
+  "handle": "scorm-course-not-saving-progress",
+  "title": "Why a SCORM Course Is Not Saving Progress",
+  "seo_description": "Diagnose lost SCORM progress by checking attempt identity, resume settings, save calls, session expiry and package updates.",
+  "category": "SCORM troubleshooting",
+  "target_query": "scorm progress tracking not saving",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "scorm-suspend-data-limit",
+    "update-scorm-without-losing-progress",
+    "scorm-debug-log-guide"
+  ],
+  "sources": [
+    {
+      "title": "Rustici Software: SCORM run-time environment",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/"
+    },
+    {
+      "title": "Rustici Software: attempt tracking in SCORM",
+      "url": "https://support.scorm.com/hc/en-us/articles/206166486-Attempt-Tracking-in-SCORM"
+    }
+  ],
+  "html": "<p>Lost SCORM progress can come from the package, the LMS attempt policy, or an interrupted session. First determine whether the learner is reopening the same attempt. A new attempt can legitimately start with fresh tracking data, even when the course title and learner account are unchanged.</p>\n<h2>Reproduce the loss with a test account</h2>\n<p>Choose a visible checkpoint, such as lesson three after answering one question. Exit using the course's intended control, return to the LMS, and relaunch. Record both the location and any interaction state that should be restored.</p>\n<p>Repeat later in the course. A short early test may pass while a longer session exceeds a data allowance or encounters a more complex state-saving path.</p>\n<h2>Check four layers</h2>\n<ol><li><strong>Attempt identity:</strong> confirm the LMS resumes the existing registration instead of creating a new attempt.</li><li><strong>Authoring behavior:</strong> verify that resume is enabled and that the course reads saved state on entry.</li><li><strong>Data writes:</strong> inspect bookmark and suspend-data writes and their error results.</li><li><strong>Session persistence:</strong> confirm data is committed and retained when the session ends.</li></ol>\n<p>The bookmark often identifies a location, while suspend data can hold richer state. A course that returns to the right slide may still lose answers or completed interactions if only the location was saved.</p>\n<h2>Investigate timing and size</h2>\n<p>Check whether the learner left the browser open until the LMS session expired or lost connectivity before exiting. Compare a normal exit with an abrupt tab close. Discuss periodic saving and a visible recovery path with the supplier if the course relies entirely on a final browser-close event.</p>\n<p>Check the target SCORM version's suspend-data allowance. Long branching courses and question-heavy modules can need more state than simpler lessons. Changing to another version helps only if the destination supports it and the content is correctly republished and tested.</p>\n<h2>Check recent updates</h2>\n<p>Replacing a package can invalidate older state when lesson identifiers, question structures, or internal variables change. Test an in-progress registration against the replacement before rolling it out to a cohort.</p>\n<p>For a production incident, preserve the old ZIP and the affected record. Collect the course version, timestamp, attempt identifier, and last known checkpoint. That evidence supports a targeted correction without deleting the learner's history or assuming they never completed the missing work.</p>"
+}

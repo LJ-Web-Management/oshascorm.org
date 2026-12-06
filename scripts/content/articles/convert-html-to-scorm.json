@@ -1,0 +1,26 @@
+{
+  "handle": "convert-html-to-scorm",
+  "title": "How to Turn an HTML Course into a SCORM Package",
+  "seo_description": "Package HTML content with a SCORM manifest and runtime wrapper, then verify initialization, results, saving and termination.",
+  "category": "Creating SCORM content",
+  "target_query": "convert html to scorm",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "scorm-api-not-found",
+    "scorm-debug-log-guide",
+    "scorm-invalid-file-manifest-error"
+  ],
+  "sources": [
+    {
+      "title": "Rustici Software: SCORM 1.2 developer overview",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/scorm-12-overview-for-developers/"
+    },
+    {
+      "title": "Rustici Software: SCORM 2004 developer overview",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/scorm-2004-overview-for-developers/"
+    }
+  ],
+  "html": "<p>An HTML course becomes SCORM content when it has both the packaging metadata an LMS can import and the runtime behavior needed for tracking. Adding <code>imsmanifest.xml</code> can make a launchable package, but it does not automatically make the course report scores or save progress.</p>\n<h2>Define the integration boundary</h2>\n<p>Choose the SCORM version supported by your destination. A wrapper must use that version's API and data model consistently. For example, SCORM 1.2 uses an API object named <code>API</code>, while SCORM 2004 uses <code>API_1484_11</code>.</p>\n<p>For maintained production content, use a well-tested wrapper or authoring workflow rather than pasting an unreviewed API snippet around the page. The difficult work is often handling repeated launches, network failures, and interrupted sessions.</p>\n<h2>Build the package</h2>\n<ol><li>Gather the launch page and its required scripts, styles, media, and fonts in a clean output directory.</li><li>Create a version-appropriate manifest identifying the launch resource and learning structure.</li><li>Put the manifest at the ZIP root and preserve the referenced relative paths.</li><li>Initialize the LMS connection before reading or writing tracking data.</li><li>Save meaningful learning state and report the intended completion and score values.</li><li>End the session through the relevant SCORM API when the learner exits.</li></ol>\n<p>Keep course logic separate from the tracking adapter so the completion rule can be reviewed without tracing every UI event.</p>\n<h2>Treat saving as a feature</h2>\n<p>Decide which state must survive a relaunch: current location, completed lessons, quiz state, and relevant learner choices. Fit that state within the target version's limits and validate it before writing. Avoid storing confidential information merely because a field is available.</p>\n<p>Handle LMS API failures visibly enough for support to diagnose them. A button that claims “saved” while ignoring a failed write creates misleading learner expectations.</p>\n<h2>Run a release test</h2>\n<p>Test an initial launch, a partial session, a resume, a pass, a fail, and a post-completion review. Inspect the API log and the destination LMS report. Also verify case-sensitive paths and external resources in the hosted environment; a local development server may hide problems that appear after import.</p>\n<p>Do not bypass browser security to force API access. If cross-origin hosting is required, use a supported delivery architecture and document how it preserves authentication and tracking.</p>"
+}

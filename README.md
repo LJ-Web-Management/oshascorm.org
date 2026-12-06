@@ -25,8 +25,16 @@ the rebuilt `docs/` with the change; Pages serves exactly what is committed.
 | Course library (metaobject pages) | `/pages/courses/<handle>`, `/pages/courses-directory` | 129 shown of 721 |
 | Pages | `/pages/about`, `contact`, `faq`, `return-policy`, `terms-of-service` | 5 |
 | Policies | `/policies/privacy-policy`, `refund-policy`, `terms-of-service`, `shipping-policy`, `contact-information` | 5 |
-| Blog | `/blogs/resources`, 6 articles | 7 |
+| Blog | `/blogs/resources`, 56 articles | 57 |
 | Cart, checkout, search | `/cart`, `/checkout`, `/search` | |
+
+The resource library includes 50 original guides on LMS uploads, SCORM authoring,
+troubleshooting, reporting, and safety-training administration. Their source files are
+`scripts/content/articles/*.json`; the six imported articles remain in `catalog.json`.
+See [`scripts/content/README.md`](scripts/content/README.md) for editing and search-research
+notes. Rebuild with `python3 scripts/build.py` and validate with
+`python3 scripts/check_content.py`. The build includes guides in local search and the sitemap,
+and copies the blank training-matrix CSV to `/downloads/safety-training-matrix.csv`.
 
 **Only courses that exist in the hazwoper-osha.com LMS are published.** The others (1 product,
 592 library courses) stay in `catalog.json` with everything they need, but get no page, card,

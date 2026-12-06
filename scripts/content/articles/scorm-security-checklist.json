@@ -1,0 +1,26 @@
+{
+  "handle": "scorm-security-checklist",
+  "title": "SCORM Security Checklist for LMS Administrators",
+  "seo_description": "Review SCORM suppliers, executable package content, external dependencies, access controls, learner data and update handling before release.",
+  "category": "Planning safety training",
+  "target_query": "scorm security",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "use-scorm-in-wordpress",
+    "host-scorm-on-sharepoint",
+    "test-scorm-package-checklist"
+  ],
+  "sources": [
+    {
+      "title": "Rustici Software: technical SCORM overview",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/"
+    },
+    {
+      "title": "Rustici Software: SCORM run-time environment",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/"
+    }
+  ],
+  "html": "<p>A SCORM package contains web content that can include JavaScript and external dependencies. Review it as software delivered to learners, not merely as a passive document. Use trusted suppliers, a controlled test environment, and the LMS's supported security settings before production release.</p>\n<h2>Verify the source and release</h2>\n<p>Obtain packages through an authorized supplier channel. Record the release identifier and checksum where available, and preserve the original ZIP. Confirm modification and hosting rights before repackaging third-party content.</p>\n<p>Use your organization's normal file-scanning and software-review process. A successful SCORM import establishes that the LMS recognized the package; it does not certify every included script or external service as trustworthy.</p>\n<h2>Inspect dependencies and data use</h2>\n<ul><li>Which external domains provide video, fonts, analytics, licensing, or support widgets?</li><li>What learner identifiers or answers are stored or sent outside the LMS?</li><li>Does the course require browser permissions beyond the training activity?</li><li>Who maintains embedded libraries and publishes corrected packages?</li><li>Can the course run with the supported LMS isolation and browser policies?</li></ul>\n<p>Match those answers to your organization's security and privacy requirements. Remove unnecessary dependencies in the authoring source where you own the content; ask the supplier for changes where you do not.</p>\n<h2>Test access controls</h2>\n<ol><li>Launch through an authorized learner account and verify the intended registration.</li><li>Test whether an unauthorized or signed-out user can reach protected course content.</li><li>Check direct asset URLs where the delivery architecture makes them accessible.</li><li>Verify manager reporting permissions and separation between learner groups.</li><li>Confirm that exported diagnostic logs are handled as potentially sensitive records.</li></ol>\n<p>Protecting an LMS lesson page does not automatically protect every HTML and media file beneath it. Use the platform's supported delivery controls and document any intentional public assets.</p>\n<h2>Preserve browser protections</h2>\n<p>Do not disable security globally to repair API discovery, cross-origin access, or pop-up problems. Identify the specific launch or integration issue and use an approved site-level configuration or supported delivery method.</p>\n<p>Keep secrets out of static packages. Anything shipped to the learner's browser should be treated as observable by that learner; a hidden JavaScript variable is not a secure place for a private service credential.</p>\n<h2>Maintain a release process</h2>\n<p>Review updates before replacing production content, retain rollback packages, and retest access and tracking. Assign an owner for supplier notices and dependency changes so a working package does not remain indefinitely unreviewed simply because its learning content is familiar.</p>"
+}

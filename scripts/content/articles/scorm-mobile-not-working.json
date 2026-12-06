@@ -1,0 +1,26 @@
+{
+  "handle": "scorm-mobile-not-working",
+  "title": "SCORM Not Working on Mobile: What to Test",
+  "seo_description": "Diagnose SCORM problems on phones and tablets across launch, layout, interactions, media, session identity and completion reporting.",
+  "category": "SCORM troubleshooting",
+  "target_query": "how to open scorm files in mobile",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "scorm-pop-up-blocked",
+    "scorm-video-not-playing",
+    "scorm-accessibility-checklist"
+  ],
+  "sources": [
+    {
+      "title": "W3C: how to meet WCAG 2.2",
+      "url": "https://www.w3.org/WAI/WCAG22/quickref/"
+    },
+    {
+      "title": "Rustici Software: SCORM run-time environment",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/"
+    }
+  ],
+  "html": "<p>SCORM support does not guarantee that a course works well on a phone. Mobile delivery depends on the LMS player, the authored layout and interactions, browser behavior, and the route used to sign in. Test the complete learner journey on the devices your workforce will use.</p>\n<h2>Start with the launch route</h2>\n<p>Open the course through the normal LMS enrollment. Record whether the learner uses a mobile browser or an LMS app's embedded browser. Those environments can differ in window handling and authentication.</p>\n<p>If the LMS offers a supported external-browser launch, compare it with the embedded view. Keep the test on the same learner registration where possible so a new attempt is not mistaken for lost progress.</p>\n<h2>Check the interaction design</h2>\n<ul><li>Can learners read text and diagram labels without awkward horizontal scrolling?</li><li>Are buttons reachable in portrait and landscape orientation?</li><li>Does every hover-only interaction have a usable alternative?</li><li>Can learners complete drag interactions or use an equivalent method?</li><li>Are captions, transcript controls, and quiz feedback accessible?</li><li>Can the learner exit the course and return to the LMS clearly?</li></ul>\n<p>Responsive authoring helps, but fixed-size simulations, embedded documents, and third-party interactions can still create problems inside an otherwise responsive course.</p>\n<h2>Test connectivity and state</h2>\n<ol><li>Start a fresh learner attempt and complete a recognizable section.</li><li>Exit normally and return through the same LMS route.</li><li>Confirm the resume point and relevant interaction state.</li><li>Finish an assessment and inspect the LMS status and score.</li><li>Test a temporary connection interruption in a controlled environment and observe the recovery instructions.</li></ol>\n<p>Do not assume offline learning works because the package is a ZIP. Offline delivery and synchronization require explicit support from the player and course workflow.</p>\n<h2>Distinguish layout from tracking</h2>\n<p>If the course looks wrong but reports correctly, investigate authoring and player presentation. If it looks fine but loses completion, inspect session identity, saving, and attempt behavior. Capturing both observations prevents a visual workaround from hiding a reporting failure.</p>\n<p>Keep a supported-device list based on actual testing, including operating system, browser, and app version where relevant. After a significant package or LMS-player update, repeat representative mobile checks before the next cohort starts. Provide a clear support path for workers whose device cannot complete a required interaction.</p>"
+}

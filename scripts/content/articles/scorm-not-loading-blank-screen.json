@@ -1,0 +1,26 @@
+{
+  "handle": "scorm-not-loading-blank-screen",
+  "title": "SCORM Not Loading or Showing a Blank Screen: What to Check",
+  "seo_description": "Find why a SCORM course imports but opens blank by checking launch windows, file errors, browser messages and package compatibility.",
+  "category": "SCORM troubleshooting",
+  "target_query": "scorm not loading",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "scorm-api-not-found",
+    "scorm-pop-up-blocked",
+    "scorm-video-not-playing"
+  ],
+  "sources": [
+    {
+      "title": "TalentLMS: common SCORM errors",
+      "url": "https://help.talentlms.com/hc/en-us/articles/27101185563676-Common-SCORM-errors-in-TalentLMS-explained-and-how-to-resolve-them"
+    },
+    {
+      "title": "Rustici Software: deciphering debug logs",
+      "url": "https://support.scorm.com/hc/en-us/articles/360000114973-Deciphering-Debug-Logs"
+    }
+  ],
+  "html": "<p>When a SCORM course imports but opens to a blank screen, separate the launch problem from the tracking problem. Find out whether the LMS opened the player, whether the launch page loaded, and whether the course scripts ran. Each failure points to a different owner and fix.</p>\n<h2>Reproduce one clear case</h2>\n<p>Record the course version, learner test account, browser, device, and launch time. Open the course from the normal LMS enrollment rather than a copied launch URL. Note whether you see an empty LMS frame, an empty new tab, a loading spinner, or a visible error.</p>\n<p>Try a known-good SCORM course in the same browser session. If every course fails, investigate the LMS launch configuration or browser environment before editing the individual package.</p>\n<h2>Check the launch path</h2>\n<ol><li>Look for a blocked-pop-up indicator if the course should open a separate window.</li><li>Confirm the SCORM version matches the destination player's support.</li><li>In a controlled test, inspect the browser console for the first meaningful error.</li><li>Check the network panel for missing scripts, styles, fonts, or launch files.</li><li>Compare file paths and letter case with the ZIP contents.</li><li>Check whether an external resource is blocked by the workplace network.</li></ol>\n<p>A missing file can be caused by a publishing mistake, a case-sensitive hosting path, or an import problem. Preserve the failed request details so the supplier or LMS administrator can identify which applies.</p>\n<h2>Compare supported environments</h2>\n<p>Test another supported browser and, where permitted, another network. Use this as a diagnostic comparison rather than asking every learner to disable protections. A course that depends on an expired external link or blocked third-party service needs a delivery fix.</p>\n<p>If the package loads in a comparison player, compare launch mode and browser-security messages in the production LMS. If it fails in both places, investigate the published content and its dependencies.</p>\n<h2>Confirm the repair completely</h2>\n<p>After correcting the launch issue, finish a learner attempt and inspect the result. Loading the first slide does not prove that completion, score, or resume now works.</p>\n<p>Send support a small evidence set: exact ZIP version, first console error, failed resource URL with credentials removed, timestamp, and the outcome of the known-good-course comparison. Avoid sending a full browser archive containing session tokens unless your support process provides a secure, necessary way to handle it.</p>"
+}

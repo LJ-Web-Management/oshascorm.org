@@ -1,0 +1,26 @@
+{
+  "handle": "how-to-open-scorm-file",
+  "title": "How to Open a SCORM File and View the Course",
+  "seo_description": "Open a SCORM ZIP in an LMS or testing player, understand why local files may fail, and distinguish delivery packages from editable source.",
+  "category": "Creating SCORM content",
+  "target_query": "how to open scorm files",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "how-to-test-scorm-in-scorm-cloud",
+    "scorm-api-not-found",
+    "how-to-create-scorm-package"
+  ],
+  "sources": [
+    {
+      "title": "Rustici Software: technical SCORM overview",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/"
+    },
+    {
+      "title": "Rustici Software: importing and testing content",
+      "url": "https://support.scorm.com/hc/en-us/articles/206163436-Getting-Started-Importing-and-Testing-Content"
+    }
+  ],
+  "html": "<p>To view a SCORM course with working tracking, import its ZIP into an LMS or a SCORM testing player and launch it there. Double-clicking the ZIP only opens the archive. Opening an extracted HTML file may display some content, but it does not supply the LMS connection needed for normal progress reporting.</p>\n<h2>Identify what you received</h2>\n<p>A SCORM delivery package is usually a ZIP containing web content and a manifest named <code>imsmanifest.xml</code>. It differs from an editable authoring project such as a Storyline file. Keep the original delivery ZIP intact and inspect a copy if you need to look inside.</p>\n<p>If the download is a collection of several course ZIPs inside an outer archive, extract that outer delivery bundle first. Import the individual packages as instructed by the supplier rather than assuming that the whole bundle is one SCORM course.</p>\n<h2>Open it in a player</h2>\n<ol><li>Confirm you are allowed to upload the content to the chosen LMS or testing service.</li><li>Use the service's SCORM import option and select the course ZIP.</li><li>Wait for import processing and inspect warnings.</li><li>Launch through the course's player or a test learner registration.</li><li>Exit normally and inspect the reported result if you need to evaluate tracking.</li></ol>\n<p>For a quick content review, a testing player's sandbox can be convenient. For release approval, also test a normal learner registration and the final destination LMS.</p>\n<h2>Why an extracted HTML file can fail</h2>\n<p>SCORM content normally expects the player to expose a JavaScript API. A local file opened from your desktop has no LMS session to initialize. Browser restrictions can also affect local scripts, video, and linked assets. An API-not-found warning in that context does not necessarily mean the original package is broken.</p>\n<h2>Can you edit the opened course?</h2>\n<p>Viewing the published files does not recover the original authoring project. A delivery ZIP may contain generated scripts and compressed media that are difficult to change safely. Ask the owner for the source project and editing rights if you need a maintained revision.</p>\n<p>If your only goal is to read course text offline, ask for an accessible document export. A PDF can support review, but it will not reproduce interactive questions, resume state, or LMS completion reporting.</p>"
+}

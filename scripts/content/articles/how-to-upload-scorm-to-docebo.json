@@ -1,0 +1,22 @@
+{
+  "handle": "how-to-upload-scorm-to-docebo",
+  "title": "How to Upload a SCORM Package to Docebo",
+  "seo_description": "Add SCORM as Docebo training material, configure the player, and check both material and course completion with test learners.",
+  "category": "LMS upload guides",
+  "target_query": "how to upload scorm to docebo",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "scorm-video-not-playing",
+    "scorm-completed-vs-passed",
+    "update-scorm-without-losing-progress"
+  ],
+  "sources": [
+    {
+      "title": "Docebo: uploading and managing SCORM training material",
+      "url": "https://help.docebo.com/hc/en-us/articles/360020128479-Uploading-and-managing-SCORM-as-training-material"
+    }
+  ],
+  "html": "<p>In Docebo, add the published SCORM ZIP as training material in an e-learning course or through the central repository, depending on your administration workflow. Review player and completion behavior after upload; a course can require several training materials, so completing one package may not complete the whole course.</p>\n<h2>Prepare the course and package</h2>\n<p>Confirm the supported SCORM version with your platform administrator. Keep an untouched copy of the ZIP and a short release note naming the expected completion trigger, passing score, and resume behavior.</p>\n<p>Use a restricted test course first. If your team distributes shared training material from the central repository, agree on the owner and reuse policy before uploading the production copy.</p>\n<h2>Upload the SCORM training material</h2>\n<ol><li>Open course management and select the destination e-learning course.</li><li>Open its Training material area and choose the SCORM upload option.</li><li>Select the published ZIP and wait until processing finishes.</li><li>Review the imported title, description, and any sequencing-related options presented for that package.</li><li>Configure the player view and visibility, then save the training material.</li></ol>\n<p>Interface labels can vary with permissions and platform updates. Follow the current Docebo help article for your environment if the upload action appears in a different location.</p>\n<h2>Verify the training material and the course</h2>\n<p>Enroll a test learner and launch through the normal course player. Complete the SCORM module, exit normally, and inspect the training-material record. Then check whether the surrounding course has any additional completion conditions.</p>\n<p>For an assessment, verify a known passing and failing score. For a multi-object package, verify the overall result after navigating every required object. A score on a single object is not enough evidence that the entire learning path is finished.</p>\n<h2>Test media and window behavior</h2>\n<p>Check embedded video and external resources on the network learners actually use. Docebo documents a new-window recommendation for SCORM content containing YouTube video. Apply a relevant setting in a test course and compare the result before changing a live rollout.</p>\n<p>Finally, stop an attempt midway and reopen it. Save the package version, launch mode, and test results together. Those details give both the LMS administrator and content supplier a reproducible starting point if tracking later changes after a course update.</p>"
+}

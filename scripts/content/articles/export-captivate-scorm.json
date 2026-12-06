@@ -1,0 +1,22 @@
+{
+  "handle": "export-captivate-scorm",
+  "title": "How to Export Adobe Captivate as SCORM",
+  "seo_description": "Enable Captivate LMS reporting, choose SCORM settings, publish the delivery ZIP, and test assessment and completion behavior.",
+  "category": "Creating SCORM content",
+  "target_query": "captivate scorm publish settings",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "scorm-score-not-reporting",
+    "scorm-course-not-completing",
+    "test-scorm-package-checklist"
+  ],
+  "sources": [
+    {
+      "title": "Adobe: create a SCORM package in Captivate",
+      "url": "https://helpx.adobe.com/captivate/help/how-to-create-scorm-package-adobe-captivate.html"
+    }
+  ],
+  "html": "<p>To export Adobe Captivate as SCORM, enable LMS reporting for the project, select the destination's supported SCORM format, configure completion and assessment reporting, and publish the LMS ZIP. The workflow differs between the current Captivate and Captivate Classic, so use instructions for your installed application.</p>\n<h2>Define the reported result</h2>\n<p>Decide whether the course should report slide-based completion, assessment performance, or another supported condition. Confirm the passing threshold and what should happen when a learner fails.</p>\n<p>Review quiz scoring carefully. Ensure the scored questions contribute to the intended assessment and that the result screen is reachable on every required course path. A local preview checks the learner interface but does not demonstrate that the LMS receives a valid result.</p>\n<h2>Configure and publish</h2>\n<ol><li>Open the project's quiz or reporting preferences in the installed Captivate version.</li><li>Enable reporting to an LMS and choose the supported SCORM version.</li><li>Review the manifest/course identifiers and use stable, meaningful values within your release process.</li><li>Configure completion criteria, success criteria, and score reporting as applicable.</li><li>Publish using the LMS output option and generate the delivery ZIP.</li><li>Import the ZIP into a restricted test course.</li></ol>\n<p>Keep the editable project, supporting assets, and delivery package together under one release identifier. A ZIP of the source project is not interchangeable with the published LMS package.</p>\n<h2>Validate in the destination player</h2>\n<p>Use a test learner to finish a passing assessment, then compare the score and status in the LMS. Test a failed result separately, including any permitted retry route. Verify that the LMS rule does not turn a failed assessment into an acceptable completion merely because the learner viewed every slide.</p>\n<p>For a non-assessed module, verify the completion trigger directly. Do not add a passing-score requirement in the LMS if the package intentionally produces no assessment score.</p>\n<h2>Check exit and resume</h2>\n<p>Stop partway through a longer attempt, exit normally, and relaunch. Check the location and quiz state. Test again after a full completion to see whether the learner enters review mode or starts another attempt.</p>\n<p>If results differ across players, preserve the exact ZIP and capture a runtime log in a controlled test. Compare the reported fields and destination settings before changing multiple publishing options at once.</p>"
+}

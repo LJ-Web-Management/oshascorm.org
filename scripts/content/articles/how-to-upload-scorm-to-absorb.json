@@ -1,0 +1,22 @@
+{
+  "handle": "how-to-upload-scorm-to-absorb",
+  "title": "How to Upload a SCORM Package to Absorb LMS",
+  "seo_description": "Add a third-party SCORM lesson to an Absorb online course, check the learning object settings, and validate learner reporting.",
+  "category": "LMS upload guides",
+  "target_query": "how to upload scorm to absorb lms",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "scorm-score-not-reporting",
+    "scorm-course-not-completing",
+    "test-scorm-package-checklist"
+  ],
+  "sources": [
+    {
+      "title": "Absorb: third-party SCORM, AICC and Tin Can courses",
+      "url": "https://support.absorblms.com/hc/en-us/articles/4946744843539-Third-Party-Courses-SCORM-AICC-Tin-Can"
+    }
+  ],
+  "html": "<p>In Absorb LMS, import a SCORM package as a third-party lesson in an Online Course. The ZIP is learning content, while the Online Course also controls enrollment, availability, and other administrative behavior. Test both layers before assigning the course to workers.</p>\n<h2>Gather the delivery details</h2>\n<p>Ask the supplier for the supported SCORM version, release number, expected passing score, and completion trigger. Confirm that those choices match the SCORM lesson type supported in your Absorb environment. Keep the original ZIP outside the LMS as your release archive.</p>\n<p>Create a draft Online Course or restrict access to a test group. A test import should not replace a live lesson used by active learners.</p>\n<h2>Add the lesson</h2>\n<ol><li>Open the Online Course in the administrator interface.</li><li>Go to its Syllabus or lesson-management area and add a learning object.</li><li>Choose the appropriate SCORM or third-party course lesson type.</li><li>Upload the published ZIP through the file-selection workflow and wait for processing.</li><li>Review the lesson's title, launch behavior, and available completion settings.</li><li>Save the lesson and the Online Course.</li></ol>\n<p>Your portal's enabled features and interface version can affect the labels. Use Absorb's third-party-course instructions to identify the relevant controls instead of uploading the ZIP as a generic file attachment.</p>\n<h2>Confirm the result as a learner</h2>\n<p>Enroll a test account, open the course, finish the module, and return to the LMS. Inspect the lesson result and the overall course result. If there are several required lessons, the course may remain unfinished until all are satisfied.</p>\n<p>Test a failed assessment separately. Confirm that the package sends the expected status and that the record does not imply a pass just because the learner reached the final screen. Then test a partial attempt and check resume behavior on relaunch.</p>\n<h2>Compare failures carefully</h2>\n<p>If the lesson imports but reporting is wrong, test the same unchanged ZIP in a separate SCORM testing environment. Absorb notes that its handling is not identical to SCORM Cloud, so a successful comparison helps isolate the issue but does not replace testing in Absorb.</p>\n<p>Send support a concise record: package release, lesson type, learner test identifier, timestamp, expected result, and observed result. This is more actionable than repeatedly deleting and recreating the lesson without preserving the failing configuration.</p>"
+}

@@ -9,6 +9,8 @@ Inputs (all in scripts/):
                       blog articles, home FAQ. Scraped from Shopify once; edit it directly.
   images.json         Shopify image URL -> /images/<file> (written by fetch_images.py)
   payment_icons.json  card-brand SVGs for the footer
+  content/articles/   original resource guides, one JSON file per article
+  content/*.csv       downloadable planning templates
   assets/             site.css, site.js, cart.js, checkout.js, config.js; copied into
                       docs/assets/ under content-hashed names
 
@@ -33,6 +35,7 @@ import json
 import os
 import re
 import shutil
+from pathlib import Path
 from decimal import ROUND_HALF_UP, Decimal
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -69,7 +72,7 @@ SOCIAL = [
 TF_QUOTE = "LH12ugbu"
 TF_BUNDLE = "iE0yB15i"
 TYPEFORM_JS = "https://embed.typeform.com/next/embed.js"
-GENERATED = ["assets", "products", "collections", "pages", "policies", "blogs", "cart", "checkout", "search"]
+GENERATED = ["assets", "products", "collections", "pages", "policies", "blogs", "downloads", "cart", "checkout", "search"]
 
 with open(os.path.join(HERE, "catalog.json"), encoding="utf-8") as f:
     CAT = json.load(f)
@@ -81,6 +84,37 @@ with open(os.path.join(HERE, "payment_icons.json"), encoding="utf-8") as f:
     PAYMENT_ICONS = json.load(f)
 
 esc = html.escape
+
+
+def load_articles():
+    """Preserve imported articles and add maintained, individually authored guides."""
+    articles = list(CAT["articles"])
+    for source in sorted(Path(HERE, "content", "articles").glob("*.json")):
+        article = json.loads(source.read_text(encoding="utf-8"))
+        for field in ("handle", "title", "html", "seo_description", "category", "date", "target_query", "sources", "related"):
+            if not article.get(field):
+                raise ValueError("%s: missing %s" % (source.name, field))
+        if article["handle"] != source.stem or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", article["handle"]):
+            raise ValueError("Invalid article handle: %s" % source.name)
+        articles.append(article)
+    handles = [a["handle"] for a in articles]
+    if len(handles) != len(set(handles)):
+        raise ValueError("Duplicate article handles")
+    for article in articles:
+        for related in article.get("related", []):
+            if related not in handles or related == article["handle"]:
+                raise ValueError("Invalid related article %s in %s" % (related, article["handle"]))
+    return articles
+
+
+ARTICLES = load_articles()
+ARTICLE_BY_HANDLE = {a["handle"]: a for a in ARTICLES}
+ARTICLE_CATEGORIES = ["LMS upload guides", "Creating SCORM content", "SCORM troubleshooting",
+                      "Tracking and administration", "Planning safety training", "Safety and SCORM basics"]
+
+
+def slug(text):
+    return re.sub(r"[^a-z0-9]+", "-", html.unescape(re.sub(r"<[^>]*>", "", text)).lower()).strip("-")
 
 
 def img(url):
@@ -407,7 +441,7 @@ def out_file(path):
     return os.path.join(SITE, path if path.endswith(".html") else path + ".html")
 
 
-def page(path, title, description, body, scripts=("site.js",), jsonld=None, image=None, noindex=False, in_sitemap=True, typeform=False):
+def page(path, title, description, body, scripts=("site.js",), jsonld=None, image=None, noindex=False, in_sitemap=True, typeform=False, og_type="website"):
     """Write docs/<path>.html (path '' = home, or a .html filename)."""
     canonical = SITE_URL + ("/" + path.strip("/") if path.strip("/") else "/")
     if path.endswith(".html"):
@@ -432,7 +466,7 @@ def page(path, title, description, body, scripts=("site.js",), jsonld=None, imag
 <meta name="description" content="%(desc)s">
 <link rel="canonical" href="%(canonical)s">
 %(robots)s<meta property="og:site_name" content="%(brand)s">
-<meta property="og:type" content="website">
+<meta property="og:type" content="%(ogtype)s">
 <meta property="og:title" content="%(title)s">
 <meta property="og:description" content="%(desc)s">
 <meta property="og:url" content="%(canonical)s">
@@ -454,6 +488,7 @@ def page(path, title, description, body, scripts=("site.js",), jsonld=None, imag
 </html>
 """ % {
         "title": esc(full_title), "desc": esc((description or "")[:300]), "canonical": canonical, "brand": BRAND,
+        "ogtype": esc(og_type),
         "robots": '<meta name="robots" content="noindex">\n' if noindex or PREVIEW else "",
         "ogimg": '<meta property="og:image" content="%s">\n' % og_img if og_img else "",
         "css": ASSET_URLS["site.css"], "ld": ld, "header": header(active), "footer": footer(), "body": body,
@@ -1002,29 +1037,68 @@ def build_simple_pages():
 
 
 def build_blog():
-    arts = sorted(CAT["articles"], key=lambda a: a.get("date") or "", reverse=True)
-    cards = []
+    arts = sorted(ARTICLES, key=lambda a: (a.get("date") or "", a["title"]), reverse=True)
+    cards = {category: [] for category in ARTICLE_CATEGORIES}
     for a in arts:
         image = img(a.get("image"))
+        category = a.get("category", "Safety and SCORM basics")
+        category_id = slug(category)
         date = (a.get("date") or "")[:10]
         try:
             nice = datetime.date.fromisoformat(date).strftime("%B %d, %Y").replace(" 0", " ")
         except ValueError:
             nice = date
-        cards.append('<li class="article-card"><a href="/blogs/resources/%s"><div class="card-media"><img src="%s" alt="" loading="lazy" width="600" height="400"></div>'
-                     '<div class="ac-body"><h2>%s</h2><time datetime="%s">%s</time><p>%s</p></div></a></li>' % (
-                         a["handle"], image or PLACEHOLDER, esc(a["title"]), date, nice, esc(plain(a.get("seo_description") or a["html"], 140))))
-        body = '<article class="page-width article">%s<h1>%s</h1><p class="article-date"><time datetime="%s">%s</time></p>%s<div class="rte">%s</div></article>' % (
-            breadcrumbs([("Resources", "/blogs/resources"), (a["title"], None)]), esc(a["title"]), date, nice,
-            '<img class="article-hero" src="%s" alt="" width="1200" height="630">' % image if image else "", fix_links(a["html"]))
+        media = '<div class="card-media"><img src="%s" alt="" loading="lazy" width="600" height="400"></div>' % image if image else ""
+        cards.setdefault(category, []).append('<li class="article-card"><a href="/blogs/resources/%s">%s'
+                     '<div class="ac-body"><h3>%s</h3><time datetime="%s">%s</time><p>%s</p><span class="article-read">Read guide &rarr;</span></div></a></li>' % (
+                         a["handle"], media, esc(a["title"]), date, nice, esc(a.get("seo_description") or plain(a["html"], 160))))
+        # IDs and the table of contents come from the actual section headings.
+        headings, used_ids = [], set()
+        def section(match):
+            title = match.group(1)
+            stem = slug(title) or "section"
+            anchor, suffix = stem, 2
+            while anchor in used_ids:
+                anchor = "%s-%d" % (stem, suffix)
+                suffix += 1
+            used_ids.add(anchor)
+            headings.append((plain(title, 200), anchor))
+            return '<h2 id="%s">%s</h2>' % (anchor, title)
+        content = re.sub(r"<h2>(.*?)</h2>", section, fix_links(a["html"]), flags=re.S)
+        toc = '<nav class="article-toc" aria-label="In this guide"><strong>In this guide</strong><ul>%s</ul></nav>' % "".join(
+            '<li><a href="#%s">%s</a></li>' % (anchor, esc(title)) for title, anchor in headings) if headings else ""
+        sources = '<section class="article-sources"><h2>Sources and further reading</h2><ul>%s</ul></section>' % "".join(
+            '<li><a href="%s">%s</a></li>' % (esc(s["url"], quote=True), esc(s["title"])) for s in a["sources"]) if a.get("sources") else ""
+        related = a.get("related") or ["how-to-upload-scorm-to-lms", "test-scorm-package-checklist", "buy-off-the-shelf-scorm-courses"]
+        related_html = '<nav class="article-related" aria-label="Related guides"><h2>Related guides</h2><ul>%s</ul></nav>' % "".join(
+            '<li><a href="/blogs/resources/%s">%s</a></li>' % (h, esc(ARTICLE_BY_HANDLE[h]["title"])) for h in related if h != a["handle"])
+        read_minutes = max(1, (len(plain(a["html"], 100000).split()) + 199) // 200)
+        byline = '<p class="article-byline">By %s &middot; %d min read</p>' % (esc(BRAND), read_minutes) if a.get("author") else ""
+        body = '<article class="page-width article">%s<p class="article-category"><a href="/blogs/resources#%s">%s</a></p><h1>%s</h1><p class="article-date"><time datetime="%s">%s</time></p>%s%s%s<div class="rte">%s%s</div>%s</article>' % (
+            breadcrumbs([("Resources", "/blogs/resources"), (a["title"], None)]), category_id, esc(category), esc(a["title"]), date, nice, byline,
+            '<img class="article-hero" src="%s" alt="" width="1200" height="630">' % image if image else "", toc, content, sources, related_html)
+        article_url = SITE_URL + "/blogs/resources/%s" % a["handle"]
         ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": a["title"], "datePublished": a.get("date"),
-              "url": SITE_URL + "/blogs/resources/%s" % a["handle"], "publisher": {"@type": "Organization", "name": "OSHA SCORM"}}
+              "url": article_url, "mainEntityOfPage": {"@type": "WebPage", "@id": article_url},
+              "description": a.get("seo_description") or plain(a["html"], 160), "articleSection": category,
+              "inLanguage": "en", "wordCount": len(plain(a["html"], 100000).split()),
+              "publisher": {"@type": "Organization", "name": BRAND, "url": SITE_URL + "/"}}
+        if a.get("author"):
+            ld["author"] = {"@type": "Organization", "name": BRAND, "url": SITE_URL + "/pages/about"}
+        if a.get("date_modified"):
+            ld["dateModified"] = a["date_modified"]
         if image:
             ld["image"] = SITE_URL + image
         page("/blogs/resources/%s" % a["handle"], a["title"], a.get("seo_description") or plain(a["html"], 160), body, image=image,
-             jsonld=[ld, breadcrumb_ld([("Resources", "/blogs/resources"), (a["title"], None)])])
-    body = '<div class="page-width"><h1 class="blog-title">Safety Training and SCORM Resources</h1><ul class="blog-grid">%s</ul></div>' % "".join(cards)
-    page("/blogs/resources", "Safety Training and SCORM Resources | OSHASCORM.org", "Guides to SCORM, OSHA training requirements, and running safety training in your LMS.", body)
+             jsonld=[ld, breadcrumb_ld([("Resources", "/blogs/resources"), (a["title"], None)])], og_type="article")
+    jump_links = '<nav class="resource-topics" aria-label="Resource topics">%s</nav>' % "".join(
+        '<a href="#%s">%s <span>(%d)</span></a>' % (slug(c), esc(c), len(cards[c])) for c in cards if cards[c])
+    groups = "".join('<section class="resource-group" id="%s"><h2>%s</h2><ul class="blog-grid">%s</ul></section>' % (
+        slug(c), esc(c), "".join(cards[c])) for c in cards if cards[c])
+    body = '<div class="page-width resource-library"><h1 class="blog-title">Safety Training and SCORM Resources</h1><p class="resource-intro">Practical guides to uploading, creating, troubleshooting, and managing SCORM courses. Choose a topic to find the steps for your LMS or training program.</p>%s%s</div>' % (jump_links, groups)
+    ld = {"@context": "https://schema.org", "@type": "ItemList", "name": "Safety Training and SCORM Resources", "numberOfItems": len(arts),
+          "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": a["title"], "url": SITE_URL + "/blogs/resources/" + a["handle"]} for i, a in enumerate(arts)]}
+    page("/blogs/resources", "Safety Training and SCORM Resources | OSHASCORM.org", "Step-by-step SCORM upload guides, troubleshooting checklists, authoring tutorials, and advice for managing safety training in your LMS.", body, jsonld=[ld])
 
 
 def build_cart_checkout_search():
@@ -1098,9 +1172,9 @@ def build_cart_checkout_search():
     page("/checkout", "Checkout", "Complete your SCORM package order.", body, scripts=("catalog.js", "site.js", "checkout.js"), noindex=True)
 
     body = """<div class="page-width search-page"><h1>Search results</h1>
-<form class="search-form" action="/search" role="search"><input type="search" name="q" id="searchInput" placeholder="Search %d courses" aria-label="Search courses" autofocus><button class="button">Search</button></form>
-<p class="muted" id="searchCount"></p><ul class="search-results" id="searchResults"></ul></div>""" % (len(PRODUCTS) + len(LIBRARY))
-    page("/search", "Search", "Search SCORM safety training courses.", body, scripts=("search.js", "site.js"), noindex=True)
+<form class="search-form" action="/search" role="search"><input type="search" name="q" id="searchInput" placeholder="Search courses and guides" aria-label="Search courses and guides" autofocus><button class="button">Search</button></form>
+<p class="muted" id="searchCount"></p><ul class="search-results" id="searchResults"></ul></div>"""
+    page("/search", "Search", "Search SCORM safety training courses and resource guides.", body, scripts=("search.js", "site.js"), noindex=True)
 
 
 def build_404():
@@ -1121,6 +1195,8 @@ def build_data_assets():
     write_data_asset("catalog.js", "/* generated by scripts/build.py */\nwindow.OSC_ITEMS=%s;\n" % json.dumps(items, separators=(",", ":"), ensure_ascii=False))
     idx = [[p["title"], "/products/%s" % p["handle"], "Course", (product_collection(p) or {}).get("title", ""), round(price_from(p["_tiers"]), 2), p["duration_hours"] or 0] for p in PRODUCTS]
     idx += [[x["title"], "/pages/courses/%s" % x["handle"], "Library", x["category"], round(price_from(x["_tiers"]), 2), x["duration_hours"] or 0] for x in LIBRARY]
+    idx += [[a["title"], "/blogs/resources/%s" % a["handle"], "Guide", a.get("category", "Safety and SCORM basics"), None, 0,
+             a.get("seo_description", "") + " " + a.get("target_query", "")] for a in ARTICLES]
     write_data_asset("search.js", "/* generated by scripts/build.py */\nwindow.OSC_SEARCH=%s;\n%s" % (
         json.dumps(idx, separators=(",", ":"), ensure_ascii=False), SEARCH_JS))
 
@@ -1134,11 +1210,12 @@ document.addEventListener('DOMContentLoaded', function () {
   var run = function () {
     var q = input.value.trim().toLowerCase(), words = q.split(/\s+/).filter(Boolean);
     if (!words.length) { list.innerHTML = ''; count.textContent = ''; return; }
-    var hits = window.OSC_SEARCH.filter(function (r) { var hay = (r[0] + ' ' + r[3]).toLowerCase(); return words.every(function (w) { return hay.indexOf(w) !== -1; }); });
+    var hits = window.OSC_SEARCH.filter(function (r) { var hay = (r[0] + ' ' + r[3] + ' ' + (r[6] || '')).toLowerCase(); return words.every(function (w) { return hay.indexOf(w) !== -1; }); });
     hits.sort(function (a, b) { return (a[0].toLowerCase().indexOf(words[0]) === -1) - (b[0].toLowerCase().indexOf(words[0]) === -1) || (a[2] === 'Course' ? -1 : 1) - (b[2] === 'Course' ? -1 : 1); });
     count.textContent = hits.length + (hits.length === 1 ? ' result' : ' results') + ' for "' + input.value.trim() + '"';
     list.innerHTML = hits.slice(0, 200).map(function (r) {
-      return '<li><a href="' + base + r[1] + '">' + esc(r[0]) + '</a><span class="muted small">' + esc(r[3]) + (r[5] ? ' · ' + r[5] + ' hrs' : '') + ' · from $' + r[4].toFixed(2) + '/seat</span></li>';
+      var detail = r[2] === 'Guide' ? ' · Guide' : (r[5] ? ' · ' + r[5] + ' hrs' : '') + ' · from $' + r[4].toFixed(2) + '/seat';
+      return '<li><a href="' + base + r[1] + '">' + esc(r[0]) + '</a><span class="muted small">' + esc(r[3]) + detail + '</span></li>';
     }).join('');
   };
   var q = new URLSearchParams(location.search).get('q');
@@ -1150,6 +1227,10 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 def write_static():
+    downloads = Path(SITE, "downloads")
+    downloads.mkdir(exist_ok=True)
+    for source in Path(HERE, "content").glob("*.csv"):
+        shutil.copyfile(source, downloads / source.name)
     with open(os.path.join(SITE, "robots.txt"), "w") as f:
         f.write("User-agent: *\nAllow: /\nDisallow: /cart\nDisallow: /checkout\nDisallow: /search\n\nSitemap: %s/sitemap.xml\n" % SITE_URL)
     urls = "".join("  <url><loc>%s</loc></url>\n" % esc(u) for u in sorted(set(SITEMAP)))

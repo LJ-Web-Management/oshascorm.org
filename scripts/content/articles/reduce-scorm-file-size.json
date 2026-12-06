@@ -1,0 +1,26 @@
+{
+  "handle": "reduce-scorm-file-size",
+  "title": "How to Reduce SCORM File Size Before LMS Upload",
+  "seo_description": "Shrink large SCORM packages by optimizing media, removing unused output and checking both compressed and extracted LMS limits.",
+  "category": "SCORM troubleshooting",
+  "target_query": "reduce scorm file size",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "convert-mp4-to-scorm",
+    "scorm-invalid-file-manifest-error",
+    "scorm-video-not-playing"
+  ],
+  "sources": [
+    {
+      "title": "Rustici Software: technical SCORM overview",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/"
+    },
+    {
+      "title": "Adobe: create a SCORM package in Captivate",
+      "url": "https://helpx.adobe.com/captivate/help/how-to-create-scorm-package-adobe-captivate.html"
+    }
+  ],
+  "html": "<p>To reduce a SCORM package's size, optimize the media in the authoring source and publish a clean package. Video, audio, and oversized images usually offer more savings than repeatedly recompressing a ZIP. Keep the original source and an approved release copy before making changes.</p>\n<h2>Find the actual limit</h2>\n<p>Ask the LMS administrator about the upload limit, extracted-package limit, and any per-file restrictions. A ZIP can fit the upload limit but fail during extraction. A web server or proxy can also reject a large request before the LMS importer sees it.</p>\n<p>Record the package's compressed size and inspect a copy of the archive sorted by file size. This identifies whether the largest contributors are a few videos, many images, or accidental duplicated output.</p>\n<h2>Optimize in the source project</h2>\n<ol><li>Resize images to a resolution appropriate for their displayed use.</li><li>Compress video to a tested resolution and bitrate suited to the audience's devices.</li><li>Remove duplicate or unused media from the authoring project where supported.</li><li>Review audio encoding without sacrificing speech clarity.</li><li>Publish into a clean output directory so old builds are not included accidentally.</li><li>Generate a fresh delivery ZIP using the tool's supported workflow.</li></ol>\n<p>Do not delete arbitrary generated files from the delivery ZIP. A file that looks unused may be loaded only on a later lesson, during a quiz, or when the learner changes language.</p>\n<h2>Consider external media carefully</h2>\n<p>Externally hosted video can reduce package size, but it introduces access, network, privacy, and availability dependencies. Verify that the workplace network permits the host and that learners can play the video without a separate personal login.</p>\n<p>Also check how the course decides completion if the video player fails. A lighter package that cannot verify its intended learning activity is not a successful optimization.</p>\n<h2>Retest quality and tracking</h2>\n<p>Review diagrams at normal size and increased zoom. Read on-screen labels, listen to speech, and check captions after media optimization. Then test launch, assessment, completion, and resume in the destination LMS.</p>\n<p>If the course remains too large, consider splitting it into sensible modules with a documented overall completion rule. Preserve the relationship between modules, assessments, and any historical records.</p>\n<p>Remember that ZIP size and suspend-data size solve different problems. A small upload can still save too much runtime state, while a large video course may use very little resume data.</p>"
+}

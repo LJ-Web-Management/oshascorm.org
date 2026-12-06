@@ -1,0 +1,26 @@
+{
+  "handle": "how-to-create-scorm-package",
+  "title": "How to Create a SCORM Package for Your LMS",
+  "seo_description": "Create SCORM content by defining completion, authoring the course, publishing an LMS ZIP, and testing tracking before release.",
+  "category": "Creating SCORM content",
+  "target_query": "how to create scorm files",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "publish-storyline-scorm",
+    "export-rise-360-scorm",
+    "test-scorm-package-checklist"
+  ],
+  "sources": [
+    {
+      "title": "Rustici Software: technical SCORM overview",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/"
+    },
+    {
+      "title": "Rustici Software: SCORM 1.2 developer overview",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/scorm-12-overview-for-developers/"
+    }
+  ],
+  "html": "<p>Create a SCORM package by building a course in a SCORM-capable authoring tool, choosing an LMS publishing format, and exporting the delivery ZIP. Zipping a presentation or renaming an HTML archive does not add the runtime behavior that sends learning results to an LMS.</p>\n<h2>Start with the reporting requirement</h2>\n<p>Decide what the learner must do to finish: view selected lessons, pass an assessment, or trigger an explicit completion action. Define the pass mark and retry policy before building the course. Otherwise a visually complete lesson can reach the LMS without a meaningful completion signal.</p>\n<p>Ask the LMS administrator which SCORM version and edition to use. Choose a format the destination supports rather than selecting the newest option automatically.</p>\n<h2>Build and publish</h2>\n<ol><li>Create the course structure and give each lesson a clear objective.</li><li>Add text, media, interactions, and an assessment where appropriate.</li><li>Configure navigation, resume behavior, and the intended completion trigger.</li><li>Review accessibility, captions, keyboard use, and mobile layouts.</li><li>Select the authoring tool's LMS publishing destination and supported SCORM format.</li><li>Publish to a clean output location and use its ZIP packaging option.</li></ol>\n<p>Keep your authoring source separate from the generated output. Label both with the same release number so a later correction can be traced to the package learners actually received.</p>\n<h2>Inspect and test the deliverable</h2>\n<p>Check that the ZIP includes its manifest and all referenced assets. Import it into a test course and launch through an enrolled learner account. Complete a passing result, a failing result, and an unfinished session that you later resume.</p>\n<p>Inspect the LMS report for status and score. A final screen saying “complete” is only course content; the LMS must receive and retain the corresponding result. If your course needs question-level reporting, verify that the authoring tool exports those interactions and that the LMS displays them.</p>\n<h2>Release with useful instructions</h2>\n<p>Provide the ZIP, version label, required SCORM format, passing rule, supported devices, and a short import note. Preserve the test results with the source project. For safety training, document which site-specific instruction or practical evaluation the employer must supply alongside the package. Publishing software can package those materials, but it does not decide which workplace training obligations apply.</p>"
+}

@@ -1,0 +1,26 @@
+{
+  "handle": "test-scorm-package-checklist",
+  "title": "SCORM Package Testing Checklist Before LMS Rollout",
+  "seo_description": "Use a repeatable SCORM acceptance checklist covering import, access, pass, fail, resume, reports, accessibility and release records.",
+  "category": "Tracking and administration",
+  "target_query": "scorm testing checklist",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "how-to-test-scorm-in-scorm-cloud",
+    "scorm-accessibility-checklist",
+    "safety-training-lms-rollout"
+  ],
+  "sources": [
+    {
+      "title": "Rustici Software: importing and testing content",
+      "url": "https://support.scorm.com/hc/en-us/articles/206163436-Getting-Started-Importing-and-Testing-Content"
+    },
+    {
+      "title": "Rustici Software: deciphering debug logs",
+      "url": "https://support.scorm.com/hc/en-us/articles/360000114973-Deciphering-Debug-Logs"
+    }
+  ],
+  "html": "<p>Accept a SCORM package only after testing both the learner experience and the stored LMS record. A successful import or a working first slide is useful, but neither demonstrates that the package will record a failed assessment, resume a long attempt, or satisfy your course-completion policy.</p>\n<h2>Record the test conditions</h2>\n<p>Create a test sheet with the package release, file checksum if available, SCORM version, LMS/player configuration, browser, device, and tester. Write the intended completion trigger, pass mark, retry policy, and supported exit path before running tests.</p>\n<p>Use separate test registrations for scenarios that need independent state. That avoids confusing an earlier completion with a fresh result.</p>\n<h2>Run the core acceptance cases</h2>\n<ol><li><strong>Import:</strong> the unchanged delivery ZIP is accepted without unexplained warnings.</li><li><strong>Access:</strong> an enrolled learner can launch; an unauthorized user cannot access protected content through the supported route.</li><li><strong>Pass:</strong> a known passing result produces the expected status and score.</li><li><strong>Fail:</strong> an unsuccessful assessment does not grant an unintended pass or certificate.</li><li><strong>Resume:</strong> a later-stage partial attempt restores the intended location and state.</li><li><strong>Retry and review:</strong> retries follow policy and reopening a completed course does not unexpectedly replace the record.</li><li><strong>Reports:</strong> manager views and exports show the expected learner, version, date, score, and status.</li></ol>\n<p>Record observed results beside expected results, including the attempt identifier. Screenshots can help, but preserve the actual report or relevant log when diagnosing a tracking difference.</p>\n<h2>Check representative delivery conditions</h2>\n<p>Test a supported phone or tablet if learners will use one. Check captions, keyboard navigation, screen-reader behavior where required, document links, video playback, and the route back to the LMS.</p>\n<p>Use a representative workplace network. An external resource that works from the content author's home connection may be unavailable at the job site.</p>\n<h2>Release and retain evidence</h2>\n<p>Resolve failures, repeat only the affected cases and any related regressions, then approve a specific package release. Archive the ZIP, configuration, source or supplier release notes, and test sheet.</p>\n<p>For safety courses, add a separate check that required practical, site-specific, or instructor-supported elements have an owner and recording process. SCORM acceptance establishes a dependable online-delivery component; the employer still needs the complete training process for the work being performed.</p>"
+}

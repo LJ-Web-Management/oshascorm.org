@@ -1,0 +1,26 @@
+{
+  "handle": "scorm-completed-vs-passed",
+  "title": "SCORM Completed vs Passed: What the Statuses Mean",
+  "seo_description": "Understand completion and success in SCORM 1.2 and 2004, and map the results to a clear LMS course-completion policy.",
+  "category": "Tracking and administration",
+  "target_query": "scorm completion status completed vs passed",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "scorm-course-not-completing",
+    "scorm-quiz-reporting",
+    "scorm-course-certificates"
+  ],
+  "sources": [
+    {
+      "title": "Rustici Software: SCORM run-time environment",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/"
+    },
+    {
+      "title": "Rustici Software: run-time reference chart",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/run-time-reference/"
+    }
+  ],
+  "html": "<p>“Completed” describes finishing the required activity; “passed” describes meeting its success criterion. Your LMS policy determines which outcome is sufficient for a training assignment. Treating every finished assessment as a pass can create a record that overstates what the learner demonstrated.</p>\n<h2>How the SCORM versions differ</h2>\n<p>SCORM 1.2 uses <code>cmi.core.lesson_status</code> to report a combined status, with values including completed, passed, failed, and incomplete. SCORM 2004 separates <code>cmi.completion_status</code> from <code>cmi.success_status</code>.</p>\n<p>That separation lets a 2004 package describe a learner who completed the assessment but failed it. The LMS still needs a rule that interprets those fields for the surrounding course, gradebook, and certificate workflow.</p>\n<h2>Choose a policy for the activity</h2>\n<p>For a reference lesson with no assessment, completion may be the intended outcome. For an assessed safety module, the assignment may require a passing result as well as any separate workplace evaluation.</p>\n<p>Write the rule in ordinary language before configuring the software. For example: “The learner must finish the final assessment at the selected pass mark; a failed attempt remains eligible for retry.” Then verify that the package and LMS implement that rule.</p>\n<h2>Test the mapping</h2>\n<ol><li>Use a fresh test registration and stop before the completion trigger.</li><li>Check that the LMS retains an unfinished status.</li><li>Complete an assessment below the pass mark and inspect both completion and success where available.</li><li>Complete another attempt above the pass mark and inspect the resulting record.</li><li>Verify that certificate and learning-path rules follow the intended result.</li></ol>\n<p>Do not rely on the wording of the final slide. The course can display “Congratulations” while transmitting a different status, or transmit the right status while the LMS waits for a separate rule.</p>\n<h2>Keep reports understandable</h2>\n<p>Label reports so managers can distinguish course completion, assessment success, and practical sign-off. If an export collapses several fields into one status, document the mapping with the report definition.</p>\n<p>When migrating or updating content, compare these meanings across systems. A column labeled “Complete” in one LMS is not automatically equivalent to “Passed” in another. Preserve the original status and assessment evidence so later reviewers can understand what the learner actually did.</p>"
+}

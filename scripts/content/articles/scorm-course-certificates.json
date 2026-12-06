@@ -1,0 +1,26 @@
+{
+  "handle": "scorm-course-certificates",
+  "title": "Does a SCORM Course Include a Completion Certificate?",
+  "seo_description": "Understand how SCORM results trigger LMS certificates, what to include on a record, and how to test pass and renewal rules.",
+  "category": "Tracking and administration",
+  "target_query": "scorm certificate",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "scorm-completed-vs-passed",
+    "scorm-expiration-recertification",
+    "safety-training-matrix-template"
+  ],
+  "sources": [
+    {
+      "title": "Rustici Software: SCORM explained",
+      "url": "https://scorm.com/scorm-explained/"
+    },
+    {
+      "title": "OSHA: training requirements and compliance guidance",
+      "url": "https://www.osha.gov/training/compliance"
+    }
+  ],
+  "html": "<p>A SCORM package can report learning results, but SCORM does not prescribe one universal certificate document. Your LMS, course provider, or course itself may generate a certificate. Before purchasing or assigning training, decide which system issues the document and which result qualifies the learner to receive it.</p>\n<h2>Identify the certificate owner</h2>\n<p>Ask whether the certificate is produced by the LMS after a reported result, printed from inside the course, or delivered separately by the provider. Confirm who controls its name, course title, version, date, and identification details.</p>\n<p>For workplace training, a certificate of completion should accurately describe the completed activity. It should not imply a professional license, official card, or practical qualification that the activity does not provide.</p>\n<h2>Define the eligibility rule</h2>\n<ol><li>Decide whether the online activity requires completion, passing an assessment, or both.</li><li>Identify any separate practical evaluation or supervisor approval required before issuance.</li><li>Configure the LMS rule to wait for the necessary evidence.</li><li>Add the approved certificate template and learner identification fields.</li><li>Test issuance with a passing, failing, and unfinished registration.</li></ol>\n<p>A certificate should not appear merely because the learner opened the module when your policy requires a pass. Also check the result after a manual administrative completion so its meaning remains clear.</p>\n<h2>Keep a useful record</h2>\n<p>Useful fields often include the learner name, course title, completion date, provider or issuer, course version, and a record identifier. Include an expiration date only when it follows a defined training or renewal policy.</p>\n<p>Keep the underlying LMS record alongside the document. A printable PDF may be convenient, but it can omit assessment details, practical sign-off, or the version information needed to interpret the training later.</p>\n<h2>Test replacement and renewal</h2>\n<p>Complete a test course, download the certificate, then update the template or course in a test environment. Verify whether earlier certificates remain available and whether their contents change when regenerated.</p>\n<p>For recurring training, check that the new cycle produces an identifiable new record while preserving the earlier one. Avoid issuing a newly dated certificate merely from a learner reopening an old completed attempt.</p>\n<p>If a specific official credential or card is required, verify the issuing program's rules separately. Successful SCORM reporting is a delivery capability; it does not itself authorize the LMS to issue that credential.</p>"
+}

@@ -1,0 +1,30 @@
+{
+  "handle": "scorm-api-not-found",
+  "title": "How to Fix “SCORM API Not Found” Errors",
+  "seo_description": "Diagnose missing SCORM API errors caused by local launch, unsupported formats, window discovery and cross-origin delivery.",
+  "category": "SCORM troubleshooting",
+  "target_query": "scorm api not found",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "how-to-open-scorm-file",
+    "scorm-not-loading-blank-screen",
+    "scorm-debug-log-guide"
+  ],
+  "sources": [
+    {
+      "title": "Rustici Software: SCORM run-time environment",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/run-time/"
+    },
+    {
+      "title": "Rustici Software: SCORM 1.2 developer overview",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/scorm-12-overview-for-developers/"
+    },
+    {
+      "title": "Rustici Software: SCORM 2004 developer overview",
+      "url": "https://scorm.com/scorm-explained/technical-scorm/scorm-2004-overview-for-developers/"
+    }
+  ],
+  "html": "<p>“SCORM API not found” means the course did not find the JavaScript interface it expected from its LMS player. The content may still display, but normal tracking cannot begin until that connection is established. Start by checking how the course was launched.</p>\n<h2>Launch through the LMS</h2>\n<p>Opening an extracted HTML file from your computer or a direct file-hosting link does not create an LMS runtime session. Import the published ZIP as SCORM content and launch it from an enrolled learner's course page.</p>\n<p>If the error appears only during a local content review, test in a real SCORM player before concluding that the package is defective. Local browser behavior is not a substitute for the LMS launch environment.</p>\n<h2>Match the expected API</h2>\n<p>SCORM 1.2 and SCORM 2004 expose different API object names and function names. A course published for one format cannot simply call the other interface because the LMS supports some version of SCORM.</p>\n<p>Confirm the package format, the lesson type selected during import, and the versions the LMS actually supports. Republish in the supported format where needed rather than editing generated files to rename the API.</p>\n<h2>Check windows and hosting</h2>\n<ol><li>Verify that the LMS's intended launch window or frame opens successfully.</li><li>Check whether the course was embedded using an unsupported custom iframe or redirect.</li><li>Inspect browser errors for blocked cross-origin access or sandbox restrictions.</li><li>Compare the course's API-discovery behavior with the supported player integration.</li><li>Test the unchanged ZIP in another SCORM player to isolate the delivery difference.</li></ol>\n<p>The browser intentionally limits access between origins. Adding a general CORS header does not automatically allow one window to read another window's JavaScript objects. Use the LMS or supplier's supported cross-domain delivery method when content is hosted separately.</p>\n<h2>Verify initialization after repair</h2>\n<p>Once the API is found, check that initialization succeeds and that subsequent writes return successful results. Then complete a test attempt and inspect the LMS record. Finding the object alone does not prove that the course is saving its data.</p>\n<p>Provide the administrator or supplier with the launch route, SCORM format, browser error, and a relevant debug-log excerpt. Avoid telling learners to disable browser security globally; that obscures the delivery problem and produces an unreliable training setup.</p>"
+}

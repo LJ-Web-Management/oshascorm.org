@@ -1,0 +1,26 @@
+{
+  "handle": "update-scorm-without-losing-progress",
+  "title": "How to Update a SCORM Package Without Losing Learner Progress",
+  "seo_description": "Plan SCORM replacements by archiving records, testing old resume state, and choosing between an in-place update and a new course version.",
+  "category": "Tracking and administration",
+  "target_query": "update scorm package without losing progress",
+  "date": "2026-12-06T12:00:00Z",
+  "date_modified": "2026-12-06T12:00:00Z",
+  "author": "OSHASCORM.ORG Editorial Team",
+  "related": [
+    "scorm-course-not-saving-progress",
+    "scorm-expiration-recertification",
+    "migrate-scorm-between-lms"
+  ],
+  "sources": [
+    {
+      "title": "LearnUpon: replace a SCORM or xAPI module",
+      "url": "https://support.learnupon.com/hc/en-us/articles/360017832638-Replace-a-SCORM-or-Tin-Can-xAPI-module-in-a-course"
+    },
+    {
+      "title": "Brightspace: import and manage SCORM",
+      "url": "https://community.d2l.com/brightspace/kb/articles/5387-add-a-scorm-or-xapi-package-to-the-content-tool"
+    }
+  ],
+  "html": "<p>There is no universal guarantee that a replacement SCORM package will preserve unfinished progress. The LMS must retain the registration, and the new course must understand the state saved by the old course. Test both conditions before updating content used by active learners.</p>\n<h2>Assess the scope of the change</h2>\n<p>A spelling correction may preserve the course structure, while new lessons, rewritten assessments, changed identifiers, or different tracking rules can alter saved state. A filename or title that stays the same does not prove compatibility.</p>\n<p>Ask the supplier whether the release is designed for in-place replacement and which changes could affect existing attempts. Keep the prior delivery ZIP and its release notes.</p>\n<h2>Prepare a controlled update</h2>\n<ol><li>Export or back up the relevant learner records using the LMS's supported process.</li><li>Identify every course using the same shared learning object.</li><li>Create representative fresh, in-progress, and completed test registrations on the old release.</li><li>Apply the replacement in a test environment or restricted course using the supported update workflow.</li><li>Relaunch each learner state and compare progress, scores, status, and review behavior.</li><li>Confirm that the previous package can be restored if needed.</li></ol>\n<p>Some LMSs can link multiple courses to a shared object or its latest version. Inventory those references before publishing a replacement so the change does not reach an unintended cohort.</p>\n<h2>Choose replacement or a new version</h2>\n<p>Use an in-place update only when its tested behavior fits your policy. For a substantial content revision or new training requirement, a new course version or assignment may be clearer. It can preserve the old evidence while making the new requirement explicit.</p>\n<p>Do not silently reinterpret a learner's old completion as proof that they studied new material. Keep the release identifier with the completion record and decide deliberately who needs retraining.</p>\n<h2>Schedule and verify production</h2>\n<p>Choose a change window that limits active sessions and provide practical instructions if learners must finish or pause first. Avoid forcing unfinished learners to restart without explaining the operational impact and preserving their earlier evidence.</p>\n<p>After production replacement, check representative records and monitor early support reports. Keep the rollback package and configuration available until the new release is stable. A successful import is only the beginning of verifying an update; saved-state compatibility and historical reporting are the important follow-through checks.</p>"
+}
