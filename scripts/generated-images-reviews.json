@@ -1680,7 +1680,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "400521612407df90380af618db5a2393fd8d559bd22afb6d638d3023ebc8651f"
+    },
+    "159": {
+      "id": 159,
+      "name": "OSHA Bloodborne Pathogens Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "7c264640cc055e5c85ba24371c4740f26bed29c70a933e53a5b875be352285ad"
+    },
+    "160": {
+      "id": 160,
+      "name": "OSHA Cadmium Awareness Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "5fca6de91c6f2cf8b9769f75f616698ce099e33a8f3d5319c2cb938949cf641f"
+    },
+    "161": {
+      "id": 161,
+      "name": "OSHA Competent Person for Basic Rigging and Inspection Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "fa3f615bf023c443b706e08cee1ec796e15d037943b4f812c6fbec22a07440c1"
+    },
+    "162": {
+      "id": 162,
+      "name": "OSHA Competent Person for Confined Spaces Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "65207b702de71df07415373a3f4398dfcde813b1238c8e7144e1f77f687f2e77"
+    },
+    "163": {
+      "id": 163,
+      "name": "OSHA Competent Person for Excavation, Trenching, and Shoring Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "9ce55e68094fd0009bcaa6772019fe646e024c06e47bbf49125d1fbf2163c391"
+    },
+    "164": {
+      "id": 164,
+      "name": "OSHA Competent Person for Fall Protection Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "b83414a4d89ac245d02b666d37720dda078d196f90dccf8ca4082495074923a3"
+    },
+    "165": {
+      "id": 165,
+      "name": "OSHA Competent Person for Silica Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "4ab13e4dff8b0b8f9c63a6d735c8250d2c7e97da707c3df0d1620730c1eba27a"
+    },
+    "166": {
+      "id": 166,
+      "name": "OSHA Competent Person for Swing Stage (Suspended) Scaffold Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "5d3d696833269d5df5ecf3372baff7ecf97d53bd4c6f3aa9117e4af0757b3e5d"
+    },
+    "167": {
+      "id": 167,
+      "name": "OSHA Compressed Gas Cylinder Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "7fb82a0eb0a457e038d211226b9d68926df551a11e539458e2b2b9f5d98a5220"
+    },
+    "168": {
+      "id": 168,
+      "name": "OSHA Confined Space Awareness Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "bd6e9b9fe50ec01bb02834a66608bc13751cbc5599aaa74833625d145270274a"
     }
   },
-  "reviewed": 210
+  "reviewed": 220
 }
