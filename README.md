@@ -22,7 +22,7 @@ the rebuilt `docs/` with the change; Pages serves exactly what is committed.
 |---|---|---|
 | Products, sold in seat tiers (10–200, some to 500) | `/products/<handle>` | 120 shown of 121 |
 | Collections (one empty Shopify collection left out) | `/collections/<handle>`, `/collections/all`, `/collections` | 22 |
-| Course library (metaobject pages) | `/pages/courses/<handle>`, `/pages/courses-directory` | 129 shown of 721 |
+| Course library (metaobject pages) | `/pages/courses/<handle>`, `/pages/courses-directory` | 619 shown of 721 |
 | Pages | `/pages/about`, `contact`, `faq`, `return-policy`, `terms-of-service` | 5 |
 | Policies | `/policies/privacy-policy`, `refund-policy`, `terms-of-service`, `shipping-policy`, `contact-information` | 5 |
 | Blog | `/blogs/resources`, 56 articles | 57 |
@@ -37,7 +37,7 @@ notes. Rebuild with `python3 scripts/build.py` and validate with
 and copies the blank training-matrix CSV to `/downloads/safety-training-matrix.csv`.
 
 **Only courses that exist in the hazwoper-osha.com LMS are published.** The others (1 product,
-592 library courses) stay in `catalog.json` with everything they need, but get no page, card,
+102 library courses) stay in `catalog.json` with everything they need, but get no page, card,
 listing, search entry or sitemap URL until the LMS has them (see "LMS course ids"). Their
 Shopify URLs return the 404 page.
 
@@ -131,16 +131,26 @@ and dashes alike and without doubling a suffix the text already has. Shopify's `
 `seo_title` stay in `catalog.json` but are not shown. Mentions of other courses, and customer
 reviews, are left as written.
 
-As of 6 Dec 2026: 120 of 121 products and 129 of 721 library courses are linked. Not linked,
-so hidden:
+Most library courses are in the LMS under their own handle but are not in its sitemap, so the
+script also tries every library handle (`--library`); `--retry` re-reads pages that failed last time.
+`LINKS` also holds 107 library courses whose LMS page slug differs, taken from the LMS admin course
+export of 12 Dec 2026 (same course name).
 
-- `osha-competent-person-for-fall-protection-training-refresher`: the LMS has only the full
-  course (Competent Person for Fall Protection, LMS 353), no refresher.
-- 592 library courses with no LMS course. Close candidates that were left unlinked because the
-  match is not certain: Cal/OSHA RCRA Hazardous Waste (LMS has "California RCRA and DTSC Hazardous
-  Waste", 1182), OSHA Electrical Safety (NFPA 70E 2024) (LMS has the 2027 edition), OSHA 8-Hour
-  HAZWOPER & Incident Command Refresher (LMS has the (q) Incident Command course, 259). Add a
-  `LINKS` entry and run the script with `--cached` to publish one.
+Many LMS course pages have a list price but no "Bulk Buying" box. Those are sold at the list price
+per seat for any seat count (`"flat": true` in `lms_price`), which is what `add_order` charges; their
+buy box drops the "bulk pricing from 2 learners" line. An LMS list price under `MIN_PRICE` ($5) is
+treated as a placeholder and not linked.
+
+```bash
+python3 -I scripts/import/scrape_lms_prices.py --cached --library --retry   # re-read everything that failed, then link
+```
+
+As of 12 Dec 2026: 120 of 121 products and 619 of 721 library courses are linked (500 of them at a
+flat price). [`scripts/import/UNLINKED.md`](scripts/import/UNLINKED.md) lists the 102 hidden library
+courses: 13 whose LMS price is a $1.00 placeholder and 89 with no LMS course found. The one hidden
+product is `osha-competent-person-for-fall-protection-training-refresher` (the LMS has only the
+full course, LMS 353). The Spanish 40-Hour HAZWOPER page in the LMS sells the same course (123) as
+the English one, so both library entries use it.
 
 ## Re-importing from Shopify
 

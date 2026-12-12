@@ -184,6 +184,8 @@ LINKS = {
     "l:warehouse-automation-robotics-pedestrian-safety-training": "warehouse-automation--robotics-pedestrian-safety-training",
     "l:wind-turbine-confined-space-nacelle-tower-entry-training": "wind-turbine-confined-space-nacelletower-entry-training",
 }
+# An LMS list price below this is a placeholder (several courses show $1.00): not linked, not sold.
+MIN_PRICE = 5.0
 LMS_KEYS = ("lms_id", "lms_name", "lms_sku", "lms_url", "lms_price")
 
 
@@ -307,7 +309,7 @@ def main():
                          "lms_url": LMS + "/online-courses/" + c["slug"], "lms_price": c["price"]})
 
     report = {"products": [0, []], "library": [0, []]}
-    near = []
+    near, placeholder = [], []
     for kind, items in (("p", cat["products"]), ("l", cat["library"])):
         for x in items:
             key = kind + ":" + x["handle"]
@@ -321,6 +323,9 @@ def main():
                 c = found if found and found["id"] == int(x["lms_id"]) else None
             if not c:
                 c = by_name.get(name_key(x["title"]))
+            if c and c["price"]["base"] < MIN_PRICE:
+                placeholder.append((key, c["name"], c["id"], c["price"]["base"]))
+                c = None
             link(x, c)
             bucket = report["products" if kind == "p" else "library"]
             if c:
@@ -336,6 +341,9 @@ def main():
     print("\nLMS course pages read: %d (unreadable: %s)" % (len(courses), unreadable))
     print("products linked %d, not in the LMS (hidden): %s" % (report["products"][0], report["products"][1]))
     print("library linked %d, not in the LMS (hidden): %d" % (report["library"][0], len(report["library"][1])))
+    print("\nplaceholder LMS prices (under $%.2f), NOT linked:" % MIN_PRICE)
+    for key, name, cid, base in placeholder:
+        print("  %s | LMS %d %s | $%.2f" % (key, cid, name, base))
     print("\nnear-miss names, NOT linked (add to LINKS only if they are the same course):")
     for key, mine, theirs, slug in near:
         print("  %s | %s | LMS: %s (%s)" % (key, mine, theirs, slug))
