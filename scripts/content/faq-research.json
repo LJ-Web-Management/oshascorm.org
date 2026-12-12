@@ -1,4 +1,11 @@
 {
+  "are-insulated-tools-required-for-electrical-work": {
+    "seed": "electrical safety training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "are-lithium-batteries-class-9-hazardous-materials": {
     "seed": "un3480 class 9",
     "found_in": [
@@ -87,6 +94,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "can-i-deliver-nfpa-70e-training-in-my-lms": {
+    "seed": "arc flash training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "can-i-deploy-the-scorm-content-on-multiple-lmss-or-only-one": {
     "seed": "Can I deploy the SCORM content on multiple LMSs, or only one?",
     "found_in": [
@@ -167,6 +181,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "can-nfpa-70e-training-be-done-online": {
+    "seed": "what is nfpa 70e training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "can-osha-10-be-taught-live-over-zoom": {
     "seed": "osha 10 class online",
     "found_in": [
@@ -227,6 +248,13 @@
     "found_in": [
       "ahrefs-keywords-explorer-us",
       "osha-interpretation"
+    ],
+    "checked": "2026-12-12"
+  },
+  "can-you-work-on-circuits-under-50-volts-without-deenergizing": {
+    "seed": "nfpa 70e",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
     ],
     "checked": "2026-12-12"
   },
@@ -432,6 +460,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "does-gfci-protection-fall-under-electrical-safety-training": {
+    "seed": "electrical safety training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "does-hazmat-training-apply-to-consumer-commodities": {
     "seed": "Do the regulations apply to consumer commodities?",
     "found_in": [
@@ -454,6 +489,20 @@
     ],
     "checked": "2026-12-12"
   },
+  "does-lockout-tagout-apply-to-electrical-work": {
+    "seed": "electrical safety training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "does-nfpa-70e-require-cpr-and-first-aid-training": {
+    "seed": "how often is nfpa 70e training required",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "does-osha-10-or-30-count-as-hazwoper-training": {
     "seed": "osha 40 hour card",
     "found_in": [
@@ -468,8 +517,29 @@
     ],
     "checked": "2026-12-12"
   },
+  "does-osha-enforce-nfpa-70e": {
+    "seed": "does osha enforce nfpa 70e",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "does-osha-or-epa-training-count-toward-dot-hazmat-training": {
     "seed": "49 cfr training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "does-osha-require-arc-flash-labels": {
+    "seed": "when is equipment labeling required for arc flash hazards",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "does-osha-require-flame-resistant-clothing-for-electrical-work": {
+    "seed": "which roles require nfpa 70e-compliant clothing?",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -498,6 +568,13 @@
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
   },
+  "how-are-arc-flash-and-electric-shock-boundaries-determined": {
+    "seed": "how are arc flash and electric shock protection boundaries determined",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "how-can-i-track-detailed-learner-analytics-with-scorm-reporting": {
     "seed": "How can I track detailed learner analytics with SCORM reporting?",
     "found_in": [
@@ -505,6 +582,20 @@
     ],
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
+  },
+  "how-can-you-prevent-an-arc-flash": {
+    "seed": "how to prevent arc flash",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-close-can-unqualified-workers-get-to-overhead-power-lines": {
+    "seed": "electrical safety training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
   },
   "how-do-i-become-an-osha-10-trainer-for-general-industry": {
     "seed": "osha outreach trainer",
@@ -615,6 +706,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "how-do-you-read-an-arc-flash-label": {
+    "seed": "how to read arc flash labels",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "how-does-scorm-handle-user-progress-when-a-learner-switches-devices": {
     "seed": "How does SCORM handle user progress when a learner switches devices?",
     "found_in": [
@@ -638,6 +736,20 @@
     ],
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
+  },
+  "how-is-incident-energy-calculated": {
+    "seed": "how to calculate arc flash rating",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-is-the-arc-flash-ppe-category-determined": {
+    "seed": "how is the arc flash ppe category determined",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
   },
   "how-long-does-it-take-to-complete-osha-30-online": {
     "seed": "how long does it take to complete osha 30 online",
@@ -677,6 +789,13 @@
   },
   "how-long-is-hazwoper-training": {
     "seed": "how long is hazwoper training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-long-is-nfpa-70e-training": {
+    "seed": "how long is nfpa 70e training",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -745,6 +864,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "how-often-are-arc-flash-studies-required": {
+    "seed": "how often are arc flash studies required",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "how-often-are-hazwoper-medical-exams-required": {
     "seed": "osha hazwoper medical surveillance",
     "found_in": [
@@ -787,6 +913,20 @@
     ],
     "checked": "2026-12-12"
   },
+  "how-often-is-nfpa-70e-training-required": {
+    "seed": "how often is nfpa 70e training required",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-often-is-nfpa-70e-updated": {
+    "seed": "how often is nfpa 70e updated",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "is-40-hour-hazwoper-training-available-in-spanish": {
     "seed": "hazwoper 40 hour spanish training material",
     "found_in": [
@@ -813,6 +953,13 @@
     "found_in": [
       "ahrefs-keywords-explorer-us",
       "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
+  "is-an-arc-flash-study-required-by-osha": {
+    "seed": "is an arc flash study required by osha",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
     ],
     "checked": "2026-12-12"
   },
@@ -852,6 +999,13 @@
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
   },
+  "is-nfpa-70e-mandatory": {
+    "seed": "is nfpa 70e mandatory",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "is-online-hazwoper-training-osha-approved": {
     "seed": "osha approved hazwoper online training",
     "found_in": [
@@ -881,6 +1035,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "is-there-a-category-5-for-arc-flash-ppe": {
+    "seed": "what ppe is required for arc flash",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "is-there-a-file-size-limit-for-scorm-packages-when-uploading-to-an-lms": {
     "seed": "Is there a file size limit for SCORM packages when uploading to an LMS?",
     "found_in": [
@@ -900,6 +1061,13 @@
     "seed": "Is there a minimum age requirement to participate in Outreach Training Program classes?",
     "found_in": [
       "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
+  "is-there-an-nfpa-70e-certification": {
+    "seed": "how long is nfpa 70e certification good for",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
     ],
     "checked": "2026-12-12"
   },
@@ -940,6 +1108,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "what-are-the-arc-flash-ppe-categories": {
+    "seed": "what ppe is required for arc flash",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-are-the-different-versions-of-scorm-and-how-do-they-differ": {
     "seed": "What are the different versions of SCORM and how do they differ?",
     "found_in": [
@@ -947,6 +1122,13 @@
     ],
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
+  },
+  "what-are-the-limited-and-restricted-approach-boundaries": {
+    "seed": "how are arc flash and electric shock protection boundaries determined",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
   },
   "what-are-the-osha-500-requirements": {
     "seed": "osha 500 requirements",
@@ -979,6 +1161,13 @@
   },
   "what-are-un3090-and-un3091": {
     "seed": "shipping lithium metal batteries",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-causes-an-arc-flash": {
+    "seed": "what causes an arc flash",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -1026,6 +1215,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "what-does-nfpa-70e-stand-for": {
+    "seed": "what does nfpa 70e stand for",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-does-osha-10-cover": {
     "seed": "what does osha 10 cover",
     "found_in": [
@@ -1040,6 +1236,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "what-does-qualified-person-electrical-training-cover": {
+    "seed": "what is nfpa 70e training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-does-the-lithium-battery-mark-look-like": {
     "seed": "lithium battery shipping label",
     "found_in": [
@@ -1049,6 +1252,13 @@
   },
   "what-does-the-safety-part-of-hazmat-training-cover": {
     "seed": "dot hazmat training requirements",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-eye-and-face-protection-is-required-for-electrical-work": {
+    "seed": "what is arc flash ppe",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -1098,6 +1308,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "what-injuries-are-associated-with-arc-flash": {
+    "seed": "what injuries are associated with arc flash",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-is-a-dol-card": {
     "seed": "what is a dol card",
     "found_in": [
@@ -1135,6 +1352,55 @@
   },
   "what-is-a-lithium-battery-test-summary": {
     "seed": "un3481 shipping requirements",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-a-qualified-electrical-worker": {
+    "seed": "qualified electrical worker",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-an-arc-flash": {
+    "seed": "what is an arc flash",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-an-arc-flash-boundary": {
+    "seed": "what is an arc flash protection boundary",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-an-arc-flash-study": {
+    "seed": "what is an arc flash study",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-an-electrical-safety-program": {
+    "seed": "nfpa 70e",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-an-electrically-safe-work-condition": {
+    "seed": "electrically safe work condition",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-an-energized-electrical-work-permit": {
+    "seed": "nfpa 70e",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -1224,6 +1490,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "what-is-nfpa-70e": {
+    "seed": "what is nfpa 70e",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-is-osha-10": {
     "seed": "what is osha 10",
     "found_in": [
@@ -1260,6 +1533,20 @@
     ],
     "checked": "2026-12-12"
   },
+  "what-is-the-difference-between-a-qualified-and-an-unqualified-person": {
+    "seed": "nfpa 70e covers safety for workers who",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-the-difference-between-nfpa-70e-and-the-nec": {
+    "seed": "what is nfpa 70e",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-is-the-difference-between-osha-500-and-osha-510": {
     "seed": "osha 500 vs 510",
     "found_in": [
@@ -1269,6 +1556,13 @@
   },
   "what-is-the-difference-between-un3480-and-un3481": {
     "seed": "un3480 vs un3481",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-the-hierarchy-of-risk-controls-in-nfpa-70e": {
+    "seed": "how to prevent arc flash",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -1396,6 +1690,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "what-should-you-wear-under-arc-flash-clothing": {
+    "seed": "what to wear underneath arc flash clothing",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-state-of-charge-is-required-for-shipping-lithium-ion-batteries-by-air": {
     "seed": "iata lithium battery shipping regulations",
     "found_in": [
@@ -1425,6 +1726,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "what-training-do-unqualified-electrical-workers-need": {
+    "seed": "electrical safety training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "whats-the-difference-between-osha-10-and-osha-30": {
     "seed": "what's the difference between osha 10 and osha 30",
     "found_in": [
@@ -1448,6 +1756,20 @@
   },
   "when-is-a-lithium-battery-fully-regulated-for-shipping": {
     "seed": "lithium battery shipping regulations",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "when-is-arc-flash-ppe-required": {
+    "seed": "when is arc flash ppe required",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "when-is-energized-electrical-work-allowed": {
+    "seed": "nfpa 70e",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -1509,6 +1831,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "which-osha-standard-covers-electric-utility-arc-flash-hazards": {
+    "seed": "what organizations enforce arc flash standards",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "which-states-require-osha-10-training": {
     "seed": "osha 10 state requirements",
     "found_in": [
@@ -1523,8 +1852,22 @@
     ],
     "checked": "2026-12-12"
   },
+  "who-can-work-on-energized-electrical-equipment": {
+    "seed": "qualified electrical worker",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "who-certifies-that-a-hazmat-employee-is-trained": {
     "seed": "how to get hazmat certification",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "who-decides-whether-an-electrical-worker-is-qualified": {
+    "seed": "what is nfpa 70e certification",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -1604,6 +1947,13 @@
   },
   "who-needs-imdg-code-training": {
     "seed": "imdg training online",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "who-needs-nfpa-70e-training": {
+    "seed": "who needs nfpa 70e training",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
