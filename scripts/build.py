@@ -1210,7 +1210,7 @@ def build_simple_pages():
         "English and Spanish course versions",
     ))
     body = """<div class="contact-hero"><div class="page-width">%(crumbs)s<h1>Contact us</h1>
-<p class="lead">OSHASCORM.ORG builds OSHA, EPA and DOT safety training for your LMS. Questions about courses, pricing, licensing or LMS setup? Send us a message and our team will get back to you.</p></div></div>
+<p class="lead">OSHASCORM.ORG builds OSHA, EPA and DOT safety training for your LMS. Questions about courses, quotes, licensing or LMS setup? Send us a message and our team will get back to you.</p></div></div>
 <div class="page-width contact-layout">
   <div class="contact-info">
     <ul class="contact-cards">%(cards)s</ul>
@@ -1218,7 +1218,7 @@ def build_simple_pages():
   </div>
   <section class="contact-form-card" aria-labelledby="contactFormTitle">
     <h2 id="contactFormTitle">Send us a message</h2>
-    <p>Write your message, then add your contact details so our team can get back to you.</p>
+    <p>Write your message, then add your contact details so our team can get back to you. <strong>Need a quote?</strong> Say so in your message, along with the courses and number of seats you need.</p>
     <ol class="contact-steps"><li><span>1</span>Message</li><li><span>2</span>Contact info</li></ol>
     <div class="contact-tf" data-tf-live="%(tf)s"></div>
   </section>
