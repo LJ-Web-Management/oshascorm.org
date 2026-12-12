@@ -1,0 +1,1195 @@
+{
+  "slug": "hazwoper",
+  "title": "HAZWOPER Training FAQs",
+  "h1": "HAZWOPER Training: Frequently Asked Questions",
+  "seo_title": "HAZWOPER Training FAQs: 40-Hour, 24-Hour and 8-Hour",
+  "description": "Answers to the most-searched HAZWOPER questions: who needs 40 or 24 hours, refresher deadlines, online training, certificates and medical exams.",
+  "intro": "<p>For safety managers, supervisors and workers who need HAZWOPER training under 29 CFR 1910.120 or 1926.65. Each answer cites the paragraph or OSHA letter it relies on. Your site's own hazards decide which training applies.</p>",
+  "collections": [
+    "hazwoper-training-29-cfr-1910-120"
+  ],
+  "guides": [
+    "hazwoper-24-vs-40-vs-8-hour"
+  ],
+  "hub": "hazwoper-training-requirements",
+  "links": [],
+  "featured": [
+    "who-needs-hazwoper-training",
+    "how-often-is-hazwoper-refresher-training-required",
+    "can-40-hour-hazwoper-training-be-taken-online"
+  ],
+  "updated": "2026-12-12",
+  "sections": [
+    {
+      "heading": "What HAZWOPER is",
+      "faqs": [
+        {
+          "id": "what-is-hazwoper",
+          "q": "What is HAZWOPER?",
+          "answer": "<p>HAZWOPER is OSHA's Hazardous Waste Operations and Emergency Response standard, 29 CFR 1910.120, with an identical construction version at 29 CFR 1926.65. It sets training, medical surveillance, protective equipment and other safety rules for workers at hazardous waste cleanup sites, RCRA treatment, storage and disposal facilities, and emergency responses to hazardous substance releases.</p><p>Its aim is to prevent and minimize worker injury and illness from exposure to hazardous substances. Which parts apply to you depends on the type of operation and your role in it.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(a)(1)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            },
+            {
+              "title": "OSHA: Hazardous Waste Operations and Emergency Response",
+              "url": "https://www.osha.gov/emergency-preparedness/hazardous-waste-operations"
+            },
+            {
+              "title": "29 CFR 1926.65",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-D/section-1926.65"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-does-hazwoper-stand-for",
+            "when-does-hazwoper-apply"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is hazwoper\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-does-hazwoper-stand-for",
+          "q": "What does HAZWOPER stand for?",
+          "answer": "<p>HAZWOPER stands for Hazardous Waste Operations and Emergency Response. The name covers the two kinds of work the OSHA standard regulates: hazardous waste operations, such as government-ordered site cleanups and treatment, storage and disposal facilities, and emergency response to releases of hazardous substances.</p><p>People also use HAZWOPER as shorthand for the training the standard requires, such as the 40-hour, 24-hour and 8-hour refresher courses.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(a)(1)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            },
+            {
+              "title": "OSHA: Hazardous Waste Operations and Emergency Response",
+              "url": "https://www.osha.gov/emergency-preparedness/hazardous-waste-operations"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-is-hazwoper"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what does hazwoper stand for\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-law-created-the-hazwoper-regulation",
+          "q": "What law created the HAZWOPER regulation?",
+          "answer": "<p>The Superfund Amendments and Reauthorization Act (SARA) of 1986 required OSHA to issue regulations protecting workers in hazardous waste operations. OSHA published the final HAZWOPER rule, 29 CFR 1910.120, on March 6, 1989 (54 FR 9294). EPA adopted an identical standard, 40 CFR Part 311, for state and local government employees in states without an OSHA State Plan.</p>",
+          "sources": [
+            {
+              "title": "OSHA: Hazardous Waste Operations and Emergency Response",
+              "url": "https://www.osha.gov/emergency-preparedness/hazardous-waste-operations"
+            },
+            {
+              "title": "OSHA: HAZWOPER background",
+              "url": "https://www.osha.gov/emergency-preparedness/hazardous-waste-operations/background"
+            },
+            {
+              "title": "40 CFR Part 311",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-J/part-311"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "where-can-you-find-all-hazwoper-requirements"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what law promulgated the hazwoper regulation\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "where-can-you-find-all-hazwoper-requirements",
+          "q": "Where can you find all HAZWOPER requirements?",
+          "answer": "<p>The HAZWOPER requirements are in 29 CFR 1910.120 for general industry and 29 CFR 1926.65 for construction, and the two are identical. Training is in paragraph (e), medical surveillance in (f), treatment, storage and disposal facilities in (p) and emergency response in (q). Appendix E gives non-mandatory training curriculum guidelines.</p><p>OSHA's letters of interpretation explain how the rules apply in specific cases. If you work in a state with its own State Plan, check that state's version too.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            },
+            {
+              "title": "29 CFR 1926.65",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-D/section-1926.65"
+            },
+            {
+              "title": "HAZWOPER training requirements",
+              "url": "/pages/hazwoper-training-requirements"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-is-hazwoper",
+            "when-does-hazwoper-apply"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"where can you find all hazwoper requirements\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "when-does-hazwoper-apply",
+          "q": "When does HAZWOPER apply?",
+          "answer": "<p>HAZWOPER applies to five kinds of work: cleanups required by a government body at uncontrolled hazardous waste sites, corrective actions at RCRA sites, voluntary cleanups at recognized uncontrolled sites, operations at RCRA treatment, storage and disposal (TSD) facilities, and emergency response to releases or substantial threats of releases of hazardous substances.</p><p>It does not apply where the employer can show the operation involves no employee exposure, or reasonable possibility of exposure, to safety or health hazards. Emergency responses outside the first four kinds of operation follow only paragraph (q).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(a)(1)-(2)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "who-needs-hazwoper-training",
+            "do-employees-who-evacuate-during-a-chemical-spill-need-hazwoper-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"when does hazwoper apply\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Who needs HAZWOPER training",
+      "faqs": [
+        {
+          "id": "who-needs-hazwoper-training",
+          "q": "Who needs HAZWOPER training?",
+          "answer": "<p>You need HAZWOPER training if you work in a covered operation and are exposed, or potentially exposed, to hazardous substances or health hazards. That includes cleanup site workers and their supervisors, employees at RCRA treatment, storage and disposal facilities, and employees who respond to hazardous substance releases. The course depends on your role and exposure.</p><ul><li>General site workers: 40 hours, under (e)(3)(i).</li><li>Occasional or low-exposure site workers: 24 hours, under (e)(3)(ii)-(iii).</li><li>Site supervisors: their workers' training plus 8 hours, under (e)(4).</li><li>TSD facility employees: 24 hours, under (p)(7).</li><li>Emergency responders: by response level, under (q)(6).</li></ul>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(e), (p)(7) and (q)(6)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            },
+            {
+              "title": "HAZWOPER training requirements",
+              "url": "/pages/hazwoper-training-requirements"
+            }
+          ],
+          "courses": [
+            "p:osha-40-hour-hazwoper-training-29-cfr-1910-120",
+            "p:osha-24-hour-hazwoper-training-29-cfr-1910-120"
+          ],
+          "related": [
+            "who-needs-40-hour-hazwoper-training",
+            "what-is-the-difference-between-24-hour-and-40-hour-hazwoper-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"who needs hazwoper training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "who-needs-40-hour-hazwoper-training",
+          "q": "Who is the 40-hour HAZWOPER course designed for?",
+          "answer": "<p>General site workers at hazardous waste cleanup sites, such as laborers, equipment operators and supervisors, who are exposed or potentially exposed to hazardous substances need at least 40 hours of off-site instruction plus three days of supervised field experience under 29 CFR 1910.120(e)(3)(i). Workers who must wear respirators on site need the full 40 hours too.</p><p>Managers and supervisors directly responsible for site operations need the same 40 hours and three days, plus at least 8 hours of supervisor training under (e)(4).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(e)(3)-(4)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            },
+            {
+              "title": "HAZWOPER 24 vs 40 vs 8-Hour Training",
+              "url": "/blogs/resources/hazwoper-24-vs-40-vs-8-hour"
+            }
+          ],
+          "courses": [
+            "p:osha-40-hour-hazwoper-training-29-cfr-1910-120",
+            "p:osha-8-hour-hazwoper-supervisor-training"
+          ],
+          "related": [
+            "what-is-the-difference-between-24-hour-and-40-hour-hazwoper-training",
+            "can-40-hour-hazwoper-training-be-taken-online"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"who is the 40 hour hazwoper course designed for\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-difference-between-24-hour-and-40-hour-hazwoper-training",
+          "q": "What is the difference between 24-hour and 40-hour HAZWOPER training?",
+          "answer": "<p>The 40-hour course is for general site workers exposed or potentially exposed to hazardous substances. The 24-hour course is for workers on site only occasionally for a limited task, such as surveying or groundwater monitoring, and for workers in fully characterized areas below exposure limits who never need a respirator. Field experience is three days versus one.</p><p>See our guide to <a href=\"/blogs/resources/hazwoper-24-vs-40-vs-8-hour\">24 vs 40 vs 8-hour HAZWOPER training</a> for a side-by-side comparison.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(e)(3)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            },
+            {
+              "title": "HAZWOPER 24 vs 40 vs 8-Hour Training",
+              "url": "/blogs/resources/hazwoper-24-vs-40-vs-8-hour"
+            }
+          ],
+          "courses": [
+            "p:osha-24-hour-hazwoper-training-29-cfr-1910-120",
+            "p:osha-40-hour-hazwoper-training-29-cfr-1910-120"
+          ],
+          "related": [
+            "can-i-upgrade-from-24-hour-to-40-hour-hazwoper-training",
+            "who-needs-40-hour-hazwoper-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"hazwoper 24 hour vs 40 hour\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-i-upgrade-from-24-hour-to-40-hour-hazwoper-training",
+          "q": "Can I upgrade from 24-hour to 40-hour HAZWOPER training?",
+          "answer": "<p>Yes. Under 29 CFR 1910.120(e)(3)(iv), a worker with 24 hours of training who becomes a general site worker, or who must wear a respirator, needs the additional 16 hours of instruction and two days of supervised field experience. The standard asks only for the additional hours, not a repeat of the 24 hours you already completed.</p><p>Keep both certificates, because together they document the full training.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(e)(3)(iv)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            }
+          ],
+          "courses": [
+            "p:osha-40-hour-hazwoper-training-29-cfr-1910-120"
+          ],
+          "related": [
+            "what-is-the-difference-between-24-hour-and-40-hour-hazwoper-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what to do with 24 hr hazwoper tng\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-hazwoper-training-do-supervisors-need",
+          "q": "What HAZWOPER training do supervisors need?",
+          "answer": "<p>On-site managers and supervisors directly responsible for hazardous waste operations need the same initial training and field experience as the workers they supervise, usually 40 hours and three days, plus at least 8 additional hours of specialized training under 29 CFR 1910.120(e)(4). They also need the 8-hour refresher every year.</p><p>The supervisor training covers the employer's safety and health program and employee training program, the protective equipment program, the spill containment program, and health hazard monitoring procedures and techniques.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(e)(4) and (e)(8)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            },
+            {
+              "title": "OSHA interpretation, supervisor and refresher training (1992)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/1992-07-27"
+            }
+          ],
+          "courses": [
+            "p:osha-8-hour-hazwoper-supervisor-training",
+            "p:osha-8-hour-hazwoper-supervisor-refresher-training"
+          ],
+          "related": [
+            "does-8-hour-hazwoper-supervisor-training-count-as-my-annual-refresher"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"hazwoper supervisor training requirements\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-hazwoper-training-do-rcra-tsd-facility-workers-need",
+          "q": "What HAZWOPER training do RCRA TSD facility workers need?",
+          "answer": "<p>Employees at RCRA treatment, storage and disposal (TSD) facilities who are exposed to health hazards or hazardous substances need 24 hours of initial training and 8 hours of refresher training every year under 29 CFR 1910.120(p)(7)(i). They receive a written certificate on completion, and equivalent earlier training can count toward the initial requirement.</p><p>TSD employees who will respond to emergencies also need emergency response training under paragraph (p)(8).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(p)(7)-(8)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            },
+            {
+              "title": "OSHA interpretation, TSD initial and refresher training (2007)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2007-03-07-1"
+            }
+          ],
+          "courses": [
+            "p:osha-24-hour-hazwoper-rcra-tsd-operations-training",
+            "p:osha-8-hour-hazwoper-annual-refresher-rcra-tsd-operations-training"
+          ],
+          "related": [
+            "how-often-is-hazwoper-refresher-training-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"rcra 8 hour refresher\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-first-responder-awareness-level-training",
+          "q": "What is first responder awareness level training?",
+          "answer": "<p>First responder awareness level training is for employees likely to witness or discover a hazardous substance release, whose only role is to start the emergency response by notifying the proper authorities. Under 29 CFR 1910.120(q)(6)(i), they need enough training or experience to show competency; the standard sets no minimum number of hours.</p><p>They must understand hazardous substances and their risks, recognize when they are present, identify them if possible, know their role in the emergency response plan, including the DOT Emergency Response Guidebook, and know when to call for more resources.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(q)(6)(i)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            }
+          ],
+          "courses": [
+            "l:osha-4-hour-hazwoper-first-responder-awareness-level-training"
+          ],
+          "related": [
+            "what-is-first-responder-operations-level-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"first responder awareness level\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-first-responder-operations-level-training",
+          "q": "How much training do HAZWOPER first responders at the operations level need?",
+          "answer": "<p>First responders at the operations level protect nearby people, property and the environment during a release. They respond defensively, containing the release from a safe distance and keeping it from spreading, without trying to stop it. Under 29 CFR 1910.120(q)(6)(ii), they need at least 8 hours of training beyond the awareness level, or enough experience to show competency.</p><p>Their employer must certify that they have the required competencies, such as basic hazard and risk assessment, selecting protective equipment and performing basic control, containment and decontamination procedures.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(q)(6)(ii)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-is-first-responder-awareness-level-training",
+            "what-is-a-hazwoper-technician"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"hazwoper operations level training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-hazwoper-technician",
+          "q": "What is a HAZWOPER technician?",
+          "answer": "<p>A hazardous materials technician responds to releases to stop them, approaching the point of release to plug, patch or otherwise contain it. Under 29 CFR 1910.120(q)(6)(iii), technicians need at least 24 hours of training equal to the first responder operations level, plus competencies such as identifying materials with field survey instruments and using specialized protective clothing.</p><p>The job title is also used for environmental field technicians at cleanup sites. Their training follows paragraph (e) instead, usually the 40-hour course.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(q)(6)(iii) and (e)(3)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            }
+          ],
+          "courses": [
+            "p:osha-40-hour-hazwoper-training-29-cfr-1910-120"
+          ],
+          "related": [
+            "what-is-first-responder-operations-level-training",
+            "what-hazwoper-training-does-an-on-scene-incident-commander-need"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a hazwoper technician\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-hazwoper-training-does-an-on-scene-incident-commander-need",
+          "q": "What HAZWOPER training does an on-scene incident commander need?",
+          "answer": "<p>An on-scene incident commander, who takes control of the scene beyond the first responder awareness level, needs at least 24 hours of training equal to the first responder operations level under 29 CFR 1910.120(q)(6)(v). The employer must also certify competencies such as implementing the incident command system and the employer's emergency response plan.</p><p>OSHA has said the 24-hour minimum alone is not enough for an incident commander, who also needs command and management training. An 8-hour incident command course can build on earlier responder training, but on its own it does not make up the 24 hours.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(q)(6)(v)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            },
+            {
+              "title": "OSHA interpretation, minimum training for an on-scene incident commander (1991)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/1991-12-24"
+            }
+          ],
+          "courses": [
+            "p:8-hour-hazwoper-incident-command-training"
+          ],
+          "related": [
+            "what-is-a-hazwoper-technician",
+            "what-must-a-hazwoper-emergency-response-plan-include"
+          ],
+          "evidence": "osha-interpretation; ahrefs-keywords-explorer-us: \"hazwoper incident command training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-employees-who-evacuate-during-a-chemical-spill-need-hazwoper-training",
+          "q": "Do employees who evacuate during a chemical spill need HAZWOPER training?",
+          "answer": "<p>Not under paragraph (q). An employer that evacuates employees from the danger area during an emergency, and does not let any of them help handle it, is exempt from the HAZWOPER emergency response requirements if it has an emergency action plan meeting 29 CFR 1910.38, under 29 CFR 1910.120(q)(1).</p><p>Employees who will help control a release, even defensively, need training for their response level under (q)(6).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(q)(1) and (q)(6)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-is-first-responder-awareness-level-training",
+            "what-must-a-hazwoper-emergency-response-plan-include"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"when is hazwoper training required\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Hours, content and online training",
+      "faqs": [
+        {
+          "id": "what-does-hazwoper-training-cover",
+          "q": "What does HAZWOPER training cover?",
+          "answer": "<p>Under 29 CFR 1910.120(e)(2), HAZWOPER training must thoroughly cover who is responsible for safety and health on site, the hazards present, personal protective equipment, safe work practices, engineering controls and equipment, medical surveillance including symptoms of overexposure, and the parts of the site safety and health plan the paragraph lists.</p><p>Appendix E, which is non-mandatory, suggests giving at least one-third of an initial program to hands-on exercises. OSHA notes that trainers often need more than the minimum hours to cover every required topic.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(e)(2) and Appendix E",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            },
+            {
+              "title": "OSHA interpretation, HAZWOPER training hours (2024)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2024-02-29"
+            }
+          ],
+          "courses": [
+            "p:osha-40-hour-hazwoper-training-29-cfr-1910-120",
+            "p:osha-24-hour-hazwoper-training-29-cfr-1910-120"
+          ],
+          "related": [
+            "what-hands-on-training-does-hazwoper-require",
+            "how-long-is-hazwoper-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is the hazwoper training about\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-long-is-hazwoper-training",
+          "q": "How long is HAZWOPER training?",
+          "answer": "<p>Initial HAZWOPER training is at least 40 hours of instruction for general site workers, or 24 hours for occasional and low-exposure workers, plus three days or one day of supervised field experience. Supervisors add at least 8 hours. Everyone then needs at least 8 hours of refresher training each year.</p><p>These are minimums. OSHA says trainers often go over 8, 24 or 40 hours to cover all required subjects and hands-on practice. Emergency responders follow different hours by level under (q)(6).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(e)(3), (e)(4), (e)(8)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            },
+            {
+              "title": "OSHA interpretation, HAZWOPER training hours (2024)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2024-02-29"
+            }
+          ],
+          "courses": [
+            "p:osha-40-hour-hazwoper-training-29-cfr-1910-120",
+            "p:osha-24-hour-hazwoper-training-29-cfr-1910-120",
+            "p:osha-8-hour-hazwoper-refresher-training-29-cfr-1910-120"
+          ],
+          "related": [
+            "can-you-finish-40-hour-hazwoper-training-in-less-than-40-hours"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how long is hazwoper training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-you-finish-40-hour-hazwoper-training-in-less-than-40-hours",
+          "q": "Can you finish 40-hour HAZWOPER training in less than 40 hours?",
+          "answer": "<p>No. Paragraph (e)(3)(i) of 29 CFR 1910.120 requires a minimum of 40 hours of off-site instruction, so a course a learner can finish faster does not meet it. The three days of supervised field experience are a separate requirement and do not count toward the 40 hours of instruction.</p><p>When you compare online courses, check that the course tracks time and requires the full hours.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(e)(3)(i)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            },
+            {
+              "title": "OSHA interpretation, HAZWOPER training hours (2024)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2024-02-29"
+            }
+          ],
+          "courses": [
+            "p:osha-40-hour-hazwoper-training-29-cfr-1910-120"
+          ],
+          "related": [
+            "how-long-is-hazwoper-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how long does hazwoper 40 last\"; osha-interpretation",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-three-days-of-supervised-field-experience-in-hazwoper",
+          "q": "What is the three days of supervised field experience in HAZWOPER?",
+          "answer": "<p>Supervised field experience is the on-site part of initial HAZWOPER training: at least three days for 40-hour workers and one day for 24-hour workers, working directly under a trained, experienced supervisor. It comes after the course instruction, and an online course cannot provide it. Your employer arranges it at the site.</p><p>If you were laid off before finishing the field days, OSHA says you are still entitled to a certificate for the classroom training you completed.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(e)(3)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            },
+            {
+              "title": "OSHA interpretation, hands-on HAZWOPER training (2021)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2021-04-23-0"
+            },
+            {
+              "title": "OSHA Training FAQs: HAZWOPER",
+              "url": "https://www.osha.gov/training/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "can-40-hour-hazwoper-training-be-taken-online",
+            "can-my-former-employer-refuse-to-give-me-my-hazwoper-certificate"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"40 hour hazwoper\"; agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-40-hour-hazwoper-training-be-taken-online",
+          "q": "Can 40-hour HAZWOPER training be taken online?",
+          "answer": "<p>Partly. OSHA accepts online or computer-based instruction as part of the 40-hour course, but not on its own. The course must also include actual hands-on training, such as putting on and taking off protective equipment, and you must be able to get answers from a qualified trainer. The three days of field experience happen on site.</p><p>OSHA's 2021 letter says the hands-on component should be completed during the initial course, before field experience starts. With an online course, agree with your employer who delivers the hands-on session and how learners reach a trainer.</p>",
+          "sources": [
+            {
+              "title": "OSHA interpretation, hands-on HAZWOPER training (2021)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2021-04-23-0"
+            },
+            {
+              "title": "OSHA interpretation, computer-based HAZWOPER training (2004)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2004-08-16-0"
+            },
+            {
+              "title": "OSHA Training FAQs: HAZWOPER",
+              "url": "https://www.osha.gov/training/faq"
+            }
+          ],
+          "courses": [
+            "p:osha-40-hour-hazwoper-training-29-cfr-1910-120"
+          ],
+          "related": [
+            "what-hands-on-training-does-hazwoper-require",
+            "is-online-hazwoper-training-osha-approved"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"40 hour hazwoper training online\"; osha-interpretation",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-hands-on-training-does-hazwoper-require",
+          "q": "What hands-on training does HAZWOPER require?",
+          "answer": "<p>OSHA expects initial 24- and 40-hour HAZWOPER courses to include hands-on practice, in a non-hazardous setting, with the protective equipment and safe work practices workers will use. Typical exercises are putting on and taking off PPE and using air monitoring instruments, led by a qualified trainer.</p><p>Appendix E suggests at least one-third of an initial program be hands-on exercises. For web-based refresher training, OSHA has stressed that hands-on training and access to a trainer remain important.</p>",
+          "sources": [
+            {
+              "title": "OSHA interpretation, hands-on HAZWOPER training (2021)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2021-04-23-0"
+            },
+            {
+              "title": "OSHA Training FAQs: HAZWOPER",
+              "url": "https://www.osha.gov/training/faq"
+            },
+            {
+              "title": "29 CFR 1910.120Appendix E",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            },
+            {
+              "title": "OSHA interpretation, web-based refresher training (1999)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/1999-10-20-1"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "can-40-hour-hazwoper-training-be-taken-online"
+          ],
+          "evidence": "osha-interpretation; keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-online-hazwoper-training-osha-approved",
+          "q": "Is online HAZWOPER training OSHA approved?",
+          "answer": "<p>No HAZWOPER course is approved by OSHA, online or classroom. OSHA does not approve, certify or endorse trainers or training programs, and it keeps no list of providers. Your employer is responsible for making sure the training meets 29 CFR 1910.120, including hands-on practice and access to a qualified trainer.</p><p>Be wary of any provider that says its course is approved or certified by OSHA. Look instead for a course that covers the topics in (e)(2), states its hours and explains how hands-on training is handled.</p>",
+          "sources": [
+            {
+              "title": "OSHA Training FAQs: HAZWOPER",
+              "url": "https://www.osha.gov/training/faq"
+            },
+            {
+              "title": "OSHA interpretation, trainer qualifications (2007)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2007-09-19-0"
+            }
+          ],
+          "courses": [
+            "p:osha-40-hour-hazwoper-training-29-cfr-1910-120",
+            "p:osha-8-hour-hazwoper-refresher-training-29-cfr-1910-120"
+          ],
+          "related": [
+            "can-40-hour-hazwoper-training-be-taken-online",
+            "who-is-responsible-for-hazwoper-training-the-employer-or-the-trainer"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha approved hazwoper online training\"; agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-the-8-hour-hazwoper-refresher-be-taken-online",
+          "q": "Can the 8-hour HAZWOPER refresher be taken online?",
+          "answer": "<p>Yes, in many cases. OSHA has said computer-based training can meet the annual refresher requirement in 29 CFR 1910.120(e)(8) when it covers topics relevant to the worker's duties, checks that the worker has mastered them, gives access to a qualified trainer and lets workers refresh their hands-on skills.</p><p>Your employer still adds site-specific information, such as the site's medical surveillance program and a review of incidents from the past year.</p>",
+          "sources": [
+            {
+              "title": "OSHA interpretation, computer-based refresher training (1994)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/1994-10-11-0"
+            },
+            {
+              "title": "OSHA interpretation, web-based refresher training (1999)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/1999-10-20-1"
+            },
+            {
+              "title": "OSHA interpretation, refresher training and documentation (1998)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/1998-05-07"
+            }
+          ],
+          "courses": [
+            "p:osha-8-hour-hazwoper-refresher-training-29-cfr-1910-120",
+            "p:osha-8-hour-hazwoper-supervisor-refresher-training"
+          ],
+          "related": [
+            "what-should-an-8-hour-hazwoper-refresher-cover"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"8 hour hazwoper refresher online\"; osha-interpretation",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-there-free-40-hour-hazwoper-training",
+          "q": "Is there free 40-hour HAZWOPER training?",
+          "answer": "<p>OSHA does not run HAZWOPER courses or issue certificates itself, free or paid, and it keeps no list of providers. To find training, OSHA suggests OSHA Training Institute Education Centers, local colleges, State Consultation offices, professional groups and EPA's TRAINEX site. Check any free online course for the hands-on practice and trainer access OSHA expects.</p>",
+          "sources": [
+            {
+              "title": "OSHA Training FAQs: HAZWOPER",
+              "url": "https://www.osha.gov/training/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "where-can-i-get-hazwoper-training",
+            "how-much-does-hazwoper-training-cost"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha 40-hour hazwoper training free\"; agency-faq",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Refreshers and deadlines",
+      "faqs": [
+        {
+          "id": "how-often-is-hazwoper-refresher-training-required",
+          "q": "How often is HAZWOPER refresher training required?",
+          "answer": "<p>Every year. Under 29 CFR 1910.120(e)(8), you need at least 8 hours of refresher training annually, and OSHA's intent is that you complete it within 12 months of your initial training or your last refresher. Treatment, storage and disposal facility employees have the same annual 8-hour requirement under (p)(7).</p><p>Emergency responders under paragraph (q) need annual refresher training long enough to keep their competencies, or must show their competency each year.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(e)(8), (p)(7) and (q)(8)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            },
+            {
+              "title": "OSHA interpretation, refresher timing and retraining (1993)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/1993-03-12"
+            }
+          ],
+          "courses": [
+            "p:osha-8-hour-hazwoper-refresher-training-29-cfr-1910-120"
+          ],
+          "related": [
+            "who-needs-8-hour-hazwoper-refresher-training",
+            "is-there-a-grace-period-for-hazwoper-refresher-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how often is hazwoper training required\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "who-needs-8-hour-hazwoper-refresher-training",
+          "q": "Who needs 8-hour HAZWOPER refresher training?",
+          "answer": "<p>Everyone trained under paragraph (e) of 29 CFR 1910.120, both 40-hour and 24-hour workers, and their on-site managers and supervisors, needs 8 hours of refresher training each year under (e)(8). Employees at treatment, storage and disposal facilities need it too, under (p)(7).</p><p>Emergency responders are different: paragraph (q)(8) sets no fixed hours, only annual training or demonstrated competency, with a record of how competency was shown.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(e)(8), (p)(7) and (q)(8)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            }
+          ],
+          "courses": [
+            "p:osha-8-hour-hazwoper-refresher-training-29-cfr-1910-120",
+            "p:osha-8-hour-hazwoper-supervisor-refresher-training",
+            "p:osha-8-hour-hazwoper-annual-refresher-rcra-tsd-operations-training"
+          ],
+          "related": [
+            "how-often-is-hazwoper-refresher-training-required",
+            "what-should-an-8-hour-hazwoper-refresher-cover"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"8 hour hazwoper refresher\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-long-is-a-hazwoper-certification-good-for",
+          "q": "How long is a HAZWOPER certification good for?",
+          "answer": "<p>A 40-hour or 24-hour HAZWOPER certificate has no expiry date in the standard, but your training stays current only if you complete 8 hours of refresher training every year. Each refresher is due within 12 months of the last one. If refreshers lapse, your training is no longer current for hazardous waste work.</p><p>How much retraining you need after a lapse is decided case by case.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(e)(8)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            },
+            {
+              "title": "OSHA interpretation, refresher timing and retraining (1993)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/1993-03-12"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "do-i-need-to-retake-the-40-hour-hazwoper-course-if-my-training-lapsed",
+            "is-there-a-grace-period-for-hazwoper-refresher-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how long is hazwoper training good for\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-there-a-grace-period-for-hazwoper-refresher-training",
+          "q": "Is there a grace period for HAZWOPER refresher training?",
+          "answer": "<p>No. Federal OSHA sets no grace period. Its intent is that refresher training is completed within 12 months of the previous training, though it accepts that a course can be missed for unavoidable reasons. If you miss your refresher, attend the next available course, and your employer should note the reason in your training record.</p><p>Some states with their own State Plan expect completion by the anniversary date.</p>",
+          "sources": [
+            {
+              "title": "OSHA interpretation, refresher timing and retraining (1993)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/1993-03-12"
+            },
+            {
+              "title": "OSHA interpretation, refresher training and documentation (1998)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/1998-05-07"
+            },
+            {
+              "title": "OSHA Training FAQs: HAZWOPER",
+              "url": "https://www.osha.gov/training/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "do-i-need-to-retake-the-40-hour-hazwoper-course-if-my-training-lapsed"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"hazwoper refresher grace period\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-i-need-to-retake-the-40-hour-hazwoper-course-if-my-training-lapsed",
+          "q": "Do I need to retake the 40-hour HAZWOPER course if my training lapsed?",
+          "answer": "<p>Not necessarily. OSHA treats this case by case. A two-year gap may need only the 8-hour refresher, a gap of three or four years may call for more than 8 hours but not the whole course, and a seven-year gap clearly indicates a need for extensive retraining. The goal is that you can do your job safely.</p><p>Your employer decides what you need based on your experience and duties.</p>",
+          "sources": [
+            {
+              "title": "OSHA interpretation, refresher timing and retraining (1993)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/1993-03-12"
+            },
+            {
+              "title": "OSHA Training FAQs: HAZWOPER",
+              "url": "https://www.osha.gov/training/faq"
+            }
+          ],
+          "courses": [
+            "p:osha-8-hour-hazwoper-refresher-training-29-cfr-1910-120",
+            "p:osha-40-hour-hazwoper-training-29-cfr-1910-120"
+          ],
+          "related": [
+            "how-long-is-a-hazwoper-certification-good-for"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how to renew hazwoper certification\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-the-8-hour-hazwoper-refresher-be-split-into-shorter-sessions",
+          "q": "Can the 8-hour HAZWOPER refresher be split into shorter sessions?",
+          "answer": "<p>Yes. OSHA allows the 8 hours in one session or in shorter sessions through the year, as long as the total is finished by the anniversary of your last training and the content meets 29 CFR 1910.120(e)(8). On-site safety briefings during the year can count toward the hours if they cover the required topics.</p>",
+          "sources": [
+            {
+              "title": "OSHA interpretation, refresher training and documentation (1998)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/1998-05-07"
+            },
+            {
+              "title": "OSHA interpretation, refresher training in segments (1992)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/1992-07-21-0"
+            }
+          ],
+          "courses": [
+            "p:osha-8-hour-hazwoper-refresher-training-29-cfr-1910-120"
+          ],
+          "related": [
+            "what-should-an-8-hour-hazwoper-refresher-cover"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"8-hour hazwoper refresher requirements\"; osha-interpretation",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-should-an-8-hour-hazwoper-refresher-cover",
+          "q": "What should an 8-hour HAZWOPER refresher cover?",
+          "answer": "<p>The refresher should review the initial training topics that matter for your job, such as hazards, protective equipment, work practices and medical surveillance, and bring you up to date on procedures. Paragraph (e)(8) of 29 CFR 1910.120 also asks for a critique of incidents from the past year that can serve as training examples.</p><p>Your employer must add company- or site-specific information, such as symptoms of overexposure to the substances on site and the site's medical surveillance program.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(e)(8)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            },
+            {
+              "title": "OSHA interpretation, refresher training and documentation (1998)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/1998-05-07"
+            }
+          ],
+          "courses": [
+            "p:osha-8-hour-hazwoper-refresher-training-29-cfr-1910-120"
+          ],
+          "related": [
+            "can-the-8-hour-hazwoper-refresher-be-taken-online",
+            "can-the-8-hour-hazwoper-refresher-be-split-into-shorter-sessions"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"hazwoper refresher requirements\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-8-hour-hazwoper-supervisor-training-count-as-my-annual-refresher",
+          "q": "Does 8-hour HAZWOPER supervisor training count as my annual refresher?",
+          "answer": "<p>No. OSHA expects a general site worker who becomes a supervisor to receive at least 16 hours of training that year: 8 hours of management and supervisor training plus the 8-hour annual refresher. After that, supervisors take the 8-hour refresher every year, like their workers, under 29 CFR 1910.120(e)(8).</p>",
+          "sources": [
+            {
+              "title": "OSHA interpretation, supervisor and refresher training (1992)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/1992-07-27"
+            },
+            {
+              "title": "29 CFR 1910.120(e)(4) and (e)(8)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            }
+          ],
+          "courses": [
+            "p:osha-8-hour-hazwoper-supervisor-training",
+            "p:osha-8-hour-hazwoper-supervisor-refresher-training"
+          ],
+          "related": [
+            "what-hazwoper-training-do-supervisors-need"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"8 hour hazwoper supervisor training\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Certificates and records",
+      "faqs": [
+        {
+          "id": "what-is-a-hazwoper-certification",
+          "q": "What is a HAZWOPER certification?",
+          "answer": "<p>A HAZWOPER certification is the written certificate your trainer or employer gives you after you complete the required training, under 29 CFR 1910.120(e)(6). It shows you are trained for hazardous waste work. It is not an OSHA license: OSHA does not certify individuals, issue HAZWOPER cards or keep training records.</p><p>Workers who are not certified may not take part in hazardous waste operations. Keep your certificates and give copies to each employer.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(e)(6)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            },
+            {
+              "title": "OSHA Training FAQs: HAZWOPER",
+              "url": "https://www.osha.gov/training/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-do-i-get-hazwoper-certified",
+            "is-a-40-hour-hazwoper-certificate-the-same-as-an-osha-40-hour-card"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a hazwoper certification\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-do-i-get-hazwoper-certified",
+          "q": "How do I get HAZWOPER certified?",
+          "answer": "<p>Complete the HAZWOPER course your role requires, such as the 40-hour or 24-hour course, with a qualified trainer, including hands-on practice, then complete the supervised field experience at your site. You receive a written certificate when you finish. Stay current with 8 hours of refresher training each year.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(e)(3), (e)(5), (e)(6)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            },
+            {
+              "title": "OSHA interpretation, hands-on HAZWOPER training (2021)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2021-04-23-0"
+            }
+          ],
+          "courses": [
+            "p:osha-40-hour-hazwoper-training-29-cfr-1910-120",
+            "p:osha-24-hour-hazwoper-training-29-cfr-1910-120"
+          ],
+          "related": [
+            "what-is-a-hazwoper-certification",
+            "who-needs-hazwoper-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how to get hazwoper certification\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-a-40-hour-hazwoper-certificate-the-same-as-an-osha-40-hour-card",
+          "q": "Is a 40-hour HAZWOPER certificate the same as an OSHA 40-hour card?",
+          "answer": "<p>No. There is no OSHA 40-hour card. The OSHA Outreach Training Program issues cards only for 10-hour and 30-hour courses, which are voluntary and do not meet the training requirements of any OSHA standard. The 40-hour HAZWOPER course leads to a written certificate from your trainer under 29 CFR 1910.120(e)(6).</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program",
+              "url": "https://www.osha.gov/training/outreach"
+            },
+            {
+              "title": "29 CFR 1910.120(e)(6)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-is-a-hazwoper-certification"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"40 hour osha card\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-do-i-replace-a-lost-hazwoper-certificate",
+          "q": "How do I replace a lost HAZWOPER certificate?",
+          "answer": "<p>Contact the training provider or instructor who delivered your course, or any employer you gave a copy to. OSHA does not keep records of who completed HAZWOPER training, so it cannot replace a certificate. For online courses delivered through an employer's LMS, that LMS usually holds your completion record.</p>",
+          "sources": [
+            {
+              "title": "OSHA Training FAQs: HAZWOPER",
+              "url": "https://www.osha.gov/training/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "can-my-former-employer-refuse-to-give-me-my-hazwoper-certificate"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-my-former-employer-refuse-to-give-me-my-hazwoper-certificate",
+          "q": "Can my former employer refuse to give me my HAZWOPER certificate?",
+          "answer": "<p>No. OSHA's training FAQ says the standard requires a written certificate to be given to each person certified. If you finished the 24- or 40-hour coursework but were laid off before completing the supervised field experience, you are still entitled to a certificate for the classroom training.</p>",
+          "sources": [
+            {
+              "title": "OSHA Training FAQs: HAZWOPER",
+              "url": "https://www.osha.gov/training/faq"
+            },
+            {
+              "title": "29 CFR 1910.120(e)(6)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-do-i-replace-a-lost-hazwoper-certificate"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-hazwoper-training-transfer-to-a-new-employer",
+          "q": "Does HAZWOPER training transfer to a new employer?",
+          "answer": "<p>Usually, yes. Under 29 CFR 1910.120(e)(9), a new employer can accept your earlier training if it can show from your training records or certificates that it is equivalent to what the job requires, so keep them. You still need site-specific training and supervised field experience before working at a new site.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(e)(9)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            },
+            {
+              "title": "OSHA interpretation, refresher timing and retraining (1993)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/1993-03-12"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-is-hazwoper-site-specific-training"
+          ],
+          "evidence": "osha-interpretation",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "who-can-teach-hazwoper-training",
+          "q": "Who can teach HAZWOPER training?",
+          "answer": "<p>A HAZWOPER trainer must be qualified to teach the subject, by completing a train-the-trainer program or having the academic credentials and instructional experience needed, under 29 CFR 1910.120(e)(5). Trainers must show competent instructional skills and knowledge of the material. OSHA does not certify trainers; the employer decides whether a trainer is qualified.</p><p>Emergency response trainers must have completed a course for teaching the subjects they teach, under (q)(7).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(e)(5) and (q)(7)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            },
+            {
+              "title": "OSHA interpretation, trainer qualifications (2007)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2007-09-19-0"
+            },
+            {
+              "title": "OSHA Training FAQs: HAZWOPER",
+              "url": "https://www.osha.gov/training/faq"
+            }
+          ],
+          "courses": [
+            "l:hazwoper-train-the-trainer-certification"
+          ],
+          "related": [
+            "who-is-responsible-for-hazwoper-training-the-employer-or-the-trainer"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"hazwoper train the trainer\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Medical surveillance",
+      "faqs": [
+        {
+          "id": "who-needs-a-hazwoper-physical",
+          "q": "Who needs a HAZWOPER physical?",
+          "answer": "<p>Under 29 CFR 1910.120(f)(2), medical surveillance is required for employees exposed, or possibly exposed, to hazardous substances at or above permissible exposure limits for 30 days or more a year, employees who wear a respirator for 30 days or more a year, HAZMAT team members, and employees injured or made ill by possible overexposure.</p><p>Exams are done by or under the supervision of a licensed physician, at no cost to the employee and without loss of pay.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(f)(2) and (f)(5)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-does-a-hazwoper-physical-include",
+            "how-often-are-hazwoper-medical-exams-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a hazwoper physical\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-does-a-hazwoper-physical-include",
+          "q": "What does a HAZWOPER physical include?",
+          "answer": "<p>A HAZWOPER physical includes a medical and work history, with emphasis on symptoms related to handling hazardous substances and on fitness for duty, including the ability to wear required protective equipment. Under 29 CFR 1910.120(f)(4), the examining physician decides what other tests are needed. The standard does not list drug testing.</p><p>Afterward, the employer gets the physician's written opinion on any detected medical conditions and recommended work limits, and gives the employee a copy.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(f)(4) and (f)(7)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "who-needs-a-hazwoper-physical"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"hazwoper physical drug test\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-often-are-hazwoper-medical-exams-required",
+          "q": "How often are HAZWOPER medical exams required?",
+          "answer": "<p>For most covered employees, before assignment and then at least once every 12 months, under 29 CFR 1910.120(f)(3)(i). The physician may extend the interval to no more than every two years. Exams are also required at termination or reassignment, as soon as possible after symptoms of overexposure, and more often if the physician decides.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(f)(3)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "who-needs-a-hazwoper-physical"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha hazwoper medical surveillance\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Employer responsibilities and buying training",
+      "faqs": [
+        {
+          "id": "who-is-responsible-for-hazwoper-training-the-employer-or-the-trainer",
+          "q": "Who is responsible for HAZWOPER training, the employer or the trainer?",
+          "answer": "<p>The employer. Under 29 CFR 1910.120, the employer must make sure each worker receives the training their role requires, from a qualified trainer, before taking part in covered operations. OSHA says the employer, not an outside trainer, has ultimate responsibility for refresher content and for adding employer-specific information.</p><p>Because OSHA keeps no training records, the employer should keep each worker's certificates and completion dates.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(e)(1) and (e)(5)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            },
+            {
+              "title": "OSHA interpretation, refresher training and documentation (1998)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/1998-05-07"
+            },
+            {
+              "title": "OSHA Training FAQs: HAZWOPER",
+              "url": "https://www.osha.gov/training/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "is-online-hazwoper-training-osha-approved",
+            "who-can-teach-hazwoper-training"
+          ],
+          "evidence": "osha-interpretation",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-hazwoper-site-specific-training",
+          "q": "What is HAZWOPER site-specific training?",
+          "answer": "<p>Site-specific training covers the particular site where you will work: who is responsible for safety, the contaminants and hazards present, the protective equipment and decontamination procedures, and the site safety and health plan. Workers new to a site need it before site entry, even if they already hold HAZWOPER certificates, under 29 CFR 1910.120(e)(9).</p><p>Your employer delivers it at the site. It is separate from a general online course.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(e)(2) and (e)(9)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            },
+            {
+              "title": "OSHA interpretation, refresher timing and retraining (1993)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/1993-03-12"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "does-hazwoper-training-transfer-to-a-new-employer"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"hazwoper site specific training requirements\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-must-a-hazwoper-emergency-response-plan-include",
+          "q": "What must a HAZWOPER emergency response plan include?",
+          "answer": "<p>Under 29 CFR 1910.120(q)(2), the written plan must cover pre-emergency planning, personnel roles and lines of authority, emergency recognition and prevention, safe distances and places of refuge, site security, evacuation routes, decontamination, emergency medical treatment, emergency alerting procedures, critique of the response, and protective and emergency equipment.</p><p>The plan must be available to employees, their representatives and OSHA. Responders are trained to their roles in it.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.120(q)(1)-(2)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.120"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "do-employees-who-evacuate-during-a-chemical-spill-need-hazwoper-training",
+            "what-hazwoper-training-does-an-on-scene-incident-commander-need"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"hazwoper emergency response\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-much-does-hazwoper-training-cost",
+          "q": "How much does HAZWOPER training cost?",
+          "answer": "<p>HAZWOPER course prices vary by provider, course length and how the course is delivered. Our HAZWOPER courses are SCORM packages licensed per learner seat for your own LMS, and many have lower per-seat prices for larger orders. The course links below show current starting prices.</p><p>Also plan for the hands-on session and the supervised field experience, which an online course does not include.</p>",
+          "sources": [
+            {
+              "title": "HAZWOPER 24 vs 40 vs 8-Hour Training",
+              "url": "/blogs/resources/hazwoper-24-vs-40-vs-8-hour"
+            },
+            {
+              "title": "OSHA interpretation, hands-on HAZWOPER training (2021)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2021-04-23-0"
+            }
+          ],
+          "courses": [
+            "p:osha-40-hour-hazwoper-training-29-cfr-1910-120",
+            "p:osha-24-hour-hazwoper-training-29-cfr-1910-120",
+            "p:osha-8-hour-hazwoper-refresher-training-29-cfr-1910-120"
+          ],
+          "related": [
+            "can-i-deliver-hazwoper-training-as-a-scorm-course-in-my-company-s-lms",
+            "is-there-free-40-hour-hazwoper-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how much does hazwoper training cost\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-i-deliver-hazwoper-training-as-a-scorm-course-in-my-company-s-lms",
+          "q": "Can I deliver HAZWOPER training as a SCORM course in my company's LMS?",
+          "answer": "<p>Yes. Our 40-hour, 24-hour, 8-hour refresher and supervisor HAZWOPER courses are SCORM 1.2 or 2004 packages that you upload to your own LMS, which then records each learner's completion and score. The online course covers the classroom instruction; plan the hands-on practice, trainer access and field experience separately.</p>",
+          "sources": [
+            {
+              "title": "OSHA interpretation, hands-on HAZWOPER training (2021)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2021-04-23-0"
+            },
+            {
+              "title": "How to Upload a SCORM Package to Any LMS",
+              "url": "/blogs/resources/how-to-upload-scorm-to-lms"
+            }
+          ],
+          "courses": [
+            "p:osha-40-hour-hazwoper-training-29-cfr-1910-120",
+            "p:osha-8-hour-hazwoper-refresher-training-29-cfr-1910-120",
+            "p:osha-8-hour-hazwoper-supervisor-training"
+          ],
+          "related": [
+            "how-do-i-integrate-a-scorm-package-with-my-lms",
+            "can-40-hour-hazwoper-training-be-taken-online"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"40 hour hazwoper scorm certification\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-40-hour-hazwoper-training-available-in-spanish",
+          "q": "Is 40-hour HAZWOPER training available in Spanish?",
+          "answer": "<p>Yes. We offer the 40-hour HAZWOPER course in Spanish as a SCORM package, and each course page lists its languages. OSHA's policy is that required training must be given in a language and vocabulary workers understand, so Spanish-speaking crews should also get their hands-on practice and trainer support in Spanish.</p>",
+          "sources": [
+            {
+              "title": "OSHA interpretation, Training Standards Policy Statement (2010)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2010-04-28"
+            }
+          ],
+          "courses": [
+            "l:osha-40-hour-hazwoper-training-spanish"
+          ],
+          "related": [
+            "can-i-deliver-hazwoper-training-as-a-scorm-course-in-my-company-s-lms"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"hazwoper 40 hour spanish training material\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "where-can-i-get-hazwoper-training",
+          "q": "Where can I get HAZWOPER training?",
+          "answer": "<p>From any qualified provider. OSHA does not approve providers or keep a list, but it suggests OSHA Training Institute Education Centers, colleges and universities, State Consultation offices, professional groups such as the National Safety Council, and EPA's TRAINEX site. Employers can also run online coursework through their own LMS and add the hands-on session.</p>",
+          "sources": [
+            {
+              "title": "OSHA Training FAQs: HAZWOPER",
+              "url": "https://www.osha.gov/training/faq"
+            }
+          ],
+          "courses": [
+            "p:osha-40-hour-hazwoper-training-29-cfr-1910-120",
+            "p:osha-24-hour-hazwoper-training-29-cfr-1910-120",
+            "p:osha-8-hour-hazwoper-refresher-training-29-cfr-1910-120"
+          ],
+          "related": [
+            "is-there-free-40-hour-hazwoper-training",
+            "is-online-hazwoper-training-osha-approved"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"where can i get hazwoper training\"",
+          "added": "2026-12-12"
+        }
+      ]
+    }
+  ]
+}
