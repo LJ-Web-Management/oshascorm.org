@@ -1520,7 +1520,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "e2d0db54d2f4f62197c1b06ffc182714672ca4e182f863b2141887fc97415c0d"
+    },
+    "139": {
+      "id": 139,
+      "name": "Lithium Batteries Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "6f79dd88083b5dff870c9aea2546af7800471ebbb07ff5bacfe91b06cc56e00e"
+    },
+    "140": {
+      "id": 140,
+      "name": "Mold Awareness, Prevention, and Remediation Training for Property Management Teams",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "1c9ca895b11001e12e36716578f3f949feba8ede44f63a1f3eebffe0247cc3a3"
+    },
+    "141": {
+      "id": 141,
+      "name": "Mold Inspector Certification for Prevention, Remediation, and Removal Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "843d36126466ca1f3996a9be531ab8cf368eedd6f562cf430fafc36102c39534"
+    },
+    "142": {
+      "id": 142,
+      "name": "Mold Prevention and Remediation Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "b14e549cc0c78ee610fa15dfc9e85fbafbe7089f48be9a507c8782400240a3fe"
+    },
+    "143": {
+      "id": 143,
+      "name": "NORM Worker Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "bb49a74be38e013f5b924eb29f89dd2e0ca3e8c5b0443f535dfdbfdf3f80eb69"
+    },
+    "144": {
+      "id": 144,
+      "name": "OSHA 10-Hour Construction Industry Outreach Training  with DOL Card",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "d872a9d5efda8f33d139c704851b73717dcf1264c760ffdd99e8dd8b9c4f004a"
+    },
+    "145": {
+      "id": 145,
+      "name": "OSHA 24 Hour HAZWOPER Training - 29 CFR 1910.120 (e)",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "0da7e8f975e9bfc9a21d410109ecb695c0cba12c8d029ef25a1fc13978aa7097"
+    },
+    "146": {
+      "id": 146,
+      "name": "OSHA 24-Hour HAZWOPER - RCRA TSD Operations Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "99c915da8f5a08b0459e897b2fb2a2ee98b40dd8c8d63d6e0f09ba4d320d7784"
+    },
+    "147": {
+      "id": 147,
+      "name": "OSHA 30-Hour Construction Industry Outreach Training with DOL Card",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "aea20ca9ca417ed1ef120eca39f373fbee35ffc8252a0607147d677f1e398b42"
+    },
+    "148": {
+      "id": 148,
+      "name": "OSHA 300 Recordkeeping and Reporting Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "a9269aac5230bc7f703d751e54fac3de28d75a72bceda8f63e9e59556ead3051"
     }
   },
-  "reviewed": 190
+  "reviewed": 200
 }
