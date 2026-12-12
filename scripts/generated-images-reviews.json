@@ -1200,7 +1200,87 @@
       "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
       "location": "repository",
       "sha256": "0d5078acbbbdff0e8af9d2f82cc7655c1336150d9c864de6275fd8e9c1f59640"
+    },
+    "97": {
+      "id": 97,
+      "name": "Back Safety and Injury Prevention Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "12435ba525f51a64b7a174ead41539931142a2ad19e47e8ad01c8bbc64dbb2e2"
+    },
+    "98": {
+      "id": 98,
+      "name": "Basic Incident Command System for Initial Response (ICS 200) Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "418d9d37850522667de9a83b913cc386bc9d678bfceaf6fca58d907934832cef"
+    },
+    "99": {
+      "id": 99,
+      "name": "Cal/OSHA 40-Hour HAZWOPER Training (2026)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "6807839f7531ffa065e13940ca68735ad7bdeab264d195662767be1c3ba81e8a"
+    },
+    "100": {
+      "id": 100,
+      "name": "Cal/OSHA Heat Illness Prevention Training for Construction",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "300b92016e119196a61dce46702405c09edced4550a9a776fa37b34bff2b9015"
+    },
+    "101": {
+      "id": 101,
+      "name": "Cal/OSHA Spill Prevention and Response Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "76a3ff275797975bc0e07fd555babcfdc6407322faf35b16dbb25d20aab07906"
+    },
+    "102": {
+      "id": 102,
+      "name": "CDL Entry Level Driver Training (ELDT) - Class A",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "d312104b9d744961236e56379aee465372a4cfc9fc8a94b72ecc2014e4e0d019"
+    },
+    "103": {
+      "id": 103,
+      "name": "CDL Entry Level Driver Training (ELDT) - Class B",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "387bf190d34d1a9ed962fe0d4516f9e78b8e3a83256b08bb40558d2e4f9fdd04"
+    },
+    "104": {
+      "id": 104,
+      "name": "CDL Entry Level Driver Training (ELDT) - HAZMAT (H) Endorsement",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "4374e8e1fda79c673f6c61bc9b362a92c1dd915b0504c81e726b83c8a6702af2"
+    },
+    "105": {
+      "id": 105,
+      "name": "CDL Entry Level Driver Training (ELDT) - Hazmat and Tanker (X) Endorsement",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "398bcc6193db7c2c0ad68fab8e66e120a4b328eb2a8ea8874eb554a9da7e2125"
+    },
+    "106": {
+      "id": 106,
+      "name": "CDL Entry Level Driver Training (ELDT) - Passenger (P) Endorsement",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "8039229016955d3fa302a9549e6128a8b24cc2f2dc3968c816808bd95283de62"
     }
   },
-  "reviewed": 150
+  "reviewed": 160
 }
