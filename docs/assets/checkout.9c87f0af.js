@@ -49,7 +49,7 @@ document.addEventListener('DOMContentLoaded', function () {
   var summarize = function () {
     var rows = Cart.detailed();
     var total = 0, regular = 0;
-    rows.forEach(function (r) { total += r.tier.total; regular += r.tier.regular; });
+    rows.forEach(function (r) { total += r.tier.total; regular += r.plan === 'once' ? r.tier.total : r.tier.regular; });
     total = Math.round(total * 100) / 100;
     regular = Math.round(regular * 100) / 100;
     return { rows: rows, total: total, regular: regular, allMapped: rows.length > 0 && rows.every(function (r) { return r.item.m > 0; }) };
@@ -64,11 +64,11 @@ document.addEventListener('DOMContentLoaded', function () {
     } else {
       box.innerHTML = order.rows.map(function (r) {
         return '<div class="co-line">' +
-          '<span class="co-thumb"><img src="' + B + (r.item.i || '/images/placeholder.svg') + '" alt="" width="72" height="48" loading="lazy"><span class="co-qty" aria-hidden="true">' + r.tier.seats + '</span></span>' +
+          '<span class="co-thumb"><img src="' + B + (r.item.i || '/images/placeholder.svg') + '" alt="" width="72" height="48" loading="lazy">' + (r.plan === 'once' ? '' : '<span class="co-qty" aria-hidden="true">' + r.tier.seats + '</span>') + '</span>' +
           '<div class="co-info"><strong>' + esc(r.item.t) + '</strong>' +
           '<span class="co-badge' + (r.plan === 'once' ? ' co-badge--once' : '') + '">' + (r.plan === 'once' ? 'One-time purchase' : 'Subscription · 12 months') + '</span>' +
-          '<span class="co-meta">' + r.tier.seats + ' seats × ' + money(r.tier.perSeat) + (r.plan === 'once' ? ' / seat' : ' / seat / year') + '</span></div>' +
-          '<span class="co-price">' + (r.tier.regular > r.tier.total ? '<s>' + money(r.tier.regular) + '</s>' : '') + money(r.tier.total) + '</span></div>';
+          '<span class="co-meta">' + (r.plan === 'once' ? 'Unlimited use, no seat limit' : r.tier.seats + ' seats × ' + money(r.tier.perSeat) + ' / seat / year') + '</span></div>' +
+          '<span class="co-price">' + (r.plan !== 'once' && r.tier.regular > r.tier.total ? '<s>' + money(r.tier.regular) + '</s>' : '') + money(r.tier.total) + '</span></div>';
       }).join('');
     }
     document.querySelector('[data-co-regular]').textContent = money(order.regular);
@@ -133,11 +133,11 @@ document.addEventListener('DOMContentLoaded', function () {
     var lines = ['SCORM package order from oshascorm.org', ''];
     order.rows.forEach(function (r, i) {
       lines.push((i + 1) + '. ' + r.item.t + ' [' + planLabel(r) + ']');
-      lines.push('   ' + r.tier.seats + ' seats x ' + money(r.tier.perSeat) + ' = ' + money(r.tier.total) +
+      lines.push('   ' + (r.plan === 'once' ? 'Unlimited use (no seat limit) = ' : r.tier.seats + ' seats x ' + money(r.tier.perSeat) + ' = ') + money(r.tier.total) +
         (r.item.m ? ' | LMS course id ' + r.item.m : '') + (r.item.s ? ' | SKU ' + r.item.s : ''));
       lines.push('   https://oshascorm.org' + r.item.u);
     });
-    lines.push('', 'Total: ' + money(order.total) + ' USD (seat licenses per learner)', '',
+    lines.push('', 'Total: ' + money(order.total) + ' USD', '',
       'SCORM version: ' + b.scormVersion, 'LMS: ' + (b.lms || '-'), '',
       'Name: ' + b.first + ' ' + b.last, 'Company: ' + b.company, 'Email: ' + b.email, 'Phone: ' + b.phone);
     if (b.notes) lines.push('', 'Notes: ' + b.notes);
@@ -147,7 +147,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
   // ---------------------------------------------------------------- request mode
   var sendRequest = function (b, extra) {
-    var subject = 'SCORM order: ' + (order.rows.length === 1 ? order.rows[0].item.t + ' (' + order.rows[0].tier.seats + ' seats)' : order.rows.length + ' courses') + ' – ' + b.company;
+    var subject = 'SCORM order: ' + (order.rows.length === 1 ? order.rows[0].item.t + (order.rows[0].plan === 'once' ? ' (one-time, unlimited use)' : ' (' + order.rows[0].tier.seats + ' seats)') : order.rows.length + ' courses') + ' – ' + b.company;
     var body = orderText(b, extra);
     var href = 'mailto:' + cfg.orderEmail + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
     showDone(
@@ -185,7 +185,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
   // Purchase type for each course, first in order_notes so the team sees it whatever the API keeps.
   var purchaseNote = function () {
-    return order.rows.map(function (r) { return (r.plan === 'once' ? 'ONE-TIME PURCHASE: ' : 'SUBSCRIPTION (12 months): ') + r.item.t + ' x' + r.tier.seats; }).join('\n');
+    return order.rows.map(function (r) { return r.plan === 'once' ? 'ONE-TIME PURCHASE (unlimited use, no seat limit; priced as ' + r.tier.seats + ' seats): ' + r.item.t : 'SUBSCRIPTION (12 months): ' + r.item.t + ' x' + r.tier.seats; }).join('\n');
   };
 
   var payByCard = async function (b) {
@@ -251,6 +251,7 @@ document.addEventListener('DOMContentLoaded', function () {
           scorm_version: b.scormVersion,
           purchase_type: r.plan === 'once' ? 'one_time' : 'subscription',
           license_term: r.plan === 'once' ? 'perpetual' : '12_months',
+          seat_limit: r.plan === 'once' ? 'unlimited' : r.tier.seats,
           users: [{ first_name: b.first, last_name: b.last, email: b.email, user_name: '' }]
         };
       })

@@ -1,5 +1,6 @@
 // Browser-saved cart: [{ key: 'p:<product handle>' | 'l:<library handle>', seats: <tier seat count>, plan: 'sub' | 'once' }].
-// plan: 'sub' = 12-month subscription with updates, 'once' = one-time purchase (no renewal); both pay by card.
+// plan: 'sub' = 12-month subscription with updates (minimum 10 seats), 'once' = one-time purchase of the SCORM
+// file with unlimited use and no renewal, carried as the 100-seat tier it is priced at; both pay by card.
 // Prices are never stored here; cart and checkout look them up in window.OSC_ITEMS (catalog.js).
 (function () {
   var KEY = 'osc_cart_v1';
@@ -59,7 +60,13 @@
       var out = [];
       read().forEach(function (l) {
         var item = items[l.key];
-        var tier = tierFor(item, l.seats);
+        // A one-time line is always priced at the 100-seat tier, whatever seat count an older cart saved.
+        var seats = l.seats;
+        if (item && l.plan === 'once') {
+          var below = item.tiers.filter(function (t) { return t[0] <= 100; });
+          seats = (below.length ? below[below.length - 1] : item.tiers[0])[0];
+        }
+        var tier = tierFor(item, seats);
         if (item && tier) out.push({ key: l.key, item: item, tier: tier, plan: l.plan === 'once' ? 'once' : 'sub' });
       });
       return out;

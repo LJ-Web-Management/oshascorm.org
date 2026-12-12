@@ -669,13 +669,25 @@ def langs_html(langs):
     return '<div class="langs" role="group" aria-label="Available languages"><span>Available in:</span> %s</div>' % ' <span aria-hidden="true">|</span> '.join(parts)
 
 
+# A one-time purchase is the SCORM file itself, with no seat limit, priced at the 100-seat tier
+# (the cart and add_order carry it as 100 seats so the card charge matches that tier).
+ONCE_SEATS = 100
+
+
+def once_tier(tiers):
+    """The tier a one-time purchase is priced at: 100 seats, else the largest tier below it."""
+    below = [t for t in tiers if t[0] <= ONCE_SEATS]
+    return below[-1] if below else tiers[0]
+
+
 def buy_box(key, title, tiers, duration, langs, lms_link=None, dec=True):
     t0 = tiers[0]
+    once = once_tier(tiers)
     save = cents(t0[2] - t0[1])
-    less = ('<p class="less-seats"><a href="%s" rel="noopener">Click Here</a> <strong>if you require less than %d seats</strong></p>' % (
+    less = ('<p class="less-seats" data-plan-show="sub"><a href="%s" rel="noopener">Click Here</a> <strong>if you require less than %d seats</strong></p>' % (
         lms_link, t0[0])) if lms_link else ""
     return """<div class="facts">%(dur)s%(langs)s</div>
-<div class="picker" data-picker data-key="%(key)s" data-title="%(title)s" data-tiers="%(data)s">
+<div class="picker" data-picker data-key="%(key)s" data-title="%(title)s" data-tiers="%(data)s" data-once-seats="%(once_seats)d">
   <fieldset class="plan-toggle" data-plan-toggle data-plan="sub">
     <legend class="visually-hidden">Purchase type</legend>
     <input type="radio" name="plan-%(key)s" id="plan-sub-%(key)s" value="sub" checked><label for="plan-sub-%(key)s">Subscription <span class="plan-badge">Best value</span></label>
@@ -690,14 +702,16 @@ def buy_box(key, title, tiers, duration, langs, lms_link=None, dec=True):
     </ul>
   </div>
   <div class="plan-panel" data-plan-panel="once" hidden>
-    <p class="plan-once-text">Buy the current version of this course outright, with no yearly renewal. Pay by card at checkout, the same as a subscription.</p>
+    <p class="plan-once-text">Buy the SCORM file for the current version of this course once and use it as many times as you want: no seat count and no yearly renewal. Pay by card at checkout, the same as a subscription.</p>
     <ul class="plan-perks plan-perks--once">
+      <li>%(check)s<span><strong>Unlimited learners:</strong> train as many employees as you need</span></li>
       <li>%(check)s<span>Keep the current version with no renewal</span></li>
       <li class="no">%(cross)s<span>No content updates when regulations change</span></li>
       <li class="no">%(cross)s<span>New versions are bought separately</span></li>
     </ul>
   </div>
-  <div class="picker-label"><strong>Select training seats<span data-plan-show="sub"> (per year)</span>:</strong><small>Drag the slider to choose how many employees you will train<span data-plan-show="sub"> each year</span></small></div>
+  <div data-plan-show="sub">
+  <div class="picker-label"><strong>Select training seats (per year):</strong><small>Minimum 10 seats. Drag the slider to choose how many employees you will train each year</small></div>
   <div class="picker-slider"><input type="range" class="seat-slider" min="1" max="%(n)d" value="1" step="1" aria-label="Number of training seats" data-range>
     <a href="#" class="need-more" %(tf_quote)s>need more?</a></div>
   <div class="seat-boxes">
@@ -705,9 +719,14 @@ def buy_box(key, title, tiers, duration, langs, lms_link=None, dec=True):
     <div><span class="lbl">Cost per seat</span><span class="val"><span data-per>$%(per)s</span>/seat</span></div>
   </div>
   <div class="subtotal" role="status">
-    <span class="lbl">Subtotal <small data-plan-show="sub">per year</small><small data-plan-show="once" hidden>one-time purchase</small></span>
+    <span class="lbl">Subtotal <small>per year</small></span>
     <div class="amounts"><s data-reg%(reg_hide)s>$%(reg)s USD</s><span class="total" data-total>$%(total)s USD</span>
       <span class="saved" data-save-row%(save_hide)s>You save <strong data-save>$%(save)s</strong> <em>vs. the list price of <span data-list>$%(list)s</span>/seat</em></span></div>
+  </div>
+  </div>
+  <div class="subtotal" data-plan-show="once" hidden>
+    <span class="lbl">Price <small>one-time purchase, unlimited use</small></span>
+    <div class="amounts"><span class="total">$%(once_total)s USD</span></div>
   </div>
   <button type="button" class="button btn-block add-to-cart" data-add-to-cart>%(cart_icon)s<span>Add to cart</span></button>
   <p class="cart-added" role="status" data-added hidden>%(check)s<span>Added to your cart. <a href="/cart">View cart</a> or <a href="/checkout">check out now</a></span></p>
@@ -728,6 +747,7 @@ def buy_box(key, title, tiers, duration, langs, lms_link=None, dec=True):
         "edit_icon": '<svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>',
         "seats": t0[0], "list": money(list_per_seat(tiers)), "per": money(per_seat(t0)), "reg": money(t0[2]), "total": money(t0[1]), "save": money(save),
         "bulk_note": ", with bulk pricing from 2 learners" if any(per_seat(t) < t[2] / t[0] for t in tiers) else "",
+        "once_seats": once[0], "once_total": money(once[1]),
         "reg_hide": "" if save > 0 else " hidden", "save_hide": "" if save > 0 else " hidden", "less": less, "sample": SAMPLE_SCORM_URL,
     }
 
@@ -1489,7 +1509,7 @@ def build_cart_checkout_search():
     <aside class="cart-summary" data-cart-summary>
       <p class="row"><span>Subtotal</span><strong data-cart-subtotal></strong></p>
       <p class="row" data-cart-save-row hidden><span>You save</span><strong data-cart-save></strong></p>
-      <p class="small">Subscriptions are licensed per learner, per year; one-time purchases have no renewal. Your SCORM package (ZIP) is emailed within 24 hours of your order.</p>
+      <p class="small">Subscriptions are licensed per learner, per year, with a minimum of 10 seats; a one-time purchase is the SCORM file with unlimited use and no renewal. Your SCORM package (ZIP) is emailed within 24 hours of your order.</p>
       <a class="button btn-block" href="/checkout">Check out</a>
       <a class="btn btn-outline btn-block" href="/collections/all">Continue shopping</a>
     </aside>
@@ -1552,7 +1572,7 @@ def build_cart_checkout_search():
       <li>%(tick)s<span>IACET accredited courses</span></li>
       <li>%(tick)s<span>30-day money-back guarantee</span></li>
     </ul>
-    <p class="muted small">Subscriptions are per learner, per year; one-time purchases have no renewal. Sales tax, if any, is added on the invoice.</p>
+    <p class="muted small">Subscriptions are per learner, per year (minimum 10 seats); a one-time purchase has unlimited use and no renewal. Sales tax, if any, is added on the invoice.</p>
   </aside>
 </form>
 <section class="done" id="doneView" hidden tabindex="-1"></section>
