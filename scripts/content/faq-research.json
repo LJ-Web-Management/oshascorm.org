@@ -1,4 +1,18 @@
 {
+  "are-lithium-batteries-class-9-hazardous-materials": {
+    "seed": "un3480 class 9",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "are-lithium-ion-polymer-batteries-regulated-the-same-way": {
+    "seed": "shipping lithium ion batteries",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "are-osha-outreach-trainers-osha-employees": {
     "seed": "How do I select a trainer?",
     "found_in": [
@@ -27,6 +41,13 @@
     "found_in": [
       "ahrefs-keywords-explorer-us",
       "osha-outreach-requirements"
+    ],
+    "checked": "2026-12-12"
+  },
+  "can-damaged-or-recalled-lithium-batteries-be-shipped-by-air": {
+    "seed": "lithium battery shipping",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
     ],
     "checked": "2026-12-12"
   },
@@ -81,6 +102,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "can-i-print-my-own-un3481-lithium-battery-label": {
+    "seed": "un3481 label printable",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "can-i-share-or-resell-my-scorm-package-with-a-third-party": {
     "seed": "Can I share or resell my SCORM package with a third party?",
     "found_in": [
@@ -104,8 +132,29 @@
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
   },
+  "can-i-train-employees-on-lithium-battery-shipping-in-my-lms": {
+    "seed": "lithium battery shipping training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "can-i-upgrade-from-24-hour-to-40-hour-hazwoper-training": {
     "seed": "what to do with 24 hr hazwoper tng",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "can-iata-dgr-training-be-taken-online": {
+    "seed": "iata training online",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "can-lithium-ion-batteries-be-shipped-on-passenger-aircraft": {
+    "seed": "shipping lithium batteries by air",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -210,8 +259,22 @@
     ],
     "checked": "2026-12-12"
   },
+  "do-i-need-a-shipper-s-declaration-to-send-lithium-batteries-by-air": {
+    "seed": "iata lithium battery shipping regulations",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "do-i-need-extra-hazmat-training-for-each-mode-of-transport": {
     "seed": "49 cfr hazmat training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "do-i-need-hazmat-training-to-ship-small-lithium-batteries": {
+    "seed": "lithium battery shipping training",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -246,6 +309,20 @@
     ],
     "checked": "2026-12-12"
   },
+  "do-i-need-training-to-ship-fully-regulated-lithium-batteries": {
+    "seed": "iata battery shipping training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "do-lithium-batteries-need-un-specification-packaging": {
+    "seed": "lithium battery shipping boxes",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "do-medical-couriers-need-dot-hazmat-certification": {
     "seed": "dot hazmat certification for medical courier",
     "found_in": [
@@ -270,6 +347,13 @@
   },
   "do-packaging-manufacturers-need-full-dot-hazmat-training": {
     "seed": "dot hazmat packaging certification",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "do-small-lithium-battery-shipments-need-shipping-papers": {
+    "seed": "un3481 shipping requirements",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -319,6 +403,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "does-a-un3481-package-need-the-lithium-battery-mark": {
+    "seed": "un3481 lithium ion batteries contained in equipment",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "does-an-osha-10-card-meet-oshas-training-requirements": {
     "seed": "Does outreach training meet any OSHA training requirements?",
     "found_in": [
@@ -331,6 +422,13 @@
     "found_in": [
       "ahrefs-keywords-explorer-us",
       "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
+  "does-dot-hazmat-training-cover-air-shipments": {
+    "seed": "dot iata training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
     ],
     "checked": "2026-12-12"
   },
@@ -410,6 +508,13 @@
   },
   "how-do-i-become-an-osha-10-trainer-for-general-industry": {
     "seed": "osha outreach trainer",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-do-i-find-a-lithium-battery-s-watt-hour-rating": {
+    "seed": "un3481 shipping requirements",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -503,6 +608,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "how-do-i-ship-lithium-batteries-for-recycling": {
+    "seed": "lithium battery shipping",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "how-does-scorm-handle-user-progress-when-a-learner-switches-devices": {
     "seed": "How does SCORM handle user progress when a learner switches devices?",
     "found_in": [
@@ -591,6 +703,20 @@
     ],
     "checked": "2026-12-12"
   },
+  "how-much-can-a-small-lithium-battery-package-weigh": {
+    "seed": "lithium battery shipping boxes",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-much-do-iata-training-courses-cost": {
+    "seed": "how much do iata training courses cost?",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "how-much-does-hazwoper-training-cost": {
     "seed": "how much does hazwoper training cost",
     "found_in": [
@@ -600,6 +726,20 @@
   },
   "how-much-does-osha-10-cost": {
     "seed": "how much does osha 10 cost",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-much-lithium-battery-weight-can-go-in-one-air-package": {
+    "seed": "shipping lithium batteries by air",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-must-lithium-battery-terminals-be-protected-for-shipping": {
+    "seed": "shipping lithium batteries",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -626,6 +766,27 @@
     ],
     "checked": "2026-12-12"
   },
+  "how-often-is-iata-dgr-recurrent-training-required": {
+    "seed": "iata training requirements",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-often-is-imdg-training-required": {
+    "seed": "imdg training online",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-often-is-lithium-battery-shipping-training-required": {
+    "seed": "lithium battery shipping training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "is-40-hour-hazwoper-training-available-in-spanish": {
     "seed": "hazwoper 40 hour spanish training material",
     "found_in": [
@@ -640,11 +801,25 @@
     ],
     "checked": "2026-12-12"
   },
+  "is-a-phone-number-still-required-on-the-lithium-battery-mark": {
+    "seed": "un3481 label requirements",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "is-a-test-required-for-dot-hazmat-training": {
     "seed": "dot hazmat training requirements",
     "found_in": [
       "ahrefs-keywords-explorer-us",
       "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
+  "is-dangerous-goods-training-the-same-as-hazmat-training": {
+    "seed": "dangerous goods training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
     ],
     "checked": "2026-12-12"
   },
@@ -694,6 +869,13 @@
   },
   "is-osha-30-worth-it": {
     "seed": "is osha 30 worth it",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "is-the-imdg-code-mandatory": {
+    "seed": "imdg code classes",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -788,6 +970,20 @@
     ],
     "checked": "2026-12-12"
   },
+  "what-are-the-penalties-for-shipping-lithium-batteries-incorrectly": {
+    "seed": "lithium battery shipping regulations",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-are-un3090-and-un3091": {
+    "seed": "shipping lithium metal batteries",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-does-49-cfr-172-704-training-have-to-include": {
     "seed": "49 cfr 172.704 training requirements",
     "found_in": [
@@ -795,8 +991,22 @@
     ],
     "checked": "2026-12-12"
   },
+  "what-does-a-fully-regulated-lithium-battery-shipment-need": {
+    "seed": "un3480 shipping requirements",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-does-a-hazwoper-physical-include": {
     "seed": "hazwoper physical drug test",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-does-an-overpack-of-lithium-batteries-need": {
+    "seed": "lithium battery shipping regulations",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -825,6 +1035,13 @@
   },
   "what-does-osha-30-general-industry-cover": {
     "seed": "osha 30 general industry",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-does-the-lithium-battery-mark-look-like": {
+    "seed": "lithium battery shipping label",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -867,6 +1084,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "what-if-my-iata-dangerous-goods-certificate-has-expired": {
+    "seed": "iata training certificate",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-industries-does-the-osha-outreach-training-program-cover": {
     "seed": "osha 10 construction vs general industry",
     "found_in": [
@@ -904,6 +1128,27 @@
   },
   "what-is-a-hazwoper-technician": {
     "seed": "what is a hazwoper technician",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-a-lithium-battery-test-summary": {
+    "seed": "un3481 shipping requirements",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-cbta-in-iata-dangerous-goods-training": {
+    "seed": "iata evidence-based training ebt definition",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-dangerous-goods-awareness-training": {
+    "seed": "dangerous goods awareness training",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -972,6 +1217,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "what-is-iata-dangerous-goods-training": {
+    "seed": "what is iata training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-is-osha-10": {
     "seed": "what is osha 10",
     "found_in": [
@@ -1015,6 +1267,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "what-is-the-difference-between-un3480-and-un3481": {
+    "seed": "un3480 vs un3481",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-is-the-minimum-class-size-for-osha-10": {
     "seed": "osha outreach class requirements",
     "found_in": [
@@ -1034,6 +1293,20 @@
     "found_in": [
       "ahrefs-keywords-explorer-us",
       "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-un-38-3-testing": {
+    "seed": "lithium battery shipping certification",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-un3480": {
+    "seed": "un3480 lithium ion batteries",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
     ],
     "checked": "2026-12-12"
   },
@@ -1080,6 +1353,27 @@
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
   },
+  "what-rules-apply-to-shipping-lithium-batteries-by-ground": {
+    "seed": "lithium battery shipping regulations",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-rules-apply-to-shipping-lithium-batteries-by-sea": {
+    "seed": "shipping lithium batteries by sea",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-rules-apply-to-shipping-lithium-batteries-internationally": {
+    "seed": "shipping lithium batteries internationally",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-security-measures-does-scorm-offer-to-protect-course-content-and-learner-data": {
     "seed": "What security measures does SCORM offer to protect course content and learner data?",
     "found_in": [
@@ -1090,6 +1384,20 @@
   },
   "what-should-an-8-hour-hazwoper-refresher-cover": {
     "seed": "hazwoper refresher requirements",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-should-lithium-battery-shipping-training-cover": {
+    "seed": "lithium battery shipping training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-state-of-charge-is-required-for-shipping-lithium-ion-batteries-by-air": {
+    "seed": "iata lithium battery shipping regulations",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -1131,8 +1439,29 @@
     ],
     "checked": "2026-12-12"
   },
+  "when-is-a-class-9-lithium-battery-label-required": {
+    "seed": "lithium battery warning label for shipping",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "when-is-a-lithium-battery-fully-regulated-for-shipping": {
+    "seed": "lithium battery shipping regulations",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "when-is-in-depth-hazmat-security-training-required": {
     "seed": "in depth security training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "when-is-the-cargo-aircraft-only-label-required-for-lithium-batteries": {
+    "seed": "iata lithium battery shipping regulations",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -1161,6 +1490,13 @@
   },
   "where-can-you-find-all-hazwoper-requirements": {
     "seed": "where can you find all hazwoper requirements",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "which-iata-dangerous-goods-course-do-i-need": {
+    "seed": "what training does iata offer?",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -1254,6 +1590,20 @@
   },
   "who-needs-hazwoper-training": {
     "seed": "who needs hazwoper training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "who-needs-iata-dangerous-goods-training": {
+    "seed": "iata dangerous goods training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "who-needs-imdg-code-training": {
+    "seed": "imdg training online",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
