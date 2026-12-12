@@ -1009,7 +1009,6 @@
       "name": "How to Choose a SCORM-Compatible LMS",
       "priority": false,
       "metadata": "- Used on: `/blogs/resources/choose-scorm-compatible-lms` header and social card (1600x900)",
-      "prompt": "Header image for the article \"How to Choose a SCORM-Compatible LMS\": a training administrator at a desk in a bright office uploading an e-learning course on a laptop, the screen showing a generic course dashboard with progress bars (no readable text), a hard hat and safety glasses on the desk. Wide 16:9 composition (1600x900). Photorealistic editorial photograph, natural light, shot on a full-frame camera with a 35mm lens, shallow depth of field, true-to-life colors. Adults of varied ages, genders and backgrounds wearing PPE that is correct for the task and fits properly. No text, captions, logos, brand names or readable signage; no watermarks; hands and faces anatomically correct.",
       "file": "docs/images/articles/choose-scorm-compatible-lms.webp",
       "width": 1600,
       "height": 900
@@ -1020,7 +1019,6 @@
       "name": "How to Turn an HTML Course into a SCORM Package",
       "priority": false,
       "metadata": "- Used on: `/blogs/resources/convert-html-to-scorm` header and social card (1600x900)",
-      "prompt": "Header image for the article \"How to Turn an HTML Course into a SCORM Package\": a training administrator at a desk in a bright office uploading an e-learning course on a laptop, the screen showing a generic course dashboard with progress bars (no readable text), a hard hat and safety glasses on the desk. Wide 16:9 composition (1600x900). Photorealistic editorial photograph, natural light, shot on a full-frame camera with a 35mm lens, shallow depth of field, true-to-life colors. Adults of varied ages, genders and backgrounds wearing PPE that is correct for the task and fits properly. No text, captions, logos, brand names or readable signage; no watermarks; hands and faces anatomically correct.",
       "file": "docs/images/articles/convert-html-to-scorm.webp",
       "width": 1600,
       "height": 900
@@ -1031,7 +1029,6 @@
       "name": "How to Convert an MP4 Video to SCORM",
       "priority": false,
       "metadata": "- Used on: `/blogs/resources/convert-mp4-to-scorm` header and social card (1600x900)",
-      "prompt": "Header image for the article \"How to Convert an MP4 Video to SCORM\": a training administrator at a desk in a bright office uploading an e-learning course on a laptop, the screen showing a generic course dashboard with progress bars (no readable text), a hard hat and safety glasses on the desk. Wide 16:9 composition (1600x900). Photorealistic editorial photograph, natural light, shot on a full-frame camera with a 35mm lens, shallow depth of field, true-to-life colors. Adults of varied ages, genders and backgrounds wearing PPE that is correct for the task and fits properly. No text, captions, logos, brand names or readable signage; no watermarks; hands and faces anatomically correct.",
       "file": "docs/images/articles/convert-mp4-to-scorm.webp",
       "width": 1600,
       "height": 900
@@ -1042,7 +1039,6 @@
       "name": "How to Convert a PDF to a SCORM Course",
       "priority": false,
       "metadata": "- Used on: `/blogs/resources/convert-pdf-to-scorm` header and social card (1600x900)",
-      "prompt": "Header image for the article \"How to Convert a PDF to a SCORM Course\": a training administrator at a desk in a bright office uploading an e-learning course on a laptop, the screen showing a generic course dashboard with progress bars (no readable text), a hard hat and safety glasses on the desk. Wide 16:9 composition (1600x900). Photorealistic editorial photograph, natural light, shot on a full-frame camera with a 35mm lens, shallow depth of field, true-to-life colors. Adults of varied ages, genders and backgrounds wearing PPE that is correct for the task and fits properly. No text, captions, logos, brand names or readable signage; no watermarks; hands and faces anatomically correct.",
       "file": "docs/images/articles/convert-pdf-to-scorm.webp",
       "width": 1600,
       "height": 900
@@ -1053,7 +1049,6 @@
       "name": "How to Convert PowerPoint to SCORM",
       "priority": false,
       "metadata": "- Used on: `/blogs/resources/convert-powerpoint-to-scorm` header and social card (1600x900)",
-      "prompt": "Header image for the article \"How to Convert PowerPoint to SCORM\": a training administrator at a desk in a bright office uploading an e-learning course on a laptop, the screen showing a generic course dashboard with progress bars (no readable text), a hard hat and safety glasses on the desk. Wide 16:9 composition (1600x900). Photorealistic editorial photograph, natural light, shot on a full-frame camera with a 35mm lens, shallow depth of field, true-to-life colors. Adults of varied ages, genders and backgrounds wearing PPE that is correct for the task and fits properly. No text, captions, logos, brand names or readable signage; no watermarks; hands and faces anatomically correct.",
       "file": "docs/images/articles/convert-powerpoint-to-scorm.webp",
       "width": 1600,
       "height": 900
@@ -1064,7 +1059,6 @@
       "name": "How to Export Adobe Captivate as SCORM",
       "priority": false,
       "metadata": "- Used on: `/blogs/resources/export-captivate-scorm` header and social card (1600x900)",
-      "prompt": "Header image for the article \"How to Export Adobe Captivate as SCORM\": a training administrator at a desk in a bright office uploading an e-learning course on a laptop, the screen showing a generic course dashboard with progress bars (no readable text), a hard hat and safety glasses on the desk. Wide 16:9 composition (1600x900). Photorealistic editorial photograph, natural light, shot on a full-frame camera with a 35mm lens, shallow depth of field, true-to-life colors. Adults of varied ages, genders and backgrounds wearing PPE that is correct for the task and fits properly. No text, captions, logos, brand names or readable signage; no watermarks; hands and faces anatomically correct.",
       "file": "docs/images/articles/export-captivate-scorm.webp",
       "width": 1600,
       "height": 900
@@ -1075,7 +1069,6 @@
       "name": "How to Export Rise 360 to SCORM",
       "priority": false,
       "metadata": "- Used on: `/blogs/resources/export-rise-360-scorm` header and social card (1600x900)",
-      "prompt": "Header image for the article \"How to Export Rise 360 to SCORM\": a training administrator at a desk in a bright office uploading an e-learning course on a laptop, the screen showing a generic course dashboard with progress bars (no readable text), a hard hat and safety glasses on the desk. Wide 16:9 composition (1600x900). Photorealistic editorial photograph, natural light, shot on a full-frame camera with a 35mm lens, shallow depth of field, true-to-life colors. Adults of varied ages, genders and backgrounds wearing PPE that is correct for the task and fits properly. No text, captions, logos, brand names or readable signage; no watermarks; hands and faces anatomically correct.",
       "file": "docs/images/articles/export-rise-360-scorm.webp",
       "width": 1600,
       "height": 900
@@ -1086,7 +1079,6 @@
       "name": "Can You Host SCORM Packages on SharePoint?",
       "priority": false,
       "metadata": "- Used on: `/blogs/resources/host-scorm-on-sharepoint` header and social card (1600x900)",
-      "prompt": "Header image for the article \"Can You Host SCORM Packages on SharePoint?\": a training administrator at a desk in a bright office uploading an e-learning course on a laptop, the screen showing a generic course dashboard with progress bars (no readable text), a hard hat and safety glasses on the desk. Wide 16:9 composition (1600x900). Photorealistic editorial photograph, natural light, shot on a full-frame camera with a 35mm lens, shallow depth of field, true-to-life colors. Adults of varied ages, genders and backgrounds wearing PPE that is correct for the task and fits properly. No text, captions, logos, brand names or readable signage; no watermarks; hands and faces anatomically correct.",
       "file": "docs/images/articles/host-scorm-on-sharepoint.webp",
       "width": 1600,
       "height": 900
@@ -1097,7 +1089,6 @@
       "name": "How to Create a SCORM Package for Your LMS",
       "priority": false,
       "metadata": "- Used on: `/blogs/resources/how-to-create-scorm-package` header and social card (1600x900)",
-      "prompt": "Header image for the article \"How to Create a SCORM Package for Your LMS\": a training administrator at a desk in a bright office uploading an e-learning course on a laptop, the screen showing a generic course dashboard with progress bars (no readable text), a hard hat and safety glasses on the desk. Wide 16:9 composition (1600x900). Photorealistic editorial photograph, natural light, shot on a full-frame camera with a 35mm lens, shallow depth of field, true-to-life colors. Adults of varied ages, genders and backgrounds wearing PPE that is correct for the task and fits properly. No text, captions, logos, brand names or readable signage; no watermarks; hands and faces anatomically correct.",
       "file": "docs/images/articles/how-to-create-scorm-package.webp",
       "width": 1600,
       "height": 900
@@ -1108,7 +1099,6 @@
       "name": "How to Open a SCORM File and View the Course",
       "priority": false,
       "metadata": "- Used on: `/blogs/resources/how-to-open-scorm-file` header and social card (1600x900)",
-      "prompt": "Header image for the article \"How to Open a SCORM File and View the Course\": a training administrator at a desk in a bright office uploading an e-learning course on a laptop, the screen showing a generic course dashboard with progress bars (no readable text), a hard hat and safety glasses on the desk. Wide 16:9 composition (1600x900). Photorealistic editorial photograph, natural light, shot on a full-frame camera with a 35mm lens, shallow depth of field, true-to-life colors. Adults of varied ages, genders and backgrounds wearing PPE that is correct for the task and fits properly. No text, captions, logos, brand names or readable signage; no watermarks; hands and faces anatomically correct.",
       "file": "docs/images/articles/how-to-open-scorm-file.webp",
       "width": 1600,
       "height": 900
@@ -9088,8 +9078,8 @@
     "respirators": "Wearers of tight-fitting facepieces are clean-shaven wherever the facepiece seals; facial hair does not cross the face seal.",
     "payment_cards": "Payment cards are blank without names, numbers, logos or branding."
   },
-  "prompt_count": 734,
-  "removed_prompt_count": 100,
+  "prompt_count": 724,
+  "removed_prompt_count": 110,
   "removed_prompt_ids": [
     125,
     136,
@@ -9190,6 +9180,16 @@
     43,
     44,
     45,
-    46
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56
   ]
 }

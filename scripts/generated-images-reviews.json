@@ -800,7 +800,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "59145c5044f04e9e942afc29b17884d5480bd5d48f64dc8b4b9268c977790b3b"
+    },
+    "47": {
+      "id": 47,
+      "name": "How to Choose a SCORM-Compatible LMS",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "d0ab47aa1f1c0a460e6a7386f84b1a22dfe96eecadf58e2a5d3acc447791be34"
+    },
+    "48": {
+      "id": 48,
+      "name": "How to Turn an HTML Course into a SCORM Package",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "a61257671abeaeb469b244c1c5ebb13211ffc83da8d11f789f4214ac8b7daeae"
+    },
+    "49": {
+      "id": 49,
+      "name": "How to Convert an MP4 Video to SCORM",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "61d12d44138c4a1d707e03ced077f5162d2b770b06af8df58bc9e3aa04adf7fe"
+    },
+    "50": {
+      "id": 50,
+      "name": "How to Convert a PDF to a SCORM Course",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "6c68e07f30c3d95008f8928bb53af225046ee6b27edc27f813c9eb9da1bbffbc"
+    },
+    "51": {
+      "id": 51,
+      "name": "How to Convert PowerPoint to SCORM",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "66ec0de6f86a97e75d675ddaf58ebe60f96376c3ea189e2c2eb7a84412bd5c4a"
+    },
+    "52": {
+      "id": 52,
+      "name": "How to Export Adobe Captivate as SCORM",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "5d8dab3d090e33802f3d6ab8252dba1fdf664522ed97e978edcda6f7d37ec2ad"
+    },
+    "53": {
+      "id": 53,
+      "name": "How to Export Rise 360 to SCORM",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "f6fd0685e1b3986681e14153c2e4f2d8be2a41f0088428ec6bbfa9e722497a74"
+    },
+    "54": {
+      "id": 54,
+      "name": "Can You Host SCORM Packages on SharePoint?",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "ddab54e6a192366b069071fa1eb41049c540209959839eca69f5e9bc1304b0b3"
+    },
+    "55": {
+      "id": 55,
+      "name": "How to Create a SCORM Package for Your LMS",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "fe6c6112ca85bd507958e8cf08ee05a9e94ef074606e0b739896904f0828fc42"
+    },
+    "56": {
+      "id": 56,
+      "name": "How to Open a SCORM File and View the Course",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "50f75a7403973e4dae1d56cc3af655c8abe9005633466156b7d1c12d19fd51cd"
     }
   },
-  "reviewed": 100
+  "reviewed": 110
 }
