@@ -1,9 +1,24 @@
 {
+  "are-osha-outreach-trainers-osha-employees": {
+    "seed": "How do I select a trainer?",
+    "found_in": [
+      "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
   "can-40-hour-hazwoper-training-be-taken-online": {
     "seed": "40 hour hazwoper training online",
     "found_in": [
       "ahrefs-keywords-explorer-us",
       "osha-interpretation"
+    ],
+    "checked": "2026-12-12"
+  },
+  "can-an-employer-deliver-osha-10-through-its-own-lms": {
+    "seed": "osha 10 online course",
+    "found_in": [
+      "ahrefs-keywords-explorer-us",
+      "osha-outreach-requirements"
     ],
     "checked": "2026-12-12"
   },
@@ -30,6 +45,13 @@
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
   },
+  "can-i-get-my-osha-10-card-online": {
+    "seed": "osha 10 certification online",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "can-i-share-or-resell-my-scorm-package-with-a-third-party": {
     "seed": "Can I share or resell my SCORM package with a third party?",
     "found_in": [
@@ -37,6 +59,13 @@
     ],
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
+  },
+  "can-i-take-osha-10-in-spanish": {
+    "seed": "osha 10 spanish",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
   },
   "can-i-test-a-sample-scorm-package-on-my-lms-before-purchasing": {
     "seed": "Can I test a sample SCORM package on my LMS before purchasing?",
@@ -57,6 +86,14 @@
     "seed": "former employer will not give me my HAZWOPER certificate",
     "found_in": [
       "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
+  "can-osha-10-be-taught-live-over-zoom": {
+    "seed": "osha 10 class online",
+    "found_in": [
+      "ahrefs-keywords-explorer-us",
+      "osha-outreach-requirements"
     ],
     "checked": "2026-12-12"
   },
@@ -107,8 +144,29 @@
     ],
     "checked": "2026-12-12"
   },
+  "do-i-need-osha-10-to-work-in-construction": {
+    "seed": "how to get osha 10",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "do-i-need-to-renew-osha-10-every-5-years": {
+    "seed": "how long is osha 10 good for",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "do-i-need-to-retake-the-40-hour-hazwoper-course-if-my-training-lapsed": {
     "seed": "how to renew hazwoper certification",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "do-osha-10-and-osha-30-cards-expire": {
+    "seed": "does osha 10 expire",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -137,10 +195,38 @@
     ],
     "checked": "2026-12-12"
   },
+  "does-an-osha-10-card-meet-oshas-training-requirements": {
+    "seed": "Does outreach training meet any OSHA training requirements?",
+    "found_in": [
+      "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
   "does-hazwoper-training-transfer-to-a-new-employer": {
     "seed": "returning workers and HAZWOPER retraining",
     "found_in": [
       "osha-interpretation"
+    ],
+    "checked": "2026-12-12"
+  },
+  "does-osha-10-or-30-count-as-hazwoper-training": {
+    "seed": "osha 40 hour card",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "does-osha-30-cover-osha-10": {
+    "seed": "does osha 30 cover osha 10",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "does-osha-require-the-10-hour-and-30-hour-courses": {
+    "seed": "Does OSHA require the 10- and 30-hour outreach courses?",
+    "found_in": [
+      "agency-faq"
     ],
     "checked": "2026-12-12"
   },
@@ -160,8 +246,36 @@
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
   },
+  "how-do-i-become-an-osha-10-trainer-for-general-industry": {
+    "seed": "osha outreach trainer",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-do-i-find-my-osha-card-number": {
+    "seed": "how to find my osha card number",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-do-i-get-an-osha-10-replacement-card": {
+    "seed": "osha 10 card replacement",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "how-do-i-get-hazwoper-certified": {
     "seed": "how to get hazwoper certification",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-do-i-get-my-osha-10-card": {
+    "seed": "how to get my osha 10 card",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -183,6 +297,13 @@
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
   },
+  "how-do-i-know-if-an-online-osha-10-course-is-osha-authorized": {
+    "seed": "best osha 10 online course",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "how-do-i-purchase-a-course-through-oshascorm-org": {
     "seed": "How do I purchase a course through OSHASCORM.org?",
     "found_in": [
@@ -201,6 +322,13 @@
   },
   "how-do-i-replace-a-lost-hazwoper-certificate": {
     "seed": "I have lost my HAZWOPER training certificate",
+    "found_in": [
+      "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-do-i-report-a-problem-with-an-osha-outreach-trainer": {
+    "seed": "How do I contact OSHA regarding a problem with an online Outreach Training Program class?",
     "found_in": [
       "agency-faq"
     ],
@@ -230,6 +358,27 @@
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
   },
+  "how-long-does-it-take-to-complete-osha-30-online": {
+    "seed": "how long does it take to complete osha 30 online",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-long-does-osha-10-take": {
+    "seed": "how long does osha 10 take",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-long-does-osha-outreach-trainer-authorization-last": {
+    "seed": "When does my authorized trainer status expire?",
+    "found_in": [
+      "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
   "how-long-is-a-hazwoper-certification-good-for": {
     "seed": "how long is hazwoper training good for",
     "found_in": [
@@ -244,8 +393,29 @@
     ],
     "checked": "2026-12-12"
   },
+  "how-many-modules-are-in-osha-10": {
+    "seed": "how many modules are in osha 10",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-many-questions-are-on-the-osha-10-final-exam": {
+    "seed": "how many questions are on the osha 10 final exam",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "how-much-does-hazwoper-training-cost": {
     "seed": "how much does hazwoper training cost",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-much-does-osha-10-cost": {
+    "seed": "how much does osha 10 cost",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -279,6 +449,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "is-free-osha-10-certification-online-real": {
+    "seed": "free osha 10 certification online",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "is-it-possible-to-make-changes-to-the-scorm-package-once-it-has-been-uploaded-into-our-lms": {
     "seed": "Is it possible to make changes to the SCORM package once it's been uploaded into our LMS?",
     "found_in": [
@@ -292,6 +469,20 @@
     "found_in": [
       "ahrefs-keywords-explorer-us",
       "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
+  "is-osha-10-a-certification": {
+    "seed": "is osha 10 a certification",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "is-osha-30-worth-it": {
+    "seed": "is osha 30 worth it",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
     ],
     "checked": "2026-12-12"
   },
@@ -310,11 +501,32 @@
     ],
     "checked": "2026-12-12"
   },
+  "is-there-a-minimum-age-to-take-osha-10": {
+    "seed": "Is there a minimum age requirement to participate in Outreach Training Program classes?",
+    "found_in": [
+      "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
+  "is-there-an-osha-10-card-lookup": {
+    "seed": "osha 10 lookup by name",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "is-there-free-40-hour-hazwoper-training": {
     "seed": "osha 40-hour hazwoper training free",
     "found_in": [
       "ahrefs-keywords-explorer-us",
       "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
+  "should-i-take-osha-10-construction-or-general-industry": {
+    "seed": "osha 10 general industry vs construction",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
     ],
     "checked": "2026-12-12"
   },
@@ -325,6 +537,20 @@
     ],
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
+  },
+  "what-are-the-osha-500-requirements": {
+    "seed": "osha 500 requirements",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-are-the-osha-focus-four-hazards": {
+    "seed": "osha focus four hazards",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
   },
   "what-does-a-hazwoper-physical-include": {
     "seed": "hazwoper physical drug test",
@@ -342,6 +568,20 @@
   },
   "what-does-hazwoper-training-cover": {
     "seed": "what is the hazwoper training about",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-does-osha-10-cover": {
+    "seed": "what does osha 10 cover",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-does-osha-30-general-industry-cover": {
+    "seed": "osha 30 general industry",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -373,6 +613,20 @@
     "seed": "hazwoper incident command training",
     "found_in": [
       "osha-interpretation",
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-industries-does-the-osha-outreach-training-program-cover": {
+    "seed": "osha 10 construction vs general industry",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-a-dol-card": {
+    "seed": "what is a dol card",
+    "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
     "checked": "2026-12-12"
@@ -419,6 +673,27 @@
     ],
     "checked": "2026-12-12"
   },
+  "what-is-osha-10": {
+    "seed": "what is osha 10",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-osha-30-certification-good-for": {
+    "seed": "what is osha 30 certification good for",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-osha-500": {
+    "seed": "what is osha 500",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-is-scorm-and-how-does-it-work": {
     "seed": "What is SCORM and how does it work?",
     "found_in": [
@@ -434,11 +709,39 @@
     ],
     "checked": "2026-12-12"
   },
+  "what-is-the-difference-between-osha-500-and-osha-510": {
+    "seed": "osha 500 vs 510",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-the-minimum-class-size-for-osha-10": {
+    "seed": "osha outreach class requirements",
+    "found_in": [
+      "osha-outreach-requirements"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-the-osha-disaster-site-worker-course": {
+    "seed": "Disaster Site Worker Outreach Training Program",
+    "found_in": [
+      "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-is-the-three-days-of-supervised-field-experience-in-hazwoper": {
     "seed": "40 hour hazwoper",
     "found_in": [
       "ahrefs-keywords-explorer-us",
       "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-jobs-can-you-get-with-osha-30-certification": {
+    "seed": "what jobs can you get with osha 30 certification",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
     ],
     "checked": "2026-12-12"
   },
@@ -487,10 +790,38 @@
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
   },
+  "what-topics-are-in-osha-10-general-industry": {
+    "seed": "osha 10 general industry",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-topics-are-in-the-osha-30-hour-construction-course": {
+    "seed": "what does osha 30 cover",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "whats-the-difference-between-osha-10-and-osha-30": {
+    "seed": "what's the difference between osha 10 and osha 30",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "when-does-hazwoper-apply": {
     "seed": "when does hazwoper apply",
     "found_in": [
       "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "when-will-i-receive-my-osha-card": {
+    "seed": "I successfully completed my Outreach class, but have not received my card",
+    "found_in": [
+      "agency-faq"
     ],
     "checked": "2026-12-12"
   },
@@ -508,6 +839,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "which-states-require-osha-10-training": {
+    "seed": "osha 10 state requirements",
+    "found_in": [
+      "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
   "who-can-teach-hazwoper-training": {
     "seed": "hazwoper train the trainer",
     "found_in": [
@@ -519,6 +857,13 @@
     "seed": "HAZWOPER refresher training and training documentation",
     "found_in": [
       "osha-interpretation"
+    ],
+    "checked": "2026-12-12"
+  },
+  "who-keeps-osha-10-training-records": {
+    "seed": "OSHA does not keep records of Outreach training classes",
+    "found_in": [
+      "agency-faq"
     ],
     "checked": "2026-12-12"
   },
@@ -547,6 +892,13 @@
     "seed": "who needs hazwoper training",
     "found_in": [
       "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "who-should-take-the-osha-10-hour-or-30-hour-course": {
+    "seed": "Who should take a 10- or 30-hour course?",
+    "found_in": [
+      "agency-faq"
     ],
     "checked": "2026-12-12"
   },

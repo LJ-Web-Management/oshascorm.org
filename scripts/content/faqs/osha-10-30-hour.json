@@ -1,0 +1,1103 @@
+{
+  "slug": "osha-10-30-hour",
+  "title": "OSHA 10 and 30 Hour Outreach FAQs",
+  "h1": "OSHA 10 and 30 Hour Training: Frequently Asked Questions",
+  "seo_title": "OSHA 10 and 30 FAQs: Cards, Expiration, Online Training",
+  "description": "Answers to the most-searched OSHA 10 and 30 questions: what they are, who needs them, whether cards expire, online training rules, replacements and costs.",
+  "intro": "<p>For workers, supervisors and employers with questions about OSHA's Outreach Training Program. Every answer is based on OSHA's own Outreach pages and the 2024 program requirements.</p>",
+  "collections": [],
+  "guides": [],
+  "hub": null,
+  "links": [],
+  "featured": [
+    "do-osha-10-and-osha-30-cards-expire",
+    "whats-the-difference-between-osha-10-and-osha-30",
+    "can-i-get-my-osha-10-card-online"
+  ],
+  "updated": "2026-12-12",
+  "sections": [
+    {
+      "heading": "What OSHA 10 and OSHA 30 are",
+      "faqs": [
+        {
+          "id": "what-is-osha-10",
+          "q": "What is OSHA 10?",
+          "answer": "<p>OSHA 10 is the 10-hour class in OSHA's Outreach Training Program. It gives entry-level workers basic awareness of how to recognize, avoid, control and prevent common job hazards, plus their rights, employer responsibilities and how to file a complaint. It is taught by OSHA-authorized trainers, and students who finish receive a course completion card.</p><p>Classes are offered for construction, general industry and maritime. OSHA 10 is voluntary: OSHA does not require it, though some states, employers and unions do.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program overview",
+              "url": "https://www.osha.gov/training/outreach/overview"
+            },
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "whats-the-difference-between-osha-10-and-osha-30",
+            "is-osha-10-a-certification"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is osha 10\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-osha-30-certification-good-for",
+          "q": "What is OSHA 30 certification good for?",
+          "answer": "<p>OSHA 30 gives supervisors and workers with some safety responsibility a deeper, wider look at workplace hazards than OSHA 10, including a required 2-hour unit on managing safety and health. Its card shows you completed the class. It is not a license, and it does not replace the job-specific training OSHA standards require your employer to provide.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program overview",
+              "url": "https://www.osha.gov/training/outreach/overview"
+            },
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            },
+            {
+              "title": "OSHA Outreach Construction Industry Procedures (2024)",
+              "url": "https://www.osha.gov/sites/default/files/OTP_Construction_Procedures_2024.pdf"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "whats-the-difference-between-osha-10-and-osha-30",
+            "is-osha-30-worth-it"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is osha 30 certification good for\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "whats-the-difference-between-osha-10-and-osha-30",
+          "q": "What's the difference between OSHA 10 and OSHA 30?",
+          "answer": "<p>OSHA 10 is a 10-hour awareness class for entry-level workers. OSHA 30 is a 30-hour class for supervisors and workers with some safety responsibility, covering more topics in more depth. In construction, OSHA 10 has 6 required hours, including 4 on the Focus Four hazards, and OSHA 30 has 14, including 6 on the Focus Four.</p><p>Both are voluntary, both lead to a course completion card, and neither card expires under federal OSHA rules.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program overview",
+              "url": "https://www.osha.gov/training/outreach/overview"
+            },
+            {
+              "title": "OSHA Outreach Construction Industry Procedures (2024)",
+              "url": "https://www.osha.gov/sites/default/files/OTP_Construction_Procedures_2024.pdf"
+            },
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "who-should-take-the-osha-10-hour-or-30-hour-course",
+            "does-osha-30-cover-osha-10"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what's the difference between osha 10 and osha 30\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-osha-10-a-certification",
+          "q": "Is OSHA 10 a certification?",
+          "answer": "<p>No. OSHA says its 10-hour and 30-hour cards are not a certification or license. The card shows you attended and completed an Outreach class with an OSHA-authorized trainer, including all required topics and the minimum contact hours. People often say \"OSHA 10 certified\", but OSHA does not certify workers.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-is-a-dol-card",
+            "what-is-osha-10"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"is osha 10 a certification\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-dol-card",
+          "q": "What is a DOL card?",
+          "answer": "<p>A DOL card is the course completion card a worker receives after finishing an OSHA Outreach Training Program class, such as OSHA 10 or OSHA 30. It is called a DOL card because OSHA is part of the U.S. Department of Labor. The card is issued by your OSHA-authorized trainer or online provider, not by OSHA directly.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program",
+              "url": "https://www.osha.gov/training/outreach"
+            },
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-do-i-get-my-osha-10-card",
+            "is-osha-10-a-certification"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a dol card\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-industries-does-the-osha-outreach-training-program-cover",
+          "q": "What industries does the OSHA Outreach Training Program cover?",
+          "answer": "<p>The Outreach Training Program offers 10-hour and 30-hour classes for construction, general industry and maritime, plus 7.5-hour and 15-hour classes for disaster site workers. Choose the industry that matches the work you do, because each class covers that industry's hazards and earns a card for that industry.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program",
+              "url": "https://www.osha.gov/training/outreach"
+            },
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "should-i-take-osha-10-construction-or-general-industry",
+            "what-is-the-osha-disaster-site-worker-course"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha 10 construction vs general industry\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-osha-require-the-10-hour-and-30-hour-courses",
+          "q": "Does OSHA require the 10-hour and 30-hour courses?",
+          "answer": "<p>No. Federal OSHA says the Outreach Training Program is voluntary. Some states have laws requiring the training for certain work, and some employers, unions and other organizations require it too. Where a state or employer mandates it, that organization decides which training it accepts.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program",
+              "url": "https://www.osha.gov/training/outreach"
+            },
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "which-states-require-osha-10-training",
+            "do-i-need-osha-10-to-work-in-construction"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-an-osha-10-card-meet-oshas-training-requirements",
+          "q": "Does an OSHA 10 card meet OSHA's training requirements?",
+          "answer": "<p>No. OSHA says Outreach training does not meet the training requirements of any OSHA standard. It is hazard-awareness training. Your employer must still train you on the specific hazards and standards of your job, such as fall protection, hazard communication or forklift operation. OSHA Publication 2254 lists the standards that require training.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program",
+              "url": "https://www.osha.gov/training/outreach"
+            },
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "does-osha-10-or-30-count-as-hazwoper-training"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Choosing a course",
+      "faqs": [
+        {
+          "id": "who-should-take-the-osha-10-hour-or-30-hour-course",
+          "q": "Who should take the OSHA 10-hour or 30-hour course?",
+          "answer": "<p>OSHA 10 is meant for entry-level workers who need awareness of common job-related hazards. OSHA 30 is meant for supervisors and workers with some safety responsibility. If your state, employer, union or project requires one of them, take the industry and length it names.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program overview",
+              "url": "https://www.osha.gov/training/outreach/overview"
+            },
+            {
+              "title": "OSHA Outreach Training Program",
+              "url": "https://www.osha.gov/training/outreach"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "whats-the-difference-between-osha-10-and-osha-30",
+            "should-i-take-osha-10-construction-or-general-industry"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "should-i-take-osha-10-construction-or-general-industry",
+          "q": "Should I take OSHA 10 construction or general industry?",
+          "answer": "<p>Take the class for the work you do. Construction covers building, renovation and demolition hazards, with 4 hours on the Focus Four: falls, electrocution, struck-by and caught-in or between. General industry covers workplaces such as manufacturing, warehousing and healthcare, with required hours on walking and working surfaces, exit routes and fire protection, electrical, PPE and hazard communication.</p><p>If a job or state law requires the card, check which industry it names.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Construction Industry Procedures (2024)",
+              "url": "https://www.osha.gov/sites/default/files/OTP_Construction_Procedures_2024.pdf"
+            },
+            {
+              "title": "OSHA Outreach General Industry Procedures (2024)",
+              "url": "https://www.osha.gov/sites/default/files/OTP_General_Industry_Procedures_2024.pdf"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-does-osha-10-cover",
+            "what-topics-are-in-osha-10-general-industry"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha 10 general industry vs construction\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-osha-30-cover-osha-10",
+          "q": "Does OSHA 30 cover OSHA 10?",
+          "answer": "<p>Yes, in content. The 30-hour class includes every required 10-hour topic for the same industry, in more depth, but they are separate classes with separate cards. Whether an OSHA 30 card satisfies a requirement for OSHA 10 is up to the organization that requires it, so check with them.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Construction Industry Procedures (2024)",
+              "url": "https://www.osha.gov/sites/default/files/OTP_Construction_Procedures_2024.pdf"
+            },
+            {
+              "title": "OSHA Outreach General Industry Procedures (2024)",
+              "url": "https://www.osha.gov/sites/default/files/OTP_General_Industry_Procedures_2024.pdf"
+            },
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "whats-the-difference-between-osha-10-and-osha-30"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"does osha 30 cover osha 10\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-jobs-can-you-get-with-osha-30-certification",
+          "q": "What jobs can you get with OSHA 30 certification?",
+          "answer": "<p>OSHA 30 does not qualify you for a particular job by itself, because it is not a license. OSHA designed it for supervisors and workers with some safety responsibility, so it fits roles with safety duties in construction and general industry. It shows an employer you completed broader hazard-awareness training than OSHA 10.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program overview",
+              "url": "https://www.osha.gov/training/outreach/overview"
+            },
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "is-osha-30-worth-it",
+            "what-is-osha-30-certification-good-for"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what jobs can you get with osha 30 certification\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-osha-30-worth-it",
+          "q": "Is OSHA 30 worth it?",
+          "answer": "<p>It is worth taking if you supervise others, have safety duties, or your employer, union, project or state asks for it. OSHA designed the 30-hour class for supervisors and workers with some safety responsibility. If you are an entry-level worker and no one requires it, OSHA 10 is the class OSHA intends for you.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program overview",
+              "url": "https://www.osha.gov/training/outreach/overview"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-jobs-can-you-get-with-osha-30-certification",
+            "who-should-take-the-osha-10-hour-or-30-hour-course"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"is osha 30 worth it\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-there-a-minimum-age-to-take-osha-10",
+          "q": "Is there a minimum age to take OSHA 10?",
+          "answer": "<p>No. OSHA's Outreach Training Program FAQs say there is no minimum age to take part in Outreach classes. Individual trainers, online providers and employers may set their own rules, so check before you enroll.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "who-should-take-the-osha-10-hour-or-30-hour-course"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-osha-10-or-30-count-as-hazwoper-training",
+          "q": "Does OSHA 10 or 30 count as HAZWOPER training?",
+          "answer": "<p>No. OSHA states that Outreach training does not fulfill the requirements of the HAZWOPER standard, 29 CFR 1910.120. Hazardous waste site workers need the 40-hour or 24-hour HAZWOPER course and the 8-hour annual refresher, and there is no OSHA 40-hour card.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach: does not meet HAZWOPER requirements",
+              "url": "https://www.osha.gov/training/outreach"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "is-a-40-hour-hazwoper-certificate-the-same-as-an-osha-40-hour-card",
+            "who-needs-hazwoper-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha 40 hour card\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-i-need-osha-10-to-work-in-construction",
+          "q": "Do I need OSHA 10 to work in construction?",
+          "answer": "<p>Not under federal OSHA rules: the 10-hour class is voluntary. But some states require it for certain construction work, and many contractors, unions and project owners require it as a condition of employment. Your employer must still train you on the hazards of your specific job, whether or not you hold a card.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program",
+              "url": "https://www.osha.gov/training/outreach"
+            },
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "which-states-require-osha-10-training",
+            "does-osha-require-the-10-hour-and-30-hour-courses"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how to get osha 10\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "which-states-require-osha-10-training",
+          "q": "Which states require OSHA 10 training?",
+          "answer": "<p>Federal OSHA does not require it, and OSHA does not publish a list of state mandates; it says only that some states have passed laws requiring the training. Requirements, covered projects and renewal periods vary by state, so check your state labor department or the agency that runs your project before you choose a class.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program",
+              "url": "https://www.osha.gov/training/outreach"
+            },
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "do-i-need-to-renew-osha-10-every-5-years",
+            "do-i-need-osha-10-to-work-in-construction"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Topics and hours",
+      "faqs": [
+        {
+          "id": "what-does-osha-10-cover",
+          "q": "What does OSHA 10 cover?",
+          "answer": "<p>The 10-hour construction class has 6 required hours: Introduction to OSHA (1 hour), the Focus Four hazards (4 hours), personal protective equipment (30 minutes) and health hazards in construction (30 minutes). It adds 2 hours of electives, at least two topics such as scaffolds, excavations or ladders, and 2 optional hours.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Construction Industry Procedures (2024)",
+              "url": "https://www.osha.gov/sites/default/files/OTP_Construction_Procedures_2024.pdf"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-are-the-osha-focus-four-hazards",
+            "what-topics-are-in-osha-10-general-industry"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what does osha 10 cover\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-topics-are-in-osha-10-general-industry",
+          "q": "What topics are in OSHA 10 general industry?",
+          "answer": "<p>The 10-hour general industry class has 6 required hours, one hour each on Introduction to OSHA, walking and working surfaces including fall protection, exit routes and fire protection, electrical, personal protective equipment, and hazard communication. It adds 2 hours of electives covering at least two topics, and 2 optional hours.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach General Industry Procedures (2024)",
+              "url": "https://www.osha.gov/sites/default/files/OTP_General_Industry_Procedures_2024.pdf"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "should-i-take-osha-10-construction-or-general-industry",
+            "what-does-osha-30-general-industry-cover"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha 10 general industry\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-topics-are-in-the-osha-30-hour-construction-course",
+          "q": "What topics are in the OSHA 30-hour construction course?",
+          "answer": "<p>The 30-hour construction class has 14 required hours: Introduction to OSHA (1 hour), managing safety and health (2 hours), the Focus Four hazards (6 hours), personal protective equipment (2 hours), health hazards (2 hours) and stairways and ladders (1 hour). It adds 12 elective hours across at least six topics and 4 optional hours.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Construction Industry Procedures (2024)",
+              "url": "https://www.osha.gov/sites/default/files/OTP_Construction_Procedures_2024.pdf"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "whats-the-difference-between-osha-10-and-osha-30"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what does osha 30 cover\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-does-osha-30-general-industry-cover",
+          "q": "What does OSHA 30 general industry cover?",
+          "answer": "<p>The 30-hour general industry class has 12 required hours: Introduction to OSHA (1), managing safety and health (2), walking and working surfaces (1), exit routes and fire protection (2), electrical (2), personal protective equipment (1), materials handling (2) and hazard communication (1). Electives and optional topics make up the rest of the 30 hours.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach General Industry Procedures (2024)",
+              "url": "https://www.osha.gov/sites/default/files/OTP_General_Industry_Procedures_2024.pdf"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-topics-are-in-osha-10-general-industry"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha 30 general industry\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-the-osha-focus-four-hazards",
+          "q": "What are the OSHA Focus Four hazards?",
+          "answer": "<p>The Focus Four are the four construction hazards that OSHA requires every Outreach construction class to cover: falls, electrocution, struck-by and caught-in or between. The 10-hour class spends 4 hours on them, including at least 90 minutes on falls, and the 30-hour class spends 6 hours.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Construction Industry Procedures (2024)",
+              "url": "https://www.osha.gov/sites/default/files/OTP_Construction_Procedures_2024.pdf"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-does-osha-10-cover"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha focus four hazards\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-many-modules-are-in-osha-10",
+          "q": "How many modules are in OSHA 10?",
+          "answer": "<p>OSHA sets required topics and hours, not a number of modules, so module counts vary by provider. A 10-hour construction class must include Introduction to OSHA, the Focus Four hazards, PPE and health hazards, at least two elective topics and up to 2 optional hours. Providers split these into their own modules.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Construction Industry Procedures (2024)",
+              "url": "https://www.osha.gov/sites/default/files/OTP_Construction_Procedures_2024.pdf"
+            },
+            {
+              "title": "OSHA Outreach General Industry Procedures (2024)",
+              "url": "https://www.osha.gov/sites/default/files/OTP_General_Industry_Procedures_2024.pdf"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-does-osha-10-cover",
+            "how-long-does-osha-10-take"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how many modules are in osha 10\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-long-does-osha-10-take",
+          "q": "How long does OSHA 10 take?",
+          "answer": "<p>At least 10 hours of instruction over at least two days, because OSHA limits Outreach training to 7.5 contact hours per day. Breaks, tests and administration do not count toward the hours. The whole class must be finished within 180 calendar days of the start date.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program Requirements (2024)",
+              "url": "https://www.osha.gov/sites/default/files/OTP_Requirements_2024.pdf"
+            },
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-long-does-it-take-to-complete-osha-30-online"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how long does osha 10 take\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-long-does-it-take-to-complete-osha-30-online",
+          "q": "How long does it take to complete OSHA 30 online?",
+          "answer": "<p>At least four days, because OSHA limits Outreach training to 7.5 contact hours per day and the class has 30 hours of instruction. Many learners spread it over a few weeks. Online and classroom classes must both be finished within 180 calendar days of the start date.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program Requirements (2024)",
+              "url": "https://www.osha.gov/sites/default/files/OTP_Requirements_2024.pdf"
+            },
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-long-does-osha-10-take"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how long does it take to complete osha 30 online\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-many-questions-are-on-the-osha-10-final-exam",
+          "q": "How many questions are on the OSHA 10 final exam?",
+          "answer": "<p>OSHA does not require a test for Outreach classes, so there is no standard number of questions. Trainers and online providers who include a final exam set its length and passing score. Time spent on tests does not count toward the 10 or 30 contact hours.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            },
+            {
+              "title": "OSHA Outreach Training Program Requirements (2024)",
+              "url": "https://www.osha.gov/sites/default/files/OTP_Requirements_2024.pdf"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-long-does-osha-10-take"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how many questions are on the osha 10 final exam\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Taking OSHA 10 or 30 online",
+      "faqs": [
+        {
+          "id": "can-i-get-my-osha-10-card-online",
+          "q": "Can I get my OSHA 10 card online?",
+          "answer": "<p>Yes, through an OSHA-authorized online Outreach training provider. OSHA publishes the list of authorized online providers for each industry and course length. Self-paced online classes from anyone not on that list do not lead to an OSHA Outreach card.</p>",
+          "sources": [
+            {
+              "title": "OSHA-Authorized Online Outreach Training Providers",
+              "url": "https://www.osha.gov/training/outreach/training-providers"
+            },
+            {
+              "title": "OSHA Outreach Training Program Requirements (2024)",
+              "url": "https://www.osha.gov/sites/default/files/OTP_Requirements_2024.pdf"
+            },
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-do-i-know-if-an-online-osha-10-course-is-osha-authorized",
+            "can-an-employer-deliver-osha-10-through-its-own-lms"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha 10 certification online\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-do-i-know-if-an-online-osha-10-course-is-osha-authorized",
+          "q": "How do I know if an online OSHA 10 course is OSHA-authorized?",
+          "answer": "<p>Check the provider against OSHA's list of OSHA-authorized online Outreach training providers, which OSHA keeps by industry and course length. OSHA says it cannot validate training from vendors that are not on the list. Report suspected fraud to OSHA's Outreach Training Program at outreach@dol.gov.</p>",
+          "sources": [
+            {
+              "title": "OSHA-Authorized Online Outreach Training Providers",
+              "url": "https://www.osha.gov/training/outreach/training-providers"
+            },
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "can-i-get-my-osha-10-card-online",
+            "is-free-osha-10-certification-online-real"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"best osha 10 online course\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-free-osha-10-certification-online-real",
+          "q": "Is free OSHA 10 certification online real?",
+          "answer": "<p>Be careful. OSHA does not offer Outreach classes itself, trainers set their own fees, and the OTI Education Centers that process cards may charge for them. A free online course from a provider that is not on OSHA's list of authorized online providers will not lead to a genuine OSHA Outreach card.</p>",
+          "sources": [
+            {
+              "title": "OSHA-Authorized Online Outreach Training Providers",
+              "url": "https://www.osha.gov/training/outreach/training-providers"
+            },
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-much-does-osha-10-cost",
+            "how-do-i-know-if-an-online-osha-10-course-is-osha-authorized"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"free osha 10 certification online\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-osha-10-be-taught-live-over-zoom",
+          "q": "Can OSHA 10 be taught live over Zoom?",
+          "answer": "<p>Yes, as live instructor-led video conferencing. Under OSHA's 2024 Outreach requirements, an authorized trainer may teach a class by live video if they notify their Authorizing Training Organization at least seven calendar days before it starts. Trainers may not run self-paced, not-live remote classes; only authorized online providers can.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program Requirements (2024)",
+              "url": "https://www.osha.gov/sites/default/files/OTP_Requirements_2024.pdf"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "can-an-employer-deliver-osha-10-through-its-own-lms"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha 10 class online\"; osha-outreach-requirements",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-an-employer-deliver-osha-10-through-its-own-lms",
+          "q": "Can an employer deliver OSHA 10 through its own LMS?",
+          "answer": "<p>Not as a card-issuing Outreach class, unless the course comes from an OSHA-authorized online provider. OSHA's 2024 requirements say self-paced, not-live remote Outreach classes may be offered only by OSHA-authorized online providers. An authorized trainer can teach a live class, in person or by video. Before buying online OSHA 10 or 30 for your LMS, ask who issues the cards and confirm that provider is on OSHA's list.</p><p>Your LMS can still deliver the job-specific safety training OSHA standards require, which Outreach classes do not replace.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program Requirements (2024)",
+              "url": "https://www.osha.gov/sites/default/files/OTP_Requirements_2024.pdf"
+            },
+            {
+              "title": "OSHA-Authorized Online Outreach Training Providers",
+              "url": "https://www.osha.gov/training/outreach/training-providers"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "can-i-get-my-osha-10-card-online",
+            "can-osha-10-be-taught-live-over-zoom"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha 10 online course\"; osha-outreach-requirements",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-i-take-osha-10-in-spanish",
+          "q": "Can I take OSHA 10 in Spanish?",
+          "answer": "<p>Yes. Outreach classes are available in languages other than English, including Spanish, from authorized trainers and online providers. OSHA publishes a separate list of authorized online providers that offer Spanish 10-hour and 30-hour classes for construction and general industry.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program overview",
+              "url": "https://www.osha.gov/training/outreach/overview"
+            },
+            {
+              "title": "OSHA-Authorized Online Outreach Training Providers in Spanish",
+              "url": "https://www.osha.gov/training/outreach/training-providers-spanish"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "can-i-get-my-osha-10-card-online"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha 10 spanish\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Cards, replacements and records",
+      "faqs": [
+        {
+          "id": "do-osha-10-and-osha-30-cards-expire",
+          "q": "Do OSHA 10 and OSHA 30 cards expire?",
+          "answer": "<p>No. Under federal OSHA, construction, general industry, maritime and disaster site worker cards have no expiration date, and maritime cards issued before April 1, 2019 remain valid. However, a state, employer or union that requires the training can set its own renewal rule.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "do-i-need-to-renew-osha-10-every-5-years"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"does osha 10 expire\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-i-need-to-renew-osha-10-every-5-years",
+          "q": "Do I need to renew OSHA 10 every 5 years?",
+          "answer": "<p>Not for federal OSHA, because cards do not expire. Some states, employers and unions require workers to retake the class on a schedule, such as every five years, and OSHA says the organization that mandates the training decides what it accepts. Check the rule of whoever requires your card.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "do-osha-10-and-osha-30-cards-expire",
+            "which-states-require-osha-10-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how long is osha 10 good for\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-do-i-get-my-osha-10-card",
+          "q": "How do I get my OSHA 10 card?",
+          "answer": "<p>Complete the whole class, including all required topics and the minimum contact hours, with an OSHA-authorized trainer or an authorized online provider. The trainer or provider then issues your card. OSHA itself does not issue cards to students or keep student records.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            },
+            {
+              "title": "OSHA Outreach Training Program",
+              "url": "https://www.osha.gov/training/outreach"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "when-will-i-receive-my-osha-card",
+            "can-i-get-my-osha-10-card-online"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how to get my osha 10 card\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "when-will-i-receive-my-osha-card",
+          "q": "When will I receive my OSHA card?",
+          "answer": "<p>Trainers must issue your card within 90 days of the end of the class. If you have not received it after 90 days, contact your trainer or online provider. If they still do not provide it, email OSHA's Outreach Training Program at outreach@dol.gov.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            },
+            {
+              "title": "OSHA Outreach Training Program",
+              "url": "https://www.osha.gov/training/outreach"
+            },
+            {
+              "title": "OSHA Outreach Training Program Requirements (2024)",
+              "url": "https://www.osha.gov/sites/default/files/OTP_Requirements_2024.pdf"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-do-i-get-my-osha-10-card"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-do-i-get-an-osha-10-replacement-card",
+          "q": "How do I get an OSHA 10 replacement card?",
+          "answer": "<p>Contact the trainer or online provider who taught your class. A replacement can be issued only if you completed the class within the last five years, and only one replacement is allowed per class. The trainer's Authorizing Training Organization may charge a fee. OSHA cannot issue replacements because it keeps no student records.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            },
+            {
+              "title": "OSHA Outreach Training Program",
+              "url": "https://www.osha.gov/training/outreach"
+            },
+            {
+              "title": "OSHA Outreach Training Program Requirements (2024)",
+              "url": "https://www.osha.gov/sites/default/files/OTP_Requirements_2024.pdf"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-do-i-find-my-osha-card-number"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha 10 card replacement\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-do-i-find-my-osha-card-number",
+          "q": "How do I find my OSHA card number?",
+          "answer": "<p>Your card number is printed on your card. If you have lost the card, contact the trainer or online provider who taught your class; they keep class records for five years and can look you up or request a replacement. OSHA does not keep student records and cannot look up card numbers.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            },
+            {
+              "title": "OSHA Outreach Training Program",
+              "url": "https://www.osha.gov/training/outreach"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-do-i-get-an-osha-10-replacement-card",
+            "is-there-an-osha-10-card-lookup"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how to find my osha card number\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-there-an-osha-10-card-lookup",
+          "q": "Is there an OSHA 10 card lookup?",
+          "answer": "<p>No. OSHA does not run a national database of cards and does not verify individual cards. Plastic cards carry a QR code that links to the OTI Education Center that processed the card, which can verify it. You can also ask the trainer or online provider named on the card.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-do-i-find-my-osha-card-number"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha 10 lookup by name\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "who-keeps-osha-10-training-records",
+          "q": "Who keeps OSHA 10 training records?",
+          "answer": "<p>The authorized trainer or online provider who taught the class. They must keep class and student records for five years and are responsible for issuing and replacing cards. OSHA does not keep records of Outreach classes, so keep your card safe and give copies to employers who need them.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program",
+              "url": "https://www.osha.gov/training/outreach"
+            },
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-do-i-find-my-osha-card-number"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Costs",
+      "faqs": [
+        {
+          "id": "how-much-does-osha-10-cost",
+          "q": "How much does OSHA 10 cost?",
+          "answer": "<p>There is no set price. OSHA does not run Outreach classes, and authorized trainers and online providers set their own fees. The OTI Education Centers that process cards receive no OSHA funding and may charge for processing, and some organizations add an administrative fee for issuing or replacing cards.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            },
+            {
+              "title": "OSHA Outreach Training Program overview",
+              "url": "https://www.osha.gov/training/outreach/overview"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "is-free-osha-10-certification-online-real"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how much does osha 10 cost\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Becoming an Outreach trainer",
+      "faqs": [
+        {
+          "id": "what-is-osha-500",
+          "q": "What is the OSHA 500 trainer course?",
+          "answer": "<p>OSHA 500 is the Trainer Course in Occupational Safety and Health Standards for the Construction Industry, taught at OSHA Training Institute (OTI) Education Centers. Completing it authorizes you to teach OSHA 10-hour and 30-hour construction classes and request student cards. Authorization lasts four years.</p>",
+          "sources": [
+            {
+              "title": "OSHA: How to Become an Authorized Trainer",
+              "url": "https://www.osha.gov/training/outreach/authorized"
+            },
+            {
+              "title": "OTI Education Center courses by title and description",
+              "url": "https://www.osha.gov/otiec/courses/title_description"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-are-the-osha-500-requirements",
+            "how-long-does-osha-outreach-trainer-authorization-last"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is osha 500\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-the-osha-500-requirements",
+          "q": "What are the OSHA 500 requirements?",
+          "answer": "<p>You need five years of construction safety experience and completion of OSHA 510, Occupational Safety and Health Standards for the Construction Industry, within seven years before the 500 course. A degree in occupational safety and health, or a CSP or CIH designation, can substitute for two years of experience. OSHA grants no waivers.</p>",
+          "sources": [
+            {
+              "title": "OSHA: How to Become an Authorized Trainer",
+              "url": "https://www.osha.gov/training/outreach/authorized"
+            },
+            {
+              "title": "OSHA Outreach Construction Industry Procedures (2024)",
+              "url": "https://www.osha.gov/sites/default/files/OTP_Construction_Procedures_2024.pdf"
+            },
+            {
+              "title": "OTI Education Center courses by title and description",
+              "url": "https://www.osha.gov/otiec/courses/title_description"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-is-osha-500",
+            "what-is-the-difference-between-osha-500-and-osha-510"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha 500 requirements\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-difference-between-osha-500-and-osha-510",
+          "q": "How is OSHA 510 different from the OSHA 500 course?",
+          "answer": "<p>OSHA 510 covers OSHA construction standards, policies and procedures, and it is a prerequisite. OSHA 500 is the trainer course that authorizes you to teach Outreach construction classes. You take 510 first, then 500, both at OTI Education Centers.</p>",
+          "sources": [
+            {
+              "title": "OTI Education Center courses by title and description",
+              "url": "https://www.osha.gov/otiec/courses/title_description"
+            },
+            {
+              "title": "OSHA: How to Become an Authorized Trainer",
+              "url": "https://www.osha.gov/training/outreach/authorized"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-are-the-osha-500-requirements"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha 500 vs 510\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-do-i-become-an-osha-10-trainer-for-general-industry",
+          "q": "How do I become an OSHA 10 trainer for general industry?",
+          "answer": "<p>Complete OSHA 501, the Trainer Course in OSHA Standards for General Industry, at an OTI Education Center. The prerequisites are five years of general industry safety experience and completion of OSHA 511, Occupational Safety and Health Standards for General Industry. A safety degree, CSP or CIH can substitute for two years of experience.</p>",
+          "sources": [
+            {
+              "title": "OSHA: How to Become an Authorized Trainer",
+              "url": "https://www.osha.gov/training/outreach/authorized"
+            },
+            {
+              "title": "OTI Education Center courses by title and description",
+              "url": "https://www.osha.gov/otiec/courses/title_description"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-is-osha-500"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha outreach trainer\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-long-does-osha-outreach-trainer-authorization-last",
+          "q": "How long does OSHA Outreach trainer authorization last?",
+          "answer": "<p>Four years. To stay authorized, trainers complete the update course for their industry, such as OSHA 502 for construction or OSHA 503 for general industry, before their authorization expires. If it lapses, they must retake the full trainer course.</p>",
+          "sources": [
+            {
+              "title": "OSHA: How to Become an Authorized Trainer",
+              "url": "https://www.osha.gov/training/outreach/authorized"
+            },
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            },
+            {
+              "title": "OTI Education Center courses by title and description",
+              "url": "https://www.osha.gov/otiec/courses/title_description"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-is-osha-500"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "are-osha-outreach-trainers-osha-employees",
+          "q": "Are OSHA Outreach trainers OSHA employees?",
+          "answer": "<p>No. OSHA-authorized Outreach trainers are independent service providers, not OSHA personnel. They are authorized, not certified, to deliver Outreach classes, and they set their own schedules and fees. OSHA recommends contacting several trainers to find one that fits your needs.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program overview",
+              "url": "https://www.osha.gov/training/outreach/overview"
+            },
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-much-does-osha-10-cost"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-minimum-class-size-for-osha-10",
+          "q": "What is the minimum class size for OSHA 10?",
+          "answer": "<p>Under OSHA's 2024 Outreach requirements, trainers must teach at least three students per class, unless their Authorizing Training Organization grants an exception. Makeup sessions for students who missed part of a class may have fewer students. Training is limited to 7.5 contact hours per day.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program Requirements (2024)",
+              "url": "https://www.osha.gov/sites/default/files/OTP_Requirements_2024.pdf"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "can-osha-10-be-taught-live-over-zoom"
+          ],
+          "evidence": "osha-outreach-requirements",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-do-i-report-a-problem-with-an-osha-outreach-trainer",
+          "q": "How do I report a problem with an OSHA Outreach trainer?",
+          "answer": "<p>First contact the trainer or online provider. If they cannot resolve it, email OSHA's Outreach Training Program at outreach@dol.gov. OSHA also runs an Outreach fraud hotline at 847-725-7804 for complaints about program fraud and abuse, such as fake cards or classes that skip required hours.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-do-i-know-if-an-online-osha-10-course-is-osha-authorized"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-osha-disaster-site-worker-course",
+          "q": "What is the OSHA Disaster Site Worker course?",
+          "answer": "<p>It is the Outreach class for disaster site workers who provide skilled support services, such as utility work, demolition, debris removal or heavy equipment operation, or site cleanup after a disaster. It is offered as a 7.5-hour or 15-hour class, and its card does not expire.</p>",
+          "sources": [
+            {
+              "title": "OSHA Outreach Training Program",
+              "url": "https://www.osha.gov/training/outreach"
+            },
+            {
+              "title": "OSHA Outreach Training Program FAQs",
+              "url": "https://www.osha.gov/training/outreach/faq"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-industries-does-the-osha-outreach-training-program-cover"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        }
+      ]
+    }
+  ]
+}
