@@ -1,4 +1,12 @@
 {
+  "can-40-hour-hazwoper-training-be-taken-online": {
+    "seed": "40 hour hazwoper training online",
+    "found_in": [
+      "ahrefs-keywords-explorer-us",
+      "osha-interpretation"
+    ],
+    "checked": "2026-12-12"
+  },
   "can-i-buy-unlimited-access-or-is-pricing-per-seat": {
     "seed": "Can I purchase a SCORM package for my LMS with unlimited employee access, or is pricing based on the number of seats?",
     "found_in": [
@@ -6,6 +14,13 @@
     ],
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
+  },
+  "can-i-deliver-hazwoper-training-as-a-scorm-course-in-my-company-s-lms": {
+    "seed": "40 hour hazwoper scorm certification",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
   },
   "can-i-deploy-the-scorm-content-on-multiple-lmss-or-only-one": {
     "seed": "Can I deploy the SCORM content on multiple LMSs, or only one?",
@@ -31,6 +46,20 @@
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
   },
+  "can-i-upgrade-from-24-hour-to-40-hour-hazwoper-training": {
+    "seed": "what to do with 24 hr hazwoper tng",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "can-my-former-employer-refuse-to-give-me-my-hazwoper-certificate": {
+    "seed": "former employer will not give me my HAZWOPER certificate",
+    "found_in": [
+      "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
   "can-scorm-content-be-accessed-on-mobile-devices-and-tablets": {
     "seed": "Can SCORM content be accessed on mobile devices and tablets?",
     "found_in": [
@@ -39,6 +68,22 @@
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
   },
+  "can-the-8-hour-hazwoper-refresher-be-split-into-shorter-sessions": {
+    "seed": "8-hour hazwoper refresher requirements",
+    "found_in": [
+      "ahrefs-keywords-explorer-us",
+      "osha-interpretation"
+    ],
+    "checked": "2026-12-12"
+  },
+  "can-the-8-hour-hazwoper-refresher-be-taken-online": {
+    "seed": "8 hour hazwoper refresher online",
+    "found_in": [
+      "ahrefs-keywords-explorer-us",
+      "osha-interpretation"
+    ],
+    "checked": "2026-12-12"
+  },
   "can-you-customize-the-scorm-package-for-us": {
     "seed": "Can you customize the SCORM package for us?",
     "found_in": [
@@ -46,6 +91,28 @@
     ],
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
+  },
+  "can-you-finish-40-hour-hazwoper-training-in-less-than-40-hours": {
+    "seed": "how long does hazwoper 40 last",
+    "found_in": [
+      "ahrefs-keywords-explorer-us",
+      "osha-interpretation"
+    ],
+    "checked": "2026-12-12"
+  },
+  "do-employees-who-evacuate-during-a-chemical-spill-need-hazwoper-training": {
+    "seed": "when is hazwoper training required",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "do-i-need-to-retake-the-40-hour-hazwoper-course-if-my-training-lapsed": {
+    "seed": "how to renew hazwoper certification",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
   },
   "do-the-scorm-courses-come-in-any-other-languages-besides-english": {
     "seed": "Do the SCORM courses come in any other languages besides English?",
@@ -63,6 +130,20 @@
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
   },
+  "does-8-hour-hazwoper-supervisor-training-count-as-my-annual-refresher": {
+    "seed": "8 hour hazwoper supervisor training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "does-hazwoper-training-transfer-to-a-new-employer": {
+    "seed": "returning workers and HAZWOPER retraining",
+    "found_in": [
+      "osha-interpretation"
+    ],
+    "checked": "2026-12-12"
+  },
   "does-the-scorm-package-include-interactive-elements-like-quizzes-videos-and-simulations": {
     "seed": "Does the SCORM package include interactive elements like quizzes, videos, and simulations?",
     "found_in": [
@@ -78,6 +159,13 @@
     ],
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
+  },
+  "how-do-i-get-hazwoper-certified": {
+    "seed": "how to get hazwoper certification",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
   },
   "how-do-i-get-my-safety-training-scorm-package-updated-when-regulations-change": {
     "seed": "How do I get my safety training SCORM package updated when OSHA or state regulations change?",
@@ -111,6 +199,13 @@
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
   },
+  "how-do-i-replace-a-lost-hazwoper-certificate": {
+    "seed": "I have lost my HAZWOPER training certificate",
+    "found_in": [
+      "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
   "how-does-scorm-handle-user-progress-when-a-learner-switches-devices": {
     "seed": "How does SCORM handle user progress when a learner switches devices?",
     "found_in": [
@@ -135,6 +230,55 @@
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
   },
+  "how-long-is-a-hazwoper-certification-good-for": {
+    "seed": "how long is hazwoper training good for",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-long-is-hazwoper-training": {
+    "seed": "how long is hazwoper training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-much-does-hazwoper-training-cost": {
+    "seed": "how much does hazwoper training cost",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-often-are-hazwoper-medical-exams-required": {
+    "seed": "osha hazwoper medical surveillance",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-often-is-hazwoper-refresher-training-required": {
+    "seed": "how often is hazwoper training required",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "is-40-hour-hazwoper-training-available-in-spanish": {
+    "seed": "hazwoper 40 hour spanish training material",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "is-a-40-hour-hazwoper-certificate-the-same-as-an-osha-40-hour-card": {
+    "seed": "40 hour osha card",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "is-it-possible-to-make-changes-to-the-scorm-package-once-it-has-been-uploaded-into-our-lms": {
     "seed": "Is it possible to make changes to the SCORM package once it's been uploaded into our LMS?",
     "found_in": [
@@ -142,6 +286,14 @@
     ],
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
+  },
+  "is-online-hazwoper-training-osha-approved": {
+    "seed": "osha approved hazwoper online training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us",
+      "agency-faq"
+    ],
+    "checked": "2026-12-12"
   },
   "is-there-a-file-size-limit-for-scorm-packages-when-uploading-to-an-lms": {
     "seed": "Is there a file size limit for SCORM packages when uploading to an LMS?",
@@ -151,6 +303,21 @@
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
   },
+  "is-there-a-grace-period-for-hazwoper-refresher-training": {
+    "seed": "hazwoper refresher grace period",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "is-there-free-40-hour-hazwoper-training": {
+    "seed": "osha 40-hour hazwoper training free",
+    "found_in": [
+      "ahrefs-keywords-explorer-us",
+      "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-are-the-different-versions-of-scorm-and-how-do-they-differ": {
     "seed": "What are the different versions of SCORM and how do they differ?",
     "found_in": [
@@ -159,6 +326,99 @@
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
   },
+  "what-does-a-hazwoper-physical-include": {
+    "seed": "hazwoper physical drug test",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-does-hazwoper-stand-for": {
+    "seed": "what does hazwoper stand for",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-does-hazwoper-training-cover": {
+    "seed": "what is the hazwoper training about",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-hands-on-training-does-hazwoper-require": {
+    "seed": "osha hands-on hazwoper training requirements",
+    "found_in": [
+      "osha-interpretation",
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-hazwoper-training-do-rcra-tsd-facility-workers-need": {
+    "seed": "rcra 8 hour refresher",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-hazwoper-training-do-supervisors-need": {
+    "seed": "hazwoper supervisor training requirements",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-hazwoper-training-does-an-on-scene-incident-commander-need": {
+    "seed": "hazwoper incident command training",
+    "found_in": [
+      "osha-interpretation",
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-a-hazwoper-certification": {
+    "seed": "what is a hazwoper certification",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-a-hazwoper-technician": {
+    "seed": "what is a hazwoper technician",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-first-responder-awareness-level-training": {
+    "seed": "first responder awareness level",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-first-responder-operations-level-training": {
+    "seed": "hazwoper operations level training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-hazwoper": {
+    "seed": "what is hazwoper",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-hazwoper-site-specific-training": {
+    "seed": "hazwoper site specific training requirements",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-is-scorm-and-how-does-it-work": {
     "seed": "What is SCORM and how does it work?",
     "found_in": [
@@ -166,6 +426,35 @@
     ],
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
+  },
+  "what-is-the-difference-between-24-hour-and-40-hour-hazwoper-training": {
+    "seed": "hazwoper 24 hour vs 40 hour",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-the-three-days-of-supervised-field-experience-in-hazwoper": {
+    "seed": "40 hour hazwoper",
+    "found_in": [
+      "ahrefs-keywords-explorer-us",
+      "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-law-created-the-hazwoper-regulation": {
+    "seed": "what law promulgated the hazwoper regulation",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-must-a-hazwoper-emergency-response-plan-include": {
+    "seed": "hazwoper emergency response",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
   },
   "what-role-does-scorm-play-in-ensuring-compliance-for-corporate-training-programs": {
     "seed": "What role does SCORM play in ensuring compliance for corporate training programs?",
@@ -183,6 +472,13 @@
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
   },
+  "what-should-an-8-hour-hazwoper-refresher-cover": {
+    "seed": "hazwoper refresher requirements",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-support-do-you-provide-if-something-goes-wrong": {
     "seed": "What support do you provide if something goes wrong?",
     "found_in": [
@@ -190,6 +486,69 @@
     ],
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
+  },
+  "when-does-hazwoper-apply": {
+    "seed": "when does hazwoper apply",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "where-can-i-get-hazwoper-training": {
+    "seed": "where can i get hazwoper training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "where-can-you-find-all-hazwoper-requirements": {
+    "seed": "where can you find all hazwoper requirements",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "who-can-teach-hazwoper-training": {
+    "seed": "hazwoper train the trainer",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "who-is-responsible-for-hazwoper-training-the-employer-or-the-trainer": {
+    "seed": "HAZWOPER refresher training and training documentation",
+    "found_in": [
+      "osha-interpretation"
+    ],
+    "checked": "2026-12-12"
+  },
+  "who-needs-40-hour-hazwoper-training": {
+    "seed": "who is the 40 hour hazwoper course designed for",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "who-needs-8-hour-hazwoper-refresher-training": {
+    "seed": "8 hour hazwoper refresher",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "who-needs-a-hazwoper-physical": {
+    "seed": "what is a hazwoper physical",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "who-needs-hazwoper-training": {
+    "seed": "who needs hazwoper training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
   },
   "why-does-scorm-compliance-matter-for-an-lms": {
     "seed": "Why does SCORM compliance matter for an LMS?",

@@ -810,8 +810,8 @@ button,input,select,textarea{font:inherit;letter-spacing:inherit;color:inherit}
 .faq-ref{margin:0 0 6px}
 .faq-disclaimer{margin-top:32px;color:var(--muted)}
 .faq-more-reading ul{padding-left:20px}
-.course-faqs{max-width:900px;margin:40px auto 0}
-.course-faqs h2{font-size:26px;margin:0 0 12px}
+.course-faqs{margin:20px 20px 0}
+.course-faqs h2{font-size:24px;margin:30px 0 14px}
 .course-faqs ul{padding-left:20px;margin:0 0 10px}
 .course-faqs li{margin:0 0 6px}
 @media (max-width:990px){.faq-cards{grid-template-columns:1fr 1fr}}

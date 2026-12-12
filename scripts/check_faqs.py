@@ -33,7 +33,7 @@ DATE_RE = re.compile(r"\d{4}-\d{2}-\d{2}")
 PRICE_RE = re.compile(r"\$\s?\d[\d,]*(?:\.\d+)?")
 PERIOD_RE = re.compile(r"\b(?:(within|for|up to|after|in) )?(\d+)[\s\-]+(business[\s\-]+)?(hour|day|week|month|year)s?\b"
                        r"(?:[\s\-]+(money[\s\-]+back|guarantee|refund))?", re.I)
-CLAIM_CONTEXT_RE = re.compile(r"deliver|guarantee|refund|money.back|support|ship|renew|licen[cs]e|subscription|term|credit|price|cost", re.I)
+CLAIM_CONTEXT_RE = re.compile(r"\b(?:deliver\w*|guarantee\w*|refund\w*|money.back|support\w*|ship\w*|renew\w*|licen[cs]\w*|subscription\w*|terms?|credit\w*|price\w*|costs?)\b", re.I)
 
 
 def words(h):
