@@ -14,11 +14,33 @@
     ],
     "checked": "2026-12-12"
   },
+  "can-a-third-party-training-certificate-be-used-as-the-hazmat-record": {
+    "seed": "hazmat training certificate online",
+    "found_in": [
+      "ahrefs-keywords-explorer-us",
+      "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
   "can-an-employer-deliver-osha-10-through-its-own-lms": {
     "seed": "osha 10 online course",
     "found_in": [
       "ahrefs-keywords-explorer-us",
       "osha-outreach-requirements"
+    ],
+    "checked": "2026-12-12"
+  },
+  "can-dot-hazmat-training-be-done-online": {
+    "seed": "online hazmat training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "can-hazmat-training-from-a-previous-employer-count": {
+    "seed": "hazmat training records",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
     ],
     "checked": "2026-12-12"
   },
@@ -29,6 +51,13 @@
     ],
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
+  },
+  "can-i-deliver-dot-hazmat-training-in-my-company-s-lms": {
+    "seed": "dot hazmat training requirements scorm package",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
   },
   "can-i-deliver-hazwoper-training-as-a-scorm-course-in-my-company-s-lms": {
     "seed": "40 hour hazwoper scorm certification",
@@ -97,6 +126,21 @@
     ],
     "checked": "2026-12-12"
   },
+  "can-owner-operators-train-themselves-for-dot-hazmat": {
+    "seed": "May a hazmat employer/employee train and test themselves?",
+    "found_in": [
+      "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
+  "can-passing-an-exam-replace-hazmat-training": {
+    "seed": "hazmat certification",
+    "found_in": [
+      "ahrefs-keywords-explorer-us",
+      "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
   "can-scorm-content-be-accessed-on-mobile-devices-and-tablets": {
     "seed": "Can SCORM content be accessed on mobile devices and tablets?",
     "found_in": [
@@ -137,10 +181,47 @@
     ],
     "checked": "2026-12-12"
   },
+  "do-cargo-tank-drivers-need-additional-hazmat-training": {
+    "seed": "hazmat endorsement training online",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "do-employees-who-evacuate-during-a-chemical-spill-need-hazwoper-training": {
     "seed": "when is hazwoper training required",
     "found_in": [
       "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "do-forklift-operators-who-load-hazmat-need-dot-training": {
+    "seed": "which is an example of a hazmat employee",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "do-i-have-to-keep-a-copy-of-the-hazmat-test": {
+    "seed": "hazmat training records",
+    "found_in": [
+      "ahrefs-keywords-explorer-us",
+      "phmsa-interpretation"
+    ],
+    "checked": "2026-12-12"
+  },
+  "do-i-need-extra-hazmat-training-for-each-mode-of-transport": {
+    "seed": "49 cfr hazmat training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "do-i-need-new-hazmat-training-when-regulations-change": {
+    "seed": "dot hazmat training requirements",
+    "found_in": [
+      "ahrefs-keywords-explorer-us",
+      "agency-faq"
     ],
     "checked": "2026-12-12"
   },
@@ -165,8 +246,30 @@
     ],
     "checked": "2026-12-12"
   },
+  "do-medical-couriers-need-dot-hazmat-certification": {
+    "seed": "dot hazmat certification for medical courier",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "do-office-workers-who-type-shipping-papers-need-hazmat-training": {
+    "seed": "dot hazmat shipping training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us",
+      "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
   "do-osha-10-and-osha-30-cards-expire": {
     "seed": "does osha 10 expire",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "do-packaging-manufacturers-need-full-dot-hazmat-training": {
+    "seed": "dot hazmat packaging certification",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -179,6 +282,13 @@
     ],
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
+  },
+  "do-truck-drivers-who-haul-hazmat-need-dot-hazmat-training": {
+    "seed": "online hazmat training for truck drivers",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
   },
   "do-you-provide-support-for-installing-the-scorm-package-in-our-lms": {
     "seed": "Do you provide support for installing the SCORM package in our LMS?",
@@ -195,8 +305,37 @@
     ],
     "checked": "2026-12-12"
   },
+  "does-a-change-in-job-duties-require-new-hazmat-training": {
+    "seed": "hazmat training requirements how often",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "does-a-hazmat-employee-have-to-pass-the-test": {
+    "seed": "Must the employee pass a test?",
+    "found_in": [
+      "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
   "does-an-osha-10-card-meet-oshas-training-requirements": {
     "seed": "Does outreach training meet any OSHA training requirements?",
+    "found_in": [
+      "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
+  "does-dot-hazmat-training-apply-to-shipments-from-outside-the-us": {
+    "seed": "49 cfr training requirements",
+    "found_in": [
+      "ahrefs-keywords-explorer-us",
+      "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
+  "does-hazmat-training-apply-to-consumer-commodities": {
+    "seed": "Do the regulations apply to consumer commodities?",
     "found_in": [
       "agency-faq"
     ],
@@ -206,6 +345,14 @@
     "seed": "returning workers and HAZWOPER retraining",
     "found_in": [
       "osha-interpretation"
+    ],
+    "checked": "2026-12-12"
+  },
+  "does-iata-or-imdg-training-satisfy-dot-hazmat-training": {
+    "seed": "dot hazmat shipping training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us",
+      "agency-faq"
     ],
     "checked": "2026-12-12"
   },
@@ -223,9 +370,24 @@
     ],
     "checked": "2026-12-12"
   },
+  "does-osha-or-epa-training-count-toward-dot-hazmat-training": {
+    "seed": "49 cfr training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "does-osha-require-the-10-hour-and-30-hour-courses": {
     "seed": "Does OSHA require the 10- and 30-hour outreach courses?",
     "found_in": [
+      "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
+  "does-phmsa-approve-hazmat-training-programs": {
+    "seed": "dot hazmat certification",
+    "found_in": [
+      "ahrefs-keywords-explorer-us",
       "agency-faq"
     ],
     "checked": "2026-12-12"
@@ -320,6 +482,13 @@
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
   },
+  "how-do-i-renew-my-dot-hazmat-certification": {
+    "seed": "dot hazmat certification renewal",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "how-do-i-replace-a-lost-hazwoper-certificate": {
     "seed": "I have lost my HAZWOPER training certificate",
     "found_in": [
@@ -386,8 +555,23 @@
     ],
     "checked": "2026-12-12"
   },
+  "how-long-is-dot-hazmat-training": {
+    "seed": "how long is hazmat training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us",
+      "phmsa-interpretation"
+    ],
+    "checked": "2026-12-12"
+  },
   "how-long-is-hazwoper-training": {
     "seed": "how long is hazwoper training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-long-must-dot-hazmat-training-records-be-kept": {
+    "seed": "hazmat training records",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -428,6 +612,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "how-often-is-dot-hazmat-training-required": {
+    "seed": "how often is dot hazmat training required",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "how-often-is-hazwoper-refresher-training-required": {
     "seed": "how often is hazwoper training required",
     "found_in": [
@@ -449,8 +640,30 @@
     ],
     "checked": "2026-12-12"
   },
+  "is-a-test-required-for-dot-hazmat-training": {
+    "seed": "dot hazmat training requirements",
+    "found_in": [
+      "ahrefs-keywords-explorer-us",
+      "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
+  "is-dot-hazmat-training-the-same-as-a-cdl-hazmat-endorsement": {
+    "seed": "when is a hazmat endorsement required by dot",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "is-free-osha-10-certification-online-real": {
     "seed": "free osha 10 certification online",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "is-hazmat-training-required-for-class-9-materials": {
+    "seed": "do you need hazmat certification for class 9",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -523,6 +736,21 @@
     ],
     "checked": "2026-12-12"
   },
+  "is-there-free-dot-hazmat-training": {
+    "seed": "free dot hazmat training online",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "must-hazmat-training-records-be-shown-to-dot-inspectors": {
+    "seed": "dot hazmat training requirements",
+    "found_in": [
+      "ahrefs-keywords-explorer-us",
+      "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
   "should-i-take-osha-10-construction-or-general-industry": {
     "seed": "osha 10 general industry vs construction",
     "found_in": [
@@ -547,6 +775,21 @@
   },
   "what-are-the-osha-focus-four-hazards": {
     "seed": "osha focus four hazards",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-are-the-penalties-for-not-training-hazmat-employees": {
+    "seed": "dot hazmat training requirements",
+    "found_in": [
+      "ahrefs-keywords-explorer-us",
+      "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-does-49-cfr-172-704-training-have-to-include": {
+    "seed": "49 cfr 172.704 training requirements",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -582,6 +825,13 @@
   },
   "what-does-osha-30-general-industry-cover": {
     "seed": "osha 30 general industry",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-does-the-safety-part-of-hazmat-training-cover": {
+    "seed": "dot hazmat training requirements",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -631,6 +881,20 @@
     ],
     "checked": "2026-12-12"
   },
+  "what-is-a-hazmat-employee": {
+    "seed": "what is a hazmat employee",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-a-hazmat-employer": {
+    "seed": "a hazmat employee is defined as one who",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-is-a-hazwoper-certification": {
     "seed": "what is a hazwoper certification",
     "found_in": [
@@ -645,6 +909,20 @@
     ],
     "checked": "2026-12-12"
   },
+  "what-is-dot-hazmat-advanced-general-awareness-training": {
+    "seed": "dot hazmat advanced general awareness training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-dot-hazmat-training": {
+    "seed": "what is hazmat training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-is-first-responder-awareness-level-training": {
     "seed": "first responder awareness level",
     "found_in": [
@@ -654,6 +932,27 @@
   },
   "what-is-first-responder-operations-level-training": {
     "seed": "hazwoper operations level training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-function-specific-hazmat-training": {
+    "seed": "function specific training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-hazmat-general-awareness-training": {
+    "seed": "dot hazmat general awareness training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-hazmat-security-awareness-training": {
+    "seed": "hazmat security awareness training",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -759,6 +1058,20 @@
     ],
     "checked": "2026-12-12"
   },
+  "what-qualifications-does-a-dot-hazmat-trainer-need": {
+    "seed": "Who certifies that an instructor is qualified?",
+    "found_in": [
+      "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-records-must-be-kept-for-dot-hazmat-training": {
+    "seed": "hazmat training records",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-role-does-scorm-play-in-ensuring-compliance-for-corporate-training-programs": {
     "seed": "What role does SCORM play in ensuring compliance for corporate training programs?",
     "found_in": [
@@ -818,6 +1131,20 @@
     ],
     "checked": "2026-12-12"
   },
+  "when-is-in-depth-hazmat-security-training-required": {
+    "seed": "in depth security training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "when-must-a-new-hazmat-employee-be-trained": {
+    "seed": "when is hazmat training required",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "when-will-i-receive-my-osha-card": {
     "seed": "I successfully completed my Outreach class, but have not received my card",
     "found_in": [
@@ -839,6 +1166,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "which-is-an-example-of-a-hazmat-employee": {
+    "seed": "which is an example of a hazmat employee",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "which-states-require-osha-10-training": {
     "seed": "osha 10 state requirements",
     "found_in": [
@@ -853,10 +1187,33 @@
     ],
     "checked": "2026-12-12"
   },
+  "who-certifies-that-a-hazmat-employee-is-trained": {
+    "seed": "how to get hazmat certification",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "who-enforces-dot-hazmat-training-rules": {
+    "seed": "dot hazmat training requirements",
+    "found_in": [
+      "ahrefs-keywords-explorer-us",
+      "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
   "who-is-responsible-for-hazwoper-training-the-employer-or-the-trainer": {
     "seed": "HAZWOPER refresher training and training documentation",
     "found_in": [
       "osha-interpretation"
+    ],
+    "checked": "2026-12-12"
+  },
+  "who-is-responsible-for-training-a-subcontractor-s-hazmat-employees": {
+    "seed": "hazmat employer",
+    "found_in": [
+      "ahrefs-keywords-explorer-us",
+      "agency-faq"
     ],
     "checked": "2026-12-12"
   },
@@ -883,6 +1240,13 @@
   },
   "who-needs-a-hazwoper-physical": {
     "seed": "what is a hazwoper physical",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "who-needs-dot-hazmat-training": {
+    "seed": "who needs dot hazmat training",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],

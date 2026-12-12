@@ -1,0 +1,1183 @@
+{
+  "slug": "dot-hazmat",
+  "title": "DOT Hazmat Training FAQs",
+  "h1": "DOT Hazmat Employee Training: Frequently Asked Questions",
+  "seo_title": "DOT Hazmat Training FAQs: 49 CFR 172.704 Requirements",
+  "description": "Answers to common DOT hazmat training questions: who is a hazmat employee, the five training parts, 3-year recurrence, online training, tests and records.",
+  "intro": "<p>For shippers, carriers and safety managers training hazmat employees under 49 CFR 172.704. Answers cite the regulation and PHMSA's own FAQs and letters.</p>",
+  "collections": [
+    "hazmat-training-dot-iata-imdg-transportation"
+  ],
+  "guides": [
+    "scorm-expiration-recertification"
+  ],
+  "hub": "dot-hazmat-training-requirements",
+  "links": [],
+  "featured": [
+    "who-needs-dot-hazmat-training",
+    "how-often-is-dot-hazmat-training-required",
+    "can-dot-hazmat-training-be-done-online"
+  ],
+  "updated": "2026-12-12",
+  "sections": [
+    {
+      "heading": "Who needs DOT hazmat training",
+      "faqs": [
+        {
+          "id": "who-needs-dot-hazmat-training",
+          "q": "Who needs DOT hazmat training?",
+          "answer": "<p>Every hazmat employee needs training under 49 CFR 172.704. That means anyone whose work directly affects the safety of hazardous materials transportation: people who load, unload or handle hazmat, prepare shipments by classifying, packaging, marking, labeling or completing shipping papers, make or test hazmat packagings, or drive vehicles carrying hazmat.</p><p>Self-employed people count too. The employer must make sure each one is trained, tested and certified.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            },
+            {
+              "title": "49 CFR 171.8 (definitions)",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-171/subpart-A/section-171.8"
+            },
+            {
+              "title": "DOT hazmat training requirements",
+              "url": "/pages/dot-hazmat-training-requirements"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-transportation-general-awareness-training",
+            "p:dot-hazmat-transportation-general-awareness-with-function-specific-training-in-packaging-labeling"
+          ],
+          "related": [
+            "what-is-a-hazmat-employee",
+            "how-often-is-dot-hazmat-training-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"who needs dot hazmat training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-hazmat-employee",
+          "q": "What is a hazmat employee?",
+          "answer": "<p>Under 49 CFR 171.8, a hazmat employee is a person employed by a hazmat employer, including a self-employed person, whose work directly affects hazardous materials transportation safety. The definition covers loading, unloading and handling hazmat, making or testing packagings sold for hazmat, preparing hazmat for transport, being responsible for its transport safety, and operating a vehicle that carries it.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 171.8 (definitions)",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-171/subpart-A/section-171.8"
+            },
+            {
+              "title": "PHMSA FAQ notice: hazmat training requirements (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-03/2024-05268.pdf"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "which-is-an-example-of-a-hazmat-employee",
+            "what-is-a-hazmat-employer"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a hazmat employee\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "which-is-an-example-of-a-hazmat-employee",
+          "q": "Which is an example of a hazmat employee?",
+          "answer": "<p>Examples include a warehouse worker who loads hazmat packages onto a truck, a shipping clerk who classifies a product and fills out the shipping paper, a person who marks and labels boxes of hazmat, a technician who tests drums sold for hazmat, and a driver who hauls placarded loads. PHMSA has said even an office worker who types shipping descriptions must be trained.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 171.8 (definitions)",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-171/subpart-A/section-171.8"
+            },
+            {
+              "title": "PHMSA Hazardous Materials Training FAQs",
+              "url": "https://www.phmsa.dot.gov/about-phmsa/hazardous-materials-training-faqs"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-transportation-general-awareness-training"
+          ],
+          "related": [
+            "what-is-a-hazmat-employee",
+            "do-office-workers-who-type-shipping-papers-need-hazmat-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"which is an example of a hazmat employee\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-hazmat-employer",
+          "q": "Who counts as a hazmat employer under DOT rules?",
+          "answer": "<p>Under 49 CFR 171.8, a hazmat employer is a person who uses one or more employees to transport hazardous materials in commerce, cause them to be transported, or represent, mark, certify, sell, offer, recondition, test, repair or modify packagings as qualified for hazmat. The hazmat employer is responsible for training, testing and certifying its hazmat employees.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 171.8 (definitions)",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-171/subpart-A/section-171.8"
+            },
+            {
+              "title": "PHMSA FAQ notice: hazmat training requirements (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-03/2024-05268.pdf"
+            },
+            {
+              "title": "49 CFR 172.702",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.702"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "who-is-responsible-for-training-a-subcontractor-s-hazmat-employees"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"a hazmat employee is defined as one who\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-office-workers-who-type-shipping-papers-need-hazmat-training",
+          "q": "Do office workers who type shipping papers need hazmat training?",
+          "answer": "<p>Yes. PHMSA says an office worker who types hazardous materials shipping descriptions is a hazmat employee and must be trained, except in the special circumstances of 49 CFR 172.704(c), which let a new employee work under direct supervision for up to 90 days while training is completed.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Hazardous Materials Training FAQs",
+              "url": "https://www.phmsa.dot.gov/about-phmsa/hazardous-materials-training-faqs"
+            },
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-function-specific-training-shipping-papers",
+            "p:dot-hazmat-transportation-general-awareness-training"
+          ],
+          "related": [
+            "when-must-a-new-hazmat-employee-be-trained"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"dot hazmat shipping training\"; agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-forklift-operators-who-load-hazmat-need-dot-training",
+          "q": "Do forklift operators who load hazmat need DOT hazmat training?",
+          "answer": "<p>Yes. Loading, unloading and handling hazardous materials are hazmat functions under 49 CFR 171.8, so a forklift operator who moves hazmat onto or off a transport vehicle is a hazmat employee. They need general awareness, function-specific, safety and security awareness training under 172.704, alongside their OSHA forklift training.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 171.8 (definitions)",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-171/subpart-A/section-171.8"
+            },
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-transportation-general-awareness-training",
+            "p:dot-hazmat-carrier-requirements-highway"
+          ],
+          "related": [
+            "which-is-an-example-of-a-hazmat-employee",
+            "does-osha-or-epa-training-count-toward-dot-hazmat-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"which is an example of a hazmat employee\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-truck-drivers-who-haul-hazmat-need-dot-hazmat-training",
+          "q": "Do truck drivers who haul hazmat need DOT hazmat training?",
+          "answer": "<p>Yes. A driver who operates a vehicle carrying hazardous materials is a hazmat employee and needs training under 49 CFR 172.704. Motor carriers must also train drivers under 49 CFR 177.816 in vehicle-specific topics such as pre-trip inspection, routing, parking, attendance and load securement. A current CDL hazmat or tank endorsement can satisfy the 177.816 part.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 177.816",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-177/subpart-A/section-177.816"
+            },
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            },
+            {
+              "title": "PHMSA FAQ notice: hazmat training requirements (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-03/2024-05268.pdf"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-carrier-requirements-highway",
+            "p:cdl-entry-level-driver-training-eldt-hazmat-h-endorsement"
+          ],
+          "related": [
+            "is-dot-hazmat-training-the-same-as-a-cdl-hazmat-endorsement",
+            "do-cargo-tank-drivers-need-additional-hazmat-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"online hazmat training for truck drivers\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-medical-couriers-need-dot-hazmat-certification",
+          "q": "Do medical couriers need DOT hazmat certification?",
+          "answer": "<p>It depends on what they carry. Category B infectious substances, such as many patient specimens shipped as UN3373, are excepted from most of the Hazardous Materials Regulations when packaged under 49 CFR 173.199, and people who offer or transport them must know that section's requirements. Couriers who carry other hazmat, such as dry ice in some cases, may need full 172.704 training.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 173.199",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-173/subpart-E/section-173.199"
+            },
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-transportation-general-awareness-training"
+          ],
+          "related": [
+            "who-needs-dot-hazmat-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"dot hazmat certification for medical courier\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "who-is-responsible-for-training-a-subcontractor-s-hazmat-employees",
+          "q": "Who is responsible for training a subcontractor's hazmat employees?",
+          "answer": "<p>The subcontractor. PHMSA says the subcontractor is the hazmat employer of its own employees, so it must make sure they are trained, tested and certified, although another company may deliver the training. A company that hires contractors must still make sure the hazmat functions done for it meet the regulations.</p>",
+          "sources": [
+            {
+              "title": "PHMSA FAQ notice: hazmat training requirements (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-03/2024-05268.pdf"
+            },
+            {
+              "title": "PHMSA FAQ: contracted services and training records",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2026-08/25-0039.pdf"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-is-a-hazmat-employer"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"hazmat employer\"; agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-packaging-manufacturers-need-full-dot-hazmat-training",
+          "q": "Do packaging manufacturers need full DOT hazmat training?",
+          "answer": "<p>Not all of it. Under 49 CFR 172.704(e)(1), employees who manufacture, repair or test packagings for hazmat and do no other regulated function do not need the safety and security awareness parts. They still need general awareness and function-specific training on the packaging requirements, with testing and records.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-function-specific-training-packaging"
+          ],
+          "related": [
+            "what-does-49-cfr-172-704-training-have-to-include"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"dot hazmat packaging certification\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "What the training covers",
+      "faqs": [
+        {
+          "id": "what-is-dot-hazmat-training",
+          "q": "What does DOT hazmat training mean under 49 CFR Part 172?",
+          "answer": "<p>DOT hazmat training is the training the U.S. Department of Transportation requires for hazmat employees under 49 CFR Part 172, Subpart H. It teaches the Hazardous Materials Regulations, how to recognize and identify hazmat, the rules for each employee's job, emergency response and accident prevention, and security awareness. Employers must train, test and certify each hazmat employee.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 172.700",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.700"
+            },
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            },
+            {
+              "title": "PHMSA: Hazardous Materials Training Requirements",
+              "url": "https://www.phmsa.dot.gov/about-phmsa/hazardous-materials-training-requirements"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-transportation-general-awareness-training",
+            "p:dot-hazmat-transportation-general-awareness-with-function-specific-training-in-packaging-labeling"
+          ],
+          "related": [
+            "what-does-49-cfr-172-704-training-have-to-include",
+            "who-needs-dot-hazmat-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is hazmat training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-does-49-cfr-172-704-training-have-to-include",
+          "q": "What does 49 CFR 172.704 training have to include?",
+          "answer": "<p>Training under 49 CFR 172.704 has up to five parts: general awareness and familiarization, function-specific training for the employee's duties, safety training on emergency response, protective measures and accident avoidance, security awareness training, and in-depth security training for employees covered by a security plan. Modal training for rail, air, vessel or highway may also apply.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            },
+            {
+              "title": "49 CFR 172.700",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.700"
+            },
+            {
+              "title": "DOT hazmat training requirements",
+              "url": "/pages/dot-hazmat-training-requirements"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-transportation-general-awareness-training",
+            "p:dot-hazmat-function-specific-training-security-awareness"
+          ],
+          "related": [
+            "what-is-hazmat-general-awareness-training",
+            "what-is-function-specific-hazmat-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"49 cfr 172.704 training requirements\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-hazmat-general-awareness-training",
+          "q": "What is hazmat general awareness training?",
+          "answer": "<p>General awareness and familiarization training, required by 49 CFR 172.704(a)(1), introduces every hazmat employee to the Hazardous Materials Regulations and teaches them to recognize and identify hazardous materials, for example through hazard classes, labels, placards, markings and shipping papers. It is the foundation for the function-specific training each employee also needs.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-transportation-general-awareness-training",
+            "p:dot-hazmat-transportation-advanced-general-awareness-training"
+          ],
+          "related": [
+            "what-is-function-specific-hazmat-training",
+            "what-is-dot-hazmat-advanced-general-awareness-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"dot hazmat general awareness training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-function-specific-hazmat-training",
+          "q": "What is function-specific hazmat training?",
+          "answer": "<p>Function-specific training, required by 49 CFR 172.704(a)(2), covers the regulations that apply to the tasks each employee actually performs, such as classifying materials, selecting packaging, marking and labeling, preparing shipping papers, placarding or loading vehicles. The employer decides what each employee needs based on their job functions.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            },
+            {
+              "title": "PHMSA interpretation 01-0317 (function-specific training)",
+              "url": "https://www.phmsa.dot.gov/regulations/title49/interp/01-0317"
+            },
+            {
+              "title": "PHMSA FAQ notice: hazmat training requirements (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-03/2024-05268.pdf"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-function-specific-training-shipping-papers",
+            "p:dot-hazmat-function-specific-training-packaging",
+            "p:dot-hazmat-function-specific-training-labeling"
+          ],
+          "related": [
+            "what-is-hazmat-general-awareness-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"function specific training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-hazmat-security-awareness-training",
+          "q": "What does hazmat security awareness training teach?",
+          "answer": "<p>Security awareness training, required by 49 CFR 172.704(a)(4), teaches every hazmat employee about the security risks of hazmat transportation and how to recognize and respond to possible threats. New hazmat employees must receive it within 90 days of employment, and it is repeated with the rest of their training at least every three years.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-function-specific-training-security-awareness"
+          ],
+          "related": [
+            "when-is-in-depth-hazmat-security-training-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"hazmat security awareness training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "when-is-in-depth-hazmat-security-training-required",
+          "q": "When is in-depth hazmat security training required?",
+          "answer": "<p>When the company must have a hazmat security plan under 49 CFR 172.800, which applies to certain high-risk shipments such as any quantity of Division 1.1, 1.2 or 1.3 explosives. Under 172.704(a)(5), employees responsible for the plan, or who perform functions it covers, must be trained in the plan and their part in carrying it out.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            },
+            {
+              "title": "49 CFR 172.800",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-I/section-172.800"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-function-specific-training-security-awareness"
+          ],
+          "related": [
+            "what-is-hazmat-security-awareness-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"in depth security training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-does-the-safety-part-of-hazmat-training-cover",
+          "q": "What does the safety part of hazmat training cover?",
+          "answer": "<p>Under 49 CFR 172.704(a)(3), safety training covers emergency response information, measures to protect the employee from the hazards of the materials they handle, including protective equipment and work practices, and methods and procedures for avoiding accidents, such as proper handling of hazmat packages.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-transportation-general-awareness-training"
+          ],
+          "related": [
+            "what-does-49-cfr-172-704-training-have-to-include"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"dot hazmat training requirements\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-i-need-extra-hazmat-training-for-each-mode-of-transport",
+          "q": "Do I need extra hazmat training for each mode of transport?",
+          "answer": "<p>Yes, where it applies. Under 49 CFR 172.700(c), additional training requirements for each mode of transport are in parts 174 (rail), 175 (air), 176 (vessel) and 177 (highway). Employees who ship or carry hazmat by more than one mode need training for each mode they handle.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 172.700",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.700"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-carrier-requirements-highway",
+            "p:dot-hazmat-carrier-requirements-rail",
+            "p:dot-hazmat-carrier-requirements-air-iata",
+            "p:dot-hazmat-carrier-requirements-vessel"
+          ],
+          "related": [
+            "does-iata-or-imdg-training-satisfy-dot-hazmat-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"49 cfr hazmat training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-long-is-dot-hazmat-training",
+          "q": "How long is DOT hazmat training?",
+          "answer": "<p>The regulations set no minimum number of hours. PHMSA leaves the level and length of training to the employer, who must make sure it is adequate for each employee's functions and includes testing. Course length therefore depends on how many hazmat functions an employee performs and how much they need to learn.</p>",
+          "sources": [
+            {
+              "title": "PHMSA letter on training level and duration",
+              "url": "https://www.phmsa.dot.gov/node/45111"
+            },
+            {
+              "title": "PHMSA FAQ notice: hazmat training requirements (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-03/2024-05268.pdf"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-transportation-general-awareness-training",
+            "p:dot-hazmat-transportation-advanced-general-awareness-training"
+          ],
+          "related": [
+            "what-does-49-cfr-172-704-training-have-to-include"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how long is hazmat training\"; phmsa-interpretation",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Deadlines and recurrent training",
+      "faqs": [
+        {
+          "id": "how-often-is-dot-hazmat-training-required",
+          "q": "How often is DOT hazmat training required?",
+          "answer": "<p>At least once every three years under 49 CFR 172.704(c)(2), covering all the parts that apply to the employee. New hazmat employees, and employees who change job functions, must be trained within 90 days. Training must also be updated when regulations or the employee's duties change, without waiting for the three-year cycle.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            },
+            {
+              "title": "PHMSA FAQ notice: hazmat training requirements (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-03/2024-05268.pdf"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-transportation-general-awareness-training"
+          ],
+          "related": [
+            "when-must-a-new-hazmat-employee-be-trained",
+            "how-do-i-renew-my-dot-hazmat-certification"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how often is dot hazmat training required\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "when-must-a-new-hazmat-employee-be-trained",
+          "q": "When must a new hazmat employee be trained?",
+          "answer": "<p>Within 90 days of starting work. Under 49 CFR 172.704(c)(1), a new hazmat employee may perform hazmat functions before finishing training only under the direct supervision of a properly trained and knowledgeable hazmat employee, and the training must be completed within 90 days after employment.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-transportation-general-awareness-training",
+            "p:dot-hazmat-function-specific-training-security-awareness"
+          ],
+          "related": [
+            "does-a-change-in-job-duties-require-new-hazmat-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"when is hazmat training required\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-a-change-in-job-duties-require-new-hazmat-training",
+          "q": "Does a change in job duties require new hazmat training?",
+          "answer": "<p>Yes. Under 49 CFR 172.704(c)(1), an employee who changes job function must complete training for the new function within 90 days, and may perform it before then only under the direct supervision of a properly trained and knowledgeable hazmat employee.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            },
+            {
+              "title": "PHMSA FAQ notice: hazmat training requirements (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-03/2024-05268.pdf"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "when-must-a-new-hazmat-employee-be-trained"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"hazmat training requirements how often\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-i-need-new-hazmat-training-when-regulations-change",
+          "q": "Do I need new hazmat training when the regulations change?",
+          "answer": "<p>Yes, for the changes that affect your work. PHMSA says employers must give timely instruction when the Hazardous Materials Regulations change, outside the three-year recurrent cycle, because 49 CFR 172.702(b) bars employees from performing a function unless instructed in the current requirements.</p>",
+          "sources": [
+            {
+              "title": "PHMSA FAQ notice: hazmat training requirements (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-03/2024-05268.pdf"
+            },
+            {
+              "title": "49 CFR 172.702",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.702"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-often-is-dot-hazmat-training-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"dot hazmat training requirements\"; agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-do-i-renew-my-dot-hazmat-certification",
+          "q": "How do I renew my DOT hazmat certification?",
+          "answer": "<p>Complete recurrent training covering all the parts of 49 CFR 172.704 that apply to your current job, including a test, at least every three years. Your employer then certifies that you were trained and tested and updates your training record. There is no government renewal or license to apply for.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            },
+            {
+              "title": "PHMSA Hazardous Materials Training FAQs",
+              "url": "https://www.phmsa.dot.gov/about-phmsa/hazardous-materials-training-faqs"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-transportation-general-awareness-training",
+            "p:dot-hazmat-transportation-general-awareness-with-function-specific-training-in-packaging-labeling"
+          ],
+          "related": [
+            "how-often-is-dot-hazmat-training-required",
+            "who-certifies-that-a-hazmat-employee-is-trained"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"dot hazmat certification renewal\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-hazmat-training-from-a-previous-employer-count",
+          "q": "Can hazmat training from a previous employer count?",
+          "answer": "<p>Yes. Under 49 CFR 172.704(c)(3), relevant training from a previous employer or other source can satisfy the requirements if the new employer obtains a current record of that training. The new employer must still cover any function-specific training for the new job that the earlier training did not.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-records-must-be-kept-for-dot-hazmat-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"hazmat training records\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Online training, testing and certification",
+      "faqs": [
+        {
+          "id": "can-dot-hazmat-training-be-done-online",
+          "q": "Can DOT hazmat training be done online?",
+          "answer": "<p>Yes. PHMSA says online, computer-based and virtual training are acceptable if they meet all the requirements of 49 CFR 172.704, including testing and recordkeeping. The employer must still make sure the training covers each employee's function-specific duties and certify that each employee was trained and tested.</p>",
+          "sources": [
+            {
+              "title": "PHMSA FAQ notice: hazmat training requirements (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-03/2024-05268.pdf"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-transportation-general-awareness-training",
+            "p:dot-hazmat-transportation-general-awareness-with-function-specific-training-in-packaging-labeling",
+            "p:dot-hazmat-function-specific-training-security-awareness"
+          ],
+          "related": [
+            "can-i-deliver-dot-hazmat-training-in-my-company-s-lms",
+            "is-a-test-required-for-dot-hazmat-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"online hazmat training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-phmsa-approve-hazmat-training-programs",
+          "q": "Does PHMSA approve hazmat training programs?",
+          "answer": "<p>No. Except for certain FAA-required training under 14 CFR, the U.S. DOT does not review or certify training programs or instructors in advance. The hazmat employer decides whether a training program and trainer meet 49 CFR 172.704 for its employees.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Hazardous Materials Training FAQs",
+              "url": "https://www.phmsa.dot.gov/about-phmsa/hazardous-materials-training-faqs"
+            },
+            {
+              "title": "PHMSA interpretation 01-0317 (function-specific training)",
+              "url": "https://www.phmsa.dot.gov/regulations/title49/interp/01-0317"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-transportation-general-awareness-training"
+          ],
+          "related": [
+            "who-certifies-that-a-hazmat-employee-is-trained",
+            "what-qualifications-does-a-dot-hazmat-trainer-need"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"dot hazmat certification\"; agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "who-certifies-that-a-hazmat-employee-is-trained",
+          "q": "Who certifies that a hazmat employee is trained?",
+          "answer": "<p>The hazmat employer. PHMSA says the employer, not the trainer, certifies that each employee was trained and tested, although it may designate an outside source to train, test and certify on its behalf. The certification is part of the training record required by 49 CFR 172.704(d).</p>",
+          "sources": [
+            {
+              "title": "PHMSA Hazardous Materials Training FAQs",
+              "url": "https://www.phmsa.dot.gov/about-phmsa/hazardous-materials-training-faqs"
+            },
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-records-must-be-kept-for-dot-hazmat-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how to get hazmat certification\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-a-test-required-for-dot-hazmat-training",
+          "q": "Is a test required for DOT hazmat training?",
+          "answer": "<p>Yes. Under 49 CFR 172.702(d), each hazmat employee must be tested by appropriate means on the training subjects. The rules do not prescribe a format: a written, verbal or performance test, or a combination, is acceptable if it shows the employee can do their assigned hazmat duties.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 172.702",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.702"
+            },
+            {
+              "title": "PHMSA Hazardous Materials Training FAQs",
+              "url": "https://www.phmsa.dot.gov/about-phmsa/hazardous-materials-training-faqs"
+            },
+            {
+              "title": "PHMSA: Hazardous Materials Training Requirements",
+              "url": "https://www.phmsa.dot.gov/about-phmsa/hazardous-materials-training-requirements"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "does-a-hazmat-employee-have-to-pass-the-test"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"dot hazmat training requirements\"; agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-a-hazmat-employee-have-to-pass-the-test",
+          "q": "Does a hazmat employee have to pass the test?",
+          "answer": "<p>The regulations do not use the word pass, but an employee may be certified only in the areas where the test shows they can perform their hazmat duties. If a test shows gaps, the employee needs more training in those areas before being certified for them.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Hazardous Materials Training FAQs",
+              "url": "https://www.phmsa.dot.gov/about-phmsa/hazardous-materials-training-faqs"
+            },
+            {
+              "title": "PHMSA: Hazardous Materials Training Requirements",
+              "url": "https://www.phmsa.dot.gov/about-phmsa/hazardous-materials-training-requirements"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "is-a-test-required-for-dot-hazmat-training"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-passing-an-exam-replace-hazmat-training",
+          "q": "Can passing an exam replace hazmat training?",
+          "answer": "<p>No. PHMSA says passing an exam does not waive the hazmat training or recurrent training requirements of 49 CFR 172.704. Employees must be trained and then tested, at least every three years.</p>",
+          "sources": [
+            {
+              "title": "PHMSA FAQ notice: hazmat training requirements (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-03/2024-05268.pdf"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "is-a-test-required-for-dot-hazmat-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"hazmat certification\"; agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-owner-operators-train-themselves-for-dot-hazmat",
+          "q": "Can owner-operators train themselves for DOT hazmat?",
+          "answer": "<p>Yes. PHMSA says self-training is acceptable for a hazmat employer who is also the hazmat employee, such as an owner-operator, as long as all the requirements of 49 CFR 172.704 are met, including testing, certification and a training record.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Hazardous Materials Training FAQs",
+              "url": "https://www.phmsa.dot.gov/about-phmsa/hazardous-materials-training-faqs"
+            },
+            {
+              "title": "PHMSA FAQ notice: hazmat training requirements (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-03/2024-05268.pdf"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-records-must-be-kept-for-dot-hazmat-training"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-qualifications-does-a-dot-hazmat-trainer-need",
+          "q": "What qualifications does a DOT hazmat trainer need?",
+          "answer": "<p>None are set by regulation. PHMSA says a trainer must be able to convey the requirements of 49 CFR 172.704, and the employer decides whether a trainer is qualified. Training may come from the employer or any public or private source under 172.702(c).</p>",
+          "sources": [
+            {
+              "title": "PHMSA FAQ notice: hazmat training requirements (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-03/2024-05268.pdf"
+            },
+            {
+              "title": "PHMSA Hazardous Materials Training FAQs",
+              "url": "https://www.phmsa.dot.gov/about-phmsa/hazardous-materials-training-faqs"
+            },
+            {
+              "title": "49 CFR 172.702",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.702"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "does-phmsa-approve-hazmat-training-programs"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-there-free-dot-hazmat-training",
+          "q": "Is there free DOT hazmat training?",
+          "answer": "<p>PHMSA's Outreach and Training Branch offers free publications, videos and brochures on the Hazardous Materials Regulations. Free materials can support a program, but the employer must still make sure the training covers each employee's functions, test them, certify them and keep the record required by 49 CFR 172.704(d).</p>",
+          "sources": [
+            {
+              "title": "PHMSA FAQ notice: hazmat training requirements (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-03/2024-05268.pdf"
+            },
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "can-dot-hazmat-training-be-done-online"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"free dot hazmat training online\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Training records",
+      "faqs": [
+        {
+          "id": "what-records-must-be-kept-for-dot-hazmat-training",
+          "q": "What records must be kept for DOT hazmat training?",
+          "answer": "<p>Under 49 CFR 172.704(d), the record must show the employee's name, the most recent training completion date, a description, copy or location of the training materials, the name and address of the person who provided the training, and certification that the employee has been trained and tested.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-long-must-dot-hazmat-training-records-be-kept",
+            "can-a-third-party-training-certificate-be-used-as-the-hazmat-record"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"hazmat training records\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-long-must-dot-hazmat-training-records-be-kept",
+          "q": "How long must DOT hazmat training records be kept?",
+          "answer": "<p>For as long as the employee works for that employer as a hazmat employee and for 90 days after. The record must cover the employee's training for the preceding three years, under 49 CFR 172.704(d).</p>",
+          "sources": [
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-records-must-be-kept-for-dot-hazmat-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"hazmat training records\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-a-third-party-training-certificate-be-used-as-the-hazmat-record",
+          "q": "Can a third-party training certificate be used as the hazmat training record?",
+          "answer": "<p>Yes. PHMSA says a hazmat employer may use a certificate of training and testing from a third-party training company to meet the recordkeeping requirement, provided it contains the information required by 49 CFR 172.704(d). The employer remains responsible for the record, whoever creates it.</p>",
+          "sources": [
+            {
+              "title": "PHMSA FAQ: contracted services and training records",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2026-08/25-0039.pdf"
+            },
+            {
+              "title": "PHMSA FAQ notice: hazmat training requirements (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-03/2024-05268.pdf"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-records-must-be-kept-for-dot-hazmat-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"hazmat training certificate online\"; agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-i-have-to-keep-a-copy-of-the-hazmat-test",
+          "q": "Do I have to keep a copy of the hazmat training test?",
+          "answer": "<p>No. PHMSA has said the test itself is not one of the items a hazmat employer must keep. The record must show certification that the employee was trained and tested, along with the other items listed in 49 CFR 172.704(d).</p>",
+          "sources": [
+            {
+              "title": "PHMSA interpretation 10-0122 (training tests)",
+              "url": "https://www.phmsa.dot.gov/regulations/title49/interp/10-0122"
+            },
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-records-must-be-kept-for-dot-hazmat-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"hazmat training records\"; phmsa-interpretation",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "must-hazmat-training-records-be-shown-to-dot-inspectors",
+          "q": "Must hazmat training records be shown to DOT inspectors?",
+          "answer": "<p>Yes. Training records kept under 49 CFR 172.704(d) must be provided to an authorized PHMSA or Federal Railroad Administration official on request, including for training done by contractors. Keep them where you can produce them during an inspection.</p>",
+          "sources": [
+            {
+              "title": "PHMSA FAQ: contracted services and training records",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2026-08/25-0039.pdf"
+            },
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "who-enforces-dot-hazmat-training-rules"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"dot hazmat training requirements\"; agency-faq",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Related training and endorsements",
+      "faqs": [
+        {
+          "id": "does-osha-or-epa-training-count-toward-dot-hazmat-training",
+          "q": "Does OSHA or EPA training count toward DOT hazmat training?",
+          "answer": "<p>Partly. Under 49 CFR 172.704(b), training under OSHA or EPA hazard communication programs, or other federal or international security programs, can be used to the extent it covers the required DOT components. You must add whatever DOT-specific training is missing, such as shipping papers, packaging or placarding.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            },
+            {
+              "title": "PHMSA Hazardous Materials Training FAQs",
+              "url": "https://www.phmsa.dot.gov/about-phmsa/hazardous-materials-training-faqs"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-transportation-general-awareness-training"
+          ],
+          "related": [
+            "does-iata-or-imdg-training-satisfy-dot-hazmat-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"49 cfr training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-iata-or-imdg-training-satisfy-dot-hazmat-training",
+          "q": "Does IATA or IMDG training satisfy DOT hazmat training?",
+          "answer": "<p>Only as far as it meets the Hazardous Materials Regulations. PHMSA says training under the IMDG Code, ICAO Technical Instructions, OSHA or EPA can count to the extent it covers the HMR's general awareness, function-specific and safety training and testing. Employers must fill any gaps with additional training.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Hazardous Materials Training FAQs",
+              "url": "https://www.phmsa.dot.gov/about-phmsa/hazardous-materials-training-faqs"
+            },
+            {
+              "title": "PHMSA FAQ notice: hazmat training requirements (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-03/2024-05268.pdf"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-carrier-requirements-air-iata",
+            "p:dot-hazmat-carrier-requirements-vessel"
+          ],
+          "related": [
+            "do-i-need-extra-hazmat-training-for-each-mode-of-transport"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"dot hazmat shipping training\"; agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-dot-hazmat-training-the-same-as-a-cdl-hazmat-endorsement",
+          "q": "Is DOT hazmat training the same as a CDL hazmat endorsement?",
+          "answer": "<p>No. The hazmat endorsement is part of a driver's CDL. DOT hazmat training under 49 CFR 172.704 is training the employer must provide, test and certify. PHMSA says drivers who are hazmat employees must complete that training, and endorsement training can count toward some of it. The employer decides what else is needed.</p>",
+          "sources": [
+            {
+              "title": "PHMSA FAQ notice: hazmat training requirements (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-03/2024-05268.pdf"
+            },
+            {
+              "title": "PHMSA Hazardous Materials Training FAQs",
+              "url": "https://www.phmsa.dot.gov/about-phmsa/hazardous-materials-training-faqs"
+            },
+            {
+              "title": "49 CFR 177.816",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-177/subpart-A/section-177.816"
+            }
+          ],
+          "courses": [
+            "p:cdl-entry-level-driver-training-eldt-hazmat-h-endorsement",
+            "p:dot-hazmat-carrier-requirements-highway"
+          ],
+          "related": [
+            "do-truck-drivers-who-haul-hazmat-need-dot-hazmat-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"when is a hazmat endorsement required by dot\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-cargo-tank-drivers-need-additional-hazmat-training",
+          "q": "Do cargo tank drivers need additional hazmat training?",
+          "answer": "<p>Yes. Under 49 CFR 177.816(b), drivers of cargo tanks, and of portable tanks of 1,000 gallons or more, need extra training on emergency controls, tank vehicle handling such as fluid surge and high center of gravity, loading and unloading, the hazards of the material, and tank retest and inspection rules. A current CDL tank vehicle endorsement can satisfy it.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 177.816",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-177/subpart-A/section-177.816"
+            }
+          ],
+          "courses": [
+            "p:cdl-entry-level-driver-training-eldt-hazmat-and-tank-vehicle-x-endorsement",
+            "p:dot-hazmat-carrier-requirements-highway"
+          ],
+          "related": [
+            "do-truck-drivers-who-haul-hazmat-need-dot-hazmat-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"hazmat endorsement training online\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-hazmat-training-required-for-class-9-materials",
+          "q": "Is hazmat training required for Class 9 materials?",
+          "answer": "<p>Yes, unless the shipment is excepted from the regulations. Class 9 miscellaneous hazardous materials are hazardous materials under the HMR, so employees who classify, package, mark, label, document, load or carry them are hazmat employees and need 49 CFR 172.704 training.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 171.8 (definitions)",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-171/subpart-A/section-171.8"
+            },
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-transportation-general-awareness-training",
+            "p:dot-hazmat-transportation-general-awareness-with-function-specific-training-in-packaging-labeling"
+          ],
+          "related": [
+            "who-needs-dot-hazmat-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"do you need hazmat certification for class 9\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-hazmat-training-apply-to-consumer-commodities",
+          "q": "Does hazmat training apply to consumer commodities?",
+          "answer": "<p>Yes. PHMSA says the Hazardous Materials Regulations, including training, apply to consumer commodities. Employees who prepare or ship them still need training under 49 CFR 172.704 on the requirements that apply to those shipments.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Hazardous Materials Training FAQs",
+              "url": "https://www.phmsa.dot.gov/about-phmsa/hazardous-materials-training-faqs"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-transportation-general-awareness-training"
+          ],
+          "related": [
+            "is-hazmat-training-required-for-class-9-materials"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-dot-hazmat-training-apply-to-shipments-from-outside-the-us",
+          "q": "Does DOT hazmat training apply to shipments from outside the U.S.?",
+          "answer": "<p>Yes. PHMSA says the training requirements apply to hazmat shipments coming into the U.S. under 49 CFR 171.22. Training under international standards can count toward them, but employers must add any components of the U.S. regulations that it does not cover.</p>",
+          "sources": [
+            {
+              "title": "PHMSA FAQ notice: hazmat training requirements (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-03/2024-05268.pdf"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "does-iata-or-imdg-training-satisfy-dot-hazmat-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"49 cfr training requirements\"; agency-faq",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Enforcement and buying training",
+      "faqs": [
+        {
+          "id": "what-are-the-penalties-for-not-training-hazmat-employees",
+          "q": "What are the penalties for not training hazmat employees?",
+          "answer": "<p>Failing to train is a violation of the Hazardous Materials Regulations, enforced through civil penalties per violation under 49 CFR 107.329, with a separate minimum penalty for training violations. Knowing and willful violations can bring criminal penalties, including imprisonment. Penalty amounts are adjusted for inflation each year.</p>",
+          "sources": [
+            {
+              "title": "PHMSA FAQ notice: hazmat training requirements (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-03/2024-05268.pdf"
+            },
+            {
+              "title": "PHMSA Hazardous Materials Training FAQs",
+              "url": "https://www.phmsa.dot.gov/about-phmsa/hazardous-materials-training-faqs"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-transportation-general-awareness-training"
+          ],
+          "related": [
+            "who-enforces-dot-hazmat-training-rules"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"dot hazmat training requirements\"; agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "who-enforces-dot-hazmat-training-rules",
+          "q": "Who enforces DOT hazmat training rules?",
+          "answer": "<p>PHMSA and the DOT modal administrations. PHMSA says carrier enforcement belongs to each mode's agency, such as FMCSA for highway, FRA for rail and FAA for air, and is checked during safety and compliance reviews. Training records must be available to authorized officials on request.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Hazardous Materials Training FAQs",
+              "url": "https://www.phmsa.dot.gov/about-phmsa/hazardous-materials-training-faqs"
+            },
+            {
+              "title": "PHMSA FAQ: contracted services and training records",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2026-08/25-0039.pdf"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-are-the-penalties-for-not-training-hazmat-employees"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"dot hazmat training requirements\"; agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-dot-hazmat-advanced-general-awareness-training",
+          "q": "Is advanced general awareness training a DOT requirement?",
+          "answer": "<p>It is a course name, not a separate regulatory requirement. The regulations require general awareness and familiarization training under 49 CFR 172.704(a)(1). An advanced general awareness course covers that material in more depth, but employees still need function-specific, safety and security awareness training for their duties.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-transportation-advanced-general-awareness-training",
+            "p:dot-hazmat-transportation-general-awareness-training"
+          ],
+          "related": [
+            "what-is-hazmat-general-awareness-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"dot hazmat advanced general awareness training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-i-deliver-dot-hazmat-training-in-my-company-s-lms",
+          "q": "Can I deliver DOT hazmat training in my company's LMS?",
+          "answer": "<p>Yes. Our DOT hazmat general awareness, function-specific, security awareness and carrier courses are SCORM 1.2 or 2004 packages for your own LMS, which records each learner's completion date and test score. PHMSA accepts online training that meets 49 CFR 172.704, so you then add the employer certification and keep the record it requires.</p>",
+          "sources": [
+            {
+              "title": "PHMSA FAQ notice: hazmat training requirements (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-03/2024-05268.pdf"
+            },
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-transportation-general-awareness-training",
+            "p:dot-hazmat-function-specific-training-security-awareness",
+            "p:dot-hazmat-function-specific-training-shipping-papers"
+          ],
+          "related": [
+            "can-dot-hazmat-training-be-done-online",
+            "how-do-i-integrate-a-scorm-package-with-my-lms"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"dot hazmat training requirements scorm package\"",
+          "added": "2026-12-12"
+        }
+      ]
+    }
+  ]
+}
