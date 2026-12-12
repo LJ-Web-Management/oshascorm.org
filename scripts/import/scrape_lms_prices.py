@@ -4,6 +4,7 @@
     python3 -I scripts/import/scrape_lms_prices.py            # read the LMS, then link
     python3 -I scripts/import/scrape_lms_prices.py --cached   # link again from lms_courses.json
     python3 -I scripts/import/scrape_lms_prices.py --cached --library   # also read library handles not tried yet
+    python3 -I scripts/import/scrape_lms_prices.py --cached --library --retry   # and read failed pages again
 
 The site sells only courses that exist in the LMS, at the LMS price (card checkout's add_order
 charges that price, so the page total must equal it). This script:
@@ -254,13 +255,18 @@ def main():
         with open(INDEX, encoding="utf-8") as f:
             saved = json.load(f)
         courses, unreadable = saved["courses"], saved["unreadable"]
-        for slug in sorted((set(LINKS.values()) | (library_slugs(cat) if "--library" in sys.argv else set()))
-                           - set(courses) - set(unreadable)):
+        if "--retry" in sys.argv:  # read the pages that failed last time again (the LMS sometimes throttles)
+            unreadable = []
+        todo = sorted((set(LINKS.values()) | (library_slugs(cat) if "--library" in sys.argv else set()))
+                      - set(courses) - set(unreadable))
+        for n, slug in enumerate(todo, 1):
             c = read_course(slug, today)
             if c:
                 courses[slug] = c
             else:
                 unreadable.append(slug)
+            if n % 25 == 0:
+                print("read %d/%d LMS pages, %d courses" % (n, len(todo), len(courses)), flush=True)
     else:
         sitemap = get(LMS + "/sitemap.xml") or ""
         slugs = set(re.findall(r"<loc>https://hazwoper-osha\.com/online-courses/([^<]+)</loc>", sitemap))
