@@ -1440,7 +1440,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "65bfde723ec2a366ed9df1c2fa6a36e3ad54b82d305c8f3ae9a7926461b3448e"
+    },
+    "128": {
+      "id": 128,
+      "name": "EM 385-1-1 24 Hour Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "367a1965fffd715535ef03044aaf60e96ca1d50ace1360832a4bd47051124ec8"
+    },
+    "129": {
+      "id": 129,
+      "name": "EM 385-1-1 40 Hour Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "45050bda899f1b0558b80a1d4d5929b4f07fed083e2988e65cb4c00ac7d29ed8"
+    },
+    "130": {
+      "id": 130,
+      "name": "EM 385-1-1 8 Hour Refresher Training for Site Safety and Health Officers (SSHOs)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "c58c2ebae815813197c8406a8eb4d3215fc1718c067199da1a5772c4aec32a34"
+    },
+    "131": {
+      "id": 131,
+      "name": "EM 385-1-1 8-Hour Refresher Training For Workers",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "e176d26a4f512bb9350d2443468f9ae63f0c17a8555ca556caa435f9bd3fff3b"
+    },
+    "132": {
+      "id": 132,
+      "name": "EPA Spill Prevention, Control, and Countermeasure (SPCC) Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "9ea249e3db5a168dbee25c09420396d6e0dd2180d8488fcfb28cf307e57c57ff"
+    },
+    "133": {
+      "id": 133,
+      "name": "Ergonomics Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "f024bee4a0a7eb008055099f86c92fdcd57c887eeb8dc26f7ac72de812a180bd"
+    },
+    "134": {
+      "id": 134,
+      "name": "Essentials of Ammonia Positive Displacement Compressors Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "1d2e9c58db22d664e1e4ae3c575132441661c86956fb223d37773a13ee0c8b9a"
+    },
+    "135": {
+      "id": 135,
+      "name": "Hazard Communication (HazCom) with the Globally Harmonized System (GHS) Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "b2b182547e193a5cb45167ed2328db8d37d0b09eb7e34c74f0c4604747f5ae37"
+    },
+    "137": {
+      "id": 137,
+      "name": "HIPAA General Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "65e088b41a0f153c622a5be0f4cc8e06bc25d9cb83088c05c3458ba49f467433"
+    },
+    "138": {
+      "id": 138,
+      "name": "Introduction to the Incident Command System (ICS 100) Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "e2d0db54d2f4f62197c1b06ffc182714672ca4e182f863b2141887fc97415c0d"
     }
   },
-  "reviewed": 180
+  "reviewed": 190
 }
