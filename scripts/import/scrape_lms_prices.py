@@ -3,12 +3,13 @@
 
     python3 -I scripts/import/scrape_lms_prices.py            # read the LMS, then link
     python3 -I scripts/import/scrape_lms_prices.py --cached   # link again from lms_courses.json
+    python3 -I scripts/import/scrape_lms_prices.py --cached --library   # also read library handles not tried yet
 
 The site sells only courses that exist in the LMS, at the LMS price (card checkout's add_order
 charges that price, so the page total must equal it). This script:
 
 1. reads every course page the LMS lists in its sitemap (/online-courses/<slug>), plus each
-   product's own LMS link, and takes the course record (id, name, sku, list price) and the
+   product's own LMS link and every course-library handle (most are not in the sitemap), and takes the course record (id, name, sku, list price) and the
    "Bulk Buying" box (per-seat price by seat count) from each page;
 2. links products and course-library entries to an LMS course, strictly: an entry in LINKS
    below, the same page slug, the product's LMS link, or the same course name;
@@ -127,6 +128,15 @@ def read_course(slug, today):
             "price": {"base": base, "bulk": [[1, 1, base]] + bulk, "checked": today}}
 
 
+def library_slugs(cat):
+    out = set()
+    for x in cat["library"]:
+        out.add(x["handle"])
+        if x["handle"].startswith("cal-osha-"):
+            out.add(x["handle"].replace("cal-osha-", "calosha-", 1))
+    return out
+
+
 def main():
     with open(CATALOG, encoding="utf-8") as f:
         cat = json.load(f)
@@ -136,7 +146,8 @@ def main():
         with open(INDEX, encoding="utf-8") as f:
             saved = json.load(f)
         courses, unreadable = saved["courses"], saved["unreadable"]
-        for slug in sorted(set(LINKS.values()) - set(courses) - set(unreadable)):
+        for slug in sorted((set(LINKS.values()) | (library_slugs(cat) if "--library" in sys.argv else set()))
+                           - set(courses) - set(unreadable)):
             c = read_course(slug, today)
             if c:
                 courses[slug] = c
@@ -147,6 +158,9 @@ def main():
         slugs = set(re.findall(r"<loc>https://hazwoper-osha\.com/online-courses/([^<]+)</loc>", sitemap))
         slugs |= {p["hazwoper_url"].rstrip("/").rsplit("/", 1)[-1] for p in cat["products"] if p.get("hazwoper_url")}
         slugs |= set(LINKS.values())
+        # Most course-library courses are in the LMS under their own handle but not in its
+        # sitemap, so try each one (and the Cal/OSHA "calosha-" spelling); a missing page is a 404.
+        slugs |= library_slugs(cat)
         courses, unreadable = {}, []
         for n, slug in enumerate(sorted(slugs), 1):
             c = read_course(slug, today)
