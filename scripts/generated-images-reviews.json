@@ -1920,7 +1920,87 @@
       "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
       "location": "repository",
       "sha256": "d5984d9fafe26259e5801d7eaad729cd3fc27efa9e77c03f57c9765d456ffe6b"
+    },
+    "189": {
+      "id": 189,
+      "name": "OSHA Machine Guarding Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "4e7df12c4f61e7743729410496ca9a75dd655096ea13371d753788d04ac23a0a"
+    },
+    "190": {
+      "id": 190,
+      "name": "OSHA Permit-Required Confined Space Entry Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "08d59c6b32d5ce6fd4383212fc3ea11f717cfc69f873eee6c20129830bb50a7e"
+    },
+    "191": {
+      "id": 191,
+      "name": "OSHA Personal Protective Equipment (PPE) Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "6c65b9065ea40f1645dd8a3c1572c4bf2eb80145b3b5addb90b6e3f1eff6c90a"
+    },
+    "192": {
+      "id": 192,
+      "name": "OSHA Powered Mobile Equipment Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "b803a8ada6994696518521163f3179de6f2cc7d3352db7ff9146810f1f0896b5"
+    },
+    "193": {
+      "id": 193,
+      "name": "OSHA Process Safety Management Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "c9aaf0d90b57f3b94f795555f3a3fc26078f948f9e259b5d2f2337b3a70f36b0"
+    },
+    "194": {
+      "id": 194,
+      "name": "OSHA Qualified Person for Scaffolding Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "5d21c033099184718fc12c16eb44348114e0ee82e11f363f32a6fccf3da0bdb1"
+    },
+    "195": {
+      "id": 195,
+      "name": "OSHA Respiratory Protection Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "ed8b0cc2112a2151740f53175c0ac70972bcce91b815a51028efc6edca9dc098"
+    },
+    "196": {
+      "id": 196,
+      "name": "OSHA Scaffolding Erection and Inspection Training for Competent Person",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "c46d580a0799a48c515ebbe05b5ed7e3378b2b1400ed96f0390ff5ddb47e587c"
+    },
+    "197": {
+      "id": 197,
+      "name": "OSHA Scaffolding Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "28d5cf494c3e825f8025b8a0fdde1fb89994ba5eb13d8001aa550b42608d60cd"
+    },
+    "198": {
+      "id": 198,
+      "name": "OSHA SCBA Awareness and Safe Use Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "3c8096ef80c3193ee9cc9f9c30c4b1b58beb9770c8e29e3b4d77b1a21edb025d"
     }
   },
-  "reviewed": 240
+  "reviewed": 250
 }
