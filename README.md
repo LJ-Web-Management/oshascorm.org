@@ -43,7 +43,7 @@ Shopify URLs return the 404 page.
 
 URLs, canonicals and the sitemap use Shopify's exact paths (no trailing slash), so existing
 links and search rankings carry over when the domain moves. Images and the Poppins font are
-copied into `docs/images` and `docs/fonts`; no page loads anything from Shopify.
+copied into `docs/images` and `docs/fonts` (Poppins for headings, Assistant for body text); no page loads anything from Shopify or Google.
 
 ## Prices
 
