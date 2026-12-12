@@ -158,8 +158,8 @@ def main():
             if amount.lower() not in corpus:
                 err("%s: price %s is not in README.md, config.js or the course data" % (where, amount))
         for sentence in sentences(answer):
-            if not CLAIM_CONTEXT_RE.search(sentence):
-                continue
+            if not CLAIM_CONTEXT_RE.search(sentence) or re.search(r"\bCFR\b|§", sentence):
+                continue  # regulatory periods ("within 90 days under 49 CFR ...") are not company claims
             for m in PERIOD_RE.finditer(sentence):
                 claim = " ".join(x for x in ((m.group(1) or "").lower(), m.group(2), "business" if m.group(3) else "",
                                              m.group(4).lower(), re.sub(r"[\s\-]+", " ", (m.group(5) or "").lower())) if x)
