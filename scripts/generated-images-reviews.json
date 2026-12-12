@@ -1760,7 +1760,87 @@
       "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
       "location": "repository",
       "sha256": "bd6e9b9fe50ec01bb02834a66608bc13751cbc5599aaa74833625d145270274a"
+    },
+    "169": {
+      "id": 169,
+      "name": "OSHA Confined Space Supervisor Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "e03fb3997ff9a5b376c2100768c5a8fd1c2ee588554812542257002158d4ac69"
+    },
+    "170": {
+      "id": 170,
+      "name": "OSHA Driving Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "e92c77734360b5271ce352f650fde4df8f17e76a2cb41730e83be19bc44bd710"
+    },
+    "171": {
+      "id": 171,
+      "name": "OSHA Electrical Safety Training (NFPA 70E 2027)",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "be74ee50c4bf78be3062707bd1bb3ce954570c8926544cc142397abe47aab93a"
+    },
+    "172": {
+      "id": 172,
+      "name": "OSHA Emergency Action Plans Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "2d21e1bea2370a7217ea0e727b07fe5d2ae2b9be3d006e03372ef072d0277ab7"
+    },
+    "173": {
+      "id": 173,
+      "name": "OSHA Excavation, Trenching, and Shoring Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "aa950f190da43c6b5524dd99eae7881bfa973436e2339231321b9374678f9810"
+    },
+    "174": {
+      "id": 174,
+      "name": "OSHA Fall Protection Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "df4d50a672a9fed56484597e4e64e34b489cbd9b275c0ce188ccc21dad3845d8"
+    },
+    "175": {
+      "id": 175,
+      "name": "OSHA Fire Safety Training for Workplace Safety",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "8a08a2a2f50445c0db2a49e860fa05ae7b07606ba3bcccc3e6478e0740e7e817"
+    },
+    "176": {
+      "id": 176,
+      "name": "OSHA Flammable and Combustible Liquids Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "f96fa1e6b95516858fc18dc46be9764881d13d903aa61af7f9e5d5ffdc5384a4"
+    },
+    "177": {
+      "id": 177,
+      "name": "OSHA Forklift Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "ee25531bc634d060e6719aa7397d132879c495b5a81c304f77e9d93cc45db8d4"
+    },
+    "178": {
+      "id": 178,
+      "name": "OSHA Ground Fault Protection/GFCI Safety Training (NFPA 70E 2024)",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "961988ce30f21a70b9ffc4a51c47893680929f6ebc217f92b641649e43466065"
     }
   },
-  "reviewed": 220
+  "reviewed": 230
 }
