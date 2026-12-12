@@ -119,6 +119,7 @@ document.addEventListener('DOMContentLoaded', function () {
       $('[data-reg]', box).textContent = money(t[2]) + ' USD';
       $('[data-total]', box).textContent = money(t[1]) + ' USD';
       $('[data-save]', box).textContent = money(save);
+      $('[data-list]', box).textContent = money(Math.max.apply(null, tiers.map(function (x) { return x[2] / x[0]; })));
       $('[data-reg]', box).hidden = !(save > 0);
       $('[data-save-row]', box).hidden = !(save > 0);
     };

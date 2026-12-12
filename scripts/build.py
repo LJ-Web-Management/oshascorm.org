@@ -32,6 +32,7 @@ import datetime
 import hashlib
 import html
 import json
+from hubs import HUBS
 import os
 import re
 import shutil
@@ -359,7 +360,7 @@ def header(active):
 </div></div>
 <header class="site-header"><div class="page-width header-inner">
   <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Menu">%(menu)s</button>
-  <a class="logo" href="/"><img src="%(logo)s" alt="OSHA SCORM" width="200" height="32"></a>
+  <a class="logo" href="/"><img src="%(logo)s" alt="OSHASCORM.ORG" width="200" height="32"></a>
   <nav class="main-nav" id="mainNav" aria-label="Main"><ul>%(links)s</ul></nav>
   <div class="header-icons">
     <a href="/search" data-search-toggle aria-label="Search">%(search)s</a>
@@ -400,7 +401,7 @@ def footer():
     </ul>
   </div>
   <div class="footer-col"><h2>Catalog</h2><ul>%(catalog)s<li><a href="/collections">All collections</a></li></ul></div>
-  <div class="footer-col"><h2>Learn</h2><ul><li><a href="/blogs/resources">Resource guides</a></li><li><a href="/collections/all">Safety Courses Library</a></li><li><a href="/pages/courses-directory">Courses directory</a></li><li><a href="/pages/faq">FAQs</a></li></ul></div>
+  <div class="footer-col"><h2>Learn</h2><ul><li><a href="/pages/regulation-guides">Regulation guides</a></li><li><a href="/blogs/resources">Resource guides</a></li><li><a href="/collections/all">Safety Courses Library</a></li><li><a href="/pages/courses-directory">Courses directory</a></li><li><a href="/pages/faq">FAQs</a></li></ul></div>
   <div class="footer-col"><h2>Company</h2><ul><li><a href="/pages/about">About us</a></li><li><a href="/pages/contact">Contact us</a></li><li><a href="/pages/return-policy">Return policy</a></li><li><a href="/pages/terms-of-service">Terms of service</a></li></ul>
     <ul class="payment-icons" aria-label="Payment methods">%(payments)s</ul></div>
 </div>
@@ -562,19 +563,27 @@ def duration_html(h, dec=True, strong=False):
     return '<div class="duration">Course Duration: %s %s</div>' % (icon("clock", 18), "<strong>%s</strong>" % label if strong else label)
 
 
+def list_per_seat(tiers):
+    """List price per seat: the highest regular per-seat price across tiers."""
+    return max(t[2] / t[0] for t in tiers)
+
+
 def card_price(tiers):
     lo, hi = price_from(tiers), per_seat(tiers[0])
-    save = cents(tiers[0][2] - tiers[0][1])
-    out = '<p class="card-price">Prices From $%s to $%s Per Seat' % (money(lo), money(hi))
-    if save > 0:  # Shopify printed "You save $-82.00" for a few; a negative saving is left out here
-        out += '<small class="card-save">You save <strong>$%s</strong> <em>over minimum seat pricing</em></small>' % money(save)
+    best = min(tiers, key=per_seat)
+    lst = list_per_seat(tiers)
+    out = '<p class="card-price">$%s to $%s per seat' % (money(lo), money(hi))
+    off = cents(lst - per_seat(best))
+    if off > 0:
+        out += '<small class="card-save">List $%s/seat &middot; save up to <strong>$%s per seat</strong> at %d+ seats</small>' % (
+            money(lst), money(off), best[0])
     return out + "</p>"
 
 
 def product_card(p, attrs=""):
     image = img(p["images"][0]) if p["images"] else None
     return """<li class="card"%(attrs)s><a href="/products/%(h)s">
-  <div class="card-media"><img src="%(img)s" alt="" loading="lazy" width="600" height="400"></div>
+  <div class="card-media"><img src="%(img)s" alt="%(t)s course" loading="lazy" width="600" height="400"></div>
   <div class="card-info"><h3 class="card-title">%(t)s</h3>%(price)s%(rating)s%(dur)s</div></a></li>""" % {
         "attrs": attrs, "h": p["handle"], "t": esc(p["title"]), "img": image or PLACEHOLDER,
         "price": card_price(p["_tiers"]), "rating": rating_html(p.get("rating")), "dur": duration_html(p["duration_hours"]),
@@ -602,7 +611,7 @@ def key_details_html(kd):
 
 GUARANTEE_MODAL = """<div class="modal" id="guaranteeModal" hidden role="dialog" aria-modal="true" aria-label="360 degree guarantee">
   <div class="modal-box guarantee-box"><button type="button" class="modal-close" data-close-modal aria-label="Close">&times;</button>
-    <div class="gb-media"><img src="%(logo)s" alt="OSHA SCORM" width="200" height="32" loading="lazy"><img src="%(person)s" alt="" width="240" height="300" loading="lazy"></div>
+    <div class="gb-media"><img src="%(logo)s" alt="OSHASCORM.ORG" width="200" height="32" loading="lazy"><img src="%(person)s" alt="Smiling customer support representative" width="240" height="300" loading="lazy"></div>
     <div class="gb-text">
       <h3 class="sm">Be certain with our</h3><h3>360&deg; Guarantee&reg;</h3><h3 class="sm">You're covered from every angle.</h3>
       <h4><strong>Guaranteed</strong> delivery</h4><p>We promise on-time delivery within 24 hours after successful payment. If we miss the deadline, your order is free.</p>
@@ -660,7 +669,7 @@ def buy_box(key, title, tiers, duration, langs, lms_link=None, dec=True):
     <div class="subtotal" role="status">
       <span class="lbl">Subtotal <small>per year</small></span>
       <div class="amounts"><s data-reg%(reg_hide)s>$%(reg)s USD</s><span class="total" data-total>$%(total)s USD</span>
-        <span class="saved" data-save-row%(save_hide)s>You save <strong data-save>$%(save)s</strong> <em>over minimum seat pricing</em></span></div>
+        <span class="saved" data-save-row%(save_hide)s>You save <strong data-save>$%(save)s</strong> <em>vs. the list price of <span data-list>$%(list)s</span>/seat</em></span></div>
     </div>
     <button type="button" class="button btn-block add-to-cart" data-add-to-cart>%(cart_icon)s<span>Add to cart</span></button>
     <p class="cart-added" role="status" data-added hidden>%(check)s<span>Added to your cart. <a href="/cart">View cart</a> or <a href="/checkout">check out now</a></span></p>
@@ -690,7 +699,7 @@ def buy_box(key, title, tiers, duration, langs, lms_link=None, dec=True):
         "cross": '<svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
         "cart_icon": icon("cart", 20),
         "edit_icon": '<svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>',
-        "seats": t0[0], "per": money(per_seat(t0)), "reg": money(t0[2]), "total": money(t0[1]), "save": money(save),
+        "seats": t0[0], "list": money(list_per_seat(tiers)), "per": money(per_seat(t0)), "reg": money(t0[2]), "total": money(t0[1]), "save": money(save),
         "reg_hide": "" if save > 0 else " hidden", "save_hide": "" if save > 0 else " hidden", "less": less, "sample": SAMPLE_SCORM_URL,
     }
 
@@ -717,7 +726,7 @@ def reviews_html(reviews):
     for r in reviews:
         photo = img(r.get("image"))
         slides.append('<li class="review"><p class="review-text">%s</p><div class="review-who">%s<h3>%s</h3></div></li>' % (
-            esc(r["text"]), '<img src="%s" alt="" width="60" height="60" loading="lazy">' % photo if photo else "", esc(r.get("name") or "")))
+            esc(r["text"]), '<img src="%s" alt="Photo of %s" width="60" height="60" loading="lazy">' % (photo, esc((r.get("name") or "reviewer").split(",")[0])) if photo else "", esc(r.get("name") or "")))
     return '<section class="product-reviews"><h2>Customer Reviews</h2>%s</section>' % carousel("".join(slides), "three", "Customer reviews")
 
 
@@ -757,7 +766,7 @@ def offer_ld(name, url, tiers, image, description, sku=None):
     high = max(per_seat(t) for t in tiers)
     d = {
         "@context": "https://schema.org", "@type": "Product", "name": name, "url": SITE_URL + url,
-        "description": description, "brand": {"@type": "Brand", "name": "OSHA SCORM"},
+        "description": description, "brand": {"@type": "Brand", "name": BRAND},
         "category": "SCORM e-learning package",
         "offers": {"@type": "AggregateOffer", "priceCurrency": "USD", "lowPrice": "%.2f" % low, "highPrice": "%.2f" % high,
                    "offerCount": len(tiers), "availability": "https://schema.org/InStock",
@@ -769,6 +778,42 @@ def offer_ld(name, url, tiers, image, description, sku=None):
     if sku:
         d["sku"] = sku
     return d
+
+
+LANG_CODES = {"English": "en", "Español": "es", "Spanish": "es"}
+
+
+def course_ld(name, url, description, tiers, hours, langs, image=None):
+    """schema.org Course with the fields Google's course info rich result reads."""
+    inst = {"@type": "CourseInstance", "courseMode": "Online"}
+    try:
+        h = float(hours)
+        if h > 0:
+            inst["courseWorkload"] = "PT%gH" % h
+    except (TypeError, ValueError):
+        pass
+    d = {"@context": "https://schema.org", "@type": "Course", "name": name, "description": description, "url": SITE_URL + url,
+         "provider": {"@type": "Organization", "name": BRAND, "url": SITE_URL + "/"},
+         "inLanguage": [LANG_CODES[l] for l in (langs or ["English"]) if l in LANG_CODES] or ["en"],
+         "hasCourseInstance": [inst],
+         "offers": [{"@type": "Offer", "category": "Paid", "priceCurrency": "USD", "price": "%.2f" % min(per_seat(t) for t in tiers),
+                     "url": SITE_URL + url}]}
+    if image:
+        d["image"] = SITE_URL + image
+    return d
+
+
+def faq_ld(items):
+    """items: [{q, html}] or [(question, answer text)]"""
+    qa = [(it["q"], plain(it["html"], 1000)) if isinstance(it, dict) else it for it in items]
+    return {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]}
+
+
+def item_list_ld(products):
+    return {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [
+        {"@type": "ListItem", "position": i, "url": SITE_URL + "/products/%s" % p["handle"], "name": p["title"]}
+        for i, p in enumerate(products, start=1)]}
 
 
 def product_collection(p):
@@ -790,7 +835,8 @@ def build_product(p):
     course_page(url, crumbs, p["title"], image, p["key_details"],
                 buy_box("p:" + p["handle"], p["title"], p["_tiers"], p["duration_hours"], p["languages"], p.get("lms_url")),
                 tabs_html(p["tabs"], p["description_html"]), after, p.get("seo_title"), desc,
-                [offer_ld(p["title"], url, p["_tiers"], image, desc, p.get("sku")), breadcrumb_ld(crumbs)])
+                [offer_ld(p["title"], url, p["_tiers"], image, desc, p.get("sku")), course_ld(p["title"], url, desc, p["_tiers"], p["duration_hours"], p["languages"], image),
+                 breadcrumb_ld(crumbs)])
 
 
 def build_library_page(x):
@@ -801,7 +847,8 @@ def build_library_page(x):
     course_page(url, crumbs, x["title"], image, x["key_details"],
                 buy_box("l:" + x["handle"], x["title"], x["_tiers"], x["duration_hours"], x["languages"], dec=False),
                 tabs_html(x["tabs"]), related_products(None), x.get("seo_title"), desc,
-                [offer_ld(x["title"], url, x["_tiers"], image, desc), breadcrumb_ld(crumbs)])
+                [offer_ld(x["title"], url, x["_tiers"], image, desc), course_ld(x["title"], url, desc, x["_tiers"], x["duration_hours"], x["languages"], image),
+                 breadcrumb_ld(crumbs)])
 
 
 # ------------------------------------------------------------------ listing pages
@@ -829,13 +876,13 @@ def landing_html(c):
             bg = img(s["images"][0]) if s["images"] else None
             btns = "".join('<a class="button" href="#collection-products-grid">%s</a>' % esc(t) for t, _ in s["buttons"])
             out.append('<section class="image-banner">%s<div class="page-width"><div class="box"><h1>%s</h1>%s%s</div></div></section>' % (
-                '<div class="bg"><img src="%s" alt="" width="1400" height="560" fetchpriority="high"></div>' % bg if bg else "",
+                '<div class="bg"><img src="%s" alt="%s training" width="1400" height="560" fetchpriority="high"></div>' % (bg, esc(c.get("title", ""))) if bg else "",
                 esc(s["heading"]), fix_links(s["html"]), btns))
             has_h1 = True
         elif s["type"] == "image_with_text":
             pic = img(s["images"][0]) if s["images"] else None
             out.append('<section class="image-with-text"><div class="page-width"><div class="iwt">%s<div class="iwt-text"><h2>%s</h2>%s</div></div></div></section>' % (
-                '<img src="%s" alt="" width="700" height="560" loading="lazy">' % pic if pic else "<div></div>", esc(s["heading"]), fix_links(s["html"])))
+                '<img src="%s" alt="%s" width="700" height="560" loading="lazy">' % (pic, esc(s["heading"])) if pic else "<div></div>", esc(s["heading"]), fix_links(s["html"])))
         elif s["type"] == "multicolumn":
             cols = "".join('<li class="mc-card">%s</li>' % close_tags(fix_links(col)) for col in s["columns"])
             out.append('<section class="multicolumn landing-columns"><div class="page-width"><h2>%s</h2><ul class="mc-grid">%s</ul></div></section>' % (
@@ -895,9 +942,9 @@ def build_collections_index():
         if not image:
             first = next((PROD_BY_HANDLE[h] for h in c["products"] if h in PROD_BY_HANDLE and PROD_BY_HANDLE[h]["images"]), None)
             image = img(first["images"][0]) if first else None
-        cards.append('<li class="card collection-card"><a href="/collections/%s"><div class="card-media"><img src="%s" alt="" loading="lazy" width="600" height="400"></div>'
+        cards.append('<li class="card collection-card"><a href="/collections/%s"><div class="card-media"><img src="%s" alt="%s" loading="lazy" width="600" height="400"></div>'
                      '<div class="card-info"><h2 class="card-title">%s<span class="arrow" aria-hidden="true">&rarr;</span></h2></div></a></li>' % (
-                         c["handle"], image or PLACEHOLDER, esc(c["title"])))
+                         c["handle"], image or PLACEHOLDER, esc(c["title"]), esc(c["title"])))
     body = '<div class="page-width" style="padding-bottom:50px"><h1 class="collection-title" style="margin-bottom:25px">Collections</h1><ul class="product-grid">%s</ul></div>' % "".join(cards)
     page("/collections", "Collections", "SCORM safety training packages by discipline: HAZWOPER, DOT Hazmat, OSHA construction and general industry, NFPA 70E, ELDT, and more.", body)
 
@@ -970,20 +1017,20 @@ def build_home():
                     for p, t in HOME_FACTS)
     columns = "".join('<li class="mc-card"><h3>%s</h3><div class="rte">%s</div><a class="mc-link" href="%s">%s &rarr;</a></li>' % (
         esc(t), h, href, label) for (t, h), (href, label) in zip(HOME_COLUMNS, HOME_COLUMN_LINKS))
-    features = "".join('<li class="mc-card"><span class="mc-icon"><img src="%s" alt="" width="30" height="30" loading="lazy"></span><h3>%s</h3><div class="rte">%s</div></li>' % (
-        H(u), esc(t), h) for u, t, h in HOME_FEATURES)
+    features = "".join('<li class="mc-card"><span class="mc-icon"><img src="%s" alt="%s icon" width="30" height="30" loading="lazy"></span><h3>%s</h3><div class="rte">%s</div></li>' % (
+        H(u), esc(t), esc(t), h) for u, t, h in HOME_FEATURES)
     steps = "".join('<li class="step"><span class="step-n">%d</span><h3>%s</h3><p>%s</p></li>' % (i + 1, esc(t), esc(d)) for i, (t, d) in enumerate(HOME_STEPS))
-    series = "".join('<li class="series-card"><a href="/collections/%s"><img src="%s" alt="" width="700" height="467" loading="lazy"><div class="overlay"><h3>%s%s</h3></div></a></li>' % (
-        h, H(u), esc(COLL_BY_HANDLE[h]["title"]), icon("arrow", 30)) for h, u in HOME_SERIES)
+    series = "".join('<li class="series-card"><a href="/collections/%s"><img src="%s" alt="%s course series" width="700" height="467" loading="lazy"><div class="overlay"><h3>%s%s</h3></div></a></li>' % (
+        h, H(u), esc(COLL_BY_HANDLE[h]["title"]), esc(COLL_BY_HANDLE[h]["title"]), icon("arrow", 30)) for h, u in HOME_SERIES)
     best = "".join(product_card(PROD_BY_HANDLE[h]) for h in BEST_SELLING[:8])
-    reviews = "".join('<li class="review"><p class="review-text">%s</p><div class="review-who"><img src="%s" alt="" width="52" height="52" loading="lazy"><div><h3>%s</h3><span>%s</span></div></div></li>' % (
-        esc(q), H("https://oshascorm.org/cdn/shop/files/" + f), esc(n), esc(r)) for n, r, f, q in HOME_REVIEWS)
+    reviews = "".join('<li class="review"><p class="review-text">%s</p><div class="review-who"><img src="%s" alt="Photo of %s" width="52" height="52" loading="lazy"><div><h3>%s</h3><span>%s</span></div></div></li>' % (
+        esc(q), H("https://oshascorm.org/cdn/shop/files/" + f), esc(n), esc(n), esc(r)) for n, r, f, q in HOME_REVIEWS)
     logos = "".join('<li><img src="%s" alt="%s" width="100" height="100" loading="lazy"></li>' % (
         H("https://oshascorm.org/cdn/shop/files/" + f), esc(a)) for f, a in HOME_LOGOS)
     lms = "".join(('<li><a href="/blogs/resources/%s">%s</a></li>' % (h, esc(n))) if h in article_handles else '<li><span>%s</span></li>' % esc(n)
                   for n, h in HOME_LMS)
     body = """<section class="hero">
-  <div class="hero-bg"><img src="%(hero_bg)s" alt="" width="1400" height="625" fetchpriority="high"></div>
+  <div class="hero-bg"><img src="%(hero_bg)s" alt="Construction site with a tower crane and an American flag" width="1400" height="625" fetchpriority="high"></div>
   <div class="page-width hero-inner">
     <div class="hero-text">
       <p class="eyebrow">SCORM safety training for corporate LMS platforms</p>
@@ -1010,6 +1057,10 @@ def build_home():
   <div class="section-head"><p class="eyebrow">Who is this for</p><h2>Built for the teams that run safety training</h2></div>
   <ul class="mc-grid topline">%(columns)s</ul>
 </div></section>
+<section class="section"><div class="page-width">
+  <div class="section-head"><p class="eyebrow">Regulation guides</p><h2>Which training does your team need?</h2><p>Plain-English answers to who needs which training, how many hours and how often, with the exact citation and the courses that meet it.</p></div>
+  <ul class="guide-grid">%(guides)s</ul>
+</div></section>
 <section class="steps-section"><div class="page-width">
   <div class="section-head center center"><p class="eyebrow">How SCORM delivery works</p><h2>LMS-ready training in 5 steps</h2></div>
   <ol class="steps">%(steps)s</ol>
@@ -1035,7 +1086,7 @@ def build_home():
   <p class="lms-note">Step-by-step upload guides for each platform are in our <a href="/blogs/resources">Resources</a> library.</p>
 </div></section>
 <section class="section"><div class="page-width">
-  <div class="section-head"><p class="eyebrow">Customer reviews</p><h2>What safety leaders say</h2></div>
+  <div class="section-head"><p class="eyebrow">Customer reviews</p><h2>What safety leaders say</h2><p>These reviews were written about Industrial Certified Training, LLC, the parent company of %(brand)s.</p></div>
   %(reviews)s
 </div></section>
 <section class="faq-section section--grey">
@@ -1044,7 +1095,7 @@ def build_home():
   <div class="faq-more"><a class="button button--ghost" href="/pages/faq">Read all FAQs</a></div>
 </section>
 <section class="photo-band">
-  <img src="%(band_bg)s" alt="" width="1400" height="625" loading="lazy">
+  <img src="%(band_bg)s" alt="Safety manager reviewing training on a laptop" width="1400" height="625" loading="lazy">
   <div class="page-width">
     <p class="eyebrow">IACET accredited &middot; Delivered within 24 hours</p>
     <h2>Put compliant safety training in your LMS this week</h2>
@@ -1055,16 +1106,85 @@ def build_home():
         "hero_bg": H(HOME_HERO_BG), "poster": H(HERO), "video": INTRO_VIDEO, "play": icon("play", 30), "facts": facts,
         "columns": columns, "steps": steps, "features": features, "series": series, "lms": lms,
         "best": carousel(best, "", "Best selling safety courses"), "reviews": carousel(reviews, "three", "Customer reviews"),
-        "band_bg": H(HOME_BAND_BG), "logos": logos, "faq": faq_items(CAT.get("home_faq", [])),
+        "band_bg": H(HOME_BAND_BG), "logos": logos, "brand": BRAND, "guides": guide_cards(), "faq": faq_items(CAT.get("home_faq", [])),
     }
-    org = {"@context": "https://schema.org", "@type": "Organization", "name": "OSHA SCORM", "url": SITE_URL + "/",
+    org = {"@context": "https://schema.org", "@type": "Organization", "@id": SITE_URL + "/#organization", "name": BRAND, "url": SITE_URL + "/",
            "logo": SITE_URL + H(LOGO), "email": EMAIL, "telephone": PHONE,
            "parentOrganization": {"@type": "Organization", "name": "Industrial Certified Training, LLC", "url": "https://ictraining.us/"},
-           "sameAs": [u for _, u in SOCIAL]}
+           "hasCredential": {"@type": "EducationalOccupationalCredential", "name": "IACET Accredited Provider",
+                             "recognizedBy": {"@type": "Organization", "name": "IACET", "url": "https://www.iacet.org/"}}}
     site = {"@context": "https://schema.org", "@type": "WebSite", "name": BRAND, "url": SITE_URL + "/",
             "potentialAction": {"@type": "SearchAction", "target": SITE_URL + "/search?q={search_term_string}", "query-input": "required name=search_term_string"}}
     page("", "Safety Training SCORM Packages", "OSHA, DOT, EPA and HAZWOPER safety training as SCORM 1.2 and SCORM 2004 packages for your LMS. Seat-based licensing, delivered within 24 hours.",
-         body, jsonld=[org, site], image=H(HERO))
+         body, jsonld=[org, site, faq_ld(CAT.get("home_faq", [])), item_list_ld([PROD_BY_HANDLE[h] for h in BEST_SELLING[:8]])], image=H(HERO))
+
+
+# ------------------------------------------------------------------ regulation hubs
+def guide_cards():
+    shield = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>'
+    return "".join('<li><a class="guide-card" href="/pages/%s"><span class="guide-icon">%s</span><span class="guide-cite">%s</span>'
+                   '<span class="guide-title">%s</span><span class="guide-text">%s</span><span class="guide-more">Read the guide &rarr;</span></a></li>' % (
+                       hub["handle"], shield, esc(hub["cite"]), esc(hub["title"]), esc(hub["card"])) for hub in HUBS)
+
+
+def build_hubs():
+    for hub in HUBS:
+        url = "/pages/%s" % hub["handle"]
+        crumbs = [("Regulation guides", "/pages/regulation-guides"), (hub["short"], None)]
+        nice = datetime.date.fromisoformat(hub["updated"]).strftime("%B %d, %Y").replace(" 0", " ")
+        toc = "".join('<li><a href="#%s">%s</a></li>' % (slug(h), esc(h)) for h, _ in hub["sections"])
+        sections = "".join('<h2 id="%s">%s</h2>%s' % (slug(h), esc(h), sec) for h, sec in hub["sections"])
+        summary = "".join('<li><strong>%s</strong><span>%s</span></li>' % (esc(a), esc(b)) for a, b in hub["summary"])
+        faqs = "".join('<details><summary><h3>%s</h3>%s</summary><div class="faq-body rte"><p>%s</p></div></details>' % (
+            esc(q), icon("caret", 16), esc(a)) for q, a in hub["faqs"])
+        sources = "".join('<li><a href="%s" target="_blank" rel="noopener">%s</a></li>' % (u, esc(t)) for t, u in hub["sources"])
+        prods = []
+        for h in hub["collections"]:
+            c = COLL_BY_HANDLE.get(h)
+            for ph in (c["products"] if c else []):
+                if ph in PROD_BY_HANDLE and PROD_BY_HANDLE[ph] not in prods:
+                    prods.append(PROD_BY_HANDLE[ph])
+        prods = sorted(prods, key=lambda p: (BEST_SELLING.index(p["handle"]) if p["handle"] in BEST_SELLING else 9999))[:8]
+        colls = [COLL_BY_HANDLE[h] for h in hub["collections"] if h in COLL_BY_HANDLE and COLL_BY_HANDLE[h] in COLLECTIONS]
+        more = " ".join('<a class="button button--ghost" href="/collections/%s">All %s courses</a>' % (c["handle"], esc(c["title"])) for c in colls)
+        body = """<div class="hub">
+<header class="hub-hero"><div class="page-width">%(crumbs)s
+  <p class="eyebrow">%(cite)s</p><h1>%(title)s</h1><p class="lead">%(lead)s</p>
+  <p class="hub-meta">By the %(brand)s training team &middot; Last updated <time datetime="%(updated)s">%(nice)s</time></p>
+  <ul class="hub-summary">%(summary)s</ul>
+</div></header>
+<div class="page-width hub-layout">
+  <aside class="hub-toc"><nav aria-label="On this page"><p class="eyebrow">On this page</p><ul>%(toc)s<li><a href="#courses">Courses that meet it</a></li><li><a href="#faq">FAQ</a></li></ul></nav></aside>
+  <article class="hub-body rte">%(sections)s
+    <div class="hub-sources"><h2>Sources</h2><ul>%(sources)s</ul>
+    <p class="small">This guide explains the regulations in plain English and is not legal advice. Check the current regulation text and any state-plan rules that apply to you.</p></div>
+  </article>
+</div>
+<section class="section section--grey" id="courses"><div class="page-width">
+  <div class="section-head"><p class="eyebrow">SCORM courses</p><h2>Courses that meet %(short)s requirements</h2><p>Licensed per learner seat for 12 months, in English and Spanish, as SCORM 1.2 or 2004 packages.</p></div>
+  <ul class="product-grid">%(cards)s</ul>
+  <div class="section-cta">%(more)s</div>
+</div></section>
+<section class="faq-section" id="faq">
+  <div class="section-head center" style="text-align:center"><p class="eyebrow">FAQ</p><h2>%(short)s training questions</h2></div>
+  <div class="faq">%(faqs)s</div>
+</section>
+</div>""" % {"crumbs": breadcrumbs(crumbs), "cite": esc(hub["cite"]), "title": esc(hub["title"]), "lead": esc(hub["lead"]), "brand": BRAND,
+             "updated": hub["updated"], "nice": nice, "summary": summary, "toc": toc, "sections": sections, "sources": sources,
+             "short": esc(hub["short"]), "cards": "".join(product_card(p) for p in prods), "more": more, "faqs": faqs}
+        article = {"@context": "https://schema.org", "@type": "Article", "headline": hub["title"], "description": hub["description"],
+                   "url": SITE_URL + url, "datePublished": hub["updated"], "dateModified": hub["updated"],
+                   "author": {"@type": "Organization", "name": BRAND, "url": SITE_URL + "/"},
+                   "publisher": {"@type": "Organization", "name": BRAND, "url": SITE_URL + "/", "logo": {"@type": "ImageObject", "url": SITE_URL + img(LOGO)}},
+                   "about": hub["cite"]}
+        page(url, hub["seo_title"], hub["description"], body, jsonld=[article, faq_ld(hub["faqs"]), breadcrumb_ld(crumbs)], og_type="article")
+    # index of guides
+    body = """<div class="page-width page-body">%s<h1 class="page-title">Regulation guides</h1>
+<p class="resource-intro">Plain-English guides to the training each regulation requires: who needs it, how many hours, how often, and which SCORM courses meet it.</p>
+<ul class="guide-grid">%s</ul></div>""" % (breadcrumbs([("Regulation guides", None)]), guide_cards())
+    page("/pages/regulation-guides", "Safety Training Regulation Guides: HAZWOPER, NFPA 70E, DOT Hazmat",
+         "Plain-English guides to HAZWOPER, NFPA 70E and DOT hazmat training requirements, with citations and the SCORM courses that meet each.",
+         body, jsonld=[breadcrumb_ld([("Regulation guides", None)])])
 
 
 # ------------------------------------------------------------------ simple pages
@@ -1083,8 +1203,7 @@ def build_simple_pages():
     groups = CAT.get("faq_groups") or []
     faq_body = "".join('<h2>%s</h2><div class="faq">%s</div>' % (esc(g["heading"]), faq_items(g["items"])) for g in groups)
     all_items = [it for g in groups for it in g["items"]]
-    ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
-        {"@type": "Question", "name": it["q"], "acceptedAnswer": {"@type": "Answer", "text": plain(it["html"], 1000)}} for it in all_items]}
+    ld = faq_ld(all_items)
     page("/pages/faq", "Frequently Asked Questions (FAQ)", "Answers about SCORM packages from OSHASCORM.org: licensing per seat, delivery, LMS setup, SCORM versions and compliance.",
          '<div class="page-width faq-page"><h1>FAQs</h1>%s</div>' % faq_body, jsonld=[ld] if all_items else None)
     for key, pol in CAT["policies"].items():
@@ -1104,7 +1223,7 @@ def build_blog():
             nice = datetime.date.fromisoformat(date).strftime("%B %d, %Y").replace(" 0", " ")
         except ValueError:
             nice = date
-        media = '<div class="card-media"><img src="%s" alt="" loading="lazy" width="600" height="400"></div>' % image if image else ""
+        media = '<div class="card-media"><img src="%s" alt="%s" loading="lazy" width="600" height="400"></div>' % (image, esc(a["title"])) if image else ""
         cards.setdefault(category, []).append('<li class="article-card"><a href="/blogs/resources/%s">%s'
                      '<div class="ac-body"><h3>%s</h3><time datetime="%s">%s</time><p>%s</p><span class="article-read">Read guide &rarr;</span></div></a></li>' % (
                          a["handle"], media, esc(a["title"]), date, nice, esc(a.get("seo_description") or plain(a["html"], 160))))
@@ -1132,7 +1251,7 @@ def build_blog():
         byline = '<p class="article-byline">By %s &middot; %d min read</p>' % (esc(BRAND), read_minutes) if a.get("author") else ""
         body = '<article class="page-width article">%s<p class="article-category"><a href="/blogs/resources#%s">%s</a></p><h1>%s</h1><p class="article-date"><time datetime="%s">%s</time></p>%s%s%s<div class="rte">%s%s</div>%s</article>' % (
             breadcrumbs([("Resources", "/blogs/resources"), (a["title"], None)]), category_id, esc(category), esc(a["title"]), date, nice, byline,
-            '<img class="article-hero" src="%s" alt="" width="1200" height="630">' % image if image else "", toc, content, sources, related_html)
+            '<img class="article-hero" src="%s" alt="%s" width="1200" height="630">' % (image, esc(a["title"])) if image else "", toc, content, sources, related_html)
         article_url = SITE_URL + "/blogs/resources/%s" % a["handle"]
         ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": a["title"], "datePublished": a.get("date"),
               "url": article_url, "mainEntityOfPage": {"@type": "WebPage", "@id": article_url},
@@ -1344,6 +1463,7 @@ def main():
     for x in LIBRARY:
         build_library_page(x)
     build_directory()
+    build_hubs()
     build_simple_pages()
     build_blog()
     build_cart_checkout_search()
