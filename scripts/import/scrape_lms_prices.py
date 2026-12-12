@@ -17,6 +17,8 @@ charges that price, so the page total must equal it). This script:
 3. writes, per linked course,
        "lms_id", "lms_name", "lms_sku", "lms_url",
        "lms_price": {"base": 179.99, "bulk": [[1, 1, 179.99], [2, 10, 178.19], ...], "checked": "..."}
+   A course page with a list price but no "Bulk Buying" box gets "bulk": [[1, 1000, base]] and
+   "flat": true (list price per seat at any count, which is what add_order charges).
    and removes them from anything no longer linked. The site shows lms_name as the course title.
 
 build.py publishes only courses with lms_price; the rest stay in catalog.json, hidden, until
@@ -231,10 +233,14 @@ def read_course(slug, today):
     c = course_record(page)
     base = float(c.get("price") or 0)
     bulk = bulk_table(page)
-    if not base or not bulk:
+    if not base:
         return None
+    price = {"base": base, "bulk": [[1, 1, base]] + bulk, "checked": today}
+    if not bulk:  # no "Bulk Buying" box: the LMS sells it at list price for any seat count
+        price["bulk"] = [[1, 1000, base]]
+        price["flat"] = True
     return {"slug": slug, "id": int(c["id"]), "name": html.unescape(c.get("name") or "").strip(), "sku": c.get("sku") or "",
-            "price": {"base": base, "bulk": [[1, 1, base]] + bulk, "checked": today}}
+            "price": price}
 
 
 def library_slugs(cat):
