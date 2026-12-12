@@ -960,7 +960,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "fde13e16162a38affc4f041937a90c352d63d33ccc747560479ececf3bab79bf"
+    },
+    "67": {
+      "id": 67,
+      "name": "How to Move SCORM Courses to a New LMS",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "30cda45dee6c0f3d5e84543b6d95a3c902035ba85ec6edaa1a887f4c228a5d96"
+    },
+    "68": {
+      "id": 68,
+      "name": "How to Publish Storyline 360 as SCORM",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "4f8927be1fb510fad000d96f4440ea16ba6ff0f602fd96576e3b9ddc46f341a6"
+    },
+    "69": {
+      "id": 69,
+      "name": "How to Reduce SCORM File Size Before LMS Upload",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "c94c33ca9218105b2fcf87adad453866a1cc965ff9d23309552456516fe95b65"
+    },
+    "70": {
+      "id": 70,
+      "name": "How to Roll Out SCORM Safety Training in Your LMS",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "6aa5cb22534af6ac8af13d69d1256f423ce995b96aec4d61140ff01290877a28"
+    },
+    "71": {
+      "id": 71,
+      "name": "Safety Training Matrix Template for LMS Administrators",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "127f688c661d82add6e8815921409373ac0dba4754d11b11513ca8f49b5c3c5f"
+    },
+    "72": {
+      "id": 72,
+      "name": "SCORM Accessibility Checklist for Course Buyers and Administrators",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "57a09939cd6224c7cc6005fdd8070e668a88eae4f49013a9de896f684a4d8380"
+    },
+    "73": {
+      "id": 73,
+      "name": "How to Fix “SCORM API Not Found” Errors",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "c83a8b28e20bb82589f99d1fb77bdc78e88d95cf64d272b95b5fa105e75a50e9"
+    },
+    "74": {
+      "id": 74,
+      "name": "How SCORM Attempts, Retries and Retakes Work",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "da17c34fa0d0502b603cb07883de5af104caa0d8e527b7173514ecddd60736ff"
+    },
+    "75": {
+      "id": 75,
+      "name": "SCORM Completed vs Passed: What the Statuses Mean",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "fd6442b259d26728a0ccb90807c690aa7c35435ef110325bec66182aa4e0f095"
+    },
+    "76": {
+      "id": 76,
+      "name": "Does a SCORM Course Include a Completion Certificate?",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "ce77a06157db737a7b9bc0217191f9571966802b1499932a254c26b5f3ea0e2c"
     }
   },
-  "reviewed": 120
+  "reviewed": 130
 }
