@@ -1,0 +1,1203 @@
+{
+  "slug": "dangerous-goods-shipping",
+  "title": "Dangerous Goods and Lithium Battery Shipping FAQs",
+  "h1": "IATA, IMDG and Lithium Battery Shipping: Frequently Asked Questions",
+  "seo_title": "Lithium Battery and IATA Dangerous Goods Shipping FAQs",
+  "description": "Answers on shipping lithium batteries and dangerous goods: UN3480 vs UN3481, marks and labels, air limits, IATA 24-month training and IMDG rules.",
+  "intro": "<p>For shippers, warehouse teams and safety managers who send lithium batteries or other dangerous goods by air, sea or ground. Answers cite 49 CFR, PHMSA's Lithium Battery Guide, IATA and the IMO.</p>",
+  "collections": [
+    "lithium-battery-shipping-training"
+  ],
+  "guides": [],
+  "hub": "dot-hazmat-training-requirements",
+  "links": [],
+  "featured": [
+    "what-is-the-difference-between-un3480-and-un3481",
+    "what-does-the-lithium-battery-mark-look-like",
+    "how-often-is-iata-dgr-recurrent-training-required"
+  ],
+  "updated": "2026-12-12",
+  "sections": [
+    {
+      "heading": "Shipping by air: IATA dangerous goods training",
+      "faqs": [
+        {
+          "id": "what-is-iata-dangerous-goods-training",
+          "q": "What does IATA dangerous goods training teach?",
+          "answer": "<p>IATA dangerous goods training teaches people who prepare, accept or handle air shipments to apply the IATA Dangerous Goods Regulations (DGR). IATA now uses competency-based training and assessment, so courses are organized by job function, such as preparing or processing dangerous goods consignments, and end with an assessment.</p>",
+          "sources": [
+            {
+              "title": "IATA: competency-based training for DGR",
+              "url": "https://www.iata.org/en/training/pages/cbta-for-dgr/"
+            },
+            {
+              "title": "IATA DGR for Processing DG Consignments, Recurrent",
+              "url": "https://www.iata.org/en/training/courses/dgr-processing-recurrent/dgc023veen02/en/"
+            }
+          ],
+          "courses": [
+            "l:iata-dangerous-goods-regulations-dgr-initial-training",
+            "l:iata-dangerous-goods-regulations-dgr-recurrent-training"
+          ],
+          "related": [
+            "how-often-is-iata-dgr-recurrent-training-required",
+            "which-iata-dangerous-goods-course-do-i-need"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is iata training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "who-needs-iata-dangerous-goods-training",
+          "q": "Who needs IATA dangerous goods training?",
+          "answer": "<p>Anyone whose job involves dangerous goods shipped by air: shippers and packers who classify, pack, mark, label and document them, freight forwarders who process them, and airline and ground staff who accept, handle or load them. In the U.S., these employees also need DOT hazmat training under 49 CFR 172.704, including function-specific training on the air rules.</p>",
+          "sources": [
+            {
+              "title": "IATA: competency-based training for DGR",
+              "url": "https://www.iata.org/en/training/pages/cbta-for-dgr/"
+            },
+            {
+              "title": "49 CFR 171.22",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-171/subpart-C/section-171.22"
+            },
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            }
+          ],
+          "courses": [
+            "l:iata-dangerous-goods-regulations-dgr-initial-training",
+            "p:dot-hazmat-carrier-requirements-air-iata"
+          ],
+          "related": [
+            "does-dot-hazmat-training-cover-air-shipments"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"iata dangerous goods training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-often-is-iata-dgr-recurrent-training-required",
+          "q": "How often is IATA DGR recurrent training required?",
+          "answer": "<p>Every 24 months. IATA dangerous goods certificates are valid for 24 months, so recurrent training must be completed before the previous certificate runs out. That is more frequent than the three-year cycle for DOT hazmat training, so air shippers in the U.S. usually plan their training around the 24-month deadline.</p>",
+          "sources": [
+            {
+              "title": "IATA DGR recurrent course (certificate validity)",
+              "url": "https://www.iata.org/en/training/courses/dgr-preparing-recurrent/dgc024veen02/en/"
+            },
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            }
+          ],
+          "courses": [
+            "l:iata-dangerous-goods-regulations-dgr-recurrent-training"
+          ],
+          "related": [
+            "what-if-my-iata-dangerous-goods-certificate-has-expired",
+            "how-often-is-lithium-battery-shipping-training-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"iata training requirements\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-if-my-iata-dangerous-goods-certificate-has-expired",
+          "q": "What if my IATA dangerous goods certificate has expired?",
+          "answer": "<p>You cannot rely on it to prepare or handle air shipments. IATA says that if your certificate is more than two years old, you should take the initial course again rather than the recurrent course. Until retrained, you should not perform dangerous goods functions for air shipments on your own.</p>",
+          "sources": [
+            {
+              "title": "IATA DGR for Processing DG Consignments, Recurrent",
+              "url": "https://www.iata.org/en/training/courses/dgr-processing-recurrent/dgc023veen02/en/"
+            },
+            {
+              "title": "IATA DGR recurrent course (certificate validity)",
+              "url": "https://www.iata.org/en/training/courses/dgr-preparing-recurrent/dgc024veen02/en/"
+            }
+          ],
+          "courses": [
+            "l:iata-dangerous-goods-regulations-dgr-initial-training"
+          ],
+          "related": [
+            "how-often-is-iata-dgr-recurrent-training-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"iata training certificate\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-cbta-in-iata-dangerous-goods-training",
+          "q": "What does CBTA mean for IATA DGR courses?",
+          "answer": "<p>CBTA stands for competency-based training and assessment. The DGR has included CBTA guidance since its 64th edition, as agreed by the ICAO Dangerous Goods Panel in 2019. Training is built around the functions each person performs, and assessment checks that they can actually do those tasks, not just recall the rules.</p>",
+          "sources": [
+            {
+              "title": "IATA: competency-based training for DGR",
+              "url": "https://www.iata.org/en/training/pages/cbta-for-dgr/"
+            }
+          ],
+          "courses": [
+            "l:iata-dangerous-goods-regulations-dgr-initial-training"
+          ],
+          "related": [
+            "which-iata-dangerous-goods-course-do-i-need"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"iata evidence-based training ebt definition\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "which-iata-dangerous-goods-course-do-i-need",
+          "q": "Which IATA dangerous goods course do I need?",
+          "answer": "<p>The one that matches your job function in IATA's Dangerous Goods Training Guidance. IATA groups its courses by functions such as preparing dangerous goods consignments, for shippers and packers, and processing or accepting consignments, for freight forwarders and airline staff. Each has an initial course and a recurrent course.</p>",
+          "sources": [
+            {
+              "title": "IATA: competency-based training for DGR",
+              "url": "https://www.iata.org/en/training/pages/cbta-for-dgr/"
+            },
+            {
+              "title": "IATA DGR for Processing DG Consignments, Recurrent",
+              "url": "https://www.iata.org/en/training/courses/dgr-processing-recurrent/dgc023veen02/en/"
+            }
+          ],
+          "courses": [
+            "l:iata-dangerous-goods-regulations-dgr-initial-training",
+            "l:iata-dangerous-goods-regulations-dgr-recurrent-training"
+          ],
+          "related": [
+            "what-is-iata-dangerous-goods-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what training does iata offer?\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-iata-dgr-training-be-taken-online",
+          "q": "Can IATA DGR training be taken online?",
+          "answer": "<p>Yes. IATA itself offers live virtual classroom versions of its DGR courses, and other providers offer self-paced online courses. In the U.S., PHMSA accepts online training that meets 49 CFR 172.704, including testing and records. Whatever the format, the employer must make sure the training fits each person's functions.</p>",
+          "sources": [
+            {
+              "title": "IATA DGR for Processing DG Consignments, Recurrent",
+              "url": "https://www.iata.org/en/training/courses/dgr-processing-recurrent/dgc023veen02/en/"
+            },
+            {
+              "title": "PHMSA FAQ notice: hazmat training requirements (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-03/2024-05268.pdf"
+            }
+          ],
+          "courses": [
+            "l:iata-dangerous-goods-regulations-dgr-initial-training",
+            "l:iata-dangerous-goods-regulations-dgr-recurrent-training"
+          ],
+          "related": [
+            "can-i-train-employees-on-lithium-battery-shipping-in-my-lms"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"iata training online\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-dot-hazmat-training-cover-air-shipments",
+          "q": "Does DOT hazmat training cover air shipments?",
+          "answer": "<p>Only if it includes the air rules. Under 49 CFR 171.22(g), U.S. shipments made under the ICAO Technical Instructions still need subpart H training, including function-specific training on the international standard. Air also has its own modal requirements in 49 CFR Part 175. General DOT training without air content is not enough.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 171.22",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-171/subpart-C/section-171.22"
+            },
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-carrier-requirements-air-iata",
+            "l:iata-dangerous-goods-regulations-dgr-initial-training"
+          ],
+          "related": [
+            "who-needs-iata-dangerous-goods-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"dot iata training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-much-do-iata-training-courses-cost",
+          "q": "How much do IATA training courses cost?",
+          "answer": "<p>Prices vary by course, format and region. IATA lists current prices and dates for its classroom and virtual DGR courses on its website. Our IATA DGR and lithium battery courses are SCORM packages licensed per learner seat for your own LMS; the course links below show current starting prices.</p>",
+          "sources": [
+            {
+              "title": "IATA DGR for Processing DG Consignments, Recurrent",
+              "url": "https://www.iata.org/en/training/courses/dgr-processing-recurrent/dgc023veen02/en/"
+            }
+          ],
+          "courses": [
+            "l:iata-dangerous-goods-regulations-dgr-initial-training",
+            "l:iata-dangerous-goods-regulations-dgr-recurrent-training",
+            "l:lithium-battery-shipping-by-air-under-iata-dgr-training"
+          ],
+          "related": [
+            "can-iata-dgr-training-be-taken-online"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how much do iata training courses cost?\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Lithium battery basics",
+      "faqs": [
+        {
+          "id": "what-is-un3480",
+          "q": "What is UN3480?",
+          "answer": "<p>UN3480 is the UN number and shipping name for lithium ion batteries shipped on their own, not packed with or installed in equipment. Lithium ion polymer batteries are included. UN3480 batteries are Class 9 hazardous materials, and by air they are forbidden on passenger aircraft and limited to 30% state of charge on cargo aircraft.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            },
+            {
+              "title": "49 CFR 173.185 (lithium cells and batteries)",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-173/subpart-E/section-173.185"
+            }
+          ],
+          "courses": [
+            "p:shipping-lithium-batteries-fully-regulated-and-excepted-cells-and-batteries-training-u-s-dot-icao-iata-imo-imdg"
+          ],
+          "related": [
+            "what-is-the-difference-between-un3480-and-un3481",
+            "what-are-un3090-and-un3091"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"un3480 lithium ion batteries\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-difference-between-un3480-and-un3481",
+          "q": "What is the difference between UN3480 and UN3481?",
+          "answer": "<p>UN3480 covers lithium ion batteries shipped by themselves. UN3481 covers lithium ion batteries packed with equipment, such as a spare battery in the same box as a laptop, or contained in equipment, such as a phone with its battery installed. The rules differ, especially by air, where UN3480 is the most restricted.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            }
+          ],
+          "courses": [
+            "p:shipping-lithium-batteries-fully-regulated-and-excepted-cells-and-batteries-training-u-s-dot-icao-iata-imo-imdg",
+            "l:lithium-battery-shipping-by-air-under-iata-dgr-training"
+          ],
+          "related": [
+            "what-is-un3480",
+            "what-does-the-lithium-battery-mark-look-like"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"un3480 vs un3481\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-un3090-and-un3091",
+          "q": "What are UN3090 and UN3091?",
+          "answer": "<p>They are the lithium metal versions of UN3480 and UN3481. UN3090 covers lithium metal batteries shipped on their own, and UN3091 covers lithium metal batteries packed with or contained in equipment. Lithium alloy batteries are included. By air, UN3090 is forbidden on passenger aircraft.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            }
+          ],
+          "courses": [
+            "p:shipping-lithium-batteries-fully-regulated-and-excepted-cells-and-batteries-training-u-s-dot-icao-iata-imo-imdg"
+          ],
+          "related": [
+            "what-is-un3480"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"shipping lithium metal batteries\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "when-is-a-lithium-battery-fully-regulated-for-shipping",
+          "q": "When is a lithium battery fully regulated for shipping?",
+          "answer": "<p>For all modes, lithium ion cells over 20 Wh or batteries over 100 Wh, and lithium metal cells over 1 g or batteries over 2 g of lithium, are fully regulated under 49 CFR 173.185(b). Smaller ones can use the exception in 173.185(c). By highway and rail only, the exception extends to 60 Wh cells and 300 Wh batteries.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            },
+            {
+              "title": "49 CFR 173.185 (lithium cells and batteries)",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-173/subpart-E/section-173.185"
+            }
+          ],
+          "courses": [
+            "p:shipping-lithium-batteries-fully-regulated-cells-and-batteries-u-s-dot-icao-iata-imo-imdg",
+            "p:shipping-lithium-batteries-excepted-cells-and-batteries-u-s-dot-icao-iata-imo-imdg"
+          ],
+          "related": [
+            "what-does-a-fully-regulated-lithium-battery-shipment-need"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"lithium battery shipping regulations\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-do-i-find-a-lithium-battery-s-watt-hour-rating",
+          "q": "How do I find a lithium battery's watt-hour rating?",
+          "answer": "<p>Look on the outside of the battery case. Since May 10, 2024, 49 CFR 173.185(a)(5) requires all lithium ion batteries to be marked with their watt-hour rating, whatever their size. If a battery or cell is unmarked, ask the manufacturer or distributor, who also has the UN 38.3 test summary.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            },
+            {
+              "title": "49 CFR 173.185 (lithium cells and batteries)",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-173/subpart-E/section-173.185"
+            }
+          ],
+          "courses": [
+            "p:lithium-batteries-awareness-training"
+          ],
+          "related": [
+            "when-is-a-lithium-battery-fully-regulated-for-shipping"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"un3481 shipping requirements\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-un-38-3-testing",
+          "q": "What is UN 38.3 testing?",
+          "answer": "<p>UN 38.3 is the set of tests in the UN Manual of Tests and Criteria, Part III, subsection 38.3, that each lithium cell and battery type must pass before it can be shipped under 49 CFR 173.185(a). The tests cover altitude, thermal, vibration, shock, external short circuit, impact or crush, overcharge and forced discharge.</p><p>A design change that would cause a battery to fail any test makes it a new type that must be retested.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            },
+            {
+              "title": "49 CFR 173.185 (lithium cells and batteries)",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-173/subpart-E/section-173.185"
+            }
+          ],
+          "courses": [
+            "p:shipping-lithium-batteries-fully-regulated-and-excepted-cells-and-batteries-training-u-s-dot-icao-iata-imo-imdg"
+          ],
+          "related": [
+            "what-is-a-lithium-battery-test-summary"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"lithium battery shipping certification\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-lithium-battery-test-summary",
+          "q": "What is a lithium battery test summary?",
+          "answer": "<p>A test summary is a document showing that a cell or battery type passed UN 38.3 testing. Under 49 CFR 173.185(a), manufacturers and later distributors of cells and batteries made on or after January 1, 2008 must make the test summary available to others in the supply chain. Button cells installed in equipment are excluded.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            },
+            {
+              "title": "49 CFR 173.185 (lithium cells and batteries)",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-173/subpart-E/section-173.185"
+            }
+          ],
+          "courses": [
+            "p:shipping-lithium-batteries-fully-regulated-and-excepted-cells-and-batteries-training-u-s-dot-icao-iata-imo-imdg"
+          ],
+          "related": [
+            "what-is-un-38-3-testing"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"un3481 shipping requirements\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "are-lithium-ion-polymer-batteries-regulated-the-same-way",
+          "q": "Are lithium ion polymer batteries regulated the same way?",
+          "answer": "<p>Yes. For shipping, lithium ion includes lithium ion polymer, and lithium metal includes lithium alloy. A lithium polymer battery is shipped as UN3480 or UN3481 under the same rules and watt-hour limits as other lithium ion batteries.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            }
+          ],
+          "courses": [
+            "p:lithium-batteries-awareness-training"
+          ],
+          "related": [
+            "what-is-un3480"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"shipping lithium ion batteries\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-i-need-hazmat-training-to-ship-small-lithium-batteries",
+          "q": "Do I need hazmat training to ship small lithium batteries?",
+          "answer": "<p>Not full DOT training. Hazmat employees shipping under the small cell and battery exception in 49 CFR 173.185(c) are excepted from the training requirements of 172.704. For air shipments, each person preparing the package must still receive adequate instruction on the requirements that apply.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            },
+            {
+              "title": "49 CFR 173.185 (lithium cells and batteries)",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-173/subpart-E/section-173.185"
+            }
+          ],
+          "courses": [
+            "p:shipping-lithium-batteries-excepted-cells-and-batteries-u-s-dot-icao-iata-imo-imdg",
+            "p:lithium-batteries-awareness-training"
+          ],
+          "related": [
+            "do-i-need-training-to-ship-fully-regulated-lithium-batteries"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"lithium battery shipping training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-i-need-training-to-ship-fully-regulated-lithium-batteries",
+          "q": "Do I need training to ship fully regulated lithium batteries?",
+          "answer": "<p>Yes. Employees who prepare or handle fully regulated lithium battery shipments are hazmat employees and need training under 49 CFR 172.704 at least every three years. For air shipments, IATA dangerous goods training must be renewed every 24 months.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            },
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            },
+            {
+              "title": "IATA DGR recurrent course (certificate validity)",
+              "url": "https://www.iata.org/en/training/courses/dgr-preparing-recurrent/dgc024veen02/en/"
+            }
+          ],
+          "courses": [
+            "p:shipping-lithium-batteries-fully-regulated-cells-and-batteries-u-s-dot-icao-iata-imo-imdg",
+            "l:lithium-battery-shipping-by-air-under-iata-dgr-training"
+          ],
+          "related": [
+            "how-often-is-lithium-battery-shipping-training-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"iata battery shipping training\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Marks, labels and paperwork",
+      "faqs": [
+        {
+          "id": "what-does-the-lithium-battery-mark-look-like",
+          "q": "What does the lithium battery shipping label look like?",
+          "answer": "<p>The lithium battery mark, often called a label, is a rectangle or square with a hatched border at least 5 mm wide that shows the UN number, such as UN3481. It must be at least 100 mm by 100 mm, or 100 mm by 70 mm if the package is too small. It is used on packages shipped under the small battery exception.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            },
+            {
+              "title": "49 CFR 173.185 (lithium cells and batteries)",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-173/subpart-E/section-173.185"
+            }
+          ],
+          "courses": [
+            "p:shipping-lithium-batteries-excepted-cells-and-batteries-u-s-dot-icao-iata-imo-imdg"
+          ],
+          "related": [
+            "is-a-phone-number-still-required-on-the-lithium-battery-mark",
+            "can-i-print-my-own-un3481-lithium-battery-label"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"lithium battery shipping label\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-a-phone-number-still-required-on-the-lithium-battery-mark",
+          "q": "Is a phone number still required on the lithium battery mark?",
+          "answer": "<p>No. PHMSA's HM-215Q rule, effective May 10, 2024, removed the telephone number from the lithium battery mark. Marks that still show a phone number may continue to be used until December 31, 2026.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            }
+          ],
+          "courses": [
+            "p:shipping-lithium-batteries-excepted-cells-and-batteries-u-s-dot-icao-iata-imo-imdg"
+          ],
+          "related": [
+            "what-does-the-lithium-battery-mark-look-like"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"un3481 label requirements\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-i-print-my-own-un3481-lithium-battery-label",
+          "q": "Can I print my own UN3481 lithium battery label?",
+          "answer": "<p>Yes, if it meets the required design and size. The regulations specify how the lithium battery mark must look, including the hatched border, its minimum width and the overall dimensions, not who prints it. Check that your printout is at least 100 mm by 100 mm, or 100 mm by 70 mm on small packages, and shows the right UN number.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            },
+            {
+              "title": "49 CFR 173.185 (lithium cells and batteries)",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-173/subpart-E/section-173.185"
+            }
+          ],
+          "courses": [
+            "p:shipping-lithium-batteries-excepted-cells-and-batteries-u-s-dot-icao-iata-imo-imdg"
+          ],
+          "related": [
+            "what-does-the-lithium-battery-mark-look-like"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"un3481 label printable\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "when-is-a-class-9-lithium-battery-label-required",
+          "q": "When is a Class 9 lithium battery label required?",
+          "answer": "<p>On fully regulated lithium battery packages under 49 CFR 173.185(b), using the Class 9 lithium battery label in 172.447. It is also required on small-battery air packages that use the higher package limits in 173.185(c)(5)(i), together with the lithium battery mark.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            },
+            {
+              "title": "49 CFR 172.447 (Class 9 label)",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-E/section-172.447"
+            }
+          ],
+          "courses": [
+            "p:shipping-lithium-batteries-fully-regulated-cells-and-batteries-u-s-dot-icao-iata-imo-imdg"
+          ],
+          "related": [
+            "when-is-the-cargo-aircraft-only-label-required-for-lithium-batteries"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"lithium battery warning label for shipping\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "when-is-the-cargo-aircraft-only-label-required-for-lithium-batteries",
+          "q": "When is the Cargo Aircraft Only label required for lithium batteries?",
+          "answer": "<p>When lithium batteries that are forbidden on passenger aircraft, such as UN3480 and UN3090 shipped on their own, travel by cargo aircraft. Fully regulated air packages carry the Cargo Aircraft Only label from 49 CFR 172.448 alongside the Class 9 lithium battery label.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            }
+          ],
+          "courses": [
+            "l:lithium-battery-shipping-by-air-under-iata-dgr-training"
+          ],
+          "related": [
+            "can-lithium-ion-batteries-be-shipped-on-passenger-aircraft"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"iata lithium battery shipping regulations\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-does-a-fully-regulated-lithium-battery-shipment-need",
+          "q": "What does a fully regulated lithium battery shipment need?",
+          "answer": "<p>Under 49 CFR 173.185(b): UN specification packaging at Packing Group II, the UN number and proper shipping name, the Class 9 lithium battery label, shipping papers and emergency response information, and trained hazmat employees. By air, add the air quantity limits and, where required, the Cargo Aircraft Only label.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            },
+            {
+              "title": "49 CFR 173.185 (lithium cells and batteries)",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-173/subpart-E/section-173.185"
+            }
+          ],
+          "courses": [
+            "p:shipping-lithium-batteries-fully-regulated-cells-and-batteries-u-s-dot-icao-iata-imo-imdg"
+          ],
+          "related": [
+            "when-is-a-lithium-battery-fully-regulated-for-shipping"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"un3480 shipping requirements\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-small-lithium-battery-shipments-need-shipping-papers",
+          "q": "Do small lithium battery shipments need shipping papers?",
+          "answer": "<p>No. Packages shipped under the small cell and battery exception in 49 CFR 173.185(c) need no shipping paper or emergency response information. They still need the lithium battery mark, short-circuit protection, strong packaging that passes a 1.2 m drop test, and a gross weight of no more than 30 kg.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            }
+          ],
+          "courses": [
+            "p:shipping-lithium-batteries-excepted-cells-and-batteries-u-s-dot-icao-iata-imo-imdg"
+          ],
+          "related": [
+            "what-does-a-fully-regulated-lithium-battery-shipment-need"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"un3481 shipping requirements\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-much-can-a-small-lithium-battery-package-weigh",
+          "q": "How much can a small lithium battery package weigh?",
+          "answer": "<p>Up to 30 kg gross under the small cell and battery exception in 49 CFR 173.185(c). The package must protect terminals from short circuits, use non-metallic inner packaging, keep batteries from shifting and survive a 1.2 m drop test. By air, other quantity limits apply.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            },
+            {
+              "title": "49 CFR 173.185 (lithium cells and batteries)",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-173/subpart-E/section-173.185"
+            }
+          ],
+          "courses": [
+            "p:shipping-lithium-batteries-excepted-cells-and-batteries-u-s-dot-icao-iata-imo-imdg"
+          ],
+          "related": [
+            "do-small-lithium-battery-shipments-need-shipping-papers"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"lithium battery shipping boxes\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-lithium-batteries-need-un-specification-packaging",
+          "q": "Do lithium batteries need UN specification packaging?",
+          "answer": "<p>Fully regulated batteries do: Packing Group II UN specification packaging under 49 CFR 173.185(b), with a limited exception for large batteries of 12 kg or more in strong, impact-resistant cases. Small batteries under 173.185(c) need strong packaging that passes a 1.2 m drop test, not UN specification packaging.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            },
+            {
+              "title": "49 CFR 173.185 (lithium cells and batteries)",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-173/subpart-E/section-173.185"
+            }
+          ],
+          "courses": [
+            "p:shipping-lithium-batteries-fully-regulated-cells-and-batteries-u-s-dot-icao-iata-imo-imdg"
+          ],
+          "related": [
+            "what-does-a-fully-regulated-lithium-battery-shipment-need"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"lithium battery shipping boxes\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-does-an-overpack-of-lithium-batteries-need",
+          "q": "What does an overpack of lithium batteries need?",
+          "answer": "<p>The labels, UN number and shipping name on the packages inside must be visible or reproduced on the outside, under 49 CFR 173.25. If the inner marks are not visible, the overpack must also be marked with the word \"OVERPACK\" in letters at least 12 mm high.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            }
+          ],
+          "courses": [
+            "p:shipping-lithium-batteries-fully-regulated-and-excepted-cells-and-batteries-training-u-s-dot-icao-iata-imo-imdg"
+          ],
+          "related": [
+            "what-does-the-lithium-battery-mark-look-like"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"lithium battery shipping regulations\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Shipping lithium batteries by air",
+      "faqs": [
+        {
+          "id": "can-lithium-ion-batteries-be-shipped-on-passenger-aircraft",
+          "q": "Can lithium ion batteries be shipped on passenger aircraft?",
+          "answer": "<p>Not on their own. UN3480 lithium ion batteries and UN3090 lithium metal batteries shipped by themselves are forbidden on passenger aircraft and may go only on cargo aircraft. Batteries packed with or contained in equipment, UN3481 and UN3091, may travel on passenger aircraft within quantity limits, such as 5 kg net per package for UN3481.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            }
+          ],
+          "courses": [
+            "l:lithium-battery-shipping-by-air-under-iata-dgr-training"
+          ],
+          "related": [
+            "what-state-of-charge-is-required-for-shipping-lithium-ion-batteries-by-air"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"shipping lithium batteries by air\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-state-of-charge-is-required-for-shipping-lithium-ion-batteries-by-air",
+          "q": "What state of charge is required for shipping lithium ion batteries by air?",
+          "answer": "<p>No more than 30% of their rated capacity. Under special provision A100 in 49 CFR 172.102, lithium ion batteries shipped on their own by cargo aircraft must be offered at a state of charge not exceeding 30%.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            }
+          ],
+          "courses": [
+            "l:lithium-battery-shipping-by-air-under-iata-dgr-training"
+          ],
+          "related": [
+            "can-lithium-ion-batteries-be-shipped-on-passenger-aircraft"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"iata lithium battery shipping regulations\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-much-lithium-battery-weight-can-go-in-one-air-package",
+          "q": "How much lithium battery weight can go in one air package?",
+          "answer": "<p>Fully regulated lithium battery packages on cargo aircraft are limited to 35 kg net unless PHMSA approves more. For UN3481 batteries packed with equipment, the limit is 5 kg net per package on passenger aircraft and 35 kg on cargo aircraft. Small-battery packages have their own limits.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            }
+          ],
+          "courses": [
+            "l:lithium-battery-shipping-by-air-under-iata-dgr-training"
+          ],
+          "related": [
+            "can-lithium-ion-batteries-be-shipped-on-passenger-aircraft"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"shipping lithium batteries by air\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-damaged-or-recalled-lithium-batteries-be-shipped-by-air",
+          "q": "Can damaged or recalled lithium batteries be shipped by air?",
+          "answer": "<p>No. Under 49 CFR 173.185(f), damaged, defective or recalled lithium batteries that could overheat, catch fire or short circuit are forbidden by air. They may go by highway, rail or vessel in Packing Group I packaging, one battery per package, with absorbent, non-combustible cushioning and a mark identifying the damaged battery.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            },
+            {
+              "title": "49 CFR 173.185 (lithium cells and batteries)",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-173/subpart-E/section-173.185"
+            }
+          ],
+          "courses": [
+            "l:damaged-defective-and-recalled-lithium-battery-shipping-training"
+          ],
+          "related": [
+            "how-do-i-ship-lithium-batteries-for-recycling"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"lithium battery shipping\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-rules-apply-to-shipping-lithium-batteries-internationally",
+          "q": "What rules apply to shipping lithium batteries internationally?",
+          "answer": "<p>By air, the ICAO Technical Instructions, applied through the IATA Dangerous Goods Regulations. By sea, the IMDG Code. Under 49 CFR 171.22, U.S. shippers may use these international standards for shipments in the U.S., but must still meet conditions such as DOT training under subpart H, emergency response information and incident reporting.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 171.22",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-171/subpart-C/section-171.22"
+            },
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            }
+          ],
+          "courses": [
+            "l:lithium-battery-shipping-by-air-under-iata-dgr-training",
+            "l:lithium-battery-shipping-by-vessel-under-imdg-code-training"
+          ],
+          "related": [
+            "what-rules-apply-to-shipping-lithium-batteries-by-sea"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"shipping lithium batteries internationally\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Shipping by ground and sea",
+      "faqs": [
+        {
+          "id": "what-rules-apply-to-shipping-lithium-batteries-by-ground",
+          "q": "Are the lithium battery limits different for ground shipping?",
+          "answer": "<p>49 CFR 173.185 applies. By highway and rail, the small battery exception covers larger batteries than by air: lithium ion cells up to 60 Wh and batteries up to 300 Wh, and lithium metal cells up to 5 g and batteries up to 25 g. Larger batteries are fully regulated, with UN packaging, labels, shipping papers and trained staff.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            },
+            {
+              "title": "49 CFR 173.185 (lithium cells and batteries)",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-173/subpart-E/section-173.185"
+            }
+          ],
+          "courses": [
+            "l:lithium-battery-shipping-by-ground-training"
+          ],
+          "related": [
+            "when-is-a-lithium-battery-fully-regulated-for-shipping"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"lithium battery shipping regulations\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-rules-apply-to-shipping-lithium-batteries-by-sea",
+          "q": "What rules apply to shipping lithium batteries by sea?",
+          "answer": "<p>International sea shipments follow the IMDG Code. Within the U.S., shippers may use the IMDG Code under 49 CFR 171.22 or follow the Hazardous Materials Regulations, including 173.185. Either way, employees need DOT hazmat training under subpart H, including training on the IMDG Code if they use it.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 171.22",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-171/subpart-C/section-171.22"
+            },
+            {
+              "title": "IMO: Dangerous goods and the IMDG Code",
+              "url": "https://www.imo.org/en/OurWork/Safety/Pages/DangerousGoods-default.aspx"
+            },
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            }
+          ],
+          "courses": [
+            "l:lithium-battery-shipping-by-vessel-under-imdg-code-training",
+            "l:imdg-code-dangerous-goods-by-vessel-initial-training"
+          ],
+          "related": [
+            "who-needs-imdg-code-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"shipping lithium batteries by sea\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-do-i-ship-lithium-batteries-for-recycling",
+          "q": "How do I ship lithium batteries for recycling?",
+          "answer": "<p>By motor vehicle to a permitted storage, disposal or recycling facility, you can use the exceptions in 49 CFR 173.185(d), which waive UN 38.3 testing and UN specification packaging if a strong outer packaging is used. Batteries must still be protected against short circuits and shifting. Damaged batteries follow 173.185(f).</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            },
+            {
+              "title": "49 CFR 173.185 (lithium cells and batteries)",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-173/subpart-E/section-173.185"
+            }
+          ],
+          "courses": [
+            "l:lithium-battery-shipping-by-ground-training",
+            "l:damaged-defective-and-recalled-lithium-battery-shipping-training"
+          ],
+          "related": [
+            "can-damaged-or-recalled-lithium-batteries-be-shipped-by-air"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"lithium battery shipping\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-the-imdg-code-mandatory",
+          "q": "Is the IMDG Code mandatory?",
+          "answer": "<p>Yes, for the most part. The IMO says the IMDG Code is mandatory under SOLAS chapter VII, with mandatory status since January 1, 2004, though some parts remain recommendatory. It is amended on a two-year cycle, so shippers need to keep up with each new amendment.</p>",
+          "sources": [
+            {
+              "title": "IMO: Dangerous goods and the IMDG Code",
+              "url": "https://www.imo.org/en/OurWork/Safety/Pages/DangerousGoods-default.aspx"
+            }
+          ],
+          "courses": [
+            "l:imdg-code-dangerous-goods-by-vessel-initial-training"
+          ],
+          "related": [
+            "who-needs-imdg-code-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"imdg code classes\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "who-needs-imdg-code-training",
+          "q": "Who needs IMDG Code training?",
+          "answer": "<p>Anyone who prepares, offers, handles or carries dangerous goods for vessel shipment. In the U.S., people who ship under the IMDG Code must meet the DOT training requirements of 49 CFR 172.704 under 171.22(g), including function-specific training on the IMDG Code. Vessel operations also have modal requirements in 49 CFR Part 176.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 171.22",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-171/subpart-C/section-171.22"
+            },
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            },
+            {
+              "title": "IMO: Dangerous goods and the IMDG Code",
+              "url": "https://www.imo.org/en/OurWork/Safety/Pages/DangerousGoods-default.aspx"
+            }
+          ],
+          "courses": [
+            "l:imdg-code-dangerous-goods-by-vessel-initial-training",
+            "p:dot-hazmat-carrier-requirements-vessel"
+          ],
+          "related": [
+            "how-often-is-imdg-training-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"imdg training online\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-often-is-imdg-training-required",
+          "q": "How often is IMDG training required?",
+          "answer": "<p>For U.S. shippers, at least every three years. Shipping under the IMDG Code requires DOT subpart H training under 49 CFR 171.22(g), and 172.704(c)(2) sets recurrent training at least once every three years. Update training sooner when the Code's two-year amendments change requirements for your job.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 171.22",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-171/subpart-C/section-171.22"
+            },
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            },
+            {
+              "title": "IMO: Dangerous goods and the IMDG Code",
+              "url": "https://www.imo.org/en/OurWork/Safety/Pages/DangerousGoods-default.aspx"
+            }
+          ],
+          "courses": [
+            "l:imdg-code-dangerous-goods-by-vessel-recurrent-training"
+          ],
+          "related": [
+            "who-needs-imdg-code-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"imdg training online\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Training and compliance",
+      "faqs": [
+        {
+          "id": "how-often-is-lithium-battery-shipping-training-required",
+          "q": "How often is lithium battery shipping training required?",
+          "answer": "<p>For fully regulated shipments, DOT hazmat training is required at least every three years under 49 CFR 172.704(c)(2), and IATA dangerous goods training for air every 24 months. Train sooner when rules change, such as the 2024 changes to the lithium battery mark and watt-hour marking.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            },
+            {
+              "title": "IATA DGR recurrent course (certificate validity)",
+              "url": "https://www.iata.org/en/training/courses/dgr-preparing-recurrent/dgc024veen02/en/"
+            },
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            }
+          ],
+          "courses": [
+            "p:shipping-lithium-batteries-fully-regulated-and-excepted-cells-and-batteries-training-u-s-dot-icao-iata-imo-imdg",
+            "l:lithium-battery-shipping-by-air-under-iata-dgr-training"
+          ],
+          "related": [
+            "do-i-need-training-to-ship-fully-regulated-lithium-batteries"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"lithium battery shipping training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-should-lithium-battery-shipping-training-cover",
+          "q": "What should lithium battery shipping training cover?",
+          "answer": "<p>Classification by UN number and watt-hour or lithium content, test summaries, packaging, the lithium battery mark and Class 9 label, shipping papers, mode limits such as passenger aircraft bans and state of charge, damaged and recalled batteries, and emergency response. It should match each employee's actual functions.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            },
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            }
+          ],
+          "courses": [
+            "p:shipping-lithium-batteries-fully-regulated-and-excepted-cells-and-batteries-training-u-s-dot-icao-iata-imo-imdg",
+            "p:lithium-batteries-awareness-training"
+          ],
+          "related": [
+            "how-often-is-lithium-battery-shipping-training-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"lithium battery shipping training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-dangerous-goods-training-the-same-as-hazmat-training",
+          "q": "Is dangerous goods training the same as hazmat training?",
+          "answer": "<p>They overlap but are not the same. Dangerous goods is the international term used by ICAO, IATA and the IMDG Code. Hazmat training is required by U.S. DOT under 49 CFR 172.704. U.S. employees shipping internationally need DOT hazmat training, and international training counts toward it only as far as it covers the U.S. requirements.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Hazardous Materials Training FAQs",
+              "url": "https://www.phmsa.dot.gov/about-phmsa/hazardous-materials-training-faqs"
+            },
+            {
+              "title": "49 CFR 171.22",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-171/subpart-C/section-171.22"
+            },
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            }
+          ],
+          "courses": [
+            "p:dot-hazmat-transportation-general-awareness-training",
+            "l:iata-dangerous-goods-regulations-dgr-initial-training"
+          ],
+          "related": [
+            "does-dot-hazmat-training-cover-air-shipments"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"dangerous goods training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-dangerous-goods-awareness-training",
+          "q": "What is dangerous goods awareness training?",
+          "answer": "<p>Awareness training introduces employees to dangerous goods: what they are, how to recognize them from labels, marks and documents, and what to do if packages are damaged. It suits staff who handle or come across dangerous goods but do not prepare shipments. Under DOT, it matches the general awareness part of 49 CFR 172.704(a)(1).</p>",
+          "sources": [
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            },
+            {
+              "title": "IATA: competency-based training for DGR",
+              "url": "https://www.iata.org/en/training/pages/cbta-for-dgr/"
+            }
+          ],
+          "courses": [
+            "p:lithium-batteries-awareness-training",
+            "p:dot-hazmat-transportation-general-awareness-training"
+          ],
+          "related": [
+            "is-dangerous-goods-training-the-same-as-hazmat-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"dangerous goods awareness training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-the-penalties-for-shipping-lithium-batteries-incorrectly",
+          "q": "What are the penalties for shipping lithium batteries incorrectly?",
+          "answer": "<p>Shipping lithium batteries in violation of the Hazardous Materials Regulations can bring civil penalties per violation under 49 CFR 107.329, adjusted for inflation each year, and criminal penalties for knowing and willful violations. Training violations carry their own minimum penalty.</p>",
+          "sources": [
+            {
+              "title": "PHMSA FAQ notice: hazmat training requirements (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-03/2024-05268.pdf"
+            }
+          ],
+          "courses": [
+            "p:shipping-lithium-batteries-fully-regulated-and-excepted-cells-and-batteries-training-u-s-dot-icao-iata-imo-imdg"
+          ],
+          "related": [
+            "do-i-need-training-to-ship-fully-regulated-lithium-batteries"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"lithium battery shipping regulations\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-i-train-employees-on-lithium-battery-shipping-in-my-lms",
+          "q": "Can I train employees on lithium battery shipping in my LMS?",
+          "answer": "<p>Yes. Our lithium battery, IATA DGR and IMDG courses are SCORM 1.2 or 2004 packages for your own LMS, which records each learner's completion date and score. PHMSA accepts online training that meets 49 CFR 172.704, so add the employer certification and keep the training record it requires.</p>",
+          "sources": [
+            {
+              "title": "PHMSA FAQ notice: hazmat training requirements (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-03/2024-05268.pdf"
+            },
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            }
+          ],
+          "courses": [
+            "p:shipping-lithium-batteries-fully-regulated-and-excepted-cells-and-batteries-training-u-s-dot-icao-iata-imo-imdg",
+            "l:iata-dangerous-goods-regulations-dgr-initial-training",
+            "l:imdg-code-dangerous-goods-by-vessel-initial-training"
+          ],
+          "related": [
+            "can-iata-dgr-training-be-taken-online",
+            "how-do-i-integrate-a-scorm-package-with-my-lms"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"lithium battery shipping training\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "More lithium battery questions",
+      "faqs": [
+        {
+          "id": "are-lithium-batteries-class-9-hazardous-materials",
+          "q": "Are lithium batteries Class 9 hazardous materials?",
+          "answer": "<p>Yes. Lithium ion and lithium metal cells and batteries are Class 9 miscellaneous hazardous materials under the Hazardous Materials Regulations, shipped as UN3480, UN3481, UN3090 or UN3091. Fully regulated packages carry the Class 9 lithium battery label in 49 CFR 172.447; smaller ones may qualify for the exception in 173.185(c).</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            },
+            {
+              "title": "49 CFR 172.447 (Class 9 label)",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-E/section-172.447"
+            }
+          ],
+          "courses": [
+            "p:lithium-batteries-awareness-training"
+          ],
+          "related": [
+            "when-is-a-lithium-battery-fully-regulated-for-shipping"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"un3480 class 9\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-a-un3481-package-need-the-lithium-battery-mark",
+          "q": "Does a UN3481 package need the lithium battery mark?",
+          "answer": "<p>If it is shipped under the small cell and battery exception in 49 CFR 173.185(c), the package generally needs the lithium battery mark showing UN3481. Fully regulated UN3481 shipments under 173.185(b) carry the Class 9 lithium battery label, UN number and shipping name instead.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            },
+            {
+              "title": "49 CFR 173.185 (lithium cells and batteries)",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-173/subpart-E/section-173.185"
+            }
+          ],
+          "courses": [
+            "p:shipping-lithium-batteries-excepted-cells-and-batteries-u-s-dot-icao-iata-imo-imdg"
+          ],
+          "related": [
+            "what-does-the-lithium-battery-mark-look-like"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"un3481 lithium ion batteries contained in equipment\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-must-lithium-battery-terminals-be-protected-for-shipping",
+          "q": "How must lithium battery terminals be protected for shipping?",
+          "answer": "<p>Each cell and battery must be protected against short circuits, for example by covering terminals or placing each battery in its own non-metallic inner packaging, and secured so it cannot shift. These protections apply under both the small battery exception and the recycling exception in 49 CFR 173.185.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            },
+            {
+              "title": "49 CFR 173.185 (lithium cells and batteries)",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-173/subpart-E/section-173.185"
+            }
+          ],
+          "courses": [
+            "p:shipping-lithium-batteries-excepted-cells-and-batteries-u-s-dot-icao-iata-imo-imdg",
+            "l:lithium-battery-shipping-by-ground-training"
+          ],
+          "related": [
+            "how-much-can-a-small-lithium-battery-package-weigh"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"shipping lithium batteries\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-i-need-a-shipper-s-declaration-to-send-lithium-batteries-by-air",
+          "q": "Do I need a shipper's declaration to send lithium batteries by air?",
+          "answer": "<p>For fully regulated lithium batteries, yes: they need shipping papers under 49 CFR Part 172, Subpart C, which for air is the shipper's declaration for dangerous goods, plus emergency response information. Packages shipped under the small cell and battery exception need no shipping paper.</p>",
+          "sources": [
+            {
+              "title": "PHMSA Lithium Battery Guide for Shippers (2024)",
+              "url": "https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-11/Lithium-Battery-Guide-2024.pdf"
+            }
+          ],
+          "courses": [
+            "l:lithium-battery-shipping-by-air-under-iata-dgr-training"
+          ],
+          "related": [
+            "do-small-lithium-battery-shipments-need-shipping-papers"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"iata lithium battery shipping regulations\"",
+          "added": "2026-12-12"
+        }
+      ]
+    }
+  ]
+}
