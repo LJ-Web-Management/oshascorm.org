@@ -1210,15 +1210,16 @@ def build_simple_pages():
         "English and Spanish course versions",
     ))
     body = """<div class="contact-hero"><div class="page-width">%(crumbs)s<h1>Contact us</h1>
-<p class="lead">OSHASCORM.ORG builds OSHA, EPA and DOT safety training for your LMS. Tell us what your team needs and we will get back to you with options and a quote.</p></div></div>
+<p class="lead">OSHASCORM.ORG builds OSHA, EPA and DOT safety training for your LMS. Questions about courses, pricing, licensing or LMS setup? Send us a message and our team will get back to you.</p></div></div>
 <div class="page-width contact-layout">
   <div class="contact-info">
     <ul class="contact-cards">%(cards)s</ul>
     <div class="contact-help"><h2>How we can help</h2><ul>%(help)s</ul></div>
   </div>
-  <section class="contact-form-card" aria-labelledby="quoteTitle">
-    <h2 id="quoteTitle">Request a quote</h2>
-    <p>Tell us about your team, the courses you need and your LMS, and we will follow up with pricing and next steps.</p>
+  <section class="contact-form-card" aria-labelledby="contactFormTitle">
+    <h2 id="contactFormTitle">Send us a message</h2>
+    <p>Write your message, then add your contact details so our team can get back to you.</p>
+    <ol class="contact-steps"><li><span>1</span>Message</li><li><span>2</span>Contact info</li></ol>
     <div class="contact-tf" data-tf-live="%(tf)s"></div>
   </section>
 </div>""" % {"crumbs": breadcrumbs([("Contact us", None)]), "cards": contact_cards, "help": help_items, "tf": TF_CONTACT_LIVE}
