@@ -1600,7 +1600,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "a9269aac5230bc7f703d751e54fac3de28d75a72bceda8f63e9e59556ead3051"
+    },
+    "149": {
+      "id": 149,
+      "name": "OSHA 40 Hour HAZWOPER Training - 29 CFR 1910.120 (e)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "f8f2d01658e06cefba25fc7c724933da1bf1e2f09bc3b9872bc98dbb9f1d74b8"
+    },
+    "150": {
+      "id": 150,
+      "name": "OSHA 8 Hour HAZWOPER (q) Incident Command Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "8d264ac9efc8f9e7a0139d4f2256cd5b763c20835daeb52becd2ae27ee796429"
+    },
+    "151": {
+      "id": 151,
+      "name": "OSHA 8 Hour HAZWOPER Annual Refresher - RCRA TSD Operations Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "351bc4d6cc2728638f7967dc0908f229626d69716a218551681e451319f1561a"
+    },
+    "152": {
+      "id": 152,
+      "name": "OSHA 8 Hour HAZWOPER Refresher Training - 29 CFR 1910.120 (e)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "e346d88cf549d83429f02a6b24490bcbd5eabd1335d9bd8ca18f84eb9b9de6a1"
+    },
+    "153": {
+      "id": 153,
+      "name": "OSHA 8 Hour HAZWOPER Supervisor Refresher Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "4d05a382291eb5d8e4e1fcd2c7fd440f80f042f150dff149e15f1acbb12cd0ea"
+    },
+    "154": {
+      "id": 154,
+      "name": "OSHA 8 Hour HAZWOPER Supervisor Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "9f086fa9d37a2e15c267e315e65887c4be267cb3295aec327bffe6edd2766956"
+    },
+    "155": {
+      "id": 155,
+      "name": "OSHA 8-Hour HAZWOPER and Safe Ammonia Handling Refresher Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "d0b3ab55b5a318a08c135c52cd95b89d68ae71c01886c7293a66fba015863be9"
+    },
+    "156": {
+      "id": 156,
+      "name": "OSHA Aerial - Scissor and Boom Lift Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "5fe2687c96d4fe452514cf7f29a1056cfc51cdf31e33c9aa903f05640b52bb7d"
+    },
+    "157": {
+      "id": 157,
+      "name": "OSHA Arc Flash Safety Training (NFPA 70E 2027)",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "a7653705289616946c47e454c991d5da27a886049a3e10825c4fb019578e41e4"
+    },
+    "158": {
+      "id": 158,
+      "name": "OSHA Asbestos Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "400521612407df90380af618db5a2393fd8d559bd22afb6d638d3023ebc8651f"
     }
   },
-  "reviewed": 200
+  "reviewed": 210
 }
