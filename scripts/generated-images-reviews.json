@@ -1040,7 +1040,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "ce77a06157db737a7b9bc0217191f9571966802b1499932a254c26b5f3ea0e2c"
+    },
+    "77": {
+      "id": 77,
+      "name": "SCORM Course Licensing: Per Seat, Annual and Unlimited Explained",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "8eaae9087a4b37f059e86b34ad4f5c5adb58178f29607e11273905f3dc3252e6"
+    },
+    "78": {
+      "id": 78,
+      "name": "SCORM Course Not Completing in the LMS: A Diagnostic Guide",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "6c9252388d940bcb8584c1816c91c0ddd9958ca64edf700a1b8a5622e23bc105"
+    },
+    "79": {
+      "id": 79,
+      "name": "Why a SCORM Course Is Not Saving Progress",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "6816e9ce8893da0ac2c185deba2fd5d49687945c78bb013bb3553cdbf31d76ff"
+    },
+    "80": {
+      "id": 80,
+      "name": "How to Read a SCORM Debug Log",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "3f09dfd7eb89d1a24f71927f25363c27b843f55dde63cad6b6f347ee18087e98"
+    },
+    "81": {
+      "id": 81,
+      "name": "SCORM Course Expiration and Recertification: How to Set Them Up",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "e3d655aa1427cae548e9393c7c7b59452435c6ac9229045acda3a48f82cf2572"
+    },
+    "82": {
+      "id": 82,
+      "name": "Fix “Invalid SCORM File” and Missing Manifest Errors",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "301397142f32c3c928d6a56f934e80a993e4c00f6c708969c6851b9034cca4f4"
+    },
+    "83": {
+      "id": 83,
+      "name": "SCORM Not Working on Mobile: What to Test",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "f0c4dadbbe87ce3f5a7f56a14c9375cea5f7345154dc683aad22c15b1ac6dbf2"
+    },
+    "84": {
+      "id": 84,
+      "name": "SCORM Not Loading or Showing a Blank Screen: What to Check",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "78256ef46ad549b4151e578fec96318e0868e446d95619cae300859fe945c4bd"
+    },
+    "85": {
+      "id": 85,
+      "name": "SCORM Pop-Up Blocked: How to Restore Course Launch",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "8e1b280651fe09663af32fb7d0b293cd42f605082a087922266a64879df7b9b7"
+    },
+    "86": {
+      "id": 86,
+      "name": "What Quiz Results Can SCORM Report to an LMS?",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "5e276aec184c89b5997da03b10d301224a0380636c3b6f1d6d574b9bf8a8bdb7"
     }
   },
-  "reviewed": 130
+  "reviewed": 140
 }
