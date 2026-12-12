@@ -401,14 +401,42 @@ button,input,select,textarea{font:inherit;letter-spacing:inherit;color:inherit}
 .seat-boxes .val{display:flex;align-items:center;justify-content:center;min-height:40px;border:1px solid var(--line);border-radius:var(--radius);background:var(--grey);font-size:15px;font-weight:700;color:var(--ink)}
 .subtotal{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin:0 0 20px}
 .subtotal .lbl{font-size:18px;color:var(--ink)}
+.subtotal .lbl small{display:block;font-size:13px;color:var(--muted)}
 .subtotal .amounts{text-align:right}
 .subtotal s{font-size:16px;color:var(--text);margin-right:10px}
 .subtotal .total{font-size:18px;font-weight:600;color:var(--ink)}
 .subtotal .saved{display:block;font-size:14px;color:var(--ink);margin-top:10px;letter-spacing:-.3px}
-.buy-buttons{display:grid;grid-template-columns:1fr 1fr;gap:20px 8px;margin-bottom:15px}
+/* subscription / one-time switch */
+.plan-toggle{position:relative;display:grid;grid-template-columns:1fr 1fr;margin:18px 0 16px;padding:4px;border:0;border-radius:999px;background:#E9EDF1;box-shadow:inset 0 1px 2px rgba(0,0,0,.08)}
+.plan-toggle::before{content:"";position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:999px;background:var(--blue);box-shadow:0 2px 6px rgba(0,60,100,.3);transition:transform .25s ease}
+.plan-toggle[data-plan=once]::before{transform:translateX(100%)}
+.plan-toggle input{position:absolute;opacity:0;pointer-events:none}
+.plan-toggle label{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 10px;border-radius:999px;font-weight:700;font-size:15px;color:var(--ink);cursor:pointer;transition:color .25s;text-align:center;line-height:1.2}
+.plan-toggle input:checked+label{color:#fff}
+.plan-toggle input:focus-visible+label{outline:2px solid var(--accent);outline-offset:3px}
+.plan-badge{padding:2px 8px;border-radius:999px;background:#FFE7B8;color:#6B4500;font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase}
+.plan-perks{list-style:none;margin:0 0 18px;padding:14px 16px;display:grid;gap:8px;background:var(--sky);border:1px solid #B9DDF0;border-radius:var(--radius);font-size:15px;line-height:1.45;color:var(--ink)}
+.plan-perks li{display:flex;gap:10px;align-items:flex-start}
+.plan-perks svg{flex:none;margin-top:1px;color:var(--blue)}
+.plan-perks--once{background:var(--grey);border-color:var(--line)}
+.plan-perks li.no{color:var(--muted)}
+.plan-perks li.no svg{color:#B3261E}
+.plan-once-text{font-size:15.5px;margin:0 0 14px}
+.plan-switch{margin:12px 0 0;font-size:14.5px;text-align:center}
+.plan-switch .link-btn{font-size:14.5px;font-weight:700}
+.add-to-cart{gap:10px;min-height:52px;font-size:15.5px}
+.add-to-cart svg{width:20px;height:20px}
+.cart-added{display:flex;gap:8px;align-items:flex-start;margin:12px 0 0;padding:10px 14px;border-radius:var(--radius);background:#E7F5EC;border:1px solid #B5DFC4;font-size:14.5px;color:#14532D}
+.cart-added svg{flex:none;margin-top:2px;color:#15803D}
+.cart-added a{color:#14532D;font-weight:700}
+.cart-added.pop{animation:cartpop .35s ease}
+@keyframes cartpop{0%{transform:scale(.97);opacity:.4}100%{transform:none;opacity:1}}
+.customize{margin:22px 0 16px;padding-top:18px;border-top:1px solid var(--line)}
+.customize .tf-btn{display:flex;align-items:center;justify-content:center;gap:10px}
+.customize .small{margin:8px 0 0;text-align:center;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){.plan-toggle::before,.cart-added.pop{transition:none;animation:none}}
 .tf-btn{min-height:48px;background:#fff;color:var(--ink);border:2px solid var(--ink);border-radius:var(--radius);font-weight:700;font-size:15px;line-height:1.2;padding:0 6px;cursor:pointer;transition:.2s;letter-spacing:.5px}
 .tf-btn:hover{background:var(--ink);color:#fff}
-.buy-now{font-size:15px;text-transform:uppercase}
 .less-seats{text-align:center;margin:0 0 20px}
 .less-seats a{color:var(--blue);font-weight:700;text-decoration:none}
 .less-seats strong{color:var(--ink)}
@@ -627,7 +655,8 @@ button,input,select,textarea{font:inherit;letter-spacing:inherit;color:inherit}
   .cta-inner{flex-direction:column;padding-top:40px}
   .cta-text h2{font-size:28px}
   .faq .faq-body ol{column-count:1}
-  .buy-buttons{grid-template-columns:1fr}
+  .plan-toggle label{font-size:14px;padding:0 6px}
+  .plan-badge{display:none}
   .field-row,.field-row.three{grid-template-columns:1fr}
   .key-details li{grid-template-columns:18px 1fr;row-gap:0}
   .key-details li .kd-text{grid-column:2}

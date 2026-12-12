@@ -71,6 +71,7 @@ SOCIAL = [
 # team" form, also embedded on the contact page, and the bundle / one-time purchase form.
 TF_QUOTE = "LH12ugbu"
 TF_BUNDLE = "iE0yB15i"
+CLARITY_ID = "zrqr4lih92"  # Microsoft Clarity project
 TYPEFORM_JS = "https://embed.typeform.com/next/embed.js"
 GENERATED = ["assets", "products", "collections", "pages", "policies", "blogs", "downloads", "cart", "checkout", "search"]
 
@@ -479,6 +480,13 @@ def page(path, title, description, body, scripts=("site.js",), jsonld=None, imag
 <link rel="preload" href="/fonts/assistant-latin.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="theme-color" content="#02458b">
 <link rel="stylesheet" href="%(css)s">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "%(clarity)s");
+</script>
 %(ld)s</head>
 <body>
 %(header)s
@@ -496,7 +504,7 @@ def page(path, title, description, body, scripts=("site.js",), jsonld=None, imag
         "ogtype": esc(og_type),
         "robots": '<meta name="robots" content="noindex">\n' if noindex or PREVIEW else "",
         "ogimg": '<meta property="og:image" content="%s">\n' % og_img if og_img else "",
-        "css": ASSET_URLS["site.css"], "ld": ld, "header": header(active), "footer": footer(), "body": body,
+        "css": ASSET_URLS["site.css"], "clarity": CLARITY_ID, "ld": ld, "header": header(active), "footer": footer(), "body": body,
         "config": ASSET_URLS["config.js"], "cart": ASSET_URLS["cart.js"], "js": js,
     }
     out = out_file(path)
@@ -630,23 +638,46 @@ def buy_box(key, title, tiers, duration, langs, lms_link=None, dec=True):
         lms_link, t0[0])) if lms_link else ""
     return """<div class="facts">%(dur)s%(langs)s</div>
 <div class="picker" data-picker data-key="%(key)s" data-title="%(title)s" data-tiers="%(data)s">
-  <div class="picker-label"><strong>Select Training Seats (Per year):</strong><small>Drag the slider to select the number of employees you want to train annually</small></div>
-  <div class="picker-slider"><input type="range" class="seat-slider" min="1" max="%(n)d" value="1" step="1" aria-label="Number of training seats" data-range>
-    <a href="#" class="need-more" %(tf_quote)s>need more?</a></div>
-  <div class="seat-boxes">
-    <div><span class="lbl">Seats</span><span class="val" data-seats>%(seats)d</span></div>
-    <div><span class="lbl">Cost per Seat</span><span class="val"><span data-per>$%(per)s</span>/Seat</span></div>
+  <fieldset class="plan-toggle" data-plan-toggle data-plan="sub">
+    <legend class="visually-hidden">Purchase type</legend>
+    <input type="radio" name="plan-%(key)s" id="plan-sub-%(key)s" value="sub" checked><label for="plan-sub-%(key)s">Subscription <span class="plan-badge">Best value</span></label>
+    <input type="radio" name="plan-%(key)s" id="plan-once-%(key)s" value="once"><label for="plan-once-%(key)s">One-time purchase</label>
+  </fieldset>
+  <div class="plan-panel" data-plan-panel="sub">
+    <ul class="plan-perks" aria-label="Included with a subscription">
+      <li>%(check)s<span><strong>Always up to date:</strong> when OSHA, DOT or EPA rules change, you get the revised SCORM package</span></li>
+      <li>%(check)s<span><strong>Updates included</strong> for your whole 12-month term, at no extra cost</span></li>
+      <li>%(check)s<span><strong>LMS upload support</strong> from our team if a package won&rsquo;t load or track</span></li>
+      <li>%(check)s<span><strong>Add seats any time</strong>, with bulk pricing from 2 learners</span></li>
+    </ul>
+    <div class="picker-label"><strong>Select training seats (per year):</strong><small>Drag the slider to choose how many employees you will train each year</small></div>
+    <div class="picker-slider"><input type="range" class="seat-slider" min="1" max="%(n)d" value="1" step="1" aria-label="Number of training seats" data-range>
+      <a href="#" class="need-more" %(tf_quote)s>need more?</a></div>
+    <div class="seat-boxes">
+      <div><span class="lbl">Seats</span><span class="val" data-seats>%(seats)d</span></div>
+      <div><span class="lbl">Cost per seat</span><span class="val"><span data-per>$%(per)s</span>/seat</span></div>
+    </div>
+    <div class="subtotal" role="status">
+      <span class="lbl">Subtotal <small>per year</small></span>
+      <div class="amounts"><s data-reg%(reg_hide)s>$%(reg)s USD</s><span class="total" data-total>$%(total)s USD</span>
+        <span class="saved" data-save-row%(save_hide)s>You save <strong data-save>$%(save)s</strong> <em>over minimum seat pricing</em></span></div>
+    </div>
+    <button type="button" class="button btn-block add-to-cart" data-add-to-cart>%(cart_icon)s<span>Add to cart</span></button>
+    <p class="cart-added" role="status" data-added hidden>%(check)s<span>Added to your cart. <a href="/cart">View cart</a> or <a href="/checkout">check out now</a></span></p>
   </div>
-  <div class="subtotal" role="status">
-    <span class="lbl">Subtotal:</span>
-    <div class="amounts"><s data-reg%(reg_hide)s>$%(reg)s USD</s><span class="total" data-total>$%(total)s USD</span>
-      <span class="saved" data-save-row%(save_hide)s>You save <strong data-save>$%(save)s</strong> <em>over minimum seat pricing</em></span></div>
+  <div class="plan-panel" data-plan-panel="once" hidden>
+    <p class="plan-once-text">Buy the current version of this course outright, with no yearly renewal. One-time packages are priced on request, so tell us your seat count and LMS and we&rsquo;ll send a quote.</p>
+    <ul class="plan-perks plan-perks--once">
+      <li>%(check)s<span>Keep the current version with no renewal</span></li>
+      <li class="no">%(cross)s<span>No content updates when regulations change</span></li>
+      <li class="no">%(cross)s<span>New versions are bought separately</span></li>
+    </ul>
+    <button type="button" class="button btn-block" %(tf_bundle)s>Request one-time pricing</button>
+    <p class="plan-switch">Want updates included? <button type="button" class="link-btn" data-plan-go="sub">Switch to subscription</button></p>
   </div>
-  <div class="buy-buttons">
-    <button type="button" class="tf-btn" %(tf_quote)s>Tailor for My team</button>
-    <button type="button" class="button buy-now" data-buy-now>Buy Now</button>
-    <button type="button" class="tf-btn" %(tf_bundle1)s>Buy Multiple Courses</button>
-    <button type="button" class="tf-btn" %(tf_bundle2)s>A One-time Purchase</button>
+  <div class="customize">
+    <button type="button" class="tf-btn btn-block" %(tf_quote)s>%(edit_icon)s<span>Customize this course for my team</span></button>
+    <p class="small">Add your logo and branding, company policies or site-specific procedures. We&rsquo;ll reply with a quote.</p>
   </div>
   %(less)s
   <p class="sample">To ensure compatibility, feel free to <a href="%(sample)s" target="_blank" rel="noopener">download our free sample SCORM 1.2 package</a> and test it within your own LMS.</p>
@@ -654,7 +685,11 @@ def buy_box(key, title, tiers, duration, langs, lms_link=None, dec=True):
         "dur": ('<div class="duration">Course Duration: %s %s</div>' % (icon("clock", 20), hours_dec(duration) if dec else hours_label(duration))) if duration is not None else "",
         "langs": langs_html(langs), "key": key, "title": esc(title), "data": esc(json.dumps(tiers)), "n": len(tiers),
         "tf_quote": tf_attrs(TF_QUOTE, "Industrial Certified Training, LLC"),
-        "tf_bundle1": tf_attrs(TF_BUNDLE, "Bundle/one time SCORM", hidden=False), "tf_bundle2": tf_attrs(TF_BUNDLE, "Bundle/one time SCORM", hidden=False),
+        "tf_bundle": tf_attrs(TF_BUNDLE, "Bundle/one time SCORM", hidden=False),
+        "check": '<svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L19 7"/></svg>',
+        "cross": '<svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+        "cart_icon": icon("cart", 20),
+        "edit_icon": '<svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>',
         "seats": t0[0], "per": money(per_seat(t0)), "reg": money(t0[2]), "total": money(t0[1]), "save": money(save),
         "reg_hide": "" if save > 0 else " hidden", "save_hide": "" if save > 0 else " hidden", "less": less, "sample": SAMPLE_SCORM_URL,
     }

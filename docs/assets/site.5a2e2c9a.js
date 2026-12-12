@@ -126,9 +126,32 @@ document.addEventListener('DOMContentLoaded', function () {
     var want = Number(new URLSearchParams(location.search).get('seats'));
     var start = tiers.findIndex(function (t) { return t[0] === want; });
     show(start >= 0 ? start : 0);
-    $('[data-buy-now]', box).addEventListener('click', function () {
+    var addBtn = $('[data-add-to-cart]', box), added = $('[data-added]', box);
+    var markInCart = function () {
+      var line = Cart.lines().filter(function (l) { return l.key === key; })[0];
+      var same = line && line.seats === tiers[current][0];
+      $('span', addBtn).textContent = !line ? 'Add to cart' : same ? 'In your cart' : 'Update cart (' + tiers[current][0] + ' seats)';
+      added.hidden = !line;
+    };
+    range.addEventListener('input', markInCart);
+    addBtn.addEventListener('click', function () {
       Cart.add(key, tiers[current][0]);
-      location.href = B + '/checkout';
+      markInCart();
+      added.classList.toggle('pop', false); void added.offsetWidth; added.classList.toggle('pop', true);
+    });
+    Cart.onChange(markInCart);
+    markInCart();
+
+    // Subscription / one-time switch
+    var toggle = $('[data-plan-toggle]', box);
+    var setPlan = function (plan) {
+      toggle.setAttribute('data-plan', plan);
+      $$('input', toggle).forEach(function (r) { r.checked = r.value === plan; });
+      $$('[data-plan-panel]', box).forEach(function (p) { p.hidden = p.getAttribute('data-plan-panel') !== plan; });
+    };
+    $$('input', toggle).forEach(function (r) { r.addEventListener('change', function () { if (r.checked) setPlan(r.value); }); });
+    $$('[data-plan-go]', box).forEach(function (b) {
+      b.addEventListener('click', function () { setPlan(b.getAttribute('data-plan-go')); $('input:checked', toggle).focus(); });
     });
   });
 
