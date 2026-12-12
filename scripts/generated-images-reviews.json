@@ -1840,7 +1840,87 @@
       "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
       "location": "repository",
       "sha256": "961988ce30f21a70b9ffc4a51c47893680929f6ebc217f92b641649e43466065"
+    },
+    "179": {
+      "id": 179,
+      "name": "OSHA Hand and Power Tools Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "b08ce1882c41d35b3bf91eeab27f3f105a03b7b6e7cadfa10bd23e5e6750ee5f"
+    },
+    "180": {
+      "id": 180,
+      "name": "OSHA HAZWOPER and RCRA Hazardous Waste Management Technician Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "f0c0627bc2205c44d27e3cb0c7c1b09672a8c8d1329e834513247d66d6893ead"
+    },
+    "181": {
+      "id": 181,
+      "name": "OSHA Hexavalent Chromium Awareness Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "eec8ffd5c0aa568421fa0d74e138bc9580a28792ac49a9a356685a3cd246c558"
+    },
+    "182": {
+      "id": 182,
+      "name": "OSHA Hexavalent Chromium Safety and Remediation Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "afc73e8fe8c2ba8ef94e1aafe8eefe4bf28419e89e96147d2d51431625d3a8f5"
+    },
+    "183": {
+      "id": 183,
+      "name": "OSHA Hydrogen Sulfide (H2S) Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "efa8eca813a42b0fd0b06ce58ff9b29770e33e78c01c6ac0848f3b54d7139b6e"
+    },
+    "184": {
+      "id": 184,
+      "name": "OSHA Incident Investigation Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "5c0d453c1562e2b3a5dd2b260fe7e6fce6dc27f0dda7cb4c50c2a1764c63818c"
+    },
+    "185": {
+      "id": 185,
+      "name": "OSHA Job Hazard Analysis Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "906ae08137920d590c3ce98f8a4df430ab2112c32204f392c6e9450f79afe369"
+    },
+    "186": {
+      "id": 186,
+      "name": "OSHA Ladder and Stairway Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "2e63689fc7c92f6a7f18b5680df3bc4870c102e0b62207502f0e319e557aa5b0"
+    },
+    "187": {
+      "id": 187,
+      "name": "OSHA Lead Awareness Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "190b23a0d2315b147e7cbedcd303ca12c9f3be6ba20ef4c2055dcc51f06e3f70"
+    },
+    "188": {
+      "id": 188,
+      "name": "OSHA Lockout Tagout Safety Training (NFPA 70E 2027)",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "d5984d9fafe26259e5801d7eaad729cd3fc27efa9e77c03f57c9765d456ffe6b"
     }
   },
-  "reviewed": 230
+  "reviewed": 240
 }
