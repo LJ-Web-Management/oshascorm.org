@@ -45,6 +45,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
   // ---------------------------------------------------------------- order summary
   var order = null;
+  var planLabel = function (r) { return r.plan === 'once' ? 'One-time purchase' : 'Subscription (12 months, updates included)'; };
   var summarize = function () {
     var rows = Cart.detailed();
     var total = 0, regular = 0;
@@ -62,7 +63,7 @@ document.addEventListener('DOMContentLoaded', function () {
       box.innerHTML = '<p>Your cart is empty. <a href="' + B + '/collections/all">Browse courses</a></p>';
     } else {
       box.innerHTML = order.rows.map(function (r) {
-        return '<div class="co-line"><div><strong>' + esc(r.item.t) + '</strong><span class="muted small">' + r.tier.seats + ' seats × ' + money(r.tier.perSeat) + ' / seat / year</span></div><span>' + money(r.tier.total) + '</span></div>';
+        return '<div class="co-line"><div><strong>' + esc(r.item.t) + '</strong><span class="muted small">' + planLabel(r) + ' · ' + r.tier.seats + ' seats × ' + money(r.tier.perSeat) + (r.plan === 'once' ? ' / seat' : ' / seat / year') + '</span></div><span>' + money(r.tier.total) + '</span></div>';
       }).join('');
     }
     document.querySelector('[data-co-regular]').textContent = money(order.regular);
@@ -126,12 +127,12 @@ document.addEventListener('DOMContentLoaded', function () {
   var orderText = function (b, extra) {
     var lines = ['SCORM package order from oshascorm.org', ''];
     order.rows.forEach(function (r, i) {
-      lines.push((i + 1) + '. ' + r.item.t);
+      lines.push((i + 1) + '. ' + r.item.t + ' [' + planLabel(r) + ']');
       lines.push('   ' + r.tier.seats + ' seats x ' + money(r.tier.perSeat) + ' = ' + money(r.tier.total) +
         (r.item.m ? ' | LMS course id ' + r.item.m : '') + (r.item.s ? ' | SKU ' + r.item.s : ''));
       lines.push('   https://oshascorm.org' + r.item.u);
     });
-    lines.push('', 'Total: ' + money(order.total) + ' USD (seat licenses per learner, per year)', '',
+    lines.push('', 'Total: ' + money(order.total) + ' USD (seat licenses per learner)', '',
       'SCORM version: ' + b.scormVersion, 'LMS: ' + (b.lms || '-'), '',
       'Name: ' + b.first + ' ' + b.last, 'Company: ' + b.company, 'Email: ' + b.email, 'Phone: ' + b.phone);
     if (b.notes) lines.push('', 'Notes: ' + b.notes);
@@ -177,6 +178,11 @@ document.addEventListener('DOMContentLoaded', function () {
     try { return JSON.stringify(data); } catch (e) { return 'The order could not be created.'; }
   };
 
+  // Purchase type for each course, first in order_notes so the team sees it whatever the API keeps.
+  var purchaseNote = function () {
+    return order.rows.map(function (r) { return (r.plan === 'once' ? 'ONE-TIME PURCHASE: ' : 'SUBSCRIPTION (12 months): ') + r.item.t + ' x' + r.tier.seats; }).join('\n');
+  };
+
   var payByCard = async function (b) {
     var api = (cfg.apiBaseUrl || 'https://hazwoper-osha.com/api').replace(/\/$/, '');
     var name = b.first + ' ' + b.last;
@@ -219,7 +225,7 @@ document.addEventListener('DOMContentLoaded', function () {
       delivery_format: 'scorm',
       scorm_version: b.scormVersion,
       lms_platform: b.lms,
-      order_notes: b.notes,
+      order_notes: purchaseNote() + (b.notes ? '\n' + b.notes : ''),
       currency: 'usd',
       expected_total: order.total,
       billing_first_name: b.first, billing_last_name: b.last, billing_name: name,
@@ -238,6 +244,8 @@ document.addEventListener('DOMContentLoaded', function () {
           sku: r.item.s,
           delivery_format: 'scorm',
           scorm_version: b.scormVersion,
+          purchase_type: r.plan === 'once' ? 'one_time' : 'subscription',
+          license_term: r.plan === 'once' ? 'perpetual' : '12_months',
           users: [{ first_name: b.first, last_name: b.last, email: b.email, user_name: '' }]
         };
       })

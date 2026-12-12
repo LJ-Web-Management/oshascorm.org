@@ -76,6 +76,12 @@ packages (`scripts/assets/checkout.js`):
    buyer can send the order as a request instead (the email notes the LMS order id and the amount
    the API asked for).
 
+Each course's buy box has a Subscription / One-time purchase switch. Both go through the same
+cart and card checkout at the same LMS price (`add_order` charges the LMS price whatever the plan).
+The cart stores the plan per course; `add_order` gets `purchase_type` (`subscription` or
+`one_time`) and `license_term` (`12_months` or `perpetual`) per course, and `order_notes` starts with
+one line per course naming its purchase type, so the team sees it even if the API drops the fields.
+
 `checkoutMode` in `scripts/assets/config.js` picks the mode:
 
 - `'request'`: checkout writes the full order (courses, seat tiers, prices,
