@@ -308,6 +308,7 @@ OUTLINE = {
     "cart": '<path d="M5 8h14l-1.2 13H6.2L5 8z"/><path d="M9 10V6.5a3 3 0 0 1 6 0V10"/>',
     "clock": '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/>',
     "check": '<path d="m5 12.5 4.5 4.5L19 7.5"/>',
+    "pin": '<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
     "caret": '<path d="m3 1.5 7 7 7-7"/>',
     "arrow": '<path d="M4 12h15M13 6l6 6-6 6"/>',
     "prev": '<path d="m15 18-6-6 6-6"/>',
@@ -1194,12 +1195,35 @@ def build_simple_pages():
         pg = pages[handle]
         body = '<div class="page-width page-body"><h1 class="page-title">%s</h1><div class="rte">%s</div></div>' % (esc(pg["title"]), fix_links(pg["html"]))
         page("/pages/%s" % handle, pg["title"], plain(pg["html"], 160), body)
-    pg = pages["contact"]
-    body = """<div class="page-width page-body"><h1 class="page-title">Contact US</h1><div class="rte">%s</div>
-<div class="contact-form" style="max-width:none"><div data-tf-live="%s"></div></div></div>""" % (
-        fix_links(pg["html"]), TF_CONTACT_LIVE)
+    contact_cards = "".join(
+        '<li class="contact-card">%s<div><h3>%s</h3>%s<p>%s</p></div></li>' % (icon(ic, 22), label, value, note)
+        for ic, label, value, note in (
+            ("phone", "Call us", '<a href="tel:%s">%s</a>' % (PHONE_TEL, PHONE), "Mon&ndash;Fri, 7:00 AM&ndash;5:00 PM CST"),
+            ("mail", "Email us", '<a href="mailto:%s">%s</a>' % (EMAIL, EMAIL), "Quotes, licensing and LMS support"),
+            ("pin", "Headquarters", "<strong>Los Angeles, CA</strong>", "Serving employers across the US"),
+        ))
+    help_items = "".join("<li>%s%s</li>" % (icon("check", 16), t) for t in (
+        "Seat quotes and volume pricing",
+        "White-label and custom-branded SCORM packages",
+        "LMS setup and SCORM 1.2 / 2004 troubleshooting",
+        "Online, classroom and virtual instructor-led training",
+        "English and Spanish course versions",
+    ))
+    body = """<div class="contact-hero"><div class="page-width">%(crumbs)s<h1>Contact us</h1>
+<p class="lead">OSHASCORM.ORG builds OSHA, EPA and DOT safety training for your LMS. Tell us what your team needs and we will get back to you with options and a quote.</p></div></div>
+<div class="page-width contact-layout">
+  <div class="contact-info">
+    <ul class="contact-cards">%(cards)s</ul>
+    <div class="contact-help"><h2>How we can help</h2><ul>%(help)s</ul></div>
+  </div>
+  <section class="contact-form-card" aria-labelledby="quoteTitle">
+    <h2 id="quoteTitle">Request a quote</h2>
+    <p>Tell us about your team, the courses you need and your LMS, and we will follow up with pricing and next steps.</p>
+    <div class="contact-tf" data-tf-live="%(tf)s"></div>
+  </section>
+</div>""" % {"crumbs": breadcrumbs([("Contact us", None)]), "cards": contact_cards, "help": help_items, "tf": TF_CONTACT_LIVE}
     page("/pages/contact", "Contact Us", "Contact OSHASCORM.org about SCORM safety training packages, quotes, white-label licensing and LMS support. Call %s or email %s." % (PHONE, EMAIL),
-         body, typeform=True)
+         body, typeform=True, jsonld=[breadcrumb_ld([("Contact us", None)])])
     groups = CAT.get("faq_groups") or []
     faq_body = "".join('<h2>%s</h2><div class="faq">%s</div>' % (esc(g["heading"]), faq_items(g["items"])) for g in groups)
     all_items = [it for g in groups for it in g["items"]]
