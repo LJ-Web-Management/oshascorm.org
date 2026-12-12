@@ -390,7 +390,7 @@ def footer():
     return """<footer class="site-footer">
 <div class="page-width footer-top">
   <div class="footer-brand">
-    <p class="footer-name">OSHASCORM.ORG</p>
+    <a class="footer-logo" href="/"><img src="/images/logo-footer.webp" alt="OSHASCORM.org" width="220" height="35" loading="lazy"></a>
     <p>SCORM 1.2 and 2004 safety training packages for corporate LMS platforms.</p>
     <p><a href="tel:%(tel)s">%(phone)s</a> &middot; <a href="mailto:%(email)s">%(email)s</a></p>
     <a class="contact-link" href="/pages/contact">Contact us &rarr;</a>
