@@ -74,6 +74,7 @@ TF_QUOTE = "LH12ugbu"
 TF_BUNDLE = "iE0yB15i"
 CLARITY_ID = "zrqr4lih92"  # Microsoft Clarity project
 TYPEFORM_JS = "https://embed.typeform.com/next/embed.js"
+TF_CONTACT_LIVE = "01M9MGTWGTCH805JS0CP8V3S2A"  # contact page form (Typeform live embed)
 GENERATED = ["assets", "products", "collections", "pages", "policies", "blogs", "downloads", "cart", "checkout", "search"]
 
 with open(os.path.join(HERE, "catalog.json"), encoding="utf-8") as f:
@@ -1195,8 +1196,8 @@ def build_simple_pages():
         page("/pages/%s" % handle, pg["title"], plain(pg["html"], 160), body)
     pg = pages["contact"]
     body = """<div class="page-width page-body"><h1 class="page-title">Contact US</h1><div class="rte">%s</div>
-<div class="contact-form" style="max-width:none"><div data-tf-widget="%s" data-tf-opacity="100" data-tf-iframe-props="title=Industrial Certified Training, LLC" data-tf-transitive-search-params data-tf-medium="snippet" data-tf-hidden="utm_source=OSHASCORM" style="width:100%%;height:600px;"></div></div></div>""" % (
-        fix_links(pg["html"]), TF_QUOTE)
+<div class="contact-form" style="max-width:none"><div data-tf-live="%s"></div></div></div>""" % (
+        fix_links(pg["html"]), TF_CONTACT_LIVE)
     page("/pages/contact", "Contact Us", "Contact OSHASCORM.org about SCORM safety training packages, quotes, white-label licensing and LMS support. Call %s or email %s." % (PHONE, EMAIL),
          body, typeform=True)
     groups = CAT.get("faq_groups") or []
