@@ -1299,50 +1299,65 @@ def build_cart_checkout_search():
 </div>""" % LOGIN_URL
     page("/cart", "Your Shopping Cart", "Your SCORM course cart.", body, scripts=("catalog.js", "site.js"), noindex=True)
 
+    lock = '<svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>'
+    tick = '<svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L19 7"/></svg>'
+    cards = "".join('<li>%s</li>' % svg for svg in PAYMENT_ICONS.values())
     body = """<div class="page-width checkout-page">
-<header class="checkout-header"><h1>Checkout</h1><p class="muted" id="modeNote"></p></header>
+<header class="checkout-header">
+  <h1>Checkout</h1>
+  <p class="co-secure">%(lock)s<span>Secure checkout</span></p>
+  <p class="muted" id="modeNote"></p>
+</header>
 <form id="checkoutForm" class="checkout" novalidate>
   <div class="checkout-main">
-    <section class="co-section"><h2>Contact</h2>
+    <section class="co-section co-card"><h2><span class="co-step" aria-hidden="true">1</span>Contact</h2>
       <div class="field-row"><label>First name<input id="firstName" autocomplete="given-name" required></label><label>Last name<input id="lastName" autocomplete="family-name" required></label></div>
       <div class="field-row"><label>Work email<input id="email" type="email" autocomplete="email" required></label><label>Phone<input id="phone" type="tel" autocomplete="tel" required></label></div>
       <label>Company / organization<input id="company" autocomplete="organization" required></label>
     </section>
-    <section class="co-section"><h2>SCORM delivery</h2>
+    <section class="co-section co-card"><h2><span class="co-step" aria-hidden="true">2</span>SCORM delivery</h2>
       <p class="muted small">Your package is built for the SCORM version your LMS uses, and the download link goes to the email above.</p>
-      <fieldset class="radio-row"><legend>SCORM version</legend>
-        <label><input type="radio" name="scormVersion" value="SCORM 1.2" checked> SCORM 1.2</label>
-        <label><input type="radio" name="scormVersion" value="SCORM 2004 (4th Edition)"> SCORM 2004 (4th Edition)</label>
-        <label><input type="radio" name="scormVersion" value="Not sure"> Not sure &ndash; help me choose</label>
+      <fieldset class="co-options"><legend>SCORM version</legend>
+        <label class="co-option"><input type="radio" name="scormVersion" value="SCORM 1.2" checked><span><strong>SCORM 1.2</strong><small>Works with almost every LMS</small></span></label>
+        <label class="co-option"><input type="radio" name="scormVersion" value="SCORM 2004 (4th Edition)"><span><strong>SCORM 2004</strong><small>4th Edition, richer tracking</small></span></label>
+        <label class="co-option"><input type="radio" name="scormVersion" value="Not sure"><span><strong>Not sure</strong><small>We&rsquo;ll help you choose</small></span></label>
       </fieldset>
-      <label>Your LMS (optional)<input id="lmsPlatform" placeholder="e.g. Moodle, TalentLMS, Cornerstone, Docebo"></label>
-      <label>Notes for our team (optional)<textarea id="orderNotes" rows="3" placeholder="Purchase order number, white-label request, delivery contact, etc."></textarea></label>
+      <label><span>Your LMS <span class="optional">(optional)</span></span><input id="lmsPlatform" placeholder="e.g. Moodle, TalentLMS, Cornerstone, Docebo"></label>
+      <label><span>Notes for our team <span class="optional">(optional)</span></span><textarea id="orderNotes" rows="3" placeholder="Purchase order number, white-label request, delivery contact, etc."></textarea></label>
     </section>
-    <section class="co-section" id="billingSection" hidden><h2>Billing address</h2>
+    <section class="co-section co-card" id="billingSection" hidden><h2><span class="co-step" aria-hidden="true">3</span>Billing address</h2>
       <label>Address<input id="address1" autocomplete="address-line1"></label>
-      <label>Apartment, suite, etc. (optional)<input id="address2" autocomplete="address-line2"></label>
+      <label><span>Apartment, suite, etc. <span class="optional">(optional)</span></span><input id="address2" autocomplete="address-line2"></label>
       <div class="field-row three"><label>City<input id="city" autocomplete="address-level2"></label><label>State<input id="state" autocomplete="address-level1"></label><label>ZIP<input id="zip" autocomplete="postal-code"></label></div>
       <label>Country<select id="country" autocomplete="country"><option value="US">United States</option><option value="CA">Canada</option><option value="MX">Mexico</option><option value="GB">United Kingdom</option><option value="AU">Australia</option><option value="OTHER">Other</option></select></label>
     </section>
-    <section class="co-section" id="paymentSection" hidden><h2>Payment</h2>
+    <section class="co-section co-card" id="paymentSection" hidden><h2><span class="co-step" aria-hidden="true">4</span>Payment</h2>
+      <ul class="co-cards" aria-label="Accepted cards">%(cards)s</ul>
       <div id="card-element" class="card-element"></div>
-      <p class="muted small">Card details go straight to Stripe and never touch this site.</p>
+      <p class="co-secure small">%(lock)s<span>Card details go straight to Stripe over an encrypted connection and never touch this site.</span></p>
     </section>
     <div class="alert" id="checkoutError" role="alert" hidden></div>
-    <button type="submit" class="button btn-block btn-lg" id="submitBtn"><span class="btn-text">Send order request</span><span class="btn-spinner" hidden>Working&hellip;</span></button>
-    <p class="muted small" id="submitNote"></p>
+    <button type="submit" class="button btn-block btn-lg co-submit" id="submitBtn">%(lock)s<span class="btn-text">Send order request</span><span class="btn-spinner" hidden>Working&hellip;</span></button>
+    <p class="muted small co-submit-note" id="submitNote"></p>
   </div>
-  <aside class="checkout-summary">
+  <aside class="checkout-summary" aria-label="Order summary">
     <h2>Order summary <a href="/cart">Edit cart</a></h2>
-    <div data-co-lines></div>
-    <p class="row"><span>Regular price</span><s data-co-regular></s></p>
-    <p class="row" data-co-save-row hidden><span>Seat-tier savings</span><strong data-co-save></strong></p>
-    <p class="row total"><span>Total (USD)</span><strong data-co-total></strong></p>
+    <div class="co-lines" data-co-lines></div>
+    <div class="co-totals">
+      <p class="row"><span>Regular price</span><s data-co-regular></s></p>
+      <p class="row co-save" data-co-save-row hidden><span>Seat-tier savings</span><strong data-co-save></strong></p>
+      <p class="row total"><span>Total <small>USD</small></span><strong data-co-total></strong></p>
+    </div>
+    <ul class="co-trust">
+      <li>%(tick)s<span>SCORM package emailed within 24 hours</span></li>
+      <li>%(tick)s<span>IACET accredited courses</span></li>
+      <li>%(tick)s<span>30-day money-back guarantee</span></li>
+    </ul>
     <p class="muted small">Subscriptions are per learner, per year; one-time purchases have no renewal. Sales tax, if any, is added on the invoice.</p>
   </aside>
 </form>
 <section class="done" id="doneView" hidden tabindex="-1"></section>
-</div>"""
+</div>""" % {"lock": lock, "tick": tick, "cards": cards}
     page("/checkout", "Checkout", "Complete your SCORM package order.", body, scripts=("catalog.js", "site.js", "checkout.js"), noindex=True)
 
     body = """<div class="page-width search-page"><h1>Search results</h1>

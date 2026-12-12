@@ -63,7 +63,12 @@ document.addEventListener('DOMContentLoaded', function () {
       box.innerHTML = '<p>Your cart is empty. <a href="' + B + '/collections/all">Browse courses</a></p>';
     } else {
       box.innerHTML = order.rows.map(function (r) {
-        return '<div class="co-line"><div><strong>' + esc(r.item.t) + '</strong><span class="muted small">' + planLabel(r) + ' · ' + r.tier.seats + ' seats × ' + money(r.tier.perSeat) + (r.plan === 'once' ? ' / seat' : ' / seat / year') + '</span></div><span>' + money(r.tier.total) + '</span></div>';
+        return '<div class="co-line">' +
+          '<span class="co-thumb"><img src="' + B + (r.item.i || '/images/placeholder.svg') + '" alt="" width="72" height="48" loading="lazy"><span class="co-qty" aria-hidden="true">' + r.tier.seats + '</span></span>' +
+          '<div class="co-info"><strong>' + esc(r.item.t) + '</strong>' +
+          '<span class="co-badge' + (r.plan === 'once' ? ' co-badge--once' : '') + '">' + (r.plan === 'once' ? 'One-time purchase' : 'Subscription · 12 months') + '</span>' +
+          '<span class="co-meta">' + r.tier.seats + ' seats × ' + money(r.tier.perSeat) + (r.plan === 'once' ? ' / seat' : ' / seat / year') + '</span></div>' +
+          '<span class="co-price">' + (r.tier.regular > r.tier.total ? '<s>' + money(r.tier.regular) + '</s>' : '') + money(r.tier.total) + '</span></div>';
       }).join('');
     }
     document.querySelector('[data-co-regular]').textContent = money(order.regular);
