@@ -1218,7 +1218,7 @@ def build_simple_pages():
   <section class="contact-form-card" aria-labelledby="quoteTitle">
     <h2 id="quoteTitle">Request a quote</h2>
     <p>Answer a few questions about your team, courses and LMS, and we will follow up with pricing and next steps.</p>
-    <div data-tf-widget="%(tf)s" data-tf-opacity="100" data-tf-iframe-props="title=Industrial Certified Training, LLC" data-tf-transitive-search-params data-tf-medium="snippet" data-tf-hidden="utm_source=OSHASCORM" style="width:100%%;height:600px;"></div>
+    <div data-tf-widget="%(tf)s" data-tf-opacity="100" data-tf-iframe-props="title=Industrial Certified Training, LLC" data-tf-transitive-search-params data-tf-medium="snippet" data-tf-hidden="utm_source=OSHASCORM" style="width:100%%;height:820px;"></div>
   </section>
 </div>""" % {"crumbs": breadcrumbs([("Contact us", None)]), "cards": contact_cards, "help": help_items, "tf": TF_QUOTE}
     page("/pages/contact", "Contact Us", "Contact OSHASCORM.org about SCORM safety training packages, quotes, white-label licensing and LMS support. Call %s or email %s." % (PHONE, EMAIL),
