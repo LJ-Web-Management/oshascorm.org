@@ -1,0 +1,1218 @@
+{
+  "slug": "nfpa-70e-electrical",
+  "title": "NFPA 70E and Arc Flash FAQs",
+  "h1": "NFPA 70E, Arc Flash and Electrical Safety: Frequently Asked Questions",
+  "seo_title": "NFPA 70E and Arc Flash FAQs: Training, PPE and Boundaries",
+  "description": "Answers on NFPA 70E and arc flash: boundaries, PPE categories, qualified workers, 3-year retraining, labels, arc flash studies and OSHA's rules.",
+  "intro": "<p>For electrical workers, maintenance staff and safety managers. Answers cite OSHA's electrical standards, OSHA's 2024 arc flash guidance and NFPA 70E.</p>",
+  "collections": [
+    "nfpa-70e-electrical-arc-flash-safety"
+  ],
+  "guides": [],
+  "hub": "nfpa-70e-training-requirements",
+  "links": [],
+  "featured": [
+    "what-is-an-arc-flash",
+    "how-often-is-nfpa-70e-training-required",
+    "what-are-the-arc-flash-ppe-categories"
+  ],
+  "updated": "2026-12-12",
+  "sections": [
+    {
+      "heading": "Arc flash basics",
+      "faqs": [
+        {
+          "id": "what-is-an-arc-flash",
+          "q": "What is an arc flash?",
+          "answer": "<p>An arc flash is a sudden release of energy when electric current jumps through the air between conductors, or from a conductor to ground, producing intense heat and light. It can cause severe burns in a fraction of a second. OSHA's 2024 guidance cites NFPA's estimate that five to ten arc flash explosions happen every day in the United States.</p>",
+          "sources": [
+            {
+              "title": "OSHA 4472: Protecting Employees from Electric-Arc Flash Hazards (2024)",
+              "url": "https://www.osha.gov/sites/default/files/publications/OSHA4472.pdf"
+            },
+            {
+              "title": "OSHA: Electrical safety",
+              "url": "https://www.osha.gov/electrical"
+            }
+          ],
+          "courses": [
+            "p:arc-flash-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "what-causes-an-arc-flash",
+            "what-is-an-arc-flash-boundary"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is an arc flash\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-causes-an-arc-flash",
+          "q": "Why do arc flashes happen?",
+          "answer": "<p>Arc flashes usually start when something creates an unintended path for current: a dropped tool, a loose or corroded connection, damaged insulation, dust or moisture, or a worker's contact while testing or working on energized equipment. Working on equipment that has not been placed in an electrically safe work condition is the main exposure.</p>",
+          "sources": [
+            {
+              "title": "OSHA 4472: Protecting Employees from Electric-Arc Flash Hazards (2024)",
+              "url": "https://www.osha.gov/sites/default/files/publications/OSHA4472.pdf"
+            }
+          ],
+          "courses": [
+            "p:arc-flash-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "how-can-you-prevent-an-arc-flash",
+            "what-is-an-electrically-safe-work-condition"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what causes an arc flash\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-injuries-are-associated-with-arc-flash",
+          "q": "What injuries are associated with arc flash?",
+          "answer": "<p>The main injury is burns. OSHA's 2024 guidance notes that at the arc flash boundary, where incident energy reaches 1.2 cal/cm2, a worker without arc-rated protection could receive second-degree burns, and the energy increases sharply closer in. Arcs can also ignite clothing, and unprotected eyes and face are at risk.</p>",
+          "sources": [
+            {
+              "title": "OSHA 4472: Protecting Employees from Electric-Arc Flash Hazards (2024)",
+              "url": "https://www.osha.gov/sites/default/files/publications/OSHA4472.pdf"
+            },
+            {
+              "title": "29 CFR 1910.335 (protective equipment)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-S/subject-group-ECFR1d1cbd1b3fdb3ac/section-1910.335"
+            }
+          ],
+          "courses": [
+            "p:arc-flash-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "what-are-the-arc-flash-ppe-categories"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what injuries are associated with arc flash\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-an-arc-flash-boundary",
+          "q": "What is an arc flash boundary?",
+          "answer": "<p>The arc flash boundary is the distance from an exposed energized part at which the incident energy from an arc would equal 1.2 cal/cm2, the level at which unprotected skin could suffer a second-degree burn. Under NFPA 70E, anyone inside that boundary must wear arc-rated protective equipment.</p>",
+          "sources": [
+            {
+              "title": "OSHA 4472: Protecting Employees from Electric-Arc Flash Hazards (2024)",
+              "url": "https://www.osha.gov/sites/default/files/publications/OSHA4472.pdf"
+            },
+            {
+              "title": "NFPA 70E, Standard for Electrical Safety in the Workplace",
+              "url": "https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e"
+            }
+          ],
+          "courses": [
+            "p:arc-flash-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "what-are-the-limited-and-restricted-approach-boundaries",
+            "how-are-arc-flash-and-electric-shock-boundaries-determined"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is an arc flash protection boundary\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-the-limited-and-restricted-approach-boundaries",
+          "q": "What are the limited and restricted approach boundaries?",
+          "answer": "<p>They are NFPA 70E's shock protection boundaries. The limited approach boundary is the outer line that unqualified people may not cross unless escorted by a qualified person, and the restricted approach boundary, always inside it, may be crossed only by qualified people with shock protection. They protect against shock, not arc flash.</p>",
+          "sources": [
+            {
+              "title": "OSHA 4472: Protecting Employees from Electric-Arc Flash Hazards (2024)",
+              "url": "https://www.osha.gov/sites/default/files/publications/OSHA4472.pdf"
+            },
+            {
+              "title": "NFPA 70E, Standard for Electrical Safety in the Workplace",
+              "url": "https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e"
+            }
+          ],
+          "courses": [
+            "l:nfpa-70e-qualified-electrical-worker-certification-training",
+            "p:electrical-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "what-is-an-arc-flash-boundary"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how are arc flash and electric shock protection boundaries determined\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-are-arc-flash-and-electric-shock-boundaries-determined",
+          "q": "How are arc flash and electric shock boundaries determined?",
+          "answer": "<p>Shock boundaries are set by the equipment's nominal voltage, using NFPA 70E tables. The arc flash boundary is found by an incident energy analysis, using a method such as IEEE 1584, NFPA 70E Informative Annex D or commercial software, or from NFPA 70E's arc flash PPE category tables. The arc flash boundary can be inside or outside the shock boundaries.</p>",
+          "sources": [
+            {
+              "title": "OSHA 4472: Protecting Employees from Electric-Arc Flash Hazards (2024)",
+              "url": "https://www.osha.gov/sites/default/files/publications/OSHA4472.pdf"
+            },
+            {
+              "title": "NFPA 70E, Standard for Electrical Safety in the Workplace",
+              "url": "https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e"
+            }
+          ],
+          "courses": [
+            "l:nfpa-70e-qualified-electrical-worker-certification-training"
+          ],
+          "related": [
+            "what-is-an-arc-flash-study"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how are arc flash and electric shock protection boundaries determined\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-is-incident-energy-calculated",
+          "q": "How is incident energy calculated?",
+          "answer": "<p>Incident energy is the heat energy a worker could receive at a given working distance during an arc, measured in cal/cm2. It is calculated from the system's available fault current, voltage, protective device clearing time and equipment configuration, using methods such as IEEE 1584, NFPA 70E Informative Annex D or commercial software.</p>",
+          "sources": [
+            {
+              "title": "OSHA 4472: Protecting Employees from Electric-Arc Flash Hazards (2024)",
+              "url": "https://www.osha.gov/sites/default/files/publications/OSHA4472.pdf"
+            }
+          ],
+          "courses": [
+            "p:arc-flash-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "what-is-an-arc-flash-study"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how to calculate arc flash rating\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "NFPA 70E and OSHA",
+      "faqs": [
+        {
+          "id": "what-is-nfpa-70e",
+          "q": "What is NFPA 70E?",
+          "answer": "<p>NFPA 70E is the National Fire Protection Association's Standard for Electrical Safety in the Workplace. It sets practices to protect workers from shock, electrocution, arc flash and arc blast, covering electrical safety programs, risk assessment, electrically safe work conditions, energized work, protective equipment and training. OSHA calls it the primary consensus standard for these hazards.</p>",
+          "sources": [
+            {
+              "title": "NFPA 70E, Standard for Electrical Safety in the Workplace",
+              "url": "https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e"
+            },
+            {
+              "title": "OSHA interpretation: NFPA 70E and OSHA standards (2004)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2004-11-04-0"
+            }
+          ],
+          "courses": [
+            "p:electrical-safety-training-nfpa-70e",
+            "p:arc-flash-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "does-osha-enforce-nfpa-70e",
+            "who-needs-nfpa-70e-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is nfpa 70e\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-osha-enforce-nfpa-70e",
+          "q": "Does OSHA enforce NFPA 70E?",
+          "answer": "<p>Not directly. OSHA has not adopted NFPA 70E by reference, so it enforces its own electrical standards, such as 29 CFR 1910.331-1910.335. But OSHA's work practice rules are based on earlier editions of NFPA 70E, and OSHA may use NFPA 70E to support citations, for example on protective equipment under 1910.335.</p>",
+          "sources": [
+            {
+              "title": "OSHA interpretation: NFPA 70E and OSHA standards (2004)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2004-11-04-0"
+            },
+            {
+              "title": "OSHA interpretation: arc-flash warning signs and protection (2006)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2006-11-14"
+            },
+            {
+              "title": "OSHA 4472: Protecting Employees from Electric-Arc Flash Hazards (2024)",
+              "url": "https://www.osha.gov/sites/default/files/publications/OSHA4472.pdf"
+            }
+          ],
+          "courses": [
+            "l:osha-electrical-safety-related-work-practices-training"
+          ],
+          "related": [
+            "is-nfpa-70e-mandatory"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"does osha enforce nfpa 70e\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-nfpa-70e-mandatory",
+          "q": "Is NFPA 70E mandatory?",
+          "answer": "<p>It is a consensus standard, not a law. But OSHA's electrical rules require training, safe work practices and protective equipment, and OSHA treats NFPA 70E as the recognized way to meet them and may cite it as evidence of a hazard. Employers that follow NFPA 70E are in a strong position to meet OSHA's requirements.</p>",
+          "sources": [
+            {
+              "title": "OSHA interpretation: NFPA 70E and OSHA standards (2004)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2004-11-04-0"
+            },
+            {
+              "title": "OSHA interpretation: arc-flash warning signs and protection (2006)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2006-11-14"
+            }
+          ],
+          "courses": [
+            "p:electrical-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "does-osha-enforce-nfpa-70e"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"is nfpa 70e mandatory\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-often-is-nfpa-70e-updated",
+          "q": "How often is NFPA 70E updated?",
+          "answer": "<p>Every three years. NFPA revises NFPA 70E on a three-year cycle, and the 2027 edition, published in 2026, replaced the 2024 edition. Review your electrical safety program, risk assessments and training against each new edition.</p>",
+          "sources": [
+            {
+              "title": "NFPA 70E, Standard for Electrical Safety in the Workplace",
+              "url": "https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e"
+            },
+            {
+              "title": "NFPA 70E training requirements",
+              "url": "/pages/nfpa-70e-training-requirements"
+            }
+          ],
+          "courses": [
+            "p:arc-flash-safety-training-nfpa-70e",
+            "p:electrical-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "how-often-is-nfpa-70e-training-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how often is nfpa 70e updated\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-osha-require-arc-flash-labels",
+          "q": "Does OSHA require arc flash labels?",
+          "answer": "<p>OSHA has no specific arc flash labeling requirement; the field-marking rule comes from NFPA 70E. But 29 CFR 1910.335(b)(1) requires safety signs, symbols or tags to warn employees about electrical hazards, which OSHA says include arc flash, so labels following NFPA 70E help meet that duty.</p>",
+          "sources": [
+            {
+              "title": "OSHA interpretation: arc-flash warning signs and protection (2006)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2006-11-14"
+            },
+            {
+              "title": "29 CFR 1910.335 (protective equipment)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-S/subject-group-ECFR1d1cbd1b3fdb3ac/section-1910.335"
+            }
+          ],
+          "courses": [
+            "p:arc-flash-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "how-do-you-read-an-arc-flash-label"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"when is equipment labeling required for arc flash hazards\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "which-osha-standard-covers-electric-utility-arc-flash-hazards",
+          "q": "Which OSHA standard covers electric utility arc flash hazards?",
+          "answer": "<p>29 CFR 1910.269, for electric power generation, transmission and distribution, and 1926 Subpart V in construction. Under 1910.269(l)(8), the employer must assess exposure to flames and arcs, make a reasonable estimate of the incident energy for each exposed employee, and provide protective clothing that will not melt or ignite.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.269",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-R/section-1910.269"
+            },
+            {
+              "title": "OSHA 4472: Protecting Employees from Electric-Arc Flash Hazards (2024)",
+              "url": "https://www.osha.gov/sites/default/files/publications/OSHA4472.pdf"
+            }
+          ],
+          "courses": [
+            "l:osha-1910-269-qualified-utility-worker-training"
+          ],
+          "related": [
+            "what-should-you-wear-under-arc-flash-clothing"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what organizations enforce arc flash standards\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Who needs training and how often",
+      "faqs": [
+        {
+          "id": "who-needs-nfpa-70e-training",
+          "q": "Who needs NFPA 70E training?",
+          "answer": "<p>Under 29 CFR 1910.332(a), any employee facing a risk of electric shock that is not reduced to a safe level by the electrical installation needs training. OSHA lists electricians, electrical and electronic engineers and technicians, machine operators, mechanics, painters, riggers, stationary engineers, welders and their supervisors, but others exposed to the risk need it too.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.332 (training)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-S/subject-group-ECFR1d1cbd1b3fdb3ac/section-1910.332"
+            },
+            {
+              "title": "NFPA 70E training requirements",
+              "url": "/pages/nfpa-70e-training-requirements"
+            }
+          ],
+          "courses": [
+            "p:electrical-safety-training-nfpa-70e",
+            "p:arc-flash-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "what-is-the-difference-between-a-qualified-and-an-unqualified-person"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"who needs nfpa 70e training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-often-is-nfpa-70e-training-required",
+          "q": "How often is NFPA 70E training required?",
+          "answer": "<p>NFPA 70E requires retraining in safety-related work practices at intervals of no more than three years, and sooner when supervision or annual inspection shows a worker is not following safe practices, when new equipment, technology or procedures change practices, or when a worker takes on unusual tasks. Emergency response training is refreshed every year.</p>",
+          "sources": [
+            {
+              "title": "NFPA 70E, Standard for Electrical Safety in the Workplace",
+              "url": "https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e"
+            },
+            {
+              "title": "NFPA 70E training requirements",
+              "url": "/pages/nfpa-70e-training-requirements"
+            }
+          ],
+          "courses": [
+            "p:arc-flash-safety-training-nfpa-70e",
+            "l:nfpa-70e-qualified-electrical-worker-certification-training"
+          ],
+          "related": [
+            "how-often-is-nfpa-70e-updated"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how often is nfpa 70e training required\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-qualified-electrical-worker",
+          "q": "What is a qualified electrical worker?",
+          "answer": "<p>A qualified person is one trained and knowledgeable in the construction and operation of the equipment and the hazards involved. Only qualified persons may work on or near exposed energized parts under 29 CFR 1910.333(c)(2). A worker can be qualified for some equipment and tasks and unqualified for others.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.333 (work practices)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-S/subject-group-ECFR1d1cbd1b3fdb3ac/section-1910.333"
+            },
+            {
+              "title": "29 CFR 1910.332 (training)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-S/subject-group-ECFR1d1cbd1b3fdb3ac/section-1910.332"
+            },
+            {
+              "title": "NFPA 70E training requirements",
+              "url": "/pages/nfpa-70e-training-requirements"
+            }
+          ],
+          "courses": [
+            "l:nfpa-70e-qualified-electrical-worker-certification-training"
+          ],
+          "related": [
+            "what-does-qualified-person-electrical-training-cover",
+            "who-decides-whether-an-electrical-worker-is-qualified"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"qualified electrical worker\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-difference-between-a-qualified-and-an-unqualified-person",
+          "q": "What is the difference between a qualified and an unqualified person?",
+          "answer": "<p>A qualified person is trained to work on or near exposed energized parts and knows the equipment's hazards. An unqualified person may work near electrical equipment but not on exposed energized parts, and is trained in the safe work practices and electrical hazards that apply to their job. Each needs training matched to their risk.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.332 (training)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-S/subject-group-ECFR1d1cbd1b3fdb3ac/section-1910.332"
+            },
+            {
+              "title": "29 CFR 1910.333 (work practices)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-S/subject-group-ECFR1d1cbd1b3fdb3ac/section-1910.333"
+            },
+            {
+              "title": "NFPA 70E training requirements",
+              "url": "/pages/nfpa-70e-training-requirements"
+            }
+          ],
+          "courses": [
+            "l:nfpa-70e-qualified-electrical-worker-certification-training",
+            "p:electrical-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "what-training-do-unqualified-electrical-workers-need"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"nfpa 70e covers safety for workers who\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-does-qualified-person-electrical-training-cover",
+          "q": "What does qualified person electrical training cover?",
+          "answer": "<p>Under 29 CFR 1910.332(b)(3), qualified persons need everything unqualified workers learn plus how to tell exposed live parts from other parts, how to determine nominal voltage, and the clearance distances for the voltages they will be exposed to. NFPA 70E adds topics such as risk assessment, protective equipment selection and establishing an electrically safe work condition.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.332 (training)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-S/subject-group-ECFR1d1cbd1b3fdb3ac/section-1910.332"
+            },
+            {
+              "title": "NFPA 70E, Standard for Electrical Safety in the Workplace",
+              "url": "https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e"
+            }
+          ],
+          "courses": [
+            "l:nfpa-70e-qualified-electrical-worker-certification-training"
+          ],
+          "related": [
+            "what-is-a-qualified-electrical-worker"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is nfpa 70e training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-training-do-unqualified-electrical-workers-need",
+          "q": "What training do unqualified electrical workers need?",
+          "answer": "<p>Training in the electrically related safety practices that apply to their job and the electrical hazards they could face, under 29 CFR 1910.332(b)(2). That includes staying outside approach boundaries, recognizing warning signs and labels, and keeping required distances, such as 10 feet from overhead lines of 50 kV or less.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.332 (training)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-S/subject-group-ECFR1d1cbd1b3fdb3ac/section-1910.332"
+            },
+            {
+              "title": "29 CFR 1910.333 (work practices)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-S/subject-group-ECFR1d1cbd1b3fdb3ac/section-1910.333"
+            }
+          ],
+          "courses": [
+            "p:electrical-safety-training-nfpa-70e",
+            "l:osha-electrical-safety-related-work-practices-training"
+          ],
+          "related": [
+            "how-close-can-unqualified-workers-get-to-overhead-power-lines"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"electrical safety training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "who-decides-whether-an-electrical-worker-is-qualified",
+          "q": "Who decides whether an electrical worker is qualified?",
+          "answer": "<p>The employer. It must make sure each worker is trained for the tasks and equipment they handle and document that they are qualified. NFPA 70E also requires the employer to check, through regular supervision or inspections at least once a year, that each employee is following safety-related work practices.</p>",
+          "sources": [
+            {
+              "title": "NFPA 70E training requirements",
+              "url": "/pages/nfpa-70e-training-requirements"
+            },
+            {
+              "title": "NFPA 70E, Standard for Electrical Safety in the Workplace",
+              "url": "https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e"
+            },
+            {
+              "title": "29 CFR 1910.332 (training)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-S/subject-group-ECFR1d1cbd1b3fdb3ac/section-1910.332"
+            }
+          ],
+          "courses": [
+            "l:nfpa-70e-qualified-electrical-worker-certification-training"
+          ],
+          "related": [
+            "is-there-an-nfpa-70e-certification"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is nfpa 70e certification\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-there-an-nfpa-70e-certification",
+          "q": "Is there an NFPA 70E certification?",
+          "answer": "<p>There is no government license for NFPA 70E. Course certificates show a worker completed training, but under OSHA and NFPA 70E it is the employer that decides and documents whether the worker is qualified for specific tasks. Retraining is due at least every three years, so a training certificate is effectively current for that long.</p>",
+          "sources": [
+            {
+              "title": "NFPA 70E training requirements",
+              "url": "/pages/nfpa-70e-training-requirements"
+            },
+            {
+              "title": "NFPA 70E, Standard for Electrical Safety in the Workplace",
+              "url": "https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e"
+            }
+          ],
+          "courses": [
+            "l:nfpa-70e-qualified-electrical-worker-certification-training",
+            "p:arc-flash-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "who-decides-whether-an-electrical-worker-is-qualified"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how long is nfpa 70e certification good for\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-nfpa-70e-training-be-done-online",
+          "q": "Can NFPA 70E training be done online?",
+          "answer": "<p>The classroom portion can. OSHA's 29 CFR 1910.332(c) allows classroom or on-the-job training, or both, matched to the risk. An online course covers hazards, boundaries, PPE categories, permits and lockout/tagout, but qualified persons also need hands-on training on the equipment they work on, and the employer documents their qualification.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.332 (training)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-S/subject-group-ECFR1d1cbd1b3fdb3ac/section-1910.332"
+            },
+            {
+              "title": "NFPA 70E training requirements",
+              "url": "/pages/nfpa-70e-training-requirements"
+            }
+          ],
+          "courses": [
+            "p:arc-flash-safety-training-nfpa-70e",
+            "p:electrical-safety-training-nfpa-70e",
+            "l:nfpa-70e-qualified-electrical-worker-certification-training"
+          ],
+          "related": [
+            "can-i-deliver-nfpa-70e-training-in-my-lms"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is nfpa 70e training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-long-is-nfpa-70e-training",
+          "q": "How long is NFPA 70E training?",
+          "answer": "<p>Neither OSHA nor NFPA 70E sets a minimum number of hours. OSHA says the degree of training depends on the risk to the employee, so an awareness course for unqualified workers is shorter than qualified-person training, which also includes hands-on practice on the worker's equipment.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.332 (training)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-S/subject-group-ECFR1d1cbd1b3fdb3ac/section-1910.332"
+            },
+            {
+              "title": "29 CFR 1910.269",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-R/section-1910.269"
+            }
+          ],
+          "courses": [
+            "p:arc-flash-safety-training-nfpa-70e",
+            "l:nfpa-70e-qualified-electrical-worker-certification-training"
+          ],
+          "related": [
+            "what-does-qualified-person-electrical-training-cover"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how long is nfpa 70e training\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Working safely on electrical equipment",
+      "faqs": [
+        {
+          "id": "what-is-an-electrically-safe-work-condition",
+          "q": "What is an electrically safe work condition?",
+          "answer": "<p>An electrically safe work condition is a state in which a circuit part has been disconnected from energized parts, locked or tagged out following established standards, and tested to confirm the absence of voltage. OSHA stresses that simply switching equipment off is only one step toward it and does not by itself remove the hazard.</p>",
+          "sources": [
+            {
+              "title": "OSHA 4472: Protecting Employees from Electric-Arc Flash Hazards (2024)",
+              "url": "https://www.osha.gov/sites/default/files/publications/OSHA4472.pdf"
+            },
+            {
+              "title": "NFPA 70E, Standard for Electrical Safety in the Workplace",
+              "url": "https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e"
+            }
+          ],
+          "courses": [
+            "p:osha-lockout-tagout-loto-training",
+            "p:electrical-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "when-is-energized-electrical-work-allowed"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"electrically safe work condition\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "when-is-energized-electrical-work-allowed",
+          "q": "When is energized electrical work allowed?",
+          "answer": "<p>Only when deenergizing would introduce additional or increased hazards, such as shutting off life support or emergency alarms, or is infeasible, such as testing that can only be done energized, under 29 CFR 1910.333(a)(1). Parts under 50 volts to ground need not be deenergized if there is no increased exposure to burns or arc explosion.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.333 (work practices)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-S/subject-group-ECFR1d1cbd1b3fdb3ac/section-1910.333"
+            },
+            {
+              "title": "OSHA 4472: Protecting Employees from Electric-Arc Flash Hazards (2024)",
+              "url": "https://www.osha.gov/sites/default/files/publications/OSHA4472.pdf"
+            }
+          ],
+          "courses": [
+            "l:nfpa-70e-qualified-electrical-worker-certification-training",
+            "p:arc-flash-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "what-is-an-energized-electrical-work-permit",
+            "who-can-work-on-energized-electrical-equipment"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"nfpa 70e\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "who-can-work-on-energized-electrical-equipment",
+          "q": "Who can work on energized electrical equipment?",
+          "answer": "<p>Only qualified persons. Under 29 CFR 1910.333(c)(2), only qualified persons may work on electric circuit parts or equipment that have not been deenergized, and they must use the safe work practices, protective equipment and insulated tools the task requires.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.333 (work practices)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-S/subject-group-ECFR1d1cbd1b3fdb3ac/section-1910.333"
+            },
+            {
+              "title": "29 CFR 1910.335 (protective equipment)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-S/subject-group-ECFR1d1cbd1b3fdb3ac/section-1910.335"
+            }
+          ],
+          "courses": [
+            "l:nfpa-70e-qualified-electrical-worker-certification-training"
+          ],
+          "related": [
+            "what-is-a-qualified-electrical-worker"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"qualified electrical worker\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-an-energized-electrical-work-permit",
+          "q": "What is an energized electrical work permit?",
+          "answer": "<p>It is a written authorization, required by NFPA 70E for most justified energized work, that documents why the work cannot be done deenergized, the shock and arc flash risk assessments, the boundaries, the protective equipment and safe work practices, and management approval. OSHA's arc flash guidance also recommends a permit-to-work system for justified energized work.</p>",
+          "sources": [
+            {
+              "title": "NFPA 70E, Standard for Electrical Safety in the Workplace",
+              "url": "https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e"
+            },
+            {
+              "title": "OSHA 4472: Protecting Employees from Electric-Arc Flash Hazards (2024)",
+              "url": "https://www.osha.gov/sites/default/files/publications/OSHA4472.pdf"
+            }
+          ],
+          "courses": [
+            "p:arc-flash-safety-training-nfpa-70e",
+            "l:nfpa-70e-qualified-electrical-worker-certification-training"
+          ],
+          "related": [
+            "when-is-energized-electrical-work-allowed"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"nfpa 70e\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-lockout-tagout-apply-to-electrical-work",
+          "q": "Does lockout/tagout apply to electrical work?",
+          "answer": "<p>Yes. Under 29 CFR 1910.333(b)(2), circuits energizing the parts being worked on must be locked out, tagged, or both, following set steps in order. Push buttons, selector switches and interlocks cannot be the only means of deenergizing, and a qualified person must test to verify the equipment is deenergized.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.333 (work practices)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-S/subject-group-ECFR1d1cbd1b3fdb3ac/section-1910.333"
+            }
+          ],
+          "courses": [
+            "p:osha-lockout-tagout-loto-training",
+            "l:electrical-test-equipment-and-meter-safety-training"
+          ],
+          "related": [
+            "what-is-an-electrically-safe-work-condition"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"electrical safety training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-close-can-unqualified-workers-get-to-overhead-power-lines",
+          "q": "How close can unqualified workers get to overhead power lines?",
+          "answer": "<p>At least 10 feet for lines of 50 kV or less to ground, adding 4 inches for every 10 kV over 50 kV, under 29 CFR 1910.333(c)(3). The same distances apply to conductive objects that workers on the ground handle near the lines. Qualified persons follow the closer distances in Table S-5.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.333 (work practices)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-S/subject-group-ECFR1d1cbd1b3fdb3ac/section-1910.333"
+            }
+          ],
+          "courses": [
+            "p:electrical-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "what-training-do-unqualified-electrical-workers-need"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"electrical safety training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "are-insulated-tools-required-for-electrical-work",
+          "q": "Are insulated tools required for electrical work?",
+          "answer": "<p>Yes, near exposed energized parts. Under 29 CFR 1910.335(a)(2)(i), employees must use insulated tools or handling equipment when working near exposed energized conductors or circuit parts where the tools might make contact. Insulating material must be protected if it could be damaged.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.335 (protective equipment)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-S/subject-group-ECFR1d1cbd1b3fdb3ac/section-1910.335"
+            }
+          ],
+          "courses": [
+            "l:osha-electrical-safety-related-work-practices-training",
+            "l:electrical-test-equipment-and-meter-safety-training"
+          ],
+          "related": [
+            "who-can-work-on-energized-electrical-equipment"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"electrical safety training\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Arc flash PPE",
+      "faqs": [
+        {
+          "id": "what-are-the-arc-flash-ppe-categories",
+          "q": "What are the arc flash PPE categories?",
+          "answer": "<p>NFPA 70E has four arc flash PPE categories, each with a minimum arc rating for clothing: Category 1, 4 cal/cm2; Category 2, 8 cal/cm2; Category 3, 25 cal/cm2; and Category 4, 40 cal/cm2. Higher categories add layers and items such as arc flash suits and hoods.</p>",
+          "sources": [
+            {
+              "title": "OSHA 4472: Protecting Employees from Electric-Arc Flash Hazards (2024)",
+              "url": "https://www.osha.gov/sites/default/files/publications/OSHA4472.pdf"
+            }
+          ],
+          "courses": [
+            "p:arc-flash-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "how-is-the-arc-flash-ppe-category-determined",
+            "is-there-a-category-5-for-arc-flash-ppe"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what ppe is required for arc flash\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-is-the-arc-flash-ppe-category-determined",
+          "q": "How is the arc flash PPE category determined?",
+          "answer": "<p>Either from an incident energy analysis, which gives the incident energy and lets you choose clothing with an arc rating at least that high, or from NFPA 70E's arc flash PPE category tables, which assign a category by equipment type and conditions. The tables can be used only within their stated limits, such as fault current and clearing time.</p>",
+          "sources": [
+            {
+              "title": "OSHA 4472: Protecting Employees from Electric-Arc Flash Hazards (2024)",
+              "url": "https://www.osha.gov/sites/default/files/publications/OSHA4472.pdf"
+            },
+            {
+              "title": "NFPA 70E, Standard for Electrical Safety in the Workplace",
+              "url": "https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e"
+            }
+          ],
+          "courses": [
+            "p:arc-flash-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "what-are-the-arc-flash-ppe-categories"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how is the arc flash ppe category determined\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-there-a-category-5-for-arc-flash-ppe",
+          "q": "Is there a Category 5 for arc flash PPE?",
+          "answer": "<p>Not in NFPA 70E, which stops at Category 4. OSHA's 2024 arc flash guidance notes that Category 5, with a minimum arc rating of 75 cal/cm2, comes from the Canadian standard CSA Z462. Where incident energy exceeds 40 cal/cm2, focus first on deenergizing or reducing the energy.</p>",
+          "sources": [
+            {
+              "title": "OSHA 4472: Protecting Employees from Electric-Arc Flash Hazards (2024)",
+              "url": "https://www.osha.gov/sites/default/files/publications/OSHA4472.pdf"
+            }
+          ],
+          "courses": [
+            "p:arc-flash-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "what-are-the-arc-flash-ppe-categories"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what ppe is required for arc flash\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "when-is-arc-flash-ppe-required",
+          "q": "When is arc flash PPE required?",
+          "answer": "<p>Whenever a worker is inside the arc flash boundary of exposed energized parts, under NFPA 70E. OSHA's 29 CFR 1910.335 requires protective equipment for the electrical hazards workers face, including eye and face protection where there is danger from electric arcs or flashes.</p>",
+          "sources": [
+            {
+              "title": "NFPA 70E, Standard for Electrical Safety in the Workplace",
+              "url": "https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e"
+            },
+            {
+              "title": "29 CFR 1910.335 (protective equipment)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-S/subject-group-ECFR1d1cbd1b3fdb3ac/section-1910.335"
+            },
+            {
+              "title": "OSHA interpretation: arc-flash warning signs and protection (2006)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2006-11-14"
+            }
+          ],
+          "courses": [
+            "p:arc-flash-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "what-are-the-arc-flash-ppe-categories"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"when is arc flash ppe required\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-should-you-wear-under-arc-flash-clothing",
+          "q": "What should you wear under arc flash clothing?",
+          "answer": "<p>Clothing that will not melt or ignite and keep burning, such as untreated natural fibers or arc-rated layers. OSHA's 29 CFR 1910.269(l)(8)(iii) bars employees exposed to arc hazards from wearing clothing that could melt onto skin or ignite, and lists acetate, nylon, polyester, rayon and polypropylene as examples unless treated or worn so the hazard is removed.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.269",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-R/section-1910.269"
+            },
+            {
+              "title": "OSHA 4472: Protecting Employees from Electric-Arc Flash Hazards (2024)",
+              "url": "https://www.osha.gov/sites/default/files/publications/OSHA4472.pdf"
+            }
+          ],
+          "courses": [
+            "p:arc-flash-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "does-osha-require-flame-resistant-clothing-for-electrical-work"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what to wear underneath arc flash clothing\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-osha-require-flame-resistant-clothing-for-electrical-work",
+          "q": "Does OSHA require flame-resistant clothing for electrical work?",
+          "answer": "<p>For electric utilities, yes in defined cases: 29 CFR 1910.269(l)(8) requires flame-resistant outer clothing in conditions such as contact with parts over 600 volts. Subpart S for general industry has no specific FR clothing rule, but OSHA says arc-rated clothing can be needed where barriers do not fully protect workers from arc burns.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.269",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-R/section-1910.269"
+            },
+            {
+              "title": "OSHA interpretation: arc-flash warning signs and protection (2006)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2006-11-14"
+            }
+          ],
+          "courses": [
+            "p:arc-flash-safety-training-nfpa-70e",
+            "l:osha-1910-269-qualified-utility-worker-training"
+          ],
+          "related": [
+            "what-should-you-wear-under-arc-flash-clothing"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"which roles require nfpa 70e-compliant clothing?\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-eye-and-face-protection-is-required-for-electrical-work",
+          "q": "What eye and face protection is required for electrical work?",
+          "answer": "<p>Under 29 CFR 1910.335(a)(1)(v), employees must wear protective equipment for the eyes or face wherever there is danger of injury from electric arcs or flashes or from flying objects caused by an electrical explosion. NFPA 70E specifies arc-rated face shields or hoods by PPE category.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.335 (protective equipment)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-S/subject-group-ECFR1d1cbd1b3fdb3ac/section-1910.335"
+            },
+            {
+              "title": "NFPA 70E, Standard for Electrical Safety in the Workplace",
+              "url": "https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e"
+            }
+          ],
+          "courses": [
+            "p:arc-flash-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "what-are-the-arc-flash-ppe-categories"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is arc flash ppe\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Arc flash studies and labels",
+      "faqs": [
+        {
+          "id": "what-is-an-arc-flash-study",
+          "q": "What does an arc flash study include?",
+          "answer": "<p>An arc flash study, or incident energy analysis, is an engineering review of an electrical system that calculates the incident energy and arc flash boundary at each piece of equipment. Its results set the protective equipment required and the information on arc flash labels. OSHA advises recalculating after each major modification of the system.</p>",
+          "sources": [
+            {
+              "title": "OSHA 4472: Protecting Employees from Electric-Arc Flash Hazards (2024)",
+              "url": "https://www.osha.gov/sites/default/files/publications/OSHA4472.pdf"
+            }
+          ],
+          "courses": [
+            "p:arc-flash-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "how-often-are-arc-flash-studies-required",
+            "how-is-incident-energy-calculated"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is an arc flash study\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-often-are-arc-flash-studies-required",
+          "q": "How often are arc flash studies required?",
+          "answer": "<p>NFPA 70E requires the arc flash risk assessment to be reviewed at intervals of no more than five years, and updated whenever a major modification or renovation could change the results. OSHA's guidance also says to recalculate incident energy after each major system change.</p>",
+          "sources": [
+            {
+              "title": "NFPA 70E, Standard for Electrical Safety in the Workplace",
+              "url": "https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e"
+            },
+            {
+              "title": "OSHA 4472: Protecting Employees from Electric-Arc Flash Hazards (2024)",
+              "url": "https://www.osha.gov/sites/default/files/publications/OSHA4472.pdf"
+            }
+          ],
+          "courses": [
+            "p:arc-flash-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "what-is-an-arc-flash-study"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how often are arc flash studies required\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-an-arc-flash-study-required-by-osha",
+          "q": "Is an arc flash study required by OSHA?",
+          "answer": "<p>For electric utilities, 29 CFR 1910.269(l)(8)(ii) requires a reasonable estimate of the incident energy for each exposed employee. For general industry, OSHA's electrical standards do not name an arc flash study, but employers must protect workers from arc hazards, and OSHA points to NFPA 70E's methods as guidance.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.269",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-R/section-1910.269"
+            },
+            {
+              "title": "OSHA interpretation: arc-flash warning signs and protection (2006)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2006-11-14"
+            },
+            {
+              "title": "OSHA 4472: Protecting Employees from Electric-Arc Flash Hazards (2024)",
+              "url": "https://www.osha.gov/sites/default/files/publications/OSHA4472.pdf"
+            }
+          ],
+          "courses": [
+            "p:arc-flash-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "what-is-an-arc-flash-study"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"is an arc flash study required by osha\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-do-you-read-an-arc-flash-label",
+          "q": "How do you read an arc flash label?",
+          "answer": "<p>An NFPA 70E arc flash label shows the equipment's nominal voltage, the arc flash boundary, and either the incident energy at a stated working distance or the arc flash PPE category. Use it to decide how close you may come without protection and what arc-rated equipment you need inside the boundary.</p>",
+          "sources": [
+            {
+              "title": "NFPA 70E, Standard for Electrical Safety in the Workplace",
+              "url": "https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e"
+            },
+            {
+              "title": "OSHA 4472: Protecting Employees from Electric-Arc Flash Hazards (2024)",
+              "url": "https://www.osha.gov/sites/default/files/publications/OSHA4472.pdf"
+            }
+          ],
+          "courses": [
+            "p:arc-flash-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "does-osha-require-arc-flash-labels"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how to read arc flash labels\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Programs, prevention and related questions",
+      "faqs": [
+        {
+          "id": "what-is-an-electrical-safety-program",
+          "q": "What is an electrical safety program?",
+          "answer": "<p>An electrical safety program is the employer's documented system for managing electrical hazards: policies and procedures, risk assessments, how electrically safe work conditions are established, energized work controls, protective equipment, training and audits. NFPA 70E requires one and requires the employer to check each year that employees are following its safe work practices.</p>",
+          "sources": [
+            {
+              "title": "NFPA 70E, Standard for Electrical Safety in the Workplace",
+              "url": "https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e"
+            },
+            {
+              "title": "NFPA 70E training requirements",
+              "url": "/pages/nfpa-70e-training-requirements"
+            }
+          ],
+          "courses": [
+            "p:electrical-safety-training-nfpa-70e",
+            "p:arc-flash-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "how-can-you-prevent-an-arc-flash"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"nfpa 70e\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-can-you-prevent-an-arc-flash",
+          "q": "How can you prevent an arc flash?",
+          "answer": "<p>The best way is to deenergize and establish an electrically safe work condition before work. Other controls follow the hierarchy of risk controls: reduce incident energy through engineering, maintain equipment, use remote operation, follow energized work permits and approach boundaries, and wear arc-rated protection as the last line of defense.</p>",
+          "sources": [
+            {
+              "title": "OSHA 4472: Protecting Employees from Electric-Arc Flash Hazards (2024)",
+              "url": "https://www.osha.gov/sites/default/files/publications/OSHA4472.pdf"
+            },
+            {
+              "title": "29 CFR 1910.333 (work practices)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-S/subject-group-ECFR1d1cbd1b3fdb3ac/section-1910.333"
+            }
+          ],
+          "courses": [
+            "p:arc-flash-safety-training-nfpa-70e",
+            "p:osha-lockout-tagout-loto-training"
+          ],
+          "related": [
+            "what-is-an-electrically-safe-work-condition"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how to prevent arc flash\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-i-deliver-nfpa-70e-training-in-my-lms",
+          "q": "Can I deliver NFPA 70E training in my LMS?",
+          "answer": "<p>Yes. Our arc flash, electrical safety and qualified electrical worker courses are SCORM 1.2 or 2004 packages that you upload to your own LMS, which records each learner's completion and score. Add hands-on training on the workers' equipment and document each worker's qualification.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.332 (training)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-S/subject-group-ECFR1d1cbd1b3fdb3ac/section-1910.332"
+            },
+            {
+              "title": "NFPA 70E training requirements",
+              "url": "/pages/nfpa-70e-training-requirements"
+            }
+          ],
+          "courses": [
+            "p:arc-flash-safety-training-nfpa-70e",
+            "p:electrical-safety-training-nfpa-70e",
+            "l:nfpa-70e-qualified-electrical-worker-certification-training"
+          ],
+          "related": [
+            "can-nfpa-70e-training-be-done-online",
+            "how-do-i-integrate-a-scorm-package-with-my-lms"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"arc flash training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-gfci-protection-fall-under-electrical-safety-training",
+          "q": "Does GFCI protection fall under electrical safety training?",
+          "answer": "<p>Yes. Ground-fault circuit interrupters protect workers from shock from portable tools and cords, and OSHA's electrical safety pages cover them alongside safe work practices. Workers who use portable electric equipment should know when GFCI protection is needed and how to test it.</p>",
+          "sources": [
+            {
+              "title": "OSHA: Electrical safety",
+              "url": "https://www.osha.gov/electrical"
+            }
+          ],
+          "courses": [
+            "p:osha-ground-fault-protection-gfci-safety-training-nfpa-70e-2024"
+          ],
+          "related": [
+            "who-needs-nfpa-70e-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"electrical safety training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-does-nfpa-70e-stand-for",
+          "q": "What does NFPA 70E stand for?",
+          "answer": "<p>NFPA stands for the National Fire Protection Association, the organization that publishes the standard, and 70E is the number of its Standard for Electrical Safety in the Workplace. It is a companion to NFPA 70, the National Electrical Code, and focuses on protecting workers rather than on how electrical systems are installed.</p>",
+          "sources": [
+            {
+              "title": "NFPA 70E, Standard for Electrical Safety in the Workplace",
+              "url": "https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e"
+            }
+          ],
+          "courses": [
+            "p:electrical-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "what-is-nfpa-70e",
+            "what-is-the-difference-between-nfpa-70e-and-the-nec"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what does nfpa 70e stand for\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-difference-between-nfpa-70e-and-the-nec",
+          "q": "What is the difference between NFPA 70E and the NEC?",
+          "answer": "<p>The National Electrical Code, NFPA 70, covers how electrical systems and equipment are installed. NFPA 70E covers how employees work safely on or near them: risk assessment, electrically safe work conditions, energized work, protective equipment and training. OSHA's electrical work practice rules are based on earlier editions of NFPA 70E.</p>",
+          "sources": [
+            {
+              "title": "NFPA 70E, Standard for Electrical Safety in the Workplace",
+              "url": "https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e"
+            },
+            {
+              "title": "OSHA interpretation: NFPA 70E and OSHA standards (2004)",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2004-11-04-0"
+            }
+          ],
+          "courses": [
+            "p:electrical-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "what-is-nfpa-70e"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is nfpa 70e\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-nfpa-70e-require-cpr-and-first-aid-training",
+          "q": "Does NFPA 70E require CPR and first aid training?",
+          "answer": "<p>Yes, for employees expected to respond to electrical emergencies. NFPA 70E requires training in contact release, first aid, CPR and AED use for those employees, refreshed every year, separate from the three-year retraining in safety-related work practices.</p>",
+          "sources": [
+            {
+              "title": "NFPA 70E, Standard for Electrical Safety in the Workplace",
+              "url": "https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e"
+            },
+            {
+              "title": "NFPA 70E training requirements",
+              "url": "/pages/nfpa-70e-training-requirements"
+            }
+          ],
+          "courses": [
+            "p:electrical-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "how-often-is-nfpa-70e-training-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how often is nfpa 70e training required\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-you-work-on-circuits-under-50-volts-without-deenergizing",
+          "q": "Can you work on circuits under 50 volts without deenergizing?",
+          "answer": "<p>Under 29 CFR 1910.333(a)(1), live parts operating at less than 50 volts to ground need not be deenergized if there will be no increased exposure to electrical burns or to explosion from electric arcs. Some low-voltage systems, such as large battery banks, can still produce dangerous arcs, so assess the risk first.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.333 (work practices)",
+              "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-S/subject-group-ECFR1d1cbd1b3fdb3ac/section-1910.333"
+            }
+          ],
+          "courses": [
+            "l:osha-electrical-safety-related-work-practices-training"
+          ],
+          "related": [
+            "when-is-energized-electrical-work-allowed"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"nfpa 70e\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-hierarchy-of-risk-controls-in-nfpa-70e",
+          "q": "What is the hierarchy of risk controls in NFPA 70E?",
+          "answer": "<p>It ranks ways to reduce electrical risk from most to least effective: elimination, substitution, engineering controls, awareness, administrative controls, and personal protective equipment last. Deenergizing equipment to an electrically safe work condition is elimination, the preferred control.</p>",
+          "sources": [
+            {
+              "title": "NFPA 70E, Standard for Electrical Safety in the Workplace",
+              "url": "https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e"
+            },
+            {
+              "title": "OSHA 4472: Protecting Employees from Electric-Arc Flash Hazards (2024)",
+              "url": "https://www.osha.gov/sites/default/files/publications/OSHA4472.pdf"
+            }
+          ],
+          "courses": [
+            "p:arc-flash-safety-training-nfpa-70e"
+          ],
+          "related": [
+            "how-can-you-prevent-an-arc-flash"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how to prevent arc flash\"",
+          "added": "2026-12-12"
+        }
+      ]
+    }
+  ]
+}
