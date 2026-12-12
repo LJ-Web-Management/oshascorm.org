@@ -1,6 +1,6 @@
 {
   "total": 834,
-  "completed": 60,
+  "completed": 70,
   "images": {
     "125": {
       "status": "generated",
@@ -360,6 +360,66 @@
       "status": "generated",
       "sha256": "f96646fc44ddc42a0f53f3aa2db251d80227d01c02f7df7314c425b616c2a5fb",
       "bytes": 171120,
+      "review": "pending"
+    },
+    "13": {
+      "status": "generated",
+      "sha256": "8cf96c4d94eaa049961cc72b2b373615b510f629962c3b60813b4fbf88c7c19a",
+      "bytes": 263134,
+      "review": "pending"
+    },
+    "12": {
+      "status": "generated",
+      "sha256": "7b68d5e4ca1bce27322569376ea10c44c8d92bf792af53a12b33fa02319ef235",
+      "bytes": 130152,
+      "review": "pending"
+    },
+    "9": {
+      "status": "generated",
+      "sha256": "90d64f66e0c9b1a27b9cc6d85099e800475a348761318c21cd8e369964f7dd72",
+      "bytes": 169520,
+      "review": "pending"
+    },
+    "16": {
+      "status": "generated",
+      "sha256": "4a3a3c143c2787150ba0cde8c48a516cb4ead8aded5bdb97f058cfee05db2a20",
+      "bytes": 150364,
+      "review": "pending"
+    },
+    "14": {
+      "status": "generated",
+      "sha256": "596f118e32553da5fdc0c2ba02f17ce2a728f12176af0bc5f3163c528929054c",
+      "bytes": 156042,
+      "review": "pending"
+    },
+    "8": {
+      "status": "generated",
+      "sha256": "f98bafe3e204adf9a7ad4d04af6bf740608004fe0ac5e88b7ca29b515f08efc3",
+      "bytes": 214556,
+      "review": "pending"
+    },
+    "7": {
+      "status": "generated",
+      "sha256": "198d356175e66ae68e300b2dc4afd560560ea21c4b5c2ffde4b560f0eb0ce4bd",
+      "bytes": 188872,
+      "review": "pending"
+    },
+    "10": {
+      "status": "generated",
+      "sha256": "c327cbe5276193bc125feac1f1c61742f467b52f2837f8a2ccd74de03baf77f2",
+      "bytes": 289182,
+      "review": "pending"
+    },
+    "11": {
+      "status": "generated",
+      "sha256": "c704b130e6d6322f7de81bf9d12664d106b96e42a432eaefa18377d1756b5068",
+      "bytes": 137686,
+      "review": "pending"
+    },
+    "15": {
+      "status": "generated",
+      "sha256": "ea85835fbf2a76e3bc319fa63e1115d060c6f2fab796d7716719716bbfc166c7",
+      "bytes": 132428,
       "review": "pending"
     }
   }
