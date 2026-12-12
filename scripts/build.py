@@ -74,6 +74,7 @@ TF_QUOTE = "LH12ugbu"
 TF_BUNDLE = "iE0yB15i"
 CLARITY_ID = "zrqr4lih92"  # Microsoft Clarity project
 TYPEFORM_JS = "https://embed.typeform.com/next/embed.js"
+TF_CONTACT_LIVE = "01M9MGTWGTCH805JS0CP8V3S2A"  # contact page form (Typeform live embed)
 GENERATED = ["assets", "products", "collections", "pages", "policies", "blogs", "downloads", "cart", "checkout", "search"]
 
 with open(os.path.join(HERE, "catalog.json"), encoding="utf-8") as f:
@@ -1217,10 +1218,10 @@ def build_simple_pages():
   </div>
   <section class="contact-form-card" aria-labelledby="quoteTitle">
     <h2 id="quoteTitle">Request a quote</h2>
-    <p>Answer a few questions about your team, courses and LMS, and we will follow up with pricing and next steps.</p>
-    <div data-tf-widget="%(tf)s" data-tf-opacity="100" data-tf-iframe-props="title=Industrial Certified Training, LLC" data-tf-transitive-search-params data-tf-medium="snippet" data-tf-hidden="utm_source=OSHASCORM" style="width:100%%;height:820px;"></div>
+    <p>Tell us about your team, the courses you need and your LMS, and we will follow up with pricing and next steps.</p>
+    <div class="contact-tf" data-tf-live="%(tf)s"></div>
   </section>
-</div>""" % {"crumbs": breadcrumbs([("Contact us", None)]), "cards": contact_cards, "help": help_items, "tf": TF_QUOTE}
+</div>""" % {"crumbs": breadcrumbs([("Contact us", None)]), "cards": contact_cards, "help": help_items, "tf": TF_CONTACT_LIVE}
     page("/pages/contact", "Contact Us", "Contact OSHASCORM.org about SCORM safety training packages, quotes, white-label licensing and LMS support. Call %s or email %s." % (PHONE, EMAIL),
          body, typeform=True, jsonld=[breadcrumb_ld([("Contact us", None)])])
     groups = CAT.get("faq_groups") or []
