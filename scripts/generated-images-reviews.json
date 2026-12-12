@@ -720,7 +720,87 @@
       "note": "Plausible drain-protection demonstration, natural hands and knee positions, coherent yard foreground.",
       "location": "repository",
       "sha256": "0d11e8fbc12cb2f76271f31fb74d89c1ad6eb9ac66b22ec240b8c19aa03bc431"
+    },
+    "37": {
+      "id": 37,
+      "name": "HAZWOPER Training Requirements: 40-Hour vs. 24-Hour vs. 8-Hour",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "f933d9f218e1f09eb199eb176a048ce0c081727e3ebcc9302c9f67b20f4fa641"
+    },
+    "38": {
+      "id": 38,
+      "name": "NFPA 70E and Arc Flash Training Requirements",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "b649edd27bf42ff5aa11a2b98bc6bb0618dbb3d82e0393d62ae27adf4ad82736"
+    },
+    "39": {
+      "id": 39,
+      "name": "DOT Hazmat Employee Training Requirements",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "ec7126b88757918d7f7c068c7579de09e0e4eb18d3deb705c0dac503724ada98"
+    },
+    "40": {
+      "id": 40,
+      "name": "Does OSHA Approve Online Safety Training?",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "19ac980ba2f2a6ac42485b8ebdabde95aa8514c00ccda7d4484870ce51e3a666"
+    },
+    "41": {
+      "id": 41,
+      "name": "HAZWOPER 24 vs 40 vs 8-Hour Refresher: Which Do You Need?",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "951d08286fad27499cfd02fa9ddba1a57a57630271376286b339ebf4a6e67195"
+    },
+    "42": {
+      "id": 42,
+      "name": "OSHA Training Requirements by Industry",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "e0214d5f68bcd8ed1ea020d3ff59aaaf4fc5d885ccc268caafe7491253dd6243"
+    },
+    "43": {
+      "id": 43,
+      "name": "SCORM 1.2 vs SCORM 2004 vs xAPI: Which One Should You Buy?",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "6187edfb3cba26fa211f0a6706c697b593354dc20826b5ca7bb250accce518ac"
+    },
+    "44": {
+      "id": 44,
+      "name": "What Is SCORM? A Plain-English Guide for Safety Trainers",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "e7178098015a70e69e332450aa519f3f46c0dd281aee0439d458e142d6783198"
+    },
+    "45": {
+      "id": 45,
+      "name": "How to White-Label and Resell Safety Training Courses",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "b75edaeab979d040a3d2e5f6915ebfbcf2150e877f9d2d1a23ccd68adfebd246"
+    },
+    "46": {
+      "id": 46,
+      "name": "How to Buy Off-the-Shelf SCORM Courses for Your LMS",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "59145c5044f04e9e942afc29b17884d5480bd5d48f64dc8b4b9268c977790b3b"
     }
   },
-  "reviewed": 90
+  "reviewed": 100
 }

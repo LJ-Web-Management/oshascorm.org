@@ -909,7 +909,6 @@
       "name": "HAZWOPER Training Requirements: 40-Hour vs. 24-Hour vs. 8-Hour",
       "priority": false,
       "metadata": "- Used on: `/pages/hazwoper-training-requirements` header (1600x900)",
-      "prompt": "Header image for the guide \"HAZWOPER Training Requirements: 40-Hour vs. 24-Hour vs. 8-Hour\": a hazardous waste site with a cleanup team in Level C chemical suits and respirators, a supervisor in a hard hat holding a clipboard at the decontamination line. Wide 16:9 composition (1600x900). Photorealistic editorial photograph, natural light, shot on a full-frame camera with a 35mm lens, shallow depth of field, true-to-life colors. Adults of varied ages, genders and backgrounds wearing PPE that is correct for the task and fits properly. No text, captions, logos, brand names or readable signage; no watermarks; hands and faces anatomically correct.",
       "file": "docs/images/hubs/hazwoper-training-requirements.webp",
       "width": 1600,
       "height": 900
@@ -920,7 +919,6 @@
       "name": "NFPA 70E and Arc Flash Training Requirements",
       "priority": false,
       "metadata": "- Used on: `/pages/nfpa-70e-training-requirements` header (1600x900)",
-      "prompt": "Header image for the guide \"NFPA 70E and Arc Flash Training Requirements\": an electrician in a full arc-flash suit and hood standing in front of open switchgear, a second worker outside the boundary. Wide 16:9 composition (1600x900). Photorealistic editorial photograph, natural light, shot on a full-frame camera with a 35mm lens, shallow depth of field, true-to-life colors. Adults of varied ages, genders and backgrounds wearing PPE that is correct for the task and fits properly. No text, captions, logos, brand names or readable signage; no watermarks; hands and faces anatomically correct.",
       "file": "docs/images/hubs/nfpa-70e-training-requirements.webp",
       "width": 1600,
       "height": 900
@@ -931,7 +929,6 @@
       "name": "DOT Hazmat Employee Training Requirements",
       "priority": false,
       "metadata": "- Used on: `/pages/dot-hazmat-training-requirements` header (1600x900)",
-      "prompt": "Header image for the guide \"DOT Hazmat Employee Training Requirements\": a hazmat employee checking placards on a tanker truck at a loading rack, shipping papers in hand. Wide 16:9 composition (1600x900). Photorealistic editorial photograph, natural light, shot on a full-frame camera with a 35mm lens, shallow depth of field, true-to-life colors. Adults of varied ages, genders and backgrounds wearing PPE that is correct for the task and fits properly. No text, captions, logos, brand names or readable signage; no watermarks; hands and faces anatomically correct.",
       "file": "docs/images/hubs/dot-hazmat-training-requirements.webp",
       "width": 1600,
       "height": 900
@@ -942,7 +939,6 @@
       "name": "Does OSHA Approve Online Safety Training?",
       "priority": false,
       "metadata": "- Used on: `/blogs/resources/does-osha-approve-online-safety-training` header and social card (1600x900)",
-      "prompt": "Header image for the article \"Does OSHA Approve Online Safety Training?\": workers in hard hats, safety glasses and hi-vis vests reviewing a safety checklist together at an industrial facility. Wide 16:9 composition (1600x900). Photorealistic editorial photograph, natural light, shot on a full-frame camera with a 35mm lens, shallow depth of field, true-to-life colors. Adults of varied ages, genders and backgrounds wearing PPE that is correct for the task and fits properly. No text, captions, logos, brand names or readable signage; no watermarks; hands and faces anatomically correct.",
       "file": "docs/images/articles/does-osha-approve-online-safety-training.webp",
       "width": 1600,
       "height": 900
@@ -953,7 +949,6 @@
       "name": "HAZWOPER 24 vs 40 vs 8-Hour Refresher: Which Do You Need?",
       "priority": false,
       "metadata": "- Used on: `/blogs/resources/hazwoper-24-vs-40-vs-8-hour` header and social card (1600x900)",
-      "prompt": "Header image for the article \"HAZWOPER 24 vs 40 vs 8-Hour Refresher: Which Do You Need?\": a hazardous waste site cleanup crew in chemical-resistant suits, respirators and gloves working near labeled drums, a decontamination line in the background. Wide 16:9 composition (1600x900). Photorealistic editorial photograph, natural light, shot on a full-frame camera with a 35mm lens, shallow depth of field, true-to-life colors. Adults of varied ages, genders and backgrounds wearing PPE that is correct for the task and fits properly. No text, captions, logos, brand names or readable signage; no watermarks; hands and faces anatomically correct.",
       "file": "docs/images/articles/hazwoper-24-vs-40-vs-8-hour.webp",
       "width": 1600,
       "height": 900
@@ -964,7 +959,6 @@
       "name": "OSHA Training Requirements by Industry",
       "priority": false,
       "metadata": "- Used on: `/blogs/resources/osha-training-requirements-by-industry` header and social card (1600x900)",
-      "prompt": "Header image for the article \"OSHA Training Requirements by Industry\": workers in hard hats, safety glasses and hi-vis vests reviewing a safety checklist together at an industrial facility. Wide 16:9 composition (1600x900). Photorealistic editorial photograph, natural light, shot on a full-frame camera with a 35mm lens, shallow depth of field, true-to-life colors. Adults of varied ages, genders and backgrounds wearing PPE that is correct for the task and fits properly. No text, captions, logos, brand names or readable signage; no watermarks; hands and faces anatomically correct.",
       "file": "docs/images/articles/osha-training-requirements-by-industry.webp",
       "width": 1600,
       "height": 900
@@ -975,7 +969,6 @@
       "name": "SCORM 1.2 vs SCORM 2004 vs xAPI: Which One Should You Buy?",
       "priority": false,
       "metadata": "- Used on: `/blogs/resources/scorm-1-2-vs-scorm-2004` header and social card (1600x900)",
-      "prompt": "Header image for the article \"SCORM 1.2 vs SCORM 2004 vs xAPI: Which One Should You Buy?\": a training administrator at a desk in a bright office uploading an e-learning course on a laptop, the screen showing a generic course dashboard with progress bars (no readable text), a hard hat and safety glasses on the desk. Wide 16:9 composition (1600x900). Photorealistic editorial photograph, natural light, shot on a full-frame camera with a 35mm lens, shallow depth of field, true-to-life colors. Adults of varied ages, genders and backgrounds wearing PPE that is correct for the task and fits properly. No text, captions, logos, brand names or readable signage; no watermarks; hands and faces anatomically correct.",
       "file": "docs/images/articles/scorm-1-2-vs-scorm-2004.webp",
       "width": 1600,
       "height": 900
@@ -986,7 +979,6 @@
       "name": "What Is SCORM? A Plain-English Guide for Safety Trainers",
       "priority": false,
       "metadata": "- Used on: `/blogs/resources/what-is-scorm` header and social card (1600x900)",
-      "prompt": "Header image for the article \"What Is SCORM? A Plain-English Guide for Safety Trainers\": a training administrator at a desk in a bright office uploading an e-learning course on a laptop, the screen showing a generic course dashboard with progress bars (no readable text), a hard hat and safety glasses on the desk. Wide 16:9 composition (1600x900). Photorealistic editorial photograph, natural light, shot on a full-frame camera with a 35mm lens, shallow depth of field, true-to-life colors. Adults of varied ages, genders and backgrounds wearing PPE that is correct for the task and fits properly. No text, captions, logos, brand names or readable signage; no watermarks; hands and faces anatomically correct.",
       "file": "docs/images/articles/what-is-scorm.webp",
       "width": 1600,
       "height": 900
@@ -997,7 +989,6 @@
       "name": "How to White-Label and Resell Safety Training Courses",
       "priority": false,
       "metadata": "- Used on: `/blogs/resources/white-label-safety-training` header and social card (1600x900)",
-      "prompt": "Header image for the article \"How to White-Label and Resell Safety Training Courses\": a training administrator at a desk in a bright office uploading an e-learning course on a laptop, the screen showing a generic course dashboard with progress bars (no readable text), a hard hat and safety glasses on the desk. Wide 16:9 composition (1600x900). Photorealistic editorial photograph, natural light, shot on a full-frame camera with a 35mm lens, shallow depth of field, true-to-life colors. Adults of varied ages, genders and backgrounds wearing PPE that is correct for the task and fits properly. No text, captions, logos, brand names or readable signage; no watermarks; hands and faces anatomically correct.",
       "file": "docs/images/articles/white-label-safety-training.webp",
       "width": 1600,
       "height": 900
@@ -1008,7 +999,6 @@
       "name": "How to Buy Off-the-Shelf SCORM Courses for Your LMS",
       "priority": false,
       "metadata": "- Used on: `/blogs/resources/buy-off-the-shelf-scorm-courses` header and social card (1600x900)",
-      "prompt": "Header image for the article \"How to Buy Off-the-Shelf SCORM Courses for Your LMS\": a training administrator at a desk in a bright office uploading an e-learning course on a laptop, the screen showing a generic course dashboard with progress bars (no readable text), a hard hat and safety glasses on the desk. Wide 16:9 composition (1600x900). Photorealistic editorial photograph, natural light, shot on a full-frame camera with a 35mm lens, shallow depth of field, true-to-life colors. Adults of varied ages, genders and backgrounds wearing PPE that is correct for the task and fits properly. No text, captions, logos, brand names or readable signage; no watermarks; hands and faces anatomically correct.",
       "file": "docs/images/articles/buy-off-the-shelf-scorm-courses.webp",
       "width": 1600,
       "height": 900
@@ -9098,8 +9088,8 @@
     "respirators": "Wearers of tight-fitting facepieces are clean-shaven wherever the facepiece seals; facial hair does not cross the face seal.",
     "payment_cards": "Payment cards are blank without names, numbers, logos or branding."
   },
-  "prompt_count": 744,
-  "removed_prompt_count": 90,
+  "prompt_count": 734,
+  "removed_prompt_count": 100,
   "removed_prompt_ids": [
     125,
     136,
@@ -9190,6 +9180,16 @@
     33,
     34,
     35,
-    36
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
   ]
 }
