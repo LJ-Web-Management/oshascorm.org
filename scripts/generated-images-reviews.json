@@ -1280,7 +1280,87 @@
       "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
       "location": "repository",
       "sha256": "8039229016955d3fa302a9549e6128a8b24cc2f2dc3968c816808bd95283de62"
+    },
+    "107": {
+      "id": 107,
+      "name": "CDL Entry Level Driver Training (ELDT) - School Bus (S) Endorsement",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "e044861c72cfacd74ae3b4b45e30a6a7d79532d6eee7831b3db838a3e1c5d39f"
+    },
+    "108": {
+      "id": 108,
+      "name": "CDL Entry Level Driver Training (ELDT) Tanker (N) Endorsement",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "7d701da1675849a8f43525d120b6362368fe0845144c63a9a8505699dbb13dbc"
+    },
+    "109": {
+      "id": 109,
+      "name": "CDL Entry Level Driver Training (ELDT) – Class B to Class A Upgrade",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "04be1108615d0cb9a44c3f3978ca97cecf7836277cc937a4b5fe6cd05a4fa37b"
+    },
+    "110": {
+      "id": 110,
+      "name": "Comprehensive Hydrogen Sulfide (H2S) Safety Training for the Oil & Gas Industry",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "5a82bfb2495bc9874d95880d94a5904b121fcfe765998eac195973c6fed574cf"
+    },
+    "111": {
+      "id": 111,
+      "name": "Design and Operation of Ammonia Evaporators, Condensers, and Controls Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "9dd24b9505876a0ac40ef6f94076634f118336c00fecd0713fc329a051ad294f"
+    },
+    "112": {
+      "id": 112,
+      "name": "DOT Hazmat Carrier Requirements: Air/IATA",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "a5750950f1965b0df312d4b70f6498e95ca387f8f419f42f599caac48bfc9fe3"
+    },
+    "113": {
+      "id": 113,
+      "name": "DOT Hazmat Carrier Requirements: Highway",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "24a05015962fbd3cb67f98b75f02090163859825de5ad7252444582c01237c3b"
+    },
+    "114": {
+      "id": 114,
+      "name": "DOT Hazmat Carrier Requirements: Rail",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "2c6974c3be90cfa5a3e3ade6361efb04ff0618961c1f3227e11ed75e6f786cc2"
+    },
+    "115": {
+      "id": 115,
+      "name": "DOT Hazmat Carrier Requirements: Vessel",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "df365dd309ae5fd93d1d44b70acfb443757a8150538e72a649bfac8852d48c0f"
+    },
+    "116": {
+      "id": 116,
+      "name": "DOT Hazmat Function Specific Training: Labeling",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "2cbc41d7f2f2d15de5178033d302bf9a9dcc93e50cebb8f4ef70f524581aa9f4"
     }
   },
-  "reviewed": 160
+  "reviewed": 170
 }
