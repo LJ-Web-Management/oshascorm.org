@@ -880,7 +880,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "50f75a7403973e4dae1d56cc3af655c8abe9005633466156b7d1c12d19fd51cd"
+    },
+    "57": {
+      "id": 57,
+      "name": "How to Test a SCORM Package in SCORM Cloud",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "bc542db6f0294f1baa451c7b39450296a46bd06cb0db123665bd33f30329e748"
+    },
+    "58": {
+      "id": 58,
+      "name": "How to Upload a SCORM Package to Absorb LMS",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "31ea868a62c2708f0ebf77938fd3de7ae74e43f2520a0f2e71ce6625448a5d05"
+    },
+    "59": {
+      "id": 59,
+      "name": "How to Upload a SCORM Package to Blackboard",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "b6bd543baf54032fe6cb78db8d378e0e2cb2c68f13a814581d8e71b7bf81efe7"
+    },
+    "60": {
+      "id": 60,
+      "name": "How to Upload a SCORM Package to Brightspace",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "91d1aea7f1c3aafb0a5a5f350fb35ea38e3138b6abb9510361a0a461a0e8423d"
+    },
+    "61": {
+      "id": 61,
+      "name": "How to Upload a SCORM Package to Canvas",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "97a5a40ca16580633f99f56b7578b6cd7e254610cd8053ab88644ef4d6c07bff"
+    },
+    "62": {
+      "id": 62,
+      "name": "How to Upload a SCORM Package to Docebo",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "8db955c3ef9cd20a0a87684c8fe6af00153198623a7753d6bf6cf09f59ee7c94"
+    },
+    "63": {
+      "id": 63,
+      "name": "How to Upload a SCORM Package to LearnUpon",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "45ef27a45b847007781b20e0266dc1df56efc76a0d15c30ea45c928929f52fb8"
+    },
+    "64": {
+      "id": 64,
+      "name": "How to Upload a SCORM Package to an LMS",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "650468ce7c86c95725d165fab4effc0bf06e04555baab1da2e5eb6e08db3f20a"
+    },
+    "65": {
+      "id": 65,
+      "name": "How to Upload a SCORM Package to Moodle",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "6a8c5351f40ff35c40036b0801a4027e754b6e71ab6cf2d9c8c1eb70277aaef5"
+    },
+    "66": {
+      "id": 66,
+      "name": "How to Upload a SCORM Package to TalentLMS",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "fde13e16162a38affc4f041937a90c352d63d33ccc747560479ececf3bab79bf"
     }
   },
-  "reviewed": 110
+  "reviewed": 120
 }
