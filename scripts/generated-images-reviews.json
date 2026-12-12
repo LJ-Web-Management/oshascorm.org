@@ -1120,7 +1120,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "5e276aec184c89b5997da03b10d301224a0380636c3b6f1d6d574b9bf8a8bdb7"
+    },
+    "87": {
+      "id": 87,
+      "name": "SCORM Score Not Reporting to the LMS: Causes and Fixes",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "e17bac73b4f738451936ae7dfc05208450ae3a1a3bc9ff4bc384af5649ddb880"
+    },
+    "88": {
+      "id": 88,
+      "name": "SCORM Security Checklist for LMS Administrators",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "cd724d8575a2964e0ac1dd4328650d9aa4e6a51d8f71027dccfc70f1a8c17675"
+    },
+    "89": {
+      "id": 89,
+      "name": "SCORM Suspend Data Limits and Resume Problems",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "e6583a607b7cf1a8e0ec542a497b9451f290e4c04bce3002366e7d8596355b16"
+    },
+    "90": {
+      "id": 90,
+      "name": "How SCORM Tracks Time Spent in a Course",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "502d32757b7cb35fe0401bd9bbe75aec50f8fc5f9340185880c6e9381bf7043d"
+    },
+    "91": {
+      "id": 91,
+      "name": "SCORM Video Not Playing: A Troubleshooting Checklist",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "d669cdda82a41e6764c1e4fa53ced09d68750bf3647c12c253f275ff63e0ee62"
+    },
+    "92": {
+      "id": 92,
+      "name": "SCORM Package Testing Checklist Before LMS Rollout",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "0c7592d57e998943bf4252d4f03d42a8fbab1ae9270422a93986add170784a7e"
+    },
+    "93": {
+      "id": 93,
+      "name": "How to Translate a SCORM Course for Multilingual Learners",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "a46e4f85e7354ab6d94f82ebd85d9fea943a9bf93fb4bb42de21d0bbbf1f1cb7"
+    },
+    "94": {
+      "id": 94,
+      "name": "How to Update a SCORM Package Without Losing Learner Progress",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "a1b2617f9b566a863faef34937d062b87dd721f4d925430c2c10a5838417b5b9"
+    },
+    "95": {
+      "id": 95,
+      "name": "How to Use SCORM Courses in WordPress",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "810bca6f7503e65eba82f3fd78c553121620cb57c3901ee7ccec66fa1db2a2b3"
+    },
+    "96": {
+      "id": 96,
+      "name": "Ammonia Refrigeration Basics and Safety Awareness Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "0d5078acbbbdff0e8af9d2f82cc7655c1336150d9c864de6275fd8e9c1f59640"
     }
   },
-  "reviewed": 140
+  "reviewed": 150
 }
