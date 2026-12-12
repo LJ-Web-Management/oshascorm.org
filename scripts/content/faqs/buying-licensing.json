@@ -40,7 +40,7 @@
         {
           "id": "can-i-buy-unlimited-access-or-is-pricing-per-seat",
           "q": "Can I purchase a SCORM package for my LMS with unlimited employee access, or is pricing based on the number of seats?",
-          "answer": "<p>Pricing is per seat, meaning per learner. You upload the package to your LMS, but use is limited to the number of seats you buy; we do not sell unlimited-access packages. Choose a 12-month subscription, which includes content updates, or a one-time purchase of the current version.</p><p>Many courses have bulk pricing that lowers the per-seat price as you add seats. Every order is covered by our 30-day money-back guarantee. For a custom quote, call 1-866-429-6742 or email info@oshascorm.org.</p>",
+          "answer": "<p>Both. A 12-month subscription is priced per seat, meaning per learner, with a minimum of 10 seats, and includes content updates. A one-time purchase is the SCORM file for the current version with no seat limit: you buy it once and can use it in your LMS as many times as you want, with no renewal and no updates.</p><p>On subscriptions, many courses have bulk pricing that lowers the per-seat price as you add seats. Every order is covered by our 30-day money-back guarantee. For a custom quote, call 1-866-429-6742 or email info@oshascorm.org.</p>",
           "sources": [
             {
               "title": "OSHASCORM.org Return Policy and Guarantee",
@@ -62,7 +62,7 @@
         {
           "id": "how-do-i-purchase-a-course-through-oshascorm-org",
           "q": "How do I purchase a course through OSHASCORM.org?",
-          "answer": "<p>Open the course page, choose a subscription or one-time purchase, pick the number of seats and add the course to your cart. At checkout, enter your contact details, choose SCORM 1.2 or SCORM 2004 and pay by card. We then email you the link to download your package.</p><p>Standard packages are delivered within 24 hours of successful payment. For a quote, call 1-866-429-6742 or email info@oshascorm.org.</p>",
+          "answer": "<p>Open the course page, choose a subscription (and pick the number of seats, from 10) or a one-time purchase (no seat count), then add the course to your cart. At checkout, enter your contact details, choose SCORM 1.2 or SCORM 2004 and pay by card. We then email you the link to download your package.</p><p>Standard packages are delivered within 24 hours of successful payment. For a quote, call 1-866-429-6742 or email info@oshascorm.org.</p>",
           "sources": [
             {
               "title": "OSHASCORM.org Return Policy and Guarantee",
@@ -117,7 +117,7 @@
         {
           "id": "can-i-share-or-resell-my-scorm-package-with-a-third-party",
           "q": "Can I share or resell my SCORM package with a third party?",
-          "answer": "<p>No. Your license is with your organization only, for your own learners, up to the number of seats you buy. You may not share, sublicense or resell the package to another company. If you want to offer our courses to your own customers, ask us about white-label and reseller options.</p><p>See <a href=\"/blogs/resources/scorm-course-licensing\">SCORM course licensing</a> for how seat licenses work.</p>",
+          "answer": "<p>No. Your license is with your organization only, for your own learners: up to the seats you buy on a subscription, or without a seat limit on a one-time purchase. You may not share, sublicense or resell the package to another company. If you want to offer our courses to your own customers, ask us about white-label and reseller options.</p><p>See <a href=\"/blogs/resources/scorm-course-licensing\">SCORM course licensing</a> for how seat licenses work.</p>",
           "sources": [
             {
               "title": "SCORM Course Licensing",

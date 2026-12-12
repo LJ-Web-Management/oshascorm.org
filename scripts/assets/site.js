@@ -107,6 +107,8 @@ document.addEventListener('DOMContentLoaded', function () {
   $$('[data-picker]').forEach(function (box) {
     var tiers = JSON.parse(box.getAttribute('data-tiers'));
     var key = box.getAttribute('data-key');
+    // One-time purchase: no seat choice, carried in the cart as the 100-seat tier it is priced at.
+    var onceSeats = Number(box.getAttribute('data-once-seats'));
     var range = $('[data-range]', box);
     var current = 0;
     var show = function (i) {
@@ -131,14 +133,15 @@ document.addEventListener('DOMContentLoaded', function () {
     var plan = 'sub';
     var markInCart = function () {
       var line = Cart.lines().filter(function (l) { return l.key === key; })[0];
-      var same = line && line.seats === tiers[current][0] && (line.plan || 'sub') === plan;
+      var seats = plan === 'once' ? onceSeats : tiers[current][0];
+      var same = line && line.seats === seats && (line.plan || 'sub') === plan;
       $('span', addBtn).textContent = !line ? 'Add to cart' : same ? 'In your cart' :
-        'Update cart (' + tiers[current][0] + ' seats, ' + (plan === 'once' ? 'one-time' : 'subscription') + ')';
+        'Update cart (' + (plan === 'once' ? 'one-time purchase' : seats + ' seats, subscription') + ')';
       added.hidden = !line;
     };
     range.addEventListener('input', markInCart);
     addBtn.addEventListener('click', function () {
-      Cart.add(key, tiers[current][0], plan);
+      Cart.add(key, plan === 'once' ? onceSeats : tiers[current][0], plan);
       markInCart();
       added.classList.toggle('pop', false); void added.offsetWidth; added.classList.toggle('pop', true);
     });
@@ -157,6 +160,7 @@ document.addEventListener('DOMContentLoaded', function () {
     };
     var inCart = Cart.lines().filter(function (l) { return l.key === key; })[0];
     if (inCart && inCart.plan === 'once') setPlan('once');
+    if (location.search.indexOf('plan=once') >= 0) setPlan('once');
     $$('input', toggle).forEach(function (r) { r.addEventListener('change', function () { if (r.checked) setPlan(r.value); }); });
     $$('[data-plan-go]', box).forEach(function (b) {
       b.addEventListener('click', function () { setPlan(b.getAttribute('data-plan-go')); $('input:checked', toggle).focus(); });
@@ -262,16 +266,17 @@ document.addEventListener('DOMContentLoaded', function () {
       if (!rows.length) return;
       var subtotal = 0, regular = 0;
       linesEl.innerHTML = rows.map(function (r) {
-        subtotal += r.tier.total; regular += r.tier.regular;
+        subtotal += r.tier.total; regular += r.plan === 'once' ? r.tier.total : r.tier.regular;
         var opts = r.item.tiers.map(function (t) {
           return '<option value="' + t[0] + '"' + (t[0] === r.tier.seats ? ' selected' : '') + '>' + t[0] + ' seats</option>';
         }).join('');
         return '<div class="cart-line" data-key="' + esc(r.key) + '">' +
           '<a href="' + B + r.item.u + '"><img src="' + B + (r.item.i || '/images/placeholder.svg') + '" alt="" width="120" height="80" loading="lazy"></a>' +
-          '<div class="cl-info"><a href="' + B + r.item.u + '?seats=' + r.tier.seats + '">' + esc(r.item.t) + '</a>' +
-          '<span class="small">' + (r.plan === 'once' ? 'One-time purchase · ' + money(r.tier.perSeat) + ' per seat' : 'Subscription · ' + money(r.tier.perSeat) + ' per seat · per year') + '</span>' +
-          '<label class="small">Seats <select data-seats>' + opts + '</select></label></div>' +
-          '<div class="cl-price">' + (r.tier.regular > r.tier.total ? '<s>' + money(r.tier.regular) + '</s>' : '') + '<strong>' + money(r.tier.total) + '</strong>' +
+          '<div class="cl-info"><a href="' + B + r.item.u + (r.plan === 'once' ? '?plan=once' : '?seats=' + r.tier.seats) + '">' + esc(r.item.t) + '</a>' +
+          (r.plan === 'once' ? '<span class="small">One-time purchase · unlimited use, no seat limit</span></div>' :
+          '<span class="small">Subscription · ' + money(r.tier.perSeat) + ' per seat · per year</span>' +
+          '<label class="small">Seats <select data-seats>' + opts + '</select></label></div>') +
+          '<div class="cl-price">' + (r.plan !== 'once' && r.tier.regular > r.tier.total ? '<s>' + money(r.tier.regular) + '</s>' : '') + '<strong>' + money(r.tier.total) + '</strong>' +
           '<button type="button" class="link-btn" data-remove>Remove</button></div></div>';
       }).join('');
       $('[data-cart-subtotal]', summary).textContent = money(subtotal);
