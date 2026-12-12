@@ -657,7 +657,7 @@ def buy_box(key, title, tiers, duration, langs, lms_link=None, dec=True):
       <li>%(check)s<span><strong>Always up to date:</strong> when OSHA, DOT or EPA rules change, you get the revised SCORM package</span></li>
       <li>%(check)s<span><strong>Updates included</strong> for your whole 12-month term, at no extra cost</span></li>
       <li>%(check)s<span><strong>LMS upload support</strong> from our team if a package won&rsquo;t load or track</span></li>
-      <li>%(check)s<span><strong>Add seats any time</strong>, with bulk pricing from 2 learners</span></li>
+      <li>%(check)s<span><strong>Add seats any time</strong>%(bulk_note)s</span></li>
     </ul>
     <div class="picker-label"><strong>Select training seats (per year):</strong><small>Drag the slider to choose how many employees you will train each year</small></div>
     <div class="picker-slider"><input type="range" class="seat-slider" min="1" max="%(n)d" value="1" step="1" aria-label="Number of training seats" data-range>
@@ -700,6 +700,7 @@ def buy_box(key, title, tiers, duration, langs, lms_link=None, dec=True):
         "cart_icon": icon("cart", 20),
         "edit_icon": '<svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>',
         "seats": t0[0], "list": money(list_per_seat(tiers)), "per": money(per_seat(t0)), "reg": money(t0[2]), "total": money(t0[1]), "save": money(save),
+        "bulk_note": ", with bulk pricing from 2 learners" if any(per_seat(t) < t[2] / t[0] for t in tiers) else "",
         "reg_hide": "" if save > 0 else " hidden", "save_hide": "" if save > 0 else " hidden", "less": less, "sample": SAMPLE_SCORM_URL,
     }
 

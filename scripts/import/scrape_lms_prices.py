@@ -3,18 +3,22 @@
 
     python3 -I scripts/import/scrape_lms_prices.py            # read the LMS, then link
     python3 -I scripts/import/scrape_lms_prices.py --cached   # link again from lms_courses.json
+    python3 -I scripts/import/scrape_lms_prices.py --cached --library   # also read library handles not tried yet
+    python3 -I scripts/import/scrape_lms_prices.py --cached --library --retry   # and read failed pages again
 
 The site sells only courses that exist in the LMS, at the LMS price (card checkout's add_order
 charges that price, so the page total must equal it). This script:
 
 1. reads every course page the LMS lists in its sitemap (/online-courses/<slug>), plus each
-   product's own LMS link, and takes the course record (id, name, sku, list price) and the
+   product's own LMS link and every course-library handle (most are not in the sitemap), and takes the course record (id, name, sku, list price) and the
    "Bulk Buying" box (per-seat price by seat count) from each page;
 2. links products and course-library entries to an LMS course, strictly: an entry in LINKS
    below, the same page slug, the product's LMS link, or the same course name;
 3. writes, per linked course,
        "lms_id", "lms_name", "lms_sku", "lms_url",
        "lms_price": {"base": 179.99, "bulk": [[1, 1, 179.99], [2, 10, 178.19], ...], "checked": "..."}
+   A course page with a list price but no "Bulk Buying" box gets "bulk": [[1, 1000, base]] and
+   "flat": true (list price per seat at any count, which is what add_order charges).
    and removes them from anything no longer linked. The site shows lms_name as the course title.
 
 build.py publishes only courses with lms_price; the rest stay in catalog.json, hidden, until
@@ -71,7 +75,117 @@ LINKS = {
     "l:osha-respiratory-protection-training": "osha-respiratory-protection-safety-training",
     "l:osha-scaffold-safety-training": "scaffolding-safety-training",
     "l:shipping-lithium-batteries-fully-regulated-and-excepted-cells-and-batteries-training": "shipping-lithium-batteries-fully-regulated-and-excepted-cells-and-batteries",
+    # From the LMS admin course export (12 Dec 2026): the same course name under another page slug.
+    "l:ac-dc-fundamentals": "acdc-fundamentals",
+    "l:access-control-physical-security": "access-control--physical-security",
+    "l:active-shooter-workplace-violence-response-training-run-hide-fight": "active-shooter--workplace-violence-response-training-run-hide-fight",
+    "l:aerospace-chemical-processing-safety-training-chromate-anodizing": "aerospace-chemical-processing-safety-training-chromateanodizing",
+    "l:ai-bias-fairness-ethics-awareness-training": "ai-bias-fairness--ethics-awareness-training",
+    "l:ai-governance-risk-management-for-compliance-teams": "ai-governance--risk-management-for-compliance-teams",
+    "l:ai-in-communication-coordination-workplace-task-training": "ai-in-communication--coordination---workplace-task-training",
+    "l:ai-in-customer-client-interaction-workplace-task-training": "ai-in-customer--client-interaction---workplace-task-training",
+    "l:ai-in-documentation-reporting-workplace-task-training": "ai-in-documentation--reporting---workplace-task-training",
+    "l:ai-in-management-leadership-productivity-workplace-task-training": "ai-in-management--leadership-productivity---workplace-task-training",
+    "l:ai-in-operations-workflow-support-workplace-task-training": "ai-in-operations--workflow-support---workplace-task-training",
+    "l:ai-in-sales-business-development-workplace-task-training": "ai-in-sales--business-development---workplace-task-training",
+    "l:ai-skills-for-tomorrow-s-workforce": "ai-skills-for-tomorrows-workforce",
+    "l:automated-storage-retrieval-system-as-rs-safety-training": "automated-storage--retrieval-system-asrs-safety-training",
+    "l:autonomous-mobile-robot-amr-agv-safety-training": "autonomous-mobile-robot-amr--agv-safety-training",
+    "l:basic-electrical-theory-ohm-s-law-circuit-fundamentals": "basic-electrical-theory-ohms-law--circuit-fundamentals",
+    "l:basic-orientation-plus-bop-safelandusa-style-site-safety-orientation": "basic-orientation-plus-bop--safelandusa-style-site-safety-orientation",
+    "l:cal-osha-data-privacy-cybersecurity-training": "calosha-data-privacy--cybersecurity-training",
+    "l:cal-osha-lockout-tagout-loto-training": "calosha-lockouttagout-loto-safety-training",
+    "l:capacity-planning-forecasting": "capacity-planning--forecasting",
+    "l:cooling-systems-design-optimization": "cooling-systems-design--optimization",
+    "l:disaster-recovery-business-continuity": "disaster-recovery--business-continuity",
+    "l:dot-drug-alcohol-program-manager-der-training": "dot-drug--alcohol-program-manager--der-training",
+    "l:dot-hazmat-function-specific-training-class-4-flammable-solids-spontaneously-combustible-dangerous-when-wet": "dot-hazmat-function-specific-training-class-4-flammable-solidsspontaneously-combustibledangerous-when-wet",
+    "l:dot-hazmat-function-specific-training-class-5-oxidizers-organic-peroxides": "dot-hazmat-function-specific-training-class-5-oxidizers--organic-peroxides",
+    "l:dot-hazmat-function-specific-training-class-6-toxic-infectious-substances": "dot-hazmat-function-specific-training-class-6-toxic--infectious-substances",
+    "l:electrical-safety-best-practices": "electrical-safety--best-practices",
+    "l:emergency-standby-power-systems-fundamentals": "emergencystandby-power-systems-fundamentals",
+    "l:energy-efficiency-pue-optimization": "energy-efficiency--pue-optimization",
+    "l:epa-clean-air-act-general-duty-chemical-accident-prevention-training": "epa-clean-air-act-general-duty--chemical-accident-prevention-training",
+    "l:epa-rcra-dot-combined-hazardous-materials-compliance-training": "epa-rcradot-combined-hazardous-materials-compliance-training",
+    "l:epa-underground-storage-tank-ust-operator-training-class-a-b": "epa-underground-storage-tank-ust-operator-training-class-ab",
+    "l:fiber-optics-network-cabling": "fiber-optics--network-cabling",
+    "l:generator-fundamentals": "generator-fundamentals-training",
+    "l:generator-operations-maintenance": "generator-operations--maintenance",
+    "l:geometric-dimensioning-and-tolerancing-gd-t-fundamentals": "geometric-dimensioning-and-tolerancing-gdt-fundamentals",
+    "l:hvac-controls-electronic-ddc-systems": "hvac-controls---electronicddc-systems",
+    "l:hvac-controls-pneumatic-systems": "hvac-controls---pneumatic-systems",
+    "l:incident-response-troubleshooting": "incident-response--troubleshooting",
+    "l:industrial-robot-lockout-tagout-and-cell-entry-training": "industrial-robot-lockouttagout-and-cell-entry-training",
+    "l:infectious-substances-shipping-category-a-and-category-b-training": "infectious-substances-shipping---category-a-and-category-b-training",
+    "l:infrastructure-commissioning-startup": "infrastructure-commissioning--startup",
+    "l:mechanical-systems-equipment-maintenance": "mechanical-systems--equipment-maintenance",
+    "l:medical-biohazardous-waste-management-training": "medical--biohazardous-waste-management-training",
+    "l:medical-dental-radiography-safety-training-ionizing-radiation-for-healthcare": "medical--dental-radiography-safety-training-ionizing-radiation-for-healthcare",
+    "l:monitoring-automation-bms-systems": "monitoring-automation--bms-systems",
+    "l:motor-fundamentals-ac-dc-motors": "motor-fundamentals-acdc-motors",
+    "l:msha-part-48-subpart-a-underground-new-miner-training-coal-metal-nonmetal": "msha-part-48-subpart-a---underground-new-miner-training-coal--metalnonmetal",
+    "l:msha-part-48-subpart-b-surface-miner-training-coal-surface-m-nm": "msha-part-48-subpart-b---surface-miner-training-coal--surface-mnm",
+    "l:new-hire-safety-compliance-onboarding-training": "new-hire-safety--compliance-onboarding-training",
+    "l:non-ionizing-radiation-laser-safety-training": "non-ionizing-radiation--laser-safety-training",
+    "l:oil-gas-confined-space-entry-training-tanks-vessels": "oil--gas-confined-space-entry-training-tanks--vessels",
+    "l:oil-gas-lease-operator-safety-training": "oil--gas-lease-operator-safety-training",
+    "l:orientation-video-bloodborne-pathogens": "orientation-video--bloodborne-pathogens",
+    "l:orientation-video-emergency-action-plan": "orientation-video--emergency-action-plan",
+    "l:orientation-video-ergonomics": "orientation-video--ergonomics",
+    "l:orientation-video-fire-extinguishers-and-pass": "orientation-video--fire-extinguishers-and-pass",
+    "l:orientation-video-forklift-safety": "orientation-video--forklift-safety",
+    "l:orientation-video-hazard-communication": "orientation-video--hazard-communication",
+    "l:orientation-video-hearing-protection": "orientation-video--hearing-protection",
+    "l:orientation-video-personal-protective-equipment-ppe": "orientation-video--personal-protective-equipment-ppe",
+    "l:orientation-video-safety-in-confined-spaces": "orientation-video--safety-in-confined-spaces",
+    "l:orientation-video-slips-trips-and-falls": "orientation-video--slips-trips-and-falls",
+    "l:osha-1910-269-qualified-utility-worker-training": "osha-1910269-qualified-utility-worker-training",
+    "l:osha-amputation-prevention-in-poultry-meat-processing-training": "osha-amputation-prevention-in-poultry--meat-processing-training",
+    "l:osha-ansi-1-2-dibromo-3-chloropropane-dbcp-exposure-awareness-training": "oshaansi-12-dibromo-3-chloropropane-dbcp-exposure-awareness-training",
+    "l:osha-ansi-1-3-butadiene-exposure-awareness-training": "oshaansi-13-butadiene-exposure-awareness-training",
+    "l:osha-ansi-4-4-methylenebis-2-chloroaniline-mboca-exposure-awareness-training": "oshaansi-44-methylenebis2-chloroaniline-mboca-exposure-awareness-training",
+    "l:osha-ansi-4-4-methylenedianiline-mda-exposure-awareness-training": "oshaansi-44-methylenedianiline-mda-exposure-awareness-training",
+    "l:osha-ansi-acrylonitrile-exposure-awareness-training": "oshaansi-acrylonitrile-exposure-awareness-training",
+    "l:osha-ansi-arsenic-inorganic-exposure-awareness-training": "oshaansi-arsenic-inorganic-exposure-awareness-training",
+    "l:osha-ansi-beryllium-exposure-awareness-training": "oshaansi-beryllium-exposure-awareness-training",
+    "l:osha-ansi-coke-oven-emissions-exposure-awareness-training": "oshaansi-coke-oven-emissions-exposure-awareness-training",
+    "l:osha-ansi-cotton-dust-exposure-awareness-training": "oshaansi-cotton-dust-exposure-awareness-training",
+    "l:osha-ansi-diacetyl-flavorings-related-lung-disease-exposure-awareness-training": "oshaansi-diacetyl-flavorings-related-lung-disease-exposure-awareness-training",
+    "l:osha-ansi-ethylene-glycol-exposure-awareness-training": "oshaansi-ethylene-glycol-exposure-awareness-training",
+    "l:osha-ansi-ethylene-oxide-exposure-awareness-training": "oshaansi-ethylene-oxide-exposure-awareness-training",
+    "l:osha-ansi-formaldehyde-exposure-awareness-training": "oshaansi-formaldehyde-exposure-awareness-training",
+    "l:osha-ansi-hydrogen-cyanide-exposure-awareness-training": "oshaansi-hydrogen-cyanide-exposure-awareness-training",
+    "l:osha-ansi-isocyanates-mdi-tdi-exposure-awareness-training": "oshaansi-isocyanates-mditdi-exposure-awareness-training",
+    "l:osha-ansi-manganese-and-manganese-compounds-exposure-awareness-training": "oshaansi-manganese-and-manganese-compounds-exposure-awareness-training",
+    "l:osha-ansi-methylene-chloride-exposure-awareness-training": "oshaansi-methylene-chloride-exposure-awareness-training",
+    "l:osha-ansi-nitrogen-dioxide-nitrous-fumes-exposure-awareness-training": "oshaansi-nitrogen-dioxide--nitrous-fumes-exposure-awareness-training",
+    "l:osha-ansi-perchloroethylene-perc-exposure-awareness-training": "oshaansi-perchloroethylene-perc-exposure-awareness-training",
+    "l:osha-ansi-styrene-exposure-awareness-training": "oshaansi-styrene-exposure-awareness-training",
+    "l:osha-ansi-toluene-exposure-awareness-training": "oshaansi-toluene-exposure-awareness-training",
+    "l:osha-ansi-trichloroethylene-tce-exposure-awareness-training": "oshaansi-trichloroethylene-tce-exposure-awareness-training",
+    "l:osha-ansi-vinyl-chloride-exposure-awareness-training": "oshaansi-vinyl-chloride-exposure-awareness-training",
+    "l:osha-whistleblower-and-anti-retaliation-rights-training-section-11-c": "osha-whistleblower-and-anti-retaliation-rights-training-section-11c",
+    "l:piping-and-instrumentation-diagram-p-id-reading": "piping-and-instrumentation-diagram-pid-reading",
+    "l:plant-wide-lockout-tagout-program-management-training": "plant-wide-lockouttagout-program-management-training",
+    "l:plc-programming-intermediate-advanced": "plc-programming---intermediateadvanced",
+    "l:power-systems-electrical-fundamentals": "power-systems--electrical-fundamentals",
+    "l:process-hazard-analysis-pha-training-for-oil-gas-facilities": "process-hazard-analysis-pha-training-for-oil--gas-facilities",
+    "l:radioactive-materials-handling-emergency-response-training": "radioactive-materials-handling--emergency-response-training",
+    "l:responsible-ai-use-for-managers-leadership": "responsible-ai-use-for-managers--leadership",
+    "l:rf-exposure-awareness-for-tower-antenna-work": "rf-exposure-awareness-for-tower--antenna-work",
+    "l:security-compliance-for-data-centers": "security--compliance-for-data-centers",
+    "l:severe-weather-preparedness-tornado-hurricane-and-earthquake-training": "severe-weather-preparedness---tornado-hurricane-and-earthquake-training",
+    "l:ship-s-machinery-and-piping-systems-safety-training": "ships-machinery-and-piping-systems-safety-training",
+    "l:shipyard-fall-protection-training-scaffolds-ladders-working-surfaces": "shipyard-fall-protection-training-scaffolds-ladders--working-surfaces",
+    "l:shipyard-surface-preparation-and-preservation-coatings-blasting-safety-training": "shipyard-surface-preparation-and-preservation-coatingsblasting-safety-training",
+    "l:surface-metal-nonmetal-mine-safety-training": "surface-metalnonmetal-mine-safety-training",
+    "l:underground-coal-mine-safety-training-roof-control-ventilation": "underground-coal-mine-safety-training-roof-control--ventilation",
+    "l:underground-metal-nonmetal-mine-safety-training": "underground-metalnonmetal-mine-safety-training",
+    "l:warehouse-automation-robotics-pedestrian-safety-training": "warehouse-automation--robotics-pedestrian-safety-training",
+    "l:wind-turbine-confined-space-nacelle-tower-entry-training": "wind-turbine-confined-space-nacelletower-entry-training",
 }
+# An LMS list price below this is a placeholder (several courses show $1.00): not linked, not sold.
+MIN_PRICE = 5.0
 LMS_KEYS = ("lms_id", "lms_name", "lms_sku", "lms_url", "lms_price")
 
 
@@ -121,10 +235,23 @@ def read_course(slug, today):
     c = course_record(page)
     base = float(c.get("price") or 0)
     bulk = bulk_table(page)
-    if not base or not bulk:
+    if not base:
         return None
+    price = {"base": base, "bulk": [[1, 1, base]] + bulk, "checked": today}
+    if not bulk:  # no "Bulk Buying" box: the LMS sells it at list price for any seat count
+        price["bulk"] = [[1, 1000, base]]
+        price["flat"] = True
     return {"slug": slug, "id": int(c["id"]), "name": html.unescape(c.get("name") or "").strip(), "sku": c.get("sku") or "",
-            "price": {"base": base, "bulk": [[1, 1, base]] + bulk, "checked": today}}
+            "price": price}
+
+
+def library_slugs(cat):
+    out = set()
+    for x in cat["library"]:
+        out.add(x["handle"])
+        if x["handle"].startswith("cal-osha-"):
+            out.add(x["handle"].replace("cal-osha-", "calosha-", 1))
+    return out
 
 
 def main():
@@ -136,17 +263,26 @@ def main():
         with open(INDEX, encoding="utf-8") as f:
             saved = json.load(f)
         courses, unreadable = saved["courses"], saved["unreadable"]
-        for slug in sorted(set(LINKS.values()) - set(courses) - set(unreadable)):
+        if "--retry" in sys.argv:  # read the pages that failed last time again (the LMS sometimes throttles)
+            unreadable = []
+        todo = sorted((set(LINKS.values()) | (library_slugs(cat) if "--library" in sys.argv else set()))
+                      - set(courses) - set(unreadable))
+        for n, slug in enumerate(todo, 1):
             c = read_course(slug, today)
             if c:
                 courses[slug] = c
             else:
                 unreadable.append(slug)
+            if n % 25 == 0:
+                print("read %d/%d LMS pages, %d courses" % (n, len(todo), len(courses)), flush=True)
     else:
         sitemap = get(LMS + "/sitemap.xml") or ""
         slugs = set(re.findall(r"<loc>https://hazwoper-osha\.com/online-courses/([^<]+)</loc>", sitemap))
         slugs |= {p["hazwoper_url"].rstrip("/").rsplit("/", 1)[-1] for p in cat["products"] if p.get("hazwoper_url")}
         slugs |= set(LINKS.values())
+        # Most course-library courses are in the LMS under their own handle but not in its
+        # sitemap, so try each one (and the Cal/OSHA "calosha-" spelling); a missing page is a 404.
+        slugs |= library_slugs(cat)
         courses, unreadable = {}, []
         for n, slug in enumerate(sorted(slugs), 1):
             c = read_course(slug, today)
@@ -173,7 +309,7 @@ def main():
                          "lms_url": LMS + "/online-courses/" + c["slug"], "lms_price": c["price"]})
 
     report = {"products": [0, []], "library": [0, []]}
-    near = []
+    near, placeholder = [], []
     for kind, items in (("p", cat["products"]), ("l", cat["library"])):
         for x in items:
             key = kind + ":" + x["handle"]
@@ -187,6 +323,9 @@ def main():
                 c = found if found and found["id"] == int(x["lms_id"]) else None
             if not c:
                 c = by_name.get(name_key(x["title"]))
+            if c and c["price"]["base"] < MIN_PRICE:
+                placeholder.append((key, c["name"], c["id"], c["price"]["base"]))
+                c = None
             link(x, c)
             bucket = report["products" if kind == "p" else "library"]
             if c:
@@ -202,6 +341,9 @@ def main():
     print("\nLMS course pages read: %d (unreadable: %s)" % (len(courses), unreadable))
     print("products linked %d, not in the LMS (hidden): %s" % (report["products"][0], report["products"][1]))
     print("library linked %d, not in the LMS (hidden): %d" % (report["library"][0], len(report["library"][1])))
+    print("\nplaceholder LMS prices (under $%.2f), NOT linked:" % MIN_PRICE)
+    for key, name, cid, base in placeholder:
+        print("  %s | LMS %d %s | $%.2f" % (key, cid, name, base))
     print("\nnear-miss names, NOT linked (add to LINKS only if they are the same course):")
     for key, mine, theirs, slug in near:
         print("  %s | %s | LMS: %s (%s)" % (key, mine, theirs, slug))
