@@ -1,0 +1,198 @@
+{
+  "slug": "lms-upload-troubleshooting",
+  "title": "SCORM LMS Upload and Troubleshooting FAQs",
+  "h1": "Uploading SCORM to Your LMS: Frequently Asked Questions",
+  "seo_title": "SCORM LMS Upload FAQs: Setup, Tracking and Troubleshooting",
+  "description": "How to upload a SCORM package to your LMS, test it, track completion and scores, use it on mobile, and get help when a course will not load or track.",
+  "intro": "<p>For LMS administrators putting SCORM courses live. These answers cover upload, testing, tracking and support. Platform-specific steps are in our LMS upload guides.</p>",
+  "collections": [],
+  "guides": [
+    "how-to-upload-scorm-to-lms",
+    "test-scorm-package-checklist",
+    "choose-scorm-compatible-lms",
+    "scorm-course-not-completing"
+  ],
+  "hub": null,
+  "links": [],
+  "updated": "2026-12-12",
+  "sections": [
+    {
+      "heading": "Uploading and testing",
+      "faqs": [
+        {
+          "id": "how-do-i-integrate-a-scorm-package-with-my-lms",
+          "q": "How do I integrate a SCORM package with my LMS?",
+          "answer": "<p>Upload the ZIP file to your LMS as a new SCORM course, set its completion and scoring options, test it with a learner account, then assign it. You need course-creation or admin rights in the LMS. Do not unzip the file first: the LMS reads the manifest inside it.</p><ol><li>Upload the ZIP through the LMS's add-course or SCORM import option.</li><li>Set the course name, enrollment and completion criteria.</li><li>Launch it as a test learner and check that progress, score and completion are recorded.</li><li>Assign it to learners and track them in the LMS reports.</li></ol>",
+          "sources": [
+            {
+              "title": "How to Upload a SCORM Package to Any LMS",
+              "url": "/blogs/resources/how-to-upload-scorm-to-lms"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "can-i-test-a-sample-scorm-package-on-my-lms-before-purchasing",
+            "how-do-i-receive-a-scorm-package"
+          ],
+          "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "will-the-scorm-package-work-on-all-learning-management-systems",
+          "q": "Will the SCORM package work on all Learning Management Systems?",
+          "answer": "<p>Our packages work in most modern LMSs, because nearly all of them support SCORM 1.2 or SCORM 2004. Check which version your LMS supports, choose it at checkout, and test our free sample package in your LMS before you buy seats.</p><p>Our team has set up packages in platforms including Docebo, TalentLMS, Absorb LMS, SAP Litmos, Cornerstone OnDemand, Moodle Workplace, iSpring Learn, LearnUpon, Blackboard Learn, Canvas and Brightspace by D2L.</p>",
+          "sources": [
+            {
+              "title": "How to Choose a SCORM-Compatible LMS",
+              "url": "/blogs/resources/choose-scorm-compatible-lms"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "can-i-test-a-sample-scorm-package-on-my-lms-before-purchasing",
+            "what-are-the-different-versions-of-scorm-and-how-do-they-differ"
+          ],
+          "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-there-a-file-size-limit-for-scorm-packages-when-uploading-to-an-lms",
+          "q": "Is there a file size limit for SCORM packages when uploading to an LMS?",
+          "answer": "<p>Upload limits vary by LMS, but they rarely affect our courses. Our packages are cloud-based: the ZIP you upload to your LMS is usually under 1 MB, and the course content is delivered from our servers when a learner launches it.</p><p>If you upload large packages from other sources, check your LMS's maximum upload size first. Our guide to <a href=\"/blogs/resources/reduce-scorm-file-size\">reducing SCORM file size</a> explains what to do when a package is too big.</p>",
+          "sources": [
+            {
+              "title": "How to Reduce SCORM File Size",
+              "url": "/blogs/resources/reduce-scorm-file-size"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-do-i-integrate-a-scorm-package-with-my-lms"
+          ],
+          "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-i-test-a-sample-scorm-package-on-my-lms-before-purchasing",
+          "q": "Can I test a sample SCORM package on my LMS before purchasing?",
+          "answer": "<p>Yes. Every course page has a link to download our free sample SCORM 1.2 package. Upload it to your LMS, launch it as a learner and check that it opens, saves progress and reports completion before you buy seats.</p><p>Our <a href=\"/blogs/resources/test-scorm-package-checklist\">SCORM testing checklist</a> lists what to check, and you can also try a package in <a href=\"/blogs/resources/how-to-test-scorm-in-scorm-cloud\">SCORM Cloud</a>.</p>",
+          "sources": [
+            {
+              "title": "SCORM Package Testing Checklist",
+              "url": "/blogs/resources/test-scorm-package-checklist"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "will-the-scorm-package-work-on-all-learning-management-systems"
+          ],
+          "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Tracking and devices",
+      "faqs": [
+        {
+          "id": "how-can-i-track-detailed-learner-analytics-with-scorm-reporting",
+          "q": "How can I track detailed learner analytics with SCORM reporting?",
+          "answer": "<p>A SCORM course reports completion status, score, time spent and, if the course records them, answers to individual questions. You view this data in your LMS's reports, not in the package, so what you can see and export depends on your LMS and the SCORM version.</p><p>See our guides on <a href=\"/blogs/resources/scorm-quiz-reporting\">SCORM quiz reporting</a> and <a href=\"/blogs/resources/scorm-completed-vs-passed\">completed vs passed status</a>.</p>",
+          "sources": [
+            {
+              "title": "SCORM Quiz Reporting",
+              "url": "/blogs/resources/scorm-quiz-reporting"
+            },
+            {
+              "title": "SCORM Completed vs Passed",
+              "url": "/blogs/resources/scorm-completed-vs-passed"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-role-does-scorm-play-in-ensuring-compliance-for-corporate-training-programs"
+          ],
+          "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-does-scorm-handle-user-progress-when-a-learner-switches-devices",
+          "q": "How does SCORM handle user progress when a learner switches devices?",
+          "answer": "<p>SCORM saves a learner's progress in the LMS, not on the device. When the learner exits, the course sends its bookmark and saved data to the LMS, so they can resume where they left off on another computer, tablet or phone, as long as the course was closed properly.</p><p>If progress is lost, the usual cause is closing the browser before the course saves. See <a href=\"/blogs/resources/scorm-course-not-saving-progress\">SCORM course not saving progress</a>.</p>",
+          "sources": [
+            {
+              "title": "SCORM Course Not Saving Progress",
+              "url": "/blogs/resources/scorm-course-not-saving-progress"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "can-scorm-content-be-accessed-on-mobile-devices-and-tablets"
+          ],
+          "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-scorm-content-be-accessed-on-mobile-devices-and-tablets",
+          "q": "Can SCORM content be accessed on mobile devices and tablets?",
+          "answer": "<p>Yes, if both the course and the LMS support mobile browsers. SCORM content built in HTML5 runs on phones and tablets when the LMS launches it in a mobile browser or app. Test on the devices your learners actually use before you roll a course out.</p><p>See <a href=\"/blogs/resources/scorm-mobile-not-working\">SCORM not working on mobile</a> for common fixes.</p>",
+          "sources": [
+            {
+              "title": "SCORM Not Working on Mobile",
+              "url": "/blogs/resources/scorm-mobile-not-working"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-does-scorm-handle-user-progress-when-a-learner-switches-devices"
+          ],
+          "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Getting help",
+      "faqs": [
+        {
+          "id": "do-you-provide-support-for-installing-the-scorm-package-in-our-lms",
+          "q": "Do you provide support for installing the SCORM package in our LMS?",
+          "answer": "<p>Yes. Free technical support for installation and performance issues is included for 12 months from purchase. Our team has set up packages in many different LMSs and can walk you through upload, settings and testing in yours.</p><p>Call 1-866-429-6742, Monday to Friday, 7:00 AM to 5:00 PM CST, or email info@oshascorm.org.</p>",
+          "sources": [
+            {
+              "title": "OSHASCORM.org Return Policy and Guarantee",
+              "url": "/pages/return-policy"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-support-do-you-provide-if-something-goes-wrong"
+          ],
+          "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-support-do-you-provide-if-something-goes-wrong",
+          "q": "What support do you provide if something goes wrong?",
+          "answer": "<p>We help with installation and performance problems, such as a course that will not load, save progress or report completion in your LMS. This support is free for 12 months from purchase, by phone and email during business hours.</p><p>When you contact us, include your LMS name, the SCORM version you chose and what the learner sees. Many problems have a fix in our <a href=\"/blogs/resources/scorm-debug-log-guide\">SCORM debug log guide</a>.</p>",
+          "sources": [
+            {
+              "title": "OSHASCORM.org Return Policy and Guarantee",
+              "url": "/pages/return-policy"
+            },
+            {
+              "title": "SCORM Debug Log Guide",
+              "url": "/blogs/resources/scorm-debug-log-guide"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "do-you-provide-support-for-installing-the-scorm-package-in-our-lms"
+          ],
+          "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        }
+      ]
+    }
+  ]
+}

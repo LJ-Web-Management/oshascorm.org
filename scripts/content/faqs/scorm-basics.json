@@ -1,0 +1,149 @@
+{
+  "slug": "scorm-basics",
+  "title": "SCORM Basics FAQs",
+  "h1": "SCORM Basics: Frequently Asked Questions",
+  "seo_title": "SCORM FAQs: What SCORM Is, Versions and How It Works",
+  "description": "Plain answers to common SCORM questions: what SCORM is, how it works with an LMS, SCORM 1.2 vs 2004, sequencing, security and why it matters.",
+  "intro": "<p>New to SCORM, or explaining it to your team? These answers cover what the standard does, how the versions differ and what it does and does not handle. For step-by-step LMS help, see the LMS upload FAQs.</p>",
+  "collections": [],
+  "guides": [
+    "what-is-scorm",
+    "scorm-1-2-vs-scorm-2004"
+  ],
+  "hub": null,
+  "links": [],
+  "updated": "2026-12-12",
+  "sections": [
+    {
+      "heading": "What SCORM is",
+      "faqs": [
+        {
+          "id": "what-is-scorm-and-how-does-it-work",
+          "q": "What is SCORM and how does it work?",
+          "answer": "<p>SCORM (Sharable Content Object Reference Model) is a set of technical standards for e-learning. It defines how a course talks to a learning management system (LMS) through a common API and data model, and how the course is packaged as a ZIP file so it can move between systems.</p><p>The Advanced Distributed Learning (ADL) Initiative created SCORM in 2000. It covers only the technical side: how content launches, reports progress and is packaged. It says nothing about instructional design or what a course should teach.</p>",
+          "sources": [
+            {
+              "title": "ADL Initiative: SCORM",
+              "url": "https://adlnet.gov/past-projects/scorm/"
+            },
+            {
+              "title": "What Is SCORM?",
+              "url": "/blogs/resources/what-is-scorm"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "why-should-i-use-scorm",
+            "what-are-the-different-versions-of-scorm-and-how-do-they-differ"
+          ],
+          "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "why-should-i-use-scorm",
+          "q": "Why should I use SCORM?",
+          "answer": "<p>Use SCORM when you want one course file to run, and report results, in almost any LMS. A SCORM package uploads like any other course, and the LMS records completion, score and time without custom integration work.</p><ul><li><strong>Portability:</strong> the same package works across SCORM-conformant LMSs, so you can change LMS without rebuilding courses.</li><li><strong>Reuse:</strong> one package can be assigned to many groups and courses.</li><li><strong>Tracking:</strong> completion, scores and time spent are reported back to the LMS for your records.</li><li><strong>Lower cost:</strong> you avoid custom development to connect content to each platform.</li></ul>",
+          "sources": [
+            {
+              "title": "ADL Initiative: SCORM",
+              "url": "https://adlnet.gov/past-projects/scorm/"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-is-scorm-and-how-does-it-work",
+            "why-does-scorm-compliance-matter-for-an-lms"
+          ],
+          "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "why-does-scorm-compliance-matter-for-an-lms",
+          "q": "Why does SCORM compliance matter for an LMS?",
+          "answer": "<p>SCORM compliance matters because it lets an LMS launch and track courses from any SCORM-conformant author or vendor. Your courses stay portable: if you change LMS, you upload the same packages to the new system instead of rebuilding them, and progress reporting keeps working.</p><p>It also means every learner gets the same content, and the LMS records the same data (completion, score, time) whichever platform you use. That consistency makes reporting across departments, and over years, simpler.</p>",
+          "sources": [
+            {
+              "title": "ADL Initiative: SCORM",
+              "url": "https://adlnet.gov/past-projects/scorm/"
+            },
+            {
+              "title": "How to Choose a SCORM-Compatible LMS",
+              "url": "/blogs/resources/choose-scorm-compatible-lms"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "why-should-i-use-scorm",
+            "will-the-scorm-package-work-on-all-learning-management-systems"
+          ],
+          "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Versions and features",
+      "faqs": [
+        {
+          "id": "what-are-the-different-versions-of-scorm-and-how-do-they-differ",
+          "q": "What are the different versions of SCORM and how do they differ?",
+          "answer": "<p>The versions in use today are SCORM 1.2 and SCORM 2004. SCORM 1.2, released in 2001, is the most widely supported. SCORM 2004 adds sequencing and navigation rules and richer tracking; its 4th Edition, from 2009, is the most recent release.</p><p>Choose the version your LMS supports best. SCORM 1.2 works in almost every LMS, and SCORM 2004 suits courses that need branching or more detailed reporting. For tracking learning outside a launched course, such as mobile or offline activity, ADL now recommends the newer xAPI and cmi5 specifications, which are separate from SCORM.</p>",
+          "sources": [
+            {
+              "title": "ADL Initiative: SCORM",
+              "url": "https://adlnet.gov/past-projects/scorm/"
+            },
+            {
+              "title": "SCORM 1.2 vs SCORM 2004",
+              "url": "/blogs/resources/scorm-1-2-vs-scorm-2004"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-does-scorm-support-adaptive-learning-paths-and-personalized-experiences"
+          ],
+          "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-does-scorm-support-adaptive-learning-paths-and-personalized-experiences",
+          "q": "How does SCORM support adaptive learning paths and personalized experiences?",
+          "answer": "<p>SCORM 2004 supports adaptive paths through its Sequencing and Navigation rules. A course can require a quiz before it unlocks the next module, or send a learner who scores below a threshold to a review module. SCORM 1.2 has no sequencing rules, so a 1.2 course has to control its own flow.</p><p>Sequencing is rule-based, not a full adaptive-learning engine, and LMS support for complex rules varies. Test any branching course in your own LMS before you roll it out.</p>",
+          "sources": [
+            {
+              "title": "ADL Initiative: SCORM",
+              "url": "https://adlnet.gov/past-projects/scorm/"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-are-the-different-versions-of-scorm-and-how-do-they-differ"
+          ],
+          "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-security-measures-does-scorm-offer-to-protect-course-content-and-learner-data",
+          "q": "What security measures does SCORM offer to protect course content and learner data?",
+          "answer": "<p>SCORM itself has no security features. It defines how a course communicates with the LMS, not how content or learner data is protected. Security comes from the LMS that hosts the package: its logins, user permissions, encrypted connections and how it stores learner records.</p><p>When you evaluate an LMS, ask how it controls access to course files, whether it uses HTTPS throughout and where learner records are kept. Our <a href=\"/blogs/resources/scorm-security-checklist\">SCORM security checklist</a> covers what to check.</p>",
+          "sources": [
+            {
+              "title": "ADL Initiative: SCORM",
+              "url": "https://adlnet.gov/past-projects/scorm/"
+            },
+            {
+              "title": "SCORM Security Checklist",
+              "url": "/blogs/resources/scorm-security-checklist"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "why-does-scorm-compliance-matter-for-an-lms"
+          ],
+          "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        }
+      ]
+    }
+  ]
+}
