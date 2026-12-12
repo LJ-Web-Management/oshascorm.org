@@ -1,4 +1,25 @@
 {
+  "are-aerosol-cans-hazardous-waste": {
+    "seed": "are empty aerosol cans hazardous waste",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "are-batteries-hazardous-waste": {
+    "seed": "are batteries hazardous waste",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "are-fluorescent-bulbs-hazardous-waste": {
+    "seed": "are fluorescent bulbs hazardous waste",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "are-insulated-tools-required-for-electrical-work": {
     "seed": "electrical safety training",
     "found_in": [
@@ -96,6 +117,13 @@
   },
   "can-i-deliver-nfpa-70e-training-in-my-lms": {
     "seed": "arc flash training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "can-i-deliver-rcra-training-in-my-lms": {
+    "seed": "what is rcra training",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -211,6 +239,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "can-rcra-training-be-done-online": {
+    "seed": "what is rcra training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "can-scorm-content-be-accessed-on-mobile-devices-and-tablets": {
     "seed": "Can SCORM content be accessed on mobile devices and tablets?",
     "found_in": [
@@ -267,6 +302,13 @@
   },
   "do-employees-who-evacuate-during-a-chemical-spill-need-hazwoper-training": {
     "seed": "when is hazwoper training required",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "do-employees-who-sign-manifests-need-dot-hazmat-training": {
+    "seed": "what is rcra training",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -387,6 +429,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "do-states-have-their-own-hazardous-waste-rules": {
+    "seed": "what is considered hazardous waste in california",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "do-the-scorm-courses-come-in-any-other-languages-besides-english": {
     "seed": "Do the SCORM courses come in any other languages besides English?",
     "found_in": [
@@ -424,10 +473,24 @@
     ],
     "checked": "2026-12-12"
   },
+  "does-a-generator-need-an-epa-id-number": {
+    "seed": "who is regulated under rcra",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "does-a-hazmat-employee-have-to-pass-the-test": {
     "seed": "Must the employee pass a test?",
     "found_in": [
       "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
+  "does-a-large-quantity-generator-need-a-contingency-plan": {
+    "seed": "large quantity generator",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
     ],
     "checked": "2026-12-12"
   },
@@ -751,6 +814,20 @@
     ],
     "checked": "2026-12-12"
   },
+  "how-long-can-hazardous-waste-be-stored-on-site": {
+    "seed": "how long can hazardous waste be stored",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-long-can-universal-waste-be-stored-on-site": {
+    "seed": "how long can universal waste be stored on site",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "how-long-does-it-take-to-complete-osha-30-online": {
     "seed": "how long does it take to complete osha 30 online",
     "found_in": [
@@ -808,6 +885,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "how-long-must-hazardous-waste-manifests-be-kept": {
+    "seed": "hazardous waste manifest",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "how-many-modules-are-in-osha-10": {
     "seed": "how many modules are in osha 10",
     "found_in": [
@@ -845,6 +929,13 @@
   },
   "how-much-does-osha-10-cost": {
     "seed": "how much does osha 10 cost",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-much-hazardous-waste-can-a-generator-keep-on-site": {
+    "seed": "how long can hazardous waste be stored",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -927,6 +1018,27 @@
     ],
     "checked": "2026-12-12"
   },
+  "how-often-is-rcra-training-required": {
+    "seed": "how often is rcra training required",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-should-hazardous-waste-containers-be-labeled": {
+    "seed": "how to fill out a hazardous waste label",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-should-households-dispose-of-hazardous-waste": {
+    "seed": "how to dispose of hazardous waste",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "is-40-hour-hazwoper-training-available-in-spanish": {
     "seed": "hazwoper 40 hour spanish training material",
     "found_in": [
@@ -958,6 +1070,13 @@
   },
   "is-an-arc-flash-study-required-by-osha": {
     "seed": "is an arc flash study required by osha",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "is-antifreeze-hazardous-waste": {
+    "seed": "is antifreeze hazardous waste",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -1028,6 +1147,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "is-paint-considered-hazardous-waste": {
+    "seed": "is paint considered hazardous waste",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "is-the-imdg-code-mandatory": {
     "seed": "imdg code classes",
     "found_in": [
@@ -1093,6 +1219,20 @@
     ],
     "checked": "2026-12-12"
   },
+  "is-used-oil-hazardous-waste": {
+    "seed": "is used oil hazardous waste",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "must-hazardous-waste-containers-be-kept-closed": {
+    "seed": "how to handle hazardous waste",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "must-hazmat-training-records-be-shown-to-dot-inspectors": {
     "seed": "dot hazmat training requirements",
     "found_in": [
@@ -1103,6 +1243,20 @@
   },
   "should-i-take-osha-10-construction-or-general-industry": {
     "seed": "osha 10 general industry vs construction",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-are-land-disposal-restrictions": {
+    "seed": "how is hazardous waste disposed of",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-are-listed-hazardous-wastes": {
+    "seed": "what are the 7 categories of hazardous waste",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -1122,6 +1276,20 @@
     ],
     "checked": "2026-12-12",
     "note": "One of the 27 questions on the previous /pages/faq, migrated in Loop 0."
+  },
+  "what-are-the-four-characteristics-of-hazardous-waste": {
+    "seed": "what are the four characteristics of hazardous waste",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-are-the-hazardous-waste-generator-categories": {
+    "seed": "small quantity generator",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
   },
   "what-are-the-limited-and-restricted-approach-boundaries": {
     "seed": "how are arc flash and electric shock protection boundaries determined",
@@ -1159,6 +1327,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "what-are-the-rcra-8-metals": {
+    "seed": "what are the rcra 8 metals",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-are-un3090-and-un3091": {
     "seed": "shipping lithium metal batteries",
     "found_in": [
@@ -1182,6 +1357,13 @@
   },
   "what-does-a-fully-regulated-lithium-battery-shipment-need": {
     "seed": "un3480 shipping requirements",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-does-a-hazardous-waste-emergency-coordinator-do": {
+    "seed": "large quantity generator",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -1243,6 +1425,20 @@
     ],
     "checked": "2026-12-12"
   },
+  "what-does-rcra-stand-for": {
+    "seed": "what does rcra stand for",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-does-rcra-subtitle-c-cover": {
+    "seed": "subtitle c of rcra focuses on",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-does-the-lithium-battery-mark-look-like": {
     "seed": "lithium battery shipping label",
     "found_in": [
@@ -1252,6 +1448,13 @@
   },
   "what-does-the-safety-part-of-hazmat-training-cover": {
     "seed": "dot hazmat training requirements",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-emergency-topics-must-rcra-training-cover": {
+    "seed": "how to handle hazardous waste",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -1269,6 +1472,13 @@
     "found_in": [
       "osha-interpretation",
       "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-happens-when-a-satellite-accumulation-area-exceeds-55-gallons": {
+    "seed": "what is a satellite accumulation area",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
     ],
     "checked": "2026-12-12"
   },
@@ -1294,6 +1504,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "what-if-a-signed-manifest-copy-does-not-come-back": {
+    "seed": "hazardous waste manifest",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-if-my-iata-dangerous-goods-certificate-has-expired": {
     "seed": "iata training certificate",
     "found_in": [
@@ -1308,6 +1525,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "what-information-must-be-included-on-a-hazardous-waste-manifest": {
+    "seed": "what information must be included on a hazardous waste manifest",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-injuries-are-associated-with-arc-flash": {
     "seed": "what injuries are associated with arc flash",
     "found_in": [
@@ -1317,6 +1541,13 @@
   },
   "what-is-a-dol-card": {
     "seed": "what is a dol card",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-a-hazardous-waste-manifest": {
+    "seed": "hazardous waste manifest",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -1359,6 +1590,27 @@
   },
   "what-is-a-qualified-electrical-worker": {
     "seed": "qualified electrical worker",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-a-satellite-accumulation-area": {
+    "seed": "what is a satellite accumulation area",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-a-very-small-quantity-generator": {
+    "seed": "a very small quantity generator is also known as",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-acute-hazardous-waste": {
+    "seed": "what is rcra hazardous waste",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -1434,6 +1686,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "what-is-e-manifest": {
+    "seed": "hazardous waste manifest",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-is-first-responder-awareness-level-training": {
     "seed": "first responder awareness level",
     "found_in": [
@@ -1450,6 +1709,13 @@
   },
   "what-is-function-specific-hazmat-training": {
     "seed": "function specific training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-hazardous-waste": {
+    "seed": "what is hazardous waste",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -1518,6 +1784,20 @@
     ],
     "checked": "2026-12-12"
   },
+  "what-is-rcra": {
+    "seed": "what is rcra",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-rcra-training": {
+    "seed": "what is rcra training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-is-scorm-and-how-does-it-work": {
     "seed": "What is SCORM and how does it work?",
     "found_in": [
@@ -1554,8 +1834,22 @@
     ],
     "checked": "2026-12-12"
   },
+  "what-is-the-difference-between-small-and-large-quantity-universal-waste-handlers": {
+    "seed": "universal waste",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-is-the-difference-between-un3480-and-un3481": {
     "seed": "un3480 vs un3481",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-the-hazardous-waste-biennial-report": {
+    "seed": "large quantity generator",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -1582,6 +1876,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "what-is-the-tclp-test": {
+    "seed": "what defines hazardous waste",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-is-the-three-days-of-supervised-field-experience-in-hazwoper": {
     "seed": "40 hour hazwoper",
     "found_in": [
@@ -1604,6 +1905,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "what-is-universal-waste": {
+    "seed": "what is universal waste",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "what-jobs-can-you-get-with-osha-30-certification": {
     "seed": "what jobs can you get with osha 30 certification",
     "found_in": [
@@ -1620,6 +1928,13 @@
   },
   "what-must-a-hazwoper-emergency-response-plan-include": {
     "seed": "hazwoper emergency response",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-must-a-small-quantity-generator-post-near-the-phone": {
+    "seed": "small quantity generator",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],
@@ -1733,6 +2048,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "what-training-records-does-a-large-quantity-generator-keep": {
+    "seed": "how often is rcra training required",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "whats-the-difference-between-osha-10-and-osha-30": {
     "seed": "what's the difference between osha 10 and osha 30",
     "found_in": [
@@ -1817,6 +2139,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "where-does-hazardous-waste-go": {
+    "seed": "where does hazardous waste go",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "which-iata-dangerous-goods-course-do-i-need": {
     "seed": "what training does iata offer?",
     "found_in": [
@@ -1866,6 +2195,13 @@
     ],
     "checked": "2026-12-12"
   },
+  "who-decides-whether-a-waste-is-hazardous": {
+    "seed": "how does epa define hazardous waste",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
   "who-decides-whether-an-electrical-worker-is-qualified": {
     "seed": "what is nfpa 70e certification",
     "found_in": [
@@ -1878,6 +2214,13 @@
     "found_in": [
       "ahrefs-keywords-explorer-us",
       "agency-faq"
+    ],
+    "checked": "2026-12-12"
+  },
+  "who-is-regulated-under-rcra": {
+    "seed": "who is regulated under rcra",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
     ],
     "checked": "2026-12-12"
   },
@@ -1954,6 +2297,13 @@
   },
   "who-needs-nfpa-70e-training": {
     "seed": "who needs nfpa 70e training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "who-needs-rcra-training": {
+    "seed": "who needs rcra training",
     "found_in": [
       "ahrefs-keywords-explorer-us"
     ],

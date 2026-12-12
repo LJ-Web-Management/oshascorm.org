@@ -1,0 +1,1199 @@
+{
+  "slug": "rcra-hazardous-waste",
+  "title": "RCRA Hazardous Waste FAQs",
+  "h1": "RCRA and EPA Hazardous Waste: Frequently Asked Questions",
+  "seo_title": "RCRA Hazardous Waste FAQs: Generators, Manifests, Training",
+  "description": "Answers on RCRA hazardous waste: generator categories, storage limits, satellite accumulation, labels, manifests, universal waste and training rules.",
+  "intro": "<p>For environmental managers and staff who handle hazardous waste. Answers cite EPA's rules in 40 CFR Parts 261 to 279 and EPA guidance. State programs can be stricter.</p>",
+  "collections": [
+    "rcra-hazardous-waste-management"
+  ],
+  "guides": [],
+  "hub": null,
+  "links": [],
+  "featured": [
+    "what-are-the-hazardous-waste-generator-categories",
+    "who-needs-rcra-training",
+    "what-information-must-be-included-on-a-hazardous-waste-manifest"
+  ],
+  "updated": "2026-12-12",
+  "sections": [
+    {
+      "heading": "What RCRA covers",
+      "faqs": [
+        {
+          "id": "what-is-rcra",
+          "q": "What is RCRA?",
+          "answer": "<p>RCRA, the Resource Conservation and Recovery Act, is the 1976 federal law that gives EPA authority to control hazardous waste from the moment it is generated until it is disposed of, often called cradle to grave. It also covers non-hazardous solid waste. EPA's hazardous waste rules under RCRA are in 40 CFR Parts 260 to 273.</p>",
+          "sources": [
+            {
+              "title": "EPA: RCRA overview",
+              "url": "https://www.epa.gov/rcra/resource-conservation-and-recovery-act-rcra-overview"
+            },
+            {
+              "title": "EPA: Defining hazardous waste",
+              "url": "https://www.epa.gov/hw/defining-hazardous-waste-listed-characteristic-and-mixed-radiological-wastes"
+            }
+          ],
+          "courses": [
+            "p:rcra-hazardous-waste-generator-training"
+          ],
+          "related": [
+            "what-does-rcra-stand-for",
+            "who-is-regulated-under-rcra"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is rcra\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-does-rcra-stand-for",
+          "q": "What does RCRA stand for?",
+          "answer": "<p>RCRA stands for the Resource Conservation and Recovery Act, passed by Congress in 1976 as an amendment to the Solid Waste Disposal Act. People pronounce it \"rick-ra\". Subtitle C of RCRA sets up the hazardous waste program, and Subtitle D covers non-hazardous solid waste.</p>",
+          "sources": [
+            {
+              "title": "EPA: RCRA overview",
+              "url": "https://www.epa.gov/rcra/resource-conservation-and-recovery-act-rcra-overview"
+            }
+          ],
+          "courses": [
+            "p:rcra-hazardous-waste-generator-training"
+          ],
+          "related": [
+            "what-is-rcra"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what does rcra stand for\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "who-is-regulated-under-rcra",
+          "q": "Who is regulated under RCRA?",
+          "answer": "<p>Anyone who generates, transports, treats, stores or disposes of hazardous waste. Most businesses are regulated as generators, with requirements that depend on how much hazardous waste they make each month. Transporters and treatment, storage and disposal facilities have their own rules and permits.</p>",
+          "sources": [
+            {
+              "title": "EPA: RCRA overview",
+              "url": "https://www.epa.gov/rcra/resource-conservation-and-recovery-act-rcra-overview"
+            },
+            {
+              "title": "EPA: Categories of hazardous waste generators",
+              "url": "https://www.epa.gov/hwgenerators/categories-hazardous-waste-generators"
+            }
+          ],
+          "courses": [
+            "p:rcra-hazardous-waste-generator-training"
+          ],
+          "related": [
+            "what-are-the-hazardous-waste-generator-categories"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"who is regulated under rcra\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-does-rcra-subtitle-c-cover",
+          "q": "What does RCRA Subtitle C cover?",
+          "answer": "<p>Subtitle C is RCRA's hazardous waste program. It covers identifying hazardous waste and the rules for generators, transporters, and treatment, storage and disposal facilities, including permits, manifests, land disposal restrictions and corrective action. Subtitle D covers non-hazardous solid waste such as household trash.</p>",
+          "sources": [
+            {
+              "title": "EPA: RCRA overview",
+              "url": "https://www.epa.gov/rcra/resource-conservation-and-recovery-act-rcra-overview"
+            }
+          ],
+          "courses": [
+            "p:rcra-hazardous-waste-generator-training",
+            "l:hazardous-waste-land-disposal-restrictions-training"
+          ],
+          "related": [
+            "what-is-rcra"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"subtitle c of rcra focuses on\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-states-have-their-own-hazardous-waste-rules",
+          "q": "Do states have their own hazardous waste rules?",
+          "answer": "<p>Yes. Most states are authorized by EPA to run their own hazardous waste programs, which must be at least as strict as the federal rules and can be stricter. EPA notes that state generator categories, limits and universal waste lists can differ, so check your state's rules as well as 40 CFR.</p>",
+          "sources": [
+            {
+              "title": "EPA: Categories of hazardous waste generators",
+              "url": "https://www.epa.gov/hwgenerators/categories-hazardous-waste-generators"
+            },
+            {
+              "title": "EPA: Hazardous waste generator regulatory summary",
+              "url": "https://www.epa.gov/hwgenerators/hazardous-waste-generator-regulatory-summary"
+            },
+            {
+              "title": "EPA: Universal waste",
+              "url": "https://www.epa.gov/hw/universal-waste"
+            }
+          ],
+          "courses": [
+            "l:cal-osha-rcra-hazardous-waste-training"
+          ],
+          "related": [
+            "what-is-universal-waste"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is considered hazardous waste in california\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-rcra-training",
+          "q": "What is RCRA training?",
+          "answer": "<p>RCRA training teaches employees who handle hazardous waste the federal and state rules that apply to their jobs: identifying hazardous waste, container management and labeling, accumulation limits, manifests, and emergency procedures. Large quantity generators must provide formal training under 40 CFR 262.17(a)(7), and small quantity generators must make sure employees know proper handling and emergency procedures.</p>",
+          "sources": [
+            {
+              "title": "40 CFR 262.17 (large quantity generators)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-A/section-262.17"
+            },
+            {
+              "title": "40 CFR 262.16 (small quantity generators)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-A/section-262.16"
+            },
+            {
+              "title": "EPA: Hazardous waste generator regulatory summary",
+              "url": "https://www.epa.gov/hwgenerators/hazardous-waste-generator-regulatory-summary"
+            }
+          ],
+          "courses": [
+            "p:rcra-hazardous-waste-generator-training",
+            "p:rcra-hazardous-waste-generator-refresher-training"
+          ],
+          "related": [
+            "who-needs-rcra-training",
+            "how-often-is-rcra-training-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is rcra training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "who-needs-rcra-training",
+          "q": "Who needs RCRA training?",
+          "answer": "<p>At a large quantity generator, all personnel who handle hazardous waste or could respond to an emergency involving it, under 40 CFR 262.17(a)(7). At a small quantity generator, employees must be thoroughly familiar with proper waste handling and emergency procedures for their jobs under 262.16(b)(9)(iii). Very small quantity generators have no federal training requirement.</p>",
+          "sources": [
+            {
+              "title": "40 CFR 262.17 (large quantity generators)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-A/section-262.17"
+            },
+            {
+              "title": "40 CFR 262.16 (small quantity generators)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-A/section-262.16"
+            },
+            {
+              "title": "EPA: Hazardous waste generator regulatory summary",
+              "url": "https://www.epa.gov/hwgenerators/hazardous-waste-generator-regulatory-summary"
+            }
+          ],
+          "courses": [
+            "p:rcra-hazardous-waste-generator-training"
+          ],
+          "related": [
+            "how-often-is-rcra-training-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"who needs rcra training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-often-is-rcra-training-required",
+          "q": "Is annual RCRA training required?",
+          "answer": "<p>At large quantity generators, new or reassigned employees must complete training within six months and may not work unsupervised until they do, and all trained personnel take part in an annual review under 40 CFR 262.17(a)(7). Employees who sign manifests also need DOT hazmat training at least every three years.</p>",
+          "sources": [
+            {
+              "title": "40 CFR 262.17 (large quantity generators)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-A/section-262.17"
+            },
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            }
+          ],
+          "courses": [
+            "p:rcra-hazardous-waste-generator-refresher-training",
+            "l:epa-rcra-dot-combined-hazardous-materials-compliance-training"
+          ],
+          "related": [
+            "what-training-records-does-a-large-quantity-generator-keep"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how often is rcra training required\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Identifying hazardous waste",
+      "faqs": [
+        {
+          "id": "what-is-hazardous-waste",
+          "q": "What is hazardous waste?",
+          "answer": "<p>Under RCRA, a hazardous waste is a solid waste, meaning a discarded material, that is either specifically listed by EPA or shows one or more hazardous characteristics: ignitability, corrosivity, reactivity or toxicity. The definitions are in 40 CFR Part 261, and certain materials are excluded.</p>",
+          "sources": [
+            {
+              "title": "EPA: Defining hazardous waste",
+              "url": "https://www.epa.gov/hw/defining-hazardous-waste-listed-characteristic-and-mixed-radiological-wastes"
+            },
+            {
+              "title": "40 CFR Part 261",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-261"
+            }
+          ],
+          "courses": [
+            "p:rcra-hazardous-waste-generator-training"
+          ],
+          "related": [
+            "what-are-the-four-characteristics-of-hazardous-waste",
+            "what-are-listed-hazardous-wastes"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is hazardous waste\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-the-four-characteristics-of-hazardous-waste",
+          "q": "What are the four characteristics of hazardous waste?",
+          "answer": "<p>Ignitability (D001), such as liquids with a flash point below 60 °C; corrosivity (D002), such as aqueous wastes with a pH of 2 or less or 12.5 or more; reactivity (D003), wastes that are unstable, react with water or can release toxic gases or detonate; and toxicity (D004 to D043), determined by the TCLP test.</p>",
+          "sources": [
+            {
+              "title": "EPA: Defining hazardous waste",
+              "url": "https://www.epa.gov/hw/defining-hazardous-waste-listed-characteristic-and-mixed-radiological-wastes"
+            }
+          ],
+          "courses": [
+            "p:rcra-hazardous-waste-generator-training"
+          ],
+          "related": [
+            "what-are-listed-hazardous-wastes"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what are the four characteristics of hazardous waste\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-listed-hazardous-wastes",
+          "q": "What are listed hazardous wastes?",
+          "answer": "<p>Wastes EPA has specifically named as hazardous in 40 CFR Part 261. The F list covers wastes from common industrial processes, such as spent solvents; the K list covers wastes from 13 specific industries; the P list covers discarded unused acutely hazardous chemical products; and the U list covers discarded unused toxic chemical products.</p>",
+          "sources": [
+            {
+              "title": "EPA: Defining hazardous waste",
+              "url": "https://www.epa.gov/hw/defining-hazardous-waste-listed-characteristic-and-mixed-radiological-wastes"
+            },
+            {
+              "title": "40 CFR Part 261",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-261"
+            }
+          ],
+          "courses": [
+            "p:rcra-hazardous-waste-generator-training"
+          ],
+          "related": [
+            "what-are-the-four-characteristics-of-hazardous-waste"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what are the 7 categories of hazardous waste\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "who-decides-whether-a-waste-is-hazardous",
+          "q": "Who decides whether a waste is hazardous?",
+          "answer": "<p>The generator. Under 40 CFR 262.11, anyone who generates a solid waste must determine whether it is hazardous, using knowledge of the materials and process or testing, and must keep records of that determination if they are a small or large quantity generator.</p>",
+          "sources": [
+            {
+              "title": "40 CFR 262.11 (hazardous waste determination)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-A/section-262.11"
+            },
+            {
+              "title": "EPA: Hazardous waste generator regulatory summary",
+              "url": "https://www.epa.gov/hwgenerators/hazardous-waste-generator-regulatory-summary"
+            }
+          ],
+          "courses": [
+            "p:rcra-hazardous-waste-generator-training"
+          ],
+          "related": [
+            "what-is-hazardous-waste"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how does epa define hazardous waste\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-the-rcra-8-metals",
+          "q": "What are the RCRA 8 metals?",
+          "answer": "<p>They are the eight metals with toxicity characteristic codes: arsenic (D004), barium (D005), cadmium (D006), chromium (D007), lead (D008), mercury (D009), selenium (D010) and silver (D011). A waste that leaches any of them above the regulatory level in the TCLP test is a toxic characteristic hazardous waste.</p>",
+          "sources": [
+            {
+              "title": "EPA: Defining hazardous waste",
+              "url": "https://www.epa.gov/hw/defining-hazardous-waste-listed-characteristic-and-mixed-radiological-wastes"
+            },
+            {
+              "title": "40 CFR Part 261",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-261"
+            }
+          ],
+          "courses": [
+            "p:rcra-hazardous-waste-generator-training"
+          ],
+          "related": [
+            "what-are-the-four-characteristics-of-hazardous-waste"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what are the rcra 8 metals\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-used-oil-hazardous-waste",
+          "q": "Is used oil hazardous waste?",
+          "answer": "<p>Usually not, when it is recycled. EPA manages used oil under the used oil management standards in 40 CFR Part 279, which cover storage, labeling, spills and transport. Used oil mixed with hazardous waste, or disposed of rather than recycled, can be regulated as hazardous waste.</p>",
+          "sources": [
+            {
+              "title": "EPA: Managing, reusing and recycling used oil",
+              "url": "https://www.epa.gov/recycle/managing-reusing-and-recycling-used-oil"
+            },
+            {
+              "title": "40 CFR Part 279 (used oil)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-279"
+            }
+          ],
+          "courses": [
+            "p:rcra-hazardous-waste-generator-training"
+          ],
+          "related": [
+            "what-is-universal-waste"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"is used oil hazardous waste\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-paint-considered-hazardous-waste",
+          "q": "Is paint considered hazardous waste?",
+          "answer": "<p>It depends on the paint and who generates it. Businesses must determine whether waste paint is hazardous; oil-based paints and solvents are often ignitable, while dried latex paint usually is not. Household paint is excluded from the federal hazardous waste rules but should go to a local household hazardous waste program.</p>",
+          "sources": [
+            {
+              "title": "EPA: Defining hazardous waste",
+              "url": "https://www.epa.gov/hw/defining-hazardous-waste-listed-characteristic-and-mixed-radiological-wastes"
+            },
+            {
+              "title": "EPA: Household hazardous waste",
+              "url": "https://www.epa.gov/hw/household-hazardous-waste-hhw"
+            },
+            {
+              "title": "40 CFR 262.11 (hazardous waste determination)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-A/section-262.11"
+            }
+          ],
+          "courses": [
+            "p:rcra-hazardous-waste-generator-training"
+          ],
+          "related": [
+            "how-should-households-dispose-of-hazardous-waste"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"is paint considered hazardous waste\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "are-batteries-hazardous-waste",
+          "q": "Are batteries hazardous waste?",
+          "answer": "<p>Many are, but businesses can manage them under the simpler universal waste rules in 40 CFR Part 273, which allow accumulation for up to a year without a manifest. Batteries is one of the five federal universal waste categories. State rules may differ, and household batteries are excluded from federal hazardous waste rules.</p>",
+          "sources": [
+            {
+              "title": "EPA: Universal waste",
+              "url": "https://www.epa.gov/hw/universal-waste"
+            },
+            {
+              "title": "40 CFR Part 273 (universal waste)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-273"
+            }
+          ],
+          "courses": [
+            "l:rcra-universal-waste-handler-training"
+          ],
+          "related": [
+            "what-is-universal-waste"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"are batteries hazardous waste\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Generator categories and accumulation limits",
+      "faqs": [
+        {
+          "id": "what-are-the-hazardous-waste-generator-categories",
+          "q": "What are the hazardous waste generator categories?",
+          "answer": "<p>Very small quantity generators make 100 kg or less of hazardous waste a month, and 1 kg or less of acute hazardous waste. Small quantity generators make more than 100 kg but less than 1,000 kg a month. Large quantity generators make 1,000 kg or more a month, or more than 1 kg of acute hazardous waste.</p>",
+          "sources": [
+            {
+              "title": "EPA: Categories of hazardous waste generators",
+              "url": "https://www.epa.gov/hwgenerators/categories-hazardous-waste-generators"
+            }
+          ],
+          "courses": [
+            "p:rcra-hazardous-waste-generator-training"
+          ],
+          "related": [
+            "how-long-can-hazardous-waste-be-stored-on-site"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"small quantity generator\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-long-can-hazardous-waste-be-stored-on-site",
+          "q": "How long can hazardous waste be stored on site?",
+          "answer": "<p>Large quantity generators may accumulate hazardous waste for up to 90 days, under 40 CFR 262.17. Small quantity generators may accumulate it for up to 180 days, or 270 days if the waste must travel 200 miles or more to a facility, under 262.16. Very small quantity generators have no time limit but a quantity limit.</p>",
+          "sources": [
+            {
+              "title": "40 CFR 262.17 (large quantity generators)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-A/section-262.17"
+            },
+            {
+              "title": "40 CFR 262.16 (small quantity generators)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-A/section-262.16"
+            },
+            {
+              "title": "EPA: Categories of hazardous waste generators",
+              "url": "https://www.epa.gov/hwgenerators/categories-hazardous-waste-generators"
+            }
+          ],
+          "courses": [
+            "p:rcra-hazardous-waste-generator-training"
+          ],
+          "related": [
+            "how-much-hazardous-waste-can-a-generator-keep-on-site"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how long can hazardous waste be stored\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-much-hazardous-waste-can-a-generator-keep-on-site",
+          "q": "How much hazardous waste can a generator keep on site?",
+          "answer": "<p>A very small quantity generator may accumulate no more than 1,000 kg at any time. A small quantity generator may never have more than 6,000 kg of non-acute hazardous waste on site. A large quantity generator has no quantity limit but must ship waste off within 90 days.</p>",
+          "sources": [
+            {
+              "title": "EPA: Categories of hazardous waste generators",
+              "url": "https://www.epa.gov/hwgenerators/categories-hazardous-waste-generators"
+            },
+            {
+              "title": "40 CFR 262.16 (small quantity generators)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-A/section-262.16"
+            }
+          ],
+          "courses": [
+            "p:rcra-hazardous-waste-generator-training"
+          ],
+          "related": [
+            "how-long-can-hazardous-waste-be-stored-on-site"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how long can hazardous waste be stored\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-very-small-quantity-generator",
+          "q": "What is a very small quantity generator?",
+          "answer": "<p>A very small quantity generator, once called a conditionally exempt small quantity generator, makes 100 kg or less of hazardous waste and 1 kg or less of acute hazardous waste a month. It needs no EPA ID number, manifest, training program or contingency plan federally, but must identify its waste, stay under 1,000 kg on site and send waste to an authorized facility.</p>",
+          "sources": [
+            {
+              "title": "EPA: Categories of hazardous waste generators",
+              "url": "https://www.epa.gov/hwgenerators/categories-hazardous-waste-generators"
+            },
+            {
+              "title": "EPA: Hazardous waste generator regulatory summary",
+              "url": "https://www.epa.gov/hwgenerators/hazardous-waste-generator-regulatory-summary"
+            }
+          ],
+          "courses": [
+            "p:rcra-hazardous-waste-generator-training"
+          ],
+          "related": [
+            "what-are-the-hazardous-waste-generator-categories"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"a very small quantity generator is also known as\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-a-generator-need-an-epa-id-number",
+          "q": "Does a hazardous waste generator need an EPA ID number?",
+          "answer": "<p>Small and large quantity generators do, under 40 CFR 262.18, and must have it before treating, storing, disposing of, transporting or offering hazardous waste for transport. Very small quantity generators do not need one federally, though some states require it.</p>",
+          "sources": [
+            {
+              "title": "40 CFR 262.18 (EPA ID numbers)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-A/section-262.18"
+            },
+            {
+              "title": "EPA: Hazardous waste generator regulatory summary",
+              "url": "https://www.epa.gov/hwgenerators/hazardous-waste-generator-regulatory-summary"
+            }
+          ],
+          "courses": [
+            "p:rcra-hazardous-waste-generator-training"
+          ],
+          "related": [
+            "what-are-the-hazardous-waste-generator-categories"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"who is regulated under rcra\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-hazardous-waste-biennial-report",
+          "q": "What is the hazardous waste biennial report?",
+          "answer": "<p>Large quantity generators must submit a biennial report to EPA, or their authorized state, covering the hazardous waste they generated and shipped off site in the previous odd-numbered year, under 40 CFR 262.41. Small and very small quantity generators do not file it.</p>",
+          "sources": [
+            {
+              "title": "40 CFR 262.41 (biennial report)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-D/section-262.41"
+            },
+            {
+              "title": "EPA: Hazardous waste generator regulatory summary",
+              "url": "https://www.epa.gov/hwgenerators/hazardous-waste-generator-regulatory-summary"
+            }
+          ],
+          "courses": [
+            "p:rcra-hazardous-waste-generator-training"
+          ],
+          "related": [
+            "what-are-the-hazardous-waste-generator-categories"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"large quantity generator\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-must-a-small-quantity-generator-post-near-the-phone",
+          "q": "What must a small quantity generator post near the phone?",
+          "answer": "<p>Next to telephones or in areas where hazardous waste is generated and accumulated, a small quantity generator must post the emergency coordinator's name and phone number, the location of fire extinguishers and spill control material and, if present, the fire alarm, and the fire department's number, under 40 CFR 262.16(b)(9)(ii).</p>",
+          "sources": [
+            {
+              "title": "40 CFR 262.16 (small quantity generators)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-A/section-262.16"
+            }
+          ],
+          "courses": [
+            "l:hazardous-waste-contingency-plan-and-emergency-coordinator-training"
+          ],
+          "related": [
+            "what-does-a-hazardous-waste-emergency-coordinator-do"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"small quantity generator\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-does-a-hazardous-waste-emergency-coordinator-do",
+          "q": "What does a hazardous waste emergency coordinator do?",
+          "answer": "<p>The emergency coordinator directs the response to fires, explosions or releases of hazardous waste. A small quantity generator must have at least one employee on the premises or on call at all times with that responsibility, under 40 CFR 262.16(b)(9)(i). Large quantity generators name coordinators in their written contingency plan.</p>",
+          "sources": [
+            {
+              "title": "40 CFR 262.16 (small quantity generators)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-A/section-262.16"
+            },
+            {
+              "title": "EPA: Hazardous waste generator regulatory summary",
+              "url": "https://www.epa.gov/hwgenerators/hazardous-waste-generator-regulatory-summary"
+            }
+          ],
+          "courses": [
+            "l:hazardous-waste-contingency-plan-and-emergency-coordinator-training"
+          ],
+          "related": [
+            "does-a-large-quantity-generator-need-a-contingency-plan"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"large quantity generator\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-a-large-quantity-generator-need-a-contingency-plan",
+          "q": "Does a large quantity generator need a contingency plan?",
+          "answer": "<p>Yes. Large quantity generators need a full written contingency plan and preparedness and prevention measures under 40 CFR Part 262, Subpart M. Small quantity generators need basic emergency planning under 262.16(b)(9), and very small quantity generators have no federal requirement.</p>",
+          "sources": [
+            {
+              "title": "EPA: Hazardous waste generator regulatory summary",
+              "url": "https://www.epa.gov/hwgenerators/hazardous-waste-generator-regulatory-summary"
+            },
+            {
+              "title": "40 CFR 262.17 (large quantity generators)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-A/section-262.17"
+            }
+          ],
+          "courses": [
+            "l:hazardous-waste-contingency-plan-and-emergency-coordinator-training"
+          ],
+          "related": [
+            "what-does-a-hazardous-waste-emergency-coordinator-do"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"large quantity generator\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Containers and satellite accumulation",
+      "faqs": [
+        {
+          "id": "what-is-a-satellite-accumulation-area",
+          "q": "What is a satellite accumulation area?",
+          "answer": "<p>A satellite accumulation area is a spot at or near the point where waste is first generated, under the control of the process operator, where a generator may collect up to 55 gallons of non-acute hazardous waste, or one quart of liquid or 1 kg of solid acute hazardous waste, without starting the 90- or 180-day clock, under 40 CFR 262.15.</p>",
+          "sources": [
+            {
+              "title": "40 CFR 262.15 (satellite accumulation)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-A/section-262.15"
+            }
+          ],
+          "courses": [
+            "l:hazardous-waste-satellite-accumulation-area-training"
+          ],
+          "related": [
+            "what-happens-when-a-satellite-accumulation-area-exceeds-55-gallons"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a satellite accumulation area\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-happens-when-a-satellite-accumulation-area-exceeds-55-gallons",
+          "q": "What happens when a satellite accumulation area exceeds 55 gallons?",
+          "answer": "<p>The generator must move the excess to its central accumulation area, or to a permitted or interim status facility, within three consecutive calendar days, and must mark the container with the date the excess began to accumulate, under 40 CFR 262.15(a)(6).</p>",
+          "sources": [
+            {
+              "title": "40 CFR 262.15 (satellite accumulation)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-A/section-262.15"
+            }
+          ],
+          "courses": [
+            "l:hazardous-waste-satellite-accumulation-area-training"
+          ],
+          "related": [
+            "what-is-a-satellite-accumulation-area"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a satellite accumulation area\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-should-hazardous-waste-containers-be-labeled",
+          "q": "How should hazardous waste containers be labeled?",
+          "answer": "<p>With the words \"Hazardous Waste\" and an indication of the hazards of the contents, such as the hazardous characteristic, a hazard class label or a pictogram. Containers in a central accumulation area at small and large quantity generators must also show the date accumulation began, clearly visible for inspection.</p>",
+          "sources": [
+            {
+              "title": "40 CFR 262.15 (satellite accumulation)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-A/section-262.15"
+            },
+            {
+              "title": "40 CFR 262.16 (small quantity generators)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-A/section-262.16"
+            },
+            {
+              "title": "40 CFR 262.17 (large quantity generators)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-A/section-262.17"
+            }
+          ],
+          "courses": [
+            "l:hazardous-waste-satellite-accumulation-area-training",
+            "p:rcra-hazardous-waste-generator-training"
+          ],
+          "related": [
+            "must-hazardous-waste-containers-be-kept-closed"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how to fill out a hazardous waste label\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "must-hazardous-waste-containers-be-kept-closed",
+          "q": "Must hazardous waste containers be kept closed?",
+          "answer": "<p>Yes. In satellite accumulation areas, containers must be closed at all times during accumulation, except when adding, removing or consolidating waste, or when temporary venting is needed for safe operation, under 40 CFR 262.15(a)(4). Central accumulation areas have similar container rules.</p>",
+          "sources": [
+            {
+              "title": "40 CFR 262.15 (satellite accumulation)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-A/section-262.15"
+            }
+          ],
+          "courses": [
+            "l:hazardous-waste-satellite-accumulation-area-training"
+          ],
+          "related": [
+            "how-should-hazardous-waste-containers-be-labeled"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how to handle hazardous waste\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Manifests and shipping",
+      "faqs": [
+        {
+          "id": "what-is-a-hazardous-waste-manifest",
+          "q": "What is a hazardous waste manifest?",
+          "answer": "<p>The Uniform Hazardous Waste Manifest, EPA Form 8700-22, is the document that tracks hazardous waste from the generator through each transporter to the receiving facility. Small and large quantity generators must use one for every off-site shipment, under 40 CFR Part 262, Subpart B. Manifests can now be completed and signed electronically in EPA's e-Manifest system.</p>",
+          "sources": [
+            {
+              "title": "40 CFR 262.20 (manifest)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-B/section-262.20"
+            },
+            {
+              "title": "EPA: Hazardous waste manifest system (e-Manifest)",
+              "url": "https://www.epa.gov/e-manifest"
+            }
+          ],
+          "courses": [
+            "l:epa-hazardous-waste-manifest-training",
+            "l:rcra-e-manifest-advanced-compliance-training"
+          ],
+          "related": [
+            "what-information-must-be-included-on-a-hazardous-waste-manifest"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"hazardous waste manifest\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-information-must-be-included-on-a-hazardous-waste-manifest",
+          "q": "What information must be included on a hazardous waste manifest?",
+          "answer": "<p>The generator's name, addresses, phone number and EPA ID number; each transporter's name and ID; the designated facility; the DOT description of each waste; the number and type of containers; the quantity and units; the waste codes; an emergency response phone number; and the generator's signed certification.</p>",
+          "sources": [
+            {
+              "title": "EPA: Hazardous waste manifest system (e-Manifest)",
+              "url": "https://www.epa.gov/e-manifest"
+            },
+            {
+              "title": "40 CFR 262.20 (manifest)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-B/section-262.20"
+            }
+          ],
+          "courses": [
+            "l:epa-hazardous-waste-manifest-training"
+          ],
+          "related": [
+            "what-is-a-hazardous-waste-manifest"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what information must be included on a hazardous waste manifest\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-if-a-signed-manifest-copy-does-not-come-back",
+          "q": "What if a signed manifest copy does not come back?",
+          "answer": "<p>A large quantity generator must contact the transporter or facility if it has no signed copy within 45 days of the transporter accepting the waste, and must file an exception report after 60 days. A small quantity generator must submit a copy of the manifest noting the missing confirmation after 60 days. Since December 1, 2025, these go through e-Manifest.</p>",
+          "sources": [
+            {
+              "title": "40 CFR 262.42 (exception reporting)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-D/section-262.42"
+            }
+          ],
+          "courses": [
+            "l:rcra-e-manifest-advanced-compliance-training",
+            "l:epa-hazardous-waste-manifest-training"
+          ],
+          "related": [
+            "how-long-must-hazardous-waste-manifests-be-kept"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"hazardous waste manifest\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-long-must-hazardous-waste-manifests-be-kept",
+          "q": "How long must hazardous waste manifests be kept?",
+          "answer": "<p>At least three years from the date the waste was accepted by the initial transporter, under 40 CFR 262.40(a). Exception reports, test results and waste determinations also have retention requirements, and the period is extended automatically during any enforcement action.</p>",
+          "sources": [
+            {
+              "title": "40 CFR 262.40 (recordkeeping)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-D/section-262.40"
+            },
+            {
+              "title": "EPA: Hazardous waste generator regulatory summary",
+              "url": "https://www.epa.gov/hwgenerators/hazardous-waste-generator-regulatory-summary"
+            }
+          ],
+          "courses": [
+            "l:epa-hazardous-waste-manifest-training"
+          ],
+          "related": [
+            "what-if-a-signed-manifest-copy-does-not-come-back"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"hazardous waste manifest\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-employees-who-sign-manifests-need-dot-hazmat-training",
+          "q": "Do employees who sign hazardous waste manifests need DOT hazmat training?",
+          "answer": "<p>Yes. The manifest also serves as the DOT shipping paper, so employees who prepare or sign it, and who package, mark and label the waste for transport, are DOT hazmat employees. They need training under 49 CFR 172.704 at least every three years, in addition to their RCRA training.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 172.704",
+              "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-172/subpart-H/section-172.704"
+            },
+            {
+              "title": "EPA: Hazardous waste manifest system (e-Manifest)",
+              "url": "https://www.epa.gov/e-manifest"
+            }
+          ],
+          "courses": [
+            "l:epa-rcra-dot-combined-hazardous-materials-compliance-training",
+            "l:epa-hazardous-waste-manifest-training"
+          ],
+          "related": [
+            "how-often-is-rcra-training-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is rcra training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-e-manifest",
+          "q": "What is e-Manifest?",
+          "answer": "<p>e-Manifest is EPA's national system for completing, signing, submitting and storing hazardous waste manifests electronically. Receiving facilities submit manifests to it, and generators can view and sign their manifests there. Since December 1, 2025, exception reports also go through e-Manifest.</p>",
+          "sources": [
+            {
+              "title": "EPA: Hazardous waste manifest system (e-Manifest)",
+              "url": "https://www.epa.gov/e-manifest"
+            },
+            {
+              "title": "40 CFR 262.42 (exception reporting)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-D/section-262.42"
+            }
+          ],
+          "courses": [
+            "l:rcra-e-manifest-advanced-compliance-training"
+          ],
+          "related": [
+            "what-is-a-hazardous-waste-manifest"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"hazardous waste manifest\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-land-disposal-restrictions",
+          "q": "What are land disposal restrictions?",
+          "answer": "<p>Land disposal restrictions, in 40 CFR Part 268, prohibit placing hazardous waste on the land until it meets treatment standards that reduce its toxicity or mobility. Generators must determine whether their waste meets the standards and send the required notification with the first shipment to the treatment or disposal facility.</p>",
+          "sources": [
+            {
+              "title": "EPA: RCRA overview",
+              "url": "https://www.epa.gov/rcra/resource-conservation-and-recovery-act-rcra-overview"
+            },
+            {
+              "title": "40 CFR Part 268",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-268"
+            }
+          ],
+          "courses": [
+            "l:hazardous-waste-land-disposal-restrictions-training"
+          ],
+          "related": [
+            "where-does-hazardous-waste-go"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how is hazardous waste disposed of\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "where-does-hazardous-waste-go",
+          "q": "Where does hazardous waste go?",
+          "answer": "<p>To a permitted treatment, storage or disposal facility, or a recycler, named on the manifest as the designated facility. There it may be recycled, treated to meet land disposal standards, burned for energy or destroyed, or disposed of in a permitted hazardous waste landfill.</p>",
+          "sources": [
+            {
+              "title": "EPA: RCRA overview",
+              "url": "https://www.epa.gov/rcra/resource-conservation-and-recovery-act-rcra-overview"
+            },
+            {
+              "title": "EPA: Hazardous waste manifest system (e-Manifest)",
+              "url": "https://www.epa.gov/e-manifest"
+            }
+          ],
+          "courses": [
+            "p:rcra-hazardous-waste-generator-training"
+          ],
+          "related": [
+            "what-are-land-disposal-restrictions"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"where does hazardous waste go\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Training records and emergencies",
+      "faqs": [
+        {
+          "id": "what-training-records-does-a-large-quantity-generator-keep",
+          "q": "What training records does a large quantity generator keep?",
+          "answer": "<p>For each position related to hazardous waste management, the job title, the name of the employee in it, a written job description, and a description of the type and amount of initial and continuing training given. Records for current staff are kept until the facility closes, and for former employees at least three years after they leave, under 40 CFR 262.17(a)(7).</p>",
+          "sources": [
+            {
+              "title": "40 CFR 262.17 (large quantity generators)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-A/section-262.17"
+            }
+          ],
+          "courses": [
+            "p:rcra-hazardous-waste-generator-training",
+            "p:rcra-hazardous-waste-generator-refresher-training"
+          ],
+          "related": [
+            "how-often-is-rcra-training-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how often is rcra training required\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-rcra-training-be-done-online",
+          "q": "Does online training count for RCRA personnel training?",
+          "answer": "<p>Yes. 40 CFR 262.17(a)(7) allows classroom, online or on-the-job training, as long as it teaches personnel to perform their duties in compliance with the rules and is directed by a person trained in hazardous waste management procedures. It must include the facility's emergency procedures and equipment.</p>",
+          "sources": [
+            {
+              "title": "40 CFR 262.17 (large quantity generators)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-A/section-262.17"
+            }
+          ],
+          "courses": [
+            "p:rcra-hazardous-waste-generator-training",
+            "p:rcra-hazardous-waste-generator-refresher-training"
+          ],
+          "related": [
+            "can-i-deliver-rcra-training-in-my-lms"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is rcra training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-emergency-topics-must-rcra-training-cover",
+          "q": "What emergency topics must RCRA training cover?",
+          "answer": "<p>For large quantity generators, training must make sure personnel can respond effectively to emergencies, including procedures for using, inspecting, repairing and replacing emergency and monitoring equipment, communications and alarm systems, response to fires or explosions and groundwater contamination incidents, and shutdown of operations, under 40 CFR 262.17(a)(7).</p>",
+          "sources": [
+            {
+              "title": "40 CFR 262.17 (large quantity generators)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-A/section-262.17"
+            }
+          ],
+          "courses": [
+            "l:hazardous-waste-contingency-plan-and-emergency-coordinator-training",
+            "p:rcra-hazardous-waste-generator-training"
+          ],
+          "related": [
+            "does-a-large-quantity-generator-need-a-contingency-plan"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how to handle hazardous waste\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-i-deliver-rcra-training-in-my-lms",
+          "q": "Can we run RCRA hazardous waste courses in our own LMS?",
+          "answer": "<p>Yes. Our RCRA generator, refresher, manifest, satellite accumulation and universal waste courses are SCORM 1.2 or 2004 packages for your own LMS, which records each employee's completion date and score for your training records. Add site-specific emergency procedures, which the rules require.</p>",
+          "sources": [
+            {
+              "title": "40 CFR 262.17 (large quantity generators)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-A/section-262.17"
+            }
+          ],
+          "courses": [
+            "p:rcra-hazardous-waste-generator-training",
+            "p:rcra-hazardous-waste-generator-refresher-training",
+            "l:rcra-universal-waste-handler-training"
+          ],
+          "related": [
+            "can-rcra-training-be-done-online",
+            "how-do-i-integrate-a-scorm-package-with-my-lms"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is rcra training\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Universal waste and household waste",
+      "faqs": [
+        {
+          "id": "what-is-universal-waste",
+          "q": "What is universal waste?",
+          "answer": "<p>Universal waste is a group of common hazardous wastes that EPA lets businesses manage under simpler rules in 40 CFR Part 273. The federal categories are batteries, pesticides, mercury-containing equipment, lamps and aerosol cans. Universal waste can be stored for up to a year and generally needs no manifest or hazardous waste transporter.</p>",
+          "sources": [
+            {
+              "title": "EPA: Universal waste",
+              "url": "https://www.epa.gov/hw/universal-waste"
+            },
+            {
+              "title": "40 CFR Part 273 (universal waste)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-273"
+            }
+          ],
+          "courses": [
+            "l:rcra-universal-waste-handler-training"
+          ],
+          "related": [
+            "how-long-can-universal-waste-be-stored-on-site"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is universal waste\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-long-can-universal-waste-be-stored-on-site",
+          "q": "How long can universal waste be stored on site?",
+          "answer": "<p>Up to one year from the date it is generated or received, under 40 CFR Part 273. Handlers must be able to show how long each item or container has been accumulating, for example by marking the start date. Longer storage is allowed only if needed to collect enough waste for proper recovery or disposal.</p>",
+          "sources": [
+            {
+              "title": "EPA: Universal waste",
+              "url": "https://www.epa.gov/hw/universal-waste"
+            },
+            {
+              "title": "40 CFR Part 273 (universal waste)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-273"
+            }
+          ],
+          "courses": [
+            "l:rcra-universal-waste-handler-training"
+          ],
+          "related": [
+            "what-is-universal-waste"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how long can universal waste be stored on site\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-difference-between-small-and-large-quantity-universal-waste-handlers",
+          "q": "What is the difference between small and large quantity universal waste handlers?",
+          "answer": "<p>Small quantity handlers accumulate less than 5,000 kg of universal waste at any time; large quantity handlers accumulate 5,000 kg or more. Large quantity handlers need an EPA ID number and must keep shipment records, and both must make sure employees know proper handling and emergency procedures.</p>",
+          "sources": [
+            {
+              "title": "EPA: Universal waste",
+              "url": "https://www.epa.gov/hw/universal-waste"
+            },
+            {
+              "title": "40 CFR Part 273 (universal waste)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-273"
+            }
+          ],
+          "courses": [
+            "l:rcra-universal-waste-handler-training"
+          ],
+          "related": [
+            "what-is-universal-waste"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"universal waste\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "are-fluorescent-bulbs-hazardous-waste",
+          "q": "Are fluorescent bulbs hazardous waste?",
+          "answer": "<p>Many contain mercury and can be hazardous waste, but businesses can manage them as universal waste lamps under 40 CFR Part 273, storing them for up to a year and sending them to a lamp recycler without a manifest. Some states have stricter lamp rules.</p>",
+          "sources": [
+            {
+              "title": "EPA: Universal waste",
+              "url": "https://www.epa.gov/hw/universal-waste"
+            },
+            {
+              "title": "40 CFR Part 273 (universal waste)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-273"
+            }
+          ],
+          "courses": [
+            "l:rcra-universal-waste-handler-training"
+          ],
+          "related": [
+            "what-is-universal-waste"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"are fluorescent bulbs hazardous waste\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-should-households-dispose-of-hazardous-waste",
+          "q": "How should households dispose of hazardous waste?",
+          "answer": "<p>Take leftover paints, solvents, pesticides, batteries and similar products to a local household hazardous waste collection program or event. EPA excludes household hazardous waste from the federal hazardous waste rules, but recommends these programs so the products are not poured down drains or thrown in the trash.</p>",
+          "sources": [
+            {
+              "title": "EPA: Household hazardous waste",
+              "url": "https://www.epa.gov/hw/household-hazardous-waste-hhw"
+            }
+          ],
+          "courses": [
+            "p:rcra-hazardous-waste-generator-training"
+          ],
+          "related": [
+            "is-paint-considered-hazardous-waste"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how to dispose of hazardous waste\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-acute-hazardous-waste",
+          "q": "Which wastes count as acutely hazardous under RCRA?",
+          "answer": "<p>Acute hazardous wastes are wastes EPA lists as acutely hazardous, mainly the P list of discarded unused commercial chemical products and wastes listed with the hazard code H. Much smaller amounts trigger stricter rules: generating more than 1 kg a month makes a site a large quantity generator.</p>",
+          "sources": [
+            {
+              "title": "EPA: Defining hazardous waste",
+              "url": "https://www.epa.gov/hw/defining-hazardous-waste-listed-characteristic-and-mixed-radiological-wastes"
+            },
+            {
+              "title": "EPA: Categories of hazardous waste generators",
+              "url": "https://www.epa.gov/hwgenerators/categories-hazardous-waste-generators"
+            }
+          ],
+          "courses": [
+            "p:rcra-hazardous-waste-generator-training"
+          ],
+          "related": [
+            "what-are-listed-hazardous-wastes"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is rcra hazardous waste\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-tclp-test",
+          "q": "What is the TCLP test?",
+          "answer": "<p>The Toxicity Characteristic Leaching Procedure, SW-846 Method 1311, is the laboratory test that simulates how contaminants leach from waste in a landfill. If the leachate contains any of the listed contaminants above its regulatory level, the waste has the toxicity characteristic and carries the matching code from D004 to D043.</p>",
+          "sources": [
+            {
+              "title": "EPA: Defining hazardous waste",
+              "url": "https://www.epa.gov/hw/defining-hazardous-waste-listed-characteristic-and-mixed-radiological-wastes"
+            },
+            {
+              "title": "40 CFR Part 261",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-261"
+            }
+          ],
+          "courses": [
+            "p:rcra-hazardous-waste-generator-training"
+          ],
+          "related": [
+            "what-are-the-rcra-8-metals"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what defines hazardous waste\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-antifreeze-hazardous-waste",
+          "q": "Is antifreeze hazardous waste?",
+          "answer": "<p>It can be. Used antifreeze may pick up metals such as lead and become a toxic characteristic hazardous waste, so the generator must evaluate it. EPA notes that some states have added antifreeze to their universal waste programs, which allows simpler management there.</p>",
+          "sources": [
+            {
+              "title": "EPA: Universal waste",
+              "url": "https://www.epa.gov/hw/universal-waste"
+            },
+            {
+              "title": "40 CFR 262.11 (hazardous waste determination)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-262/subpart-A/section-262.11"
+            },
+            {
+              "title": "EPA: Defining hazardous waste",
+              "url": "https://www.epa.gov/hw/defining-hazardous-waste-listed-characteristic-and-mixed-radiological-wastes"
+            }
+          ],
+          "courses": [
+            "l:rcra-universal-waste-handler-training"
+          ],
+          "related": [
+            "what-is-universal-waste"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"is antifreeze hazardous waste\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "are-aerosol-cans-hazardous-waste",
+          "q": "Are aerosol cans hazardous waste?",
+          "answer": "<p>Waste aerosol cans can be ignitable or contain hazardous contents. Since EPA's 2019 rule, businesses may manage them as universal waste under 40 CFR Part 273 instead of as fully regulated hazardous waste, where their state has adopted that category. Household aerosol cans are excluded from federal hazardous waste rules.</p>",
+          "sources": [
+            {
+              "title": "EPA: Universal waste",
+              "url": "https://www.epa.gov/hw/universal-waste"
+            },
+            {
+              "title": "40 CFR Part 273 (universal waste)",
+              "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-273"
+            },
+            {
+              "title": "EPA: Household hazardous waste",
+              "url": "https://www.epa.gov/hw/household-hazardous-waste-hhw"
+            }
+          ],
+          "courses": [
+            "l:rcra-universal-waste-handler-training"
+          ],
+          "related": [
+            "what-is-universal-waste"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"are empty aerosol cans hazardous waste\"",
+          "added": "2026-12-12"
+        }
+      ]
+    }
+  ]
+}
