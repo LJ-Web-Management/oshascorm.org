@@ -116,6 +116,33 @@ ARTICLE_CATEGORIES = ["LMS upload guides", "Creating SCORM content", "SCORM trou
                       "Tracking and administration", "Planning safety training", "Safety and SCORM basics"]
 
 
+# FAQ categories: one JSON file each in scripts/content/faqs/ (see its README). Rendered at
+# /pages/faq (hub) and /pages/faq/<slug>; scripts/check_faqs.py enforces the content rules.
+FAQ_ORDER = ["hazwoper", "osha-10-30-hour", "dot-hazmat", "dangerous-goods-shipping", "nfpa-70e-electrical",
+             "rcra-hazardous-waste", "confined-space", "fall-protection", "powered-equipment", "hazcom-chemical-exposure",
+             "cal-osha-state-plans", "construction-safety", "general-industry-safety", "healthcare-bloodborne",
+             "cdl-eldt-driver-training", "msha-mining", "scorm-basics", "lms-upload-troubleshooting", "buying-licensing",
+             "online-training-certificates"]
+
+
+def load_faqs():
+    cats = []
+    for source in sorted(Path(HERE, "content", "faqs").glob("*.json")):
+        cat = json.loads(source.read_text(encoding="utf-8"))
+        if cat.get("slug") != source.stem:
+            raise ValueError("%s: slug must match the file name" % source.name)
+        cats.append(cat)
+    return sorted(cats, key=lambda c: (FAQ_ORDER.index(c["slug"]) if c["slug"] in FAQ_ORDER else len(FAQ_ORDER), c["slug"]))
+
+
+FAQ_CATEGORIES = load_faqs()
+FAQ_INDEX = {}  # question id -> (category, faq)
+for _cat in FAQ_CATEGORIES:
+    for _sec in _cat.get("sections", []):
+        for _faq in _sec.get("faqs", []):
+            FAQ_INDEX[_faq["id"]] = (_cat, _faq)
+
+
 def slug(text):
     return re.sub(r"[^a-z0-9]+", "-", html.unescape(re.sub(r"<[^>]*>", "", text)).lower()).strip("-")
 
@@ -832,7 +859,7 @@ def build_product(p):
     crumbs = ([(first["title"], "/collections/%s" % first["handle"])] if first else []) + [(p["title"], None)]
     desc = p.get("seo_description") or plain(p["description_html"], 160)
     same = [h for h in (coll["products"] if coll else []) if h != p["handle"]]
-    after = reviews_html(p.get("reviews")) + related_products(p["handle"], same)
+    after = course_faq_block("p:" + p["handle"]) + reviews_html(p.get("reviews")) + related_products(p["handle"], same)
     course_page(url, crumbs, p["title"], image, p["key_details"],
                 buy_box("p:" + p["handle"], p["title"], p["_tiers"], p["duration_hours"], p["languages"], p.get("lms_url")),
                 tabs_html(p["tabs"], p["description_html"]), after, p.get("seo_title"), desc,
@@ -847,7 +874,7 @@ def build_library_page(x):
     desc = x.get("seo_description") or plain(x["tabs"][0]["html"] if x["tabs"] else "", 160)
     course_page(url, crumbs, x["title"], image, x["key_details"],
                 buy_box("l:" + x["handle"], x["title"], x["_tiers"], x["duration_hours"], x["languages"], dec=False),
-                tabs_html(x["tabs"]), related_products(None), x.get("seo_title"), desc,
+                tabs_html(x["tabs"]), course_faq_block("l:" + x["handle"]) + related_products(None), x.get("seo_title"), desc,
                 [offer_ld(x["title"], url, x["_tiers"], image, desc), course_ld(x["title"], url, desc, x["_tiers"], x["duration_hours"], x["languages"], image),
                  breadcrumb_ld(crumbs)])
 
@@ -1188,6 +1215,158 @@ def build_hubs():
          body, jsonld=[breadcrumb_ld([("Regulation guides", None)])])
 
 
+# ------------------------------------------------------------------ FAQ pages
+LIB_BY_HANDLE = {x["handle"]: x for x in LIBRARY}
+
+
+def faq_course(key):
+    """'p:<handle>' / 'l:<handle>' -> (name, url, from-price per seat) for a published course."""
+    kind, _, handle = key.partition(":")
+    item = PROD_BY_HANDLE.get(handle) if kind == "p" else LIB_BY_HANDLE.get(handle) if kind == "l" else None
+    if not item:
+        raise ValueError("FAQ course %r is not a published course (run python3 scripts/check_faqs.py)" % key)
+    url = ("/products/%s" if kind == "p" else "/pages/courses/%s") % handle
+    return item["title"], url, price_from(item["_tiers"])
+
+
+def faq_url(faq_id, here=None):
+    if faq_id not in FAQ_INDEX:
+        raise ValueError("FAQ question %r does not exist (run python3 scripts/check_faqs.py)" % faq_id)
+    cat = FAQ_INDEX[faq_id][0]
+    return "#%s" % faq_id if here == cat["slug"] else "/pages/faq/%s#%s" % (cat["slug"], faq_id)
+
+
+def faq_questions(cat):
+    return [f for sec in cat["sections"] for f in sec["faqs"]]
+
+
+def faq_featured(cat):
+    ids = cat.get("featured") or [f["id"] for f in faq_questions(cat)[:3]]
+    return [FAQ_INDEX[i][1] for i in ids[:3]]
+
+
+def faq_answer_text(faq):
+    return plain(faq["answer"], 5000)
+
+
+def faq_item_html(faq, cat_slug):
+    refs = []
+    if faq.get("sources"):
+        refs.append('<p class="faq-ref"><strong>Sources:</strong> %s</p>' % " &middot; ".join(
+            '<a href="%s"%s>%s</a>' % (esc(s["url"], quote=True), "" if s["url"].startswith("/") else ' target="_blank" rel="noopener"', esc(s["title"]))
+            for s in faq["sources"]))
+    if faq.get("courses"):
+        links = []
+        for key in faq["courses"]:
+            name, url, price = faq_course(key)
+            links.append('<a href="%s">%s</a> <span class="muted">from $%s/seat</span>' % (url, esc(name), money(price)))
+        refs.append('<p class="faq-ref"><strong>Courses:</strong> %s</p>' % " &middot; ".join(links))
+    if faq.get("related"):
+        refs.append('<p class="faq-ref"><strong>Related:</strong> %s</p>' % " &middot; ".join(
+            '<a href="%s">%s</a>' % (faq_url(r, cat_slug), esc(FAQ_INDEX[r][1]["q"])) for r in faq["related"]))
+    return ('<details class="faq-item"><summary><h3 id="%s">%s</h3>%s</summary><div class="faq-body"><div class="rte">%s</div>'
+            '<div class="faq-refs">%s</div></div></details>') % (faq["id"], esc(faq["q"]), icon("caret", 16), fix_links(faq["answer"]), "".join(refs))
+
+
+def faq_section_id(heading):
+    return "section-" + slug(heading)
+
+
+def build_faq_category(cat):
+    url = "/pages/faq/%s" % cat["slug"]
+    crumbs = [("FAQs", "/pages/faq"), (cat["title"], None)]
+    nice = datetime.date.fromisoformat(cat["updated"]).strftime("%B %d, %Y").replace(" 0", " ")
+    count = len(faq_questions(cat))
+    toc = "".join('<li><a href="#%s">%s</a></li>' % (faq_section_id(sec["heading"]), esc(sec["heading"])) for sec in cat["sections"])
+    sections = "".join('<h2 id="%s">%s</h2><div class="faq">%s</div>' % (
+        faq_section_id(sec["heading"]), esc(sec["heading"]), "".join(faq_item_html(f, cat["slug"]) for f in sec["faqs"])) for sec in cat["sections"])
+    prods = []
+    for h in cat.get("collections") or []:
+        c = COLL_BY_HANDLE.get(h)
+        if not c:
+            raise ValueError("FAQ category %s: collection %r does not exist" % (cat["slug"], h))
+        for ph in c["products"]:
+            if ph in PROD_BY_HANDLE and PROD_BY_HANDLE[ph] not in prods:
+                prods.append(PROD_BY_HANDLE[ph])
+    prods = sorted(prods, key=lambda p: BEST_RANK.get(p["handle"], 9999))[:8]
+    more_links = []
+    for h in cat.get("guides") or []:
+        if h not in ARTICLE_BY_HANDLE:
+            raise ValueError("FAQ category %s: guide %r does not exist" % (cat["slug"], h))
+        more_links.append('<li><a href="/blogs/resources/%s">%s</a></li>' % (h, esc(ARTICLE_BY_HANDLE[h]["title"])))
+    if cat.get("hub"):
+        hub = next((x for x in HUBS if x["handle"] == cat["hub"]), None)
+        if not hub:
+            raise ValueError("FAQ category %s: hub %r does not exist" % (cat["slug"], cat["hub"]))
+        more_links.append('<li><a href="/pages/%s">%s</a></li>' % (hub["handle"], esc(hub["title"])))
+    for link in cat.get("links") or []:
+        more_links.append('<li><a href="%s">%s</a></li>' % (esc(link["url"], quote=True), esc(link["title"])))
+    colls = [COLL_BY_HANDLE[h] for h in cat.get("collections") or [] if COLL_BY_HANDLE[h] in COLLECTIONS]
+    courses = ""
+    if prods:
+        courses = """<section class="section section--grey" id="courses"><div class="page-width">
+  <div class="section-head"><p class="eyebrow">SCORM courses</p><h2>Related courses</h2><p>Licensed per learner seat, as SCORM 1.2 or 2004 packages for your LMS.</p></div>
+  <ul class="product-grid">%s</ul><div class="section-cta">%s</div></div></section>""" % (
+            "".join(product_card(p) for p in prods),
+            " ".join('<a class="button button--ghost" href="/collections/%s">All %s courses</a>' % (c["handle"], esc(c["title"])) for c in colls))
+    reading = '<div class="faq-more-reading"><h2 id="further-reading">Further reading</h2><ul>%s</ul></div>' % "".join(more_links) if more_links else ""
+    body = """<div class="hub faq-category">
+<header class="hub-hero"><div class="page-width">%(crumbs)s
+  <p class="eyebrow">FAQs &middot; %(count)d questions</p><h1>%(h1)s</h1><div class="lead">%(intro)s</div>
+  <p class="hub-meta">By the %(brand)s training team &middot; Last updated <time datetime="%(updated)s">%(nice)s</time></p>
+</div></header>
+<div class="page-width hub-layout">
+  <aside class="hub-toc"><nav aria-label="On this page"><p class="eyebrow">On this page</p><ul>%(toc)s%(toc_extra)s<li><a href="/pages/faq">All FAQ topics</a></li></ul></nav></aside>
+  <article class="hub-body faq-body-col">%(sections)s
+    <p class="small faq-disclaimer">These answers explain the rules in plain English and are not legal advice. Check the current regulation text, any state-plan rules and your own hazard assessment.</p>
+    %(reading)s
+  </article>
+</div>
+%(courses)s
+</div>""" % {"crumbs": breadcrumbs(crumbs), "count": count, "h1": esc(cat["h1"]), "intro": cat["intro"], "brand": BRAND,
+             "updated": cat["updated"], "nice": nice, "toc": toc, "sections": sections, "reading": reading, "courses": courses,
+             "toc_extra": ('<li><a href="#further-reading">Further reading</a></li>' if reading else "") + ('<li><a href="#courses">Related courses</a></li>' if courses else "")}
+    ld = faq_ld([(f["q"], faq_answer_text(f)) for f in faq_questions(cat)])
+    page(url, cat["seo_title"], cat["description"], body, jsonld=[ld, breadcrumb_ld(crumbs)])
+
+
+def build_faqs():
+    for cat in FAQ_CATEGORIES:
+        build_faq_category(cat)
+    cards = []
+    for cat in FAQ_CATEGORIES:
+        top = "".join('<li><a href="/pages/faq/%s#%s">%s</a></li>' % (cat["slug"], f["id"], esc(f["q"])) for f in faq_featured(cat))
+        cards.append('<li class="faq-card"><h2><a href="/pages/faq/%s">%s</a></h2><p class="faq-card-count">%d questions</p><ul>%s</ul>'
+                     '<a class="faq-card-more" href="/pages/faq/%s">See all %s &rarr;</a></li>' % (
+                         cat["slug"], esc(cat["title"]), len(faq_questions(cat)), top, cat["slug"], esc(cat["title"])))
+    index = [[f["q"], "/pages/faq/%s#%s" % (cat["slug"], f["id"]), cat["title"]] for cat in FAQ_CATEGORIES for f in faq_questions(cat)]
+    total = len(index)
+    crumbs = [("FAQs", None)]
+    body = """<div class="page-width faq-hub">%(crumbs)s
+<h1>Frequently Asked Questions</h1>
+<p class="resource-intro">Answers to the questions safety managers, trainers and LMS administrators ask most about SCORM safety training: who needs it, how to deliver it in your LMS, and how buying and licensing work. %(total)d questions in %(n)d topics.</p>
+<form class="faq-search" role="search" onsubmit="return false"><label for="faqSearch" class="visually-hidden">Search the FAQs</label>
+  <input type="search" id="faqSearch" placeholder="Search %(total)d questions" autocomplete="off"></form>
+<p class="muted" id="faqSearchCount" aria-live="polite"></p>
+<ul class="faq-search-results" id="faqSearchResults" hidden></ul>
+<ul class="faq-cards" id="faqCards">%(cards)s</ul>
+<script type="application/json" id="faqSearchData">%(data)s</script>
+</div>""" % {"crumbs": breadcrumbs(crumbs), "total": total, "n": len(FAQ_CATEGORIES), "cards": "".join(cards),
+             "data": json.dumps(index, ensure_ascii=False).replace("</", "<\\/")}
+    page("/pages/faq", "Frequently Asked Questions: SCORM Safety Training",
+         "Answers to common questions about SCORM safety training: uploading to your LMS, SCORM versions, seat licensing, delivery, updates and training records.",
+         body, scripts=("site.js", "faq.js"), jsonld=[breadcrumb_ld(crumbs)])
+
+
+def course_faq_block(key):
+    """Up to 5 FAQ questions that link this course, for its page (below the tabs)."""
+    hits = [(cat, f) for cat in FAQ_CATEGORIES for f in faq_questions(cat) if key in (f.get("courses") or [])][:5]
+    if not hits:
+        return ""
+    return '<section class="course-faqs"><h2>Common questions</h2><ul>%s</ul><p><a href="/pages/faq">All FAQs &rarr;</a></p></section>' % "".join(
+        '<li><a href="/pages/faq/%s#%s">%s</a></li>' % (cat["slug"], f["id"], esc(f["q"])) for cat, f in hits)
+
+
 # ------------------------------------------------------------------ simple pages
 def build_simple_pages():
     pages = CAT["pages"]
@@ -1225,12 +1404,6 @@ def build_simple_pages():
 </div>""" % {"crumbs": breadcrumbs([("Contact us", None)]), "cards": contact_cards, "help": help_items, "tf": TF_CONTACT_LIVE}
     page("/pages/contact", "Contact Us", "Contact OSHASCORM.org about SCORM safety training packages, quotes, white-label licensing and LMS support. Call %s or email %s." % (PHONE, EMAIL),
          body, typeform=True, jsonld=[breadcrumb_ld([("Contact us", None)])])
-    groups = CAT.get("faq_groups") or []
-    faq_body = "".join('<h2>%s</h2><div class="faq">%s</div>' % (esc(g["heading"]), faq_items(g["items"])) for g in groups)
-    all_items = [it for g in groups for it in g["items"]]
-    ld = faq_ld(all_items)
-    page("/pages/faq", "Frequently Asked Questions (FAQ)", "Answers about SCORM packages from OSHASCORM.org: licensing per seat, delivery, LMS setup, SCORM versions and compliance.",
-         '<div class="page-width faq-page"><h1>FAQs</h1>%s</div>' % faq_body, jsonld=[ld] if all_items else None)
     for key, pol in CAT["policies"].items():
         body = '<div class="page-width page-body" style="max-width:830px"><h1 class="page-title">%s</h1><div class="rte">%s</div></div>' % (esc(pol["title"]), fix_links(pol["html"]))
         page("/policies/%s" % key, pol["title"], plain(pol["html"], 160), body)
@@ -1412,6 +1585,8 @@ def build_data_assets():
     idx += [[x["title"], "/pages/courses/%s" % x["handle"], "Library", x["category"], round(price_from(x["_tiers"]), 2), x["duration_hours"] or 0] for x in LIBRARY]
     idx += [[a["title"], "/blogs/resources/%s" % a["handle"], "Guide", a.get("category", "Safety and SCORM basics"), None, 0,
              a.get("seo_description", "") + " " + a.get("target_query", "")] for a in ARTICLES]
+    idx += [[f["q"], "/pages/faq/%s#%s" % (cat["slug"], f["id"]), "FAQ", cat["title"], None, 0, plain(f["answer"], 300)]
+            for cat in FAQ_CATEGORIES for sec in cat["sections"] for f in sec["faqs"]]
     write_data_asset("search.js", "/* generated by scripts/build.py */\nwindow.OSC_SEARCH=%s;\n%s" % (
         json.dumps(idx, separators=(",", ":"), ensure_ascii=False), SEARCH_JS))
 
@@ -1429,7 +1604,7 @@ document.addEventListener('DOMContentLoaded', function () {
     hits.sort(function (a, b) { return (a[0].toLowerCase().indexOf(words[0]) === -1) - (b[0].toLowerCase().indexOf(words[0]) === -1) || (a[2] === 'Course' ? -1 : 1) - (b[2] === 'Course' ? -1 : 1); });
     count.textContent = hits.length + (hits.length === 1 ? ' result' : ' results') + ' for "' + input.value.trim() + '"';
     list.innerHTML = hits.slice(0, 200).map(function (r) {
-      var detail = r[2] === 'Guide' ? ' · Guide' : (r[5] ? ' · ' + r[5] + ' hrs' : '') + ' · from $' + r[4].toFixed(2) + '/seat';
+      var detail = (r[2] === 'Guide' || r[2] === 'FAQ') ? ' · ' + r[2] : (r[5] ? ' · ' + r[5] + ' hrs' : '') + ' · from $' + r[4].toFixed(2) + '/seat';
       return '<li><a href="' + base + r[1] + '">' + esc(r[0]) + '</a><span class="muted small">' + esc(r[3]) + detail + '</span></li>';
     }).join('');
   };
@@ -1505,11 +1680,13 @@ def main():
     build_directory()
     build_hubs()
     build_simple_pages()
+    build_faqs()
     build_blog()
     build_cart_checkout_search()
     build_404()
     folder_indexes()
     write_static()
+    print("FAQs: %d categories, %d questions" % (len(FAQ_CATEGORIES), len(FAQ_INDEX)))
     print("built docs/ for %s: %d pages in sitemap (%d products, %d library courses, %d collections)" % (
         "https://" + CUSTOM_DOMAIN if CUSTOM_DOMAIN else "https://lj-web-management.github.io" + BASE + "/ (preview, noindex)",
         len(set(SITEMAP)), len(PRODUCTS), len(LIBRARY), len(COLLECTIONS)))

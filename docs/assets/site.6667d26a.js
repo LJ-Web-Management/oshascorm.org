@@ -289,3 +289,15 @@ document.addEventListener('DOMContentLoaded', function () {
     render();
   }
 });
+
+// A link to a question inside a closed <details> (FAQ pages): open it and scroll to it.
+(function () {
+  var openTarget = function () {
+    if (!location.hash) return;
+    var el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    var box = el && el.closest('details');
+    if (box && !box.open) { box.open = true; el.scrollIntoView(); }
+  };
+  document.addEventListener('DOMContentLoaded', openTarget);
+  window.addEventListener('hashchange', openTarget);
+})();

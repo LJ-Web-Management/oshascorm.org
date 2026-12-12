@@ -116,8 +116,64 @@ def check(site, base, preview):
     assert item_list['numberOfItems'] == len(all_handles), 'Resource structured-data count mismatch'
     assert len(item_list['itemListElement']) == len(all_handles)
     assert (site / 'downloads/safety-training-matrix.csv').read_text() == (ROOT / 'scripts/content/safety-training-matrix.csv').read_text()
+    faq_cats, faq_total = check_faq_pages(site, base, preview, sitemap, search_index)
+    print('PASS: FAQ hub and %d FAQ pages (%d questions): anchors, answers in HTML, FAQPage data, links, search and sitemap entries checked.' % (faq_cats, faq_total))
     print('PASS: %d new guides; %d words; %d–%d words per guide; all source links, local links, headings, metadata, structured data, search and sitemap entries checked (%s).' % (
         len(articles), sum(word_counts), min(word_counts), max(word_counts), 'preview/noindex' if preview else 'production/indexable'))
+
+
+def check_local_links(doc, rel, site, base):
+    for link in doc.links:
+        url = urlsplit(link)
+        if url.scheme or url.netloc:
+            continue
+        if not url.path:
+            if url.fragment:
+                assert unquote(url.fragment) in doc.ids, 'Missing section: ' + link + ' in ' + rel
+            continue
+        assert url.path.startswith(base + '/'), 'Unprefixed local link: ' + link
+        path = unquote(url.path[len(base):]).strip('/')
+        candidates = [site / path, site / (path + '.html'), site / path / 'index.html'] if path else [site / 'index.html']
+        target = next((p for p in candidates if p.is_file()), None)
+        assert target, 'Broken local link: ' + link + ' in ' + rel
+        if url.fragment and target.suffix == '.html':
+            assert unquote(url.fragment) in Document(target.read_text()).ids, 'Broken cross-page section: ' + link + ' in ' + rel
+
+
+def check_faq_pages(site, base, preview, sitemap, search_index):
+    """The FAQ hub and one page per scripts/content/faqs/*.json file."""
+    cats = [json.loads(f.read_text()) for f in sorted((ROOT / 'scripts/content/faqs').glob('*.json'))]
+    hub_rel = '/pages/faq'
+    hub = Document((site / 'pages/faq.html').read_text())
+    assert hub.h1 == ['Frequently Asked Questions'], 'FAQ hub H1'
+    check_local_links(hub, hub_rel, site, base)
+    faq_urls = {row[1] for row in search_index if row[2] == 'FAQ'}
+    total = 0
+    for c in cats:
+        rel = '/pages/faq/' + c['slug']
+        file = site / (rel.strip('/') + '.html')
+        assert file.exists(), 'Missing FAQ page ' + rel
+        text = file.read_text()
+        doc = Document(text)
+        faqs = [f for sec in c['sections'] for f in sec['faqs']]
+        total += len(faqs)
+        assert doc.h1 == [c['h1']], 'Incorrect FAQ H1: ' + rel
+        assert doc.meta.get('description') == c['description'], 'FAQ description mismatch: ' + rel
+        assert doc.canonical == 'https://oshascorm.org' + rel and doc.canonical in sitemap, 'FAQ canonical/sitemap: ' + rel
+        assert ('noindex' in doc.meta.get('robots', '')) == preview, 'Indexing mode mismatch: ' + rel
+        assert len(doc.ids) == len(set(doc.ids)), 'Duplicate IDs: ' + rel
+        assert base + rel in hub.links, 'FAQ hub does not link ' + rel
+        schema = next(s for s in doc.schemas if s.get('@type') == 'FAQPage')
+        assert [q['name'] for q in schema['mainEntity']] == [f['q'] for f in faqs], 'FAQPage questions mismatch: ' + rel
+        assert any(s.get('@type') == 'BreadcrumbList' for s in doc.schemas), 'Missing BreadcrumbList: ' + rel
+        for f in faqs:
+            assert f['id'] in doc.ids, 'Missing question anchor #' + f['id']
+            first = html.unescape(re.sub('<[^>]+>', ' ', f['answer'])).split()[:8]
+            assert ' '.join(first) in re.sub(r'\s+', ' ', html.unescape(re.sub('<[^>]+>', ' ', text))), 'Answer not in page HTML: #' + f['id']
+            assert rel + '#' + f['id'] in faq_urls, 'Missing FAQ search entry: #' + f['id']
+        check_local_links(doc, rel, site, base)
+    assert len(faq_urls) == total, 'FAQ search entries %d != questions %d' % (len(faq_urls), total)
+    return len(cats), total
 
 
 if __name__ == '__main__':

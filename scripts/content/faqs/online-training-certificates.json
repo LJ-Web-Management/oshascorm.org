@@ -1,0 +1,66 @@
+{
+  "slug": "online-training-certificates",
+  "title": "Online Training, Compliance and Certificates FAQs",
+  "h1": "Online Safety Training and Certificates: Frequently Asked Questions",
+  "seo_title": "Online Safety Training FAQs: Compliance, Records and Updates",
+  "description": "How SCORM safety training supports compliance: training records, certificates, keeping courses current when regulations change, and what SCORM does not do.",
+  "intro": "<p>For safety managers who deliver required training online. These answers cover records, certificates and keeping courses current. Whether a course meets a specific rule depends on the regulation and your site.</p>",
+  "collections": [],
+  "guides": [
+    "does-osha-approve-online-safety-training",
+    "scorm-course-certificates",
+    "scorm-expiration-recertification"
+  ],
+  "hub": null,
+  "links": [],
+  "updated": "2026-12-12",
+  "sections": [
+    {
+      "heading": "Compliance and records",
+      "faqs": [
+        {
+          "id": "what-role-does-scorm-play-in-ensuring-compliance-for-corporate-training-programs",
+          "q": "What role does SCORM play in ensuring compliance for corporate training programs?",
+          "answer": "<p>SCORM does not make training compliant, but it makes compliance easier to show. A SCORM course reports each learner's completion, score and time to your LMS, giving you dated training records to produce for an auditor or inspector. Whether the training meets a rule depends on the course content and the regulation.</p><p>SCORM also gives every employee the same content and assessment, wherever they take it. Keep certificates and LMS records for as long as the regulation that applies to you requires. See <a href=\"/blogs/resources/scorm-course-certificates\">SCORM course certificates</a>.</p>",
+          "sources": [
+            {
+              "title": "SCORM Course Certificates",
+              "url": "/blogs/resources/scorm-course-certificates"
+            },
+            {
+              "title": "Does OSHA Approve Online Safety Training?",
+              "url": "/blogs/resources/does-osha-approve-online-safety-training"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-can-i-track-detailed-learner-analytics-with-scorm-reporting"
+          ],
+          "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-do-i-get-my-safety-training-scorm-package-updated-when-regulations-change",
+          "q": "How do I get my safety training SCORM package updated when OSHA or state regulations change?",
+          "answer": "<p>Keep an active subscription. We review OSHA, DOT, EPA and other federal and state rules for the courses we sell and revise courses when requirements change. Subscribers receive the revised SCORM package at no extra cost during their 12-month term. One-time purchases do not include updates.</p><p>Licenses do not renew automatically. Before yours expires, we email you a renewal notice, and nothing is charged until you place a new order.</p>",
+          "sources": [
+            {
+              "title": "OSHASCORM.org Return Policy and Guarantee",
+              "url": "/pages/return-policy"
+            },
+            {
+              "title": "SCORM Expiration and Recertification",
+              "url": "/blogs/resources/scorm-expiration-recertification"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-does-scorm-handle-version-control-when-updating-course-content"
+          ],
+          "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        }
+      ]
+    }
+  ]
+}

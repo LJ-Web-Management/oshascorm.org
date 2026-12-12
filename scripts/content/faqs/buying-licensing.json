@@ -1,0 +1,240 @@
+{
+  "slug": "buying-licensing",
+  "title": "Buying and Licensing FAQs",
+  "h1": "Buying and Licensing SCORM Courses: Frequently Asked Questions",
+  "seo_title": "Buying SCORM Courses: Seats, Licensing and Delivery FAQs",
+  "description": "How buying from OSHASCORM.org works: per-seat pricing, subscription vs one-time purchase, delivery, licensing limits, languages and white-label options.",
+  "intro": "<p>For buyers and training managers ordering SCORM courses from us. These answers cover pricing, licensing, delivery, customization and updates, as set out in our return policy and course pages.</p>",
+  "collections": [
+    "best-selling-courses"
+  ],
+  "guides": [
+    "buy-off-the-shelf-scorm-courses",
+    "scorm-course-licensing",
+    "white-label-safety-training"
+  ],
+  "hub": null,
+  "links": [
+    {
+      "title": "Return policy and guarantee",
+      "url": "/pages/return-policy"
+    },
+    {
+      "title": "Refund policy",
+      "url": "/policies/refund-policy"
+    },
+    {
+      "title": "About us",
+      "url": "/pages/about"
+    },
+    {
+      "title": "Your cart",
+      "url": "/cart"
+    }
+  ],
+  "updated": "2026-12-12",
+  "sections": [
+    {
+      "heading": "Pricing and ordering",
+      "faqs": [
+        {
+          "id": "can-i-buy-unlimited-access-or-is-pricing-per-seat",
+          "q": "Can I purchase a SCORM package for my LMS with unlimited employee access, or is pricing based on the number of seats?",
+          "answer": "<p>Pricing is per seat, meaning per learner. You upload the package to your LMS, but use is limited to the number of seats you buy; we do not sell unlimited-access packages. Choose a 12-month subscription, which includes content updates, or a one-time purchase of the current version.</p><p>Many courses have bulk pricing that lowers the per-seat price as you add seats. Every order is covered by our 30-day money-back guarantee. For a custom quote, call 1-866-429-6742 or email info@oshascorm.org.</p>",
+          "sources": [
+            {
+              "title": "OSHASCORM.org Return Policy and Guarantee",
+              "url": "/pages/return-policy"
+            },
+            {
+              "title": "SCORM Course Licensing",
+              "url": "/blogs/resources/scorm-course-licensing"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-do-i-purchase-a-course-through-oshascorm-org",
+            "can-i-share-or-resell-my-scorm-package-with-a-third-party"
+          ],
+          "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-do-i-purchase-a-course-through-oshascorm-org",
+          "q": "How do I purchase a course through OSHASCORM.org?",
+          "answer": "<p>Open the course page, choose a subscription or one-time purchase, pick the number of seats and add the course to your cart. At checkout, enter your contact details, choose SCORM 1.2 or SCORM 2004 and pay by card. We then email you the link to download your package.</p><p>Standard packages are delivered within 24 hours of successful payment. For a quote, call 1-866-429-6742 or email info@oshascorm.org.</p>",
+          "sources": [
+            {
+              "title": "OSHASCORM.org Return Policy and Guarantee",
+              "url": "/pages/return-policy"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-do-i-receive-a-scorm-package",
+            "can-i-buy-unlimited-access-or-is-pricing-per-seat"
+          ],
+          "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-the-scorm-package-include-interactive-elements-like-quizzes-videos-and-simulations",
+          "q": "Does the SCORM package include interactive elements like quizzes, videos, and simulations?",
+          "answer": "<p>Yes. Our SCORM packages include interactive elements such as quizzes, videos and simulations to keep learners engaged and check understanding. Many courses include knowledge checks and a final exam, and completion and score are reported to your LMS. Each course page lists that course's objectives.</p>",
+          "sources": [
+            {
+              "title": "How to Buy Off-the-Shelf SCORM Courses",
+              "url": "/blogs/resources/buy-off-the-shelf-scorm-courses"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-can-i-track-detailed-learner-analytics-with-scorm-reporting"
+          ],
+          "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-the-scorm-courses-come-in-any-other-languages-besides-english",
+          "q": "Do the SCORM courses come in any other languages besides English?",
+          "answer": "<p>Yes. Courses are offered in English and Spanish, and each course page shows the languages available for that course. If you need another language, contact us to discuss a translated version for your workforce.</p>",
+          "sources": [
+            {
+              "title": "How to Translate SCORM Courses",
+              "url": "/blogs/resources/translate-scorm-courses"
+            }
+          ],
+          "courses": [],
+          "related": [],
+          "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Licensing",
+      "faqs": [
+        {
+          "id": "can-i-share-or-resell-my-scorm-package-with-a-third-party",
+          "q": "Can I share or resell my SCORM package with a third party?",
+          "answer": "<p>No. Your license is with your organization only, for your own learners, up to the number of seats you buy. You may not share, sublicense or resell the package to another company. If you want to offer our courses to your own customers, ask us about white-label and reseller options.</p><p>See <a href=\"/blogs/resources/scorm-course-licensing\">SCORM course licensing</a> for how seat licenses work.</p>",
+          "sources": [
+            {
+              "title": "SCORM Course Licensing",
+              "url": "/blogs/resources/scorm-course-licensing"
+            },
+            {
+              "title": "How to White-Label and Resell Safety Training Courses",
+              "url": "/blogs/resources/white-label-safety-training"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "can-you-customize-the-scorm-package-for-us"
+          ],
+          "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-i-deploy-the-scorm-content-on-multiple-lmss-or-only-one",
+          "q": "Can I deploy the SCORM content on multiple LMSs, or only one?",
+          "answer": "<p>A package is licensed for one LMS unless your agreement says otherwise. If you need the same course in more than one LMS, for example for separate divisions or a client portal, contact us before you upload it to the second system so your license covers it.</p>",
+          "sources": [
+            {
+              "title": "SCORM Course Licensing",
+              "url": "/blogs/resources/scorm-course-licensing"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "can-i-share-or-resell-my-scorm-package-with-a-third-party"
+          ],
+          "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Delivery",
+      "faqs": [
+        {
+          "id": "how-do-i-receive-a-scorm-package",
+          "q": "How do I receive a SCORM package?",
+          "answer": "<p>We email you a link to download your SCORM package within 24 hours of successful payment. The package is built to the version you choose at checkout, SCORM 1.2 or SCORM 2004 (4th Edition). Custom-branded white-label packages are delivered within 7 business days.</p><p>Download the ZIP file and upload it to your LMS as it is, without unzipping it.</p>",
+          "sources": [
+            {
+              "title": "OSHASCORM.org Return Policy and Guarantee",
+              "url": "/pages/return-policy"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-do-i-integrate-a-scorm-package-with-my-lms"
+          ],
+          "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Customization and updates",
+      "faqs": [
+        {
+          "id": "can-you-customize-the-scorm-package-for-us",
+          "q": "Can you customize the SCORM package for us?",
+          "answer": "<p>Yes. Our white-label option adds your company's logo, colors and contact information to the course. Custom-branded packages are delivered within 7 business days of your order. Ask us for a quote and tell us which courses and brand assets you want to use.</p><p>For changes beyond branding, such as site-specific procedures, contact us to discuss what is possible.</p>",
+          "sources": [
+            {
+              "title": "OSHASCORM.org Return Policy and Guarantee",
+              "url": "/pages/return-policy"
+            },
+            {
+              "title": "How to White-Label and Resell Safety Training Courses",
+              "url": "/blogs/resources/white-label-safety-training"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "is-it-possible-to-make-changes-to-the-scorm-package-once-it-has-been-uploaded-into-our-lms"
+          ],
+          "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-it-possible-to-make-changes-to-the-scorm-package-once-it-has-been-uploaded-into-our-lms",
+          "q": "Is it possible to make changes to the SCORM package once it's been uploaded into our LMS?",
+          "answer": "<p>You cannot edit the course content yourself. If you need changes, such as adding a site procedure or changing wording, contact us and we can make them for a small fee. Settings such as completion criteria, attempts and due dates stay under your control in the LMS.</p>",
+          "sources": [
+            {
+              "title": "How to Update SCORM Without Losing Progress",
+              "url": "/blogs/resources/update-scorm-without-losing-progress"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "can-you-customize-the-scorm-package-for-us"
+          ],
+          "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-does-scorm-handle-version-control-when-updating-course-content",
+          "q": "How does SCORM handle version control when updating course content?",
+          "answer": "<p>SCORM has no built-in version control, so updates depend on your provider. With our subscription, you receive the revised SCORM package when OSHA, DOT or EPA rules change, at no extra cost during your 12-month term. A one-time purchase keeps the current version, and new versions are bought separately.</p><p>When you replace a package, follow our guide on <a href=\"/blogs/resources/update-scorm-without-losing-progress\">updating SCORM without losing progress</a> so learner records are kept.</p>",
+          "sources": [
+            {
+              "title": "How to Update SCORM Without Losing Progress",
+              "url": "/blogs/resources/update-scorm-without-losing-progress"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-do-i-get-my-safety-training-scorm-package-updated-when-regulations-change"
+          ],
+          "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        }
+      ]
+    }
+  ]
+}

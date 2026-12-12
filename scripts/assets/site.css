@@ -785,3 +785,34 @@ button,input,select,textarea{font:inherit;letter-spacing:inherit;color:inherit}
 .contact-steps{list-style:none;display:flex;gap:10px 24px;flex-wrap:wrap;margin:0 0 8px;padding:0 0 16px;border-bottom:1px solid var(--line);font-family:Poppins,system-ui,sans-serif;font-size:15px;font-weight:500;color:var(--ink)}
 .contact-steps li{display:flex;align-items:center;gap:8px}
 .contact-steps span{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--sky);color:var(--blue);font-size:13px;font-weight:600}
+
+/* FAQ hub and category pages (build.py build_faqs) */
+.faq-hub{padding:10px 0 64px}
+.faq-hub h1{font-size:40px;font-weight:700;margin:32px 0 14px}
+.faq-search{display:flex;max-width:640px;margin:24px 0 8px}
+.faq-search input{flex:1;font-size:17px;padding:14px 16px;border:1px solid var(--line);border-radius:6px}
+.faq-search-results{list-style:none;margin:16px 0 0;padding:0;max-width:820px}
+.faq-search-results li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:2px}
+.faq-search-results a{font-weight:700}
+.faq-cards{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.faq-card{border:1px solid var(--line);border-radius:8px;padding:22px 22px 18px;display:flex;flex-direction:column;background:#fff}
+.faq-card h2{font-size:20px;margin:0 0 4px}
+.faq-card h2 a{color:var(--ink);text-decoration:none}
+.faq-card h2 a:hover{color:var(--blue)}
+.faq-card-count{margin:0 0 12px;color:var(--muted);font-size:14px}
+.faq-card ul{margin:0 0 14px;padding-left:18px;font-size:15px;flex:1}
+.faq-card li{margin:0 0 8px}
+.faq-card-more{font-weight:700;font-size:15px}
+.faq-category .lead p{margin:0}
+.faq-body-col .faq{max-width:none}
+.faq-body-col .faq summary h3{font-size:17px;scroll-margin-top:24px}
+.faq-refs{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);font-size:14.5px}
+.faq-ref{margin:0 0 6px}
+.faq-disclaimer{margin-top:32px;color:var(--muted)}
+.faq-more-reading ul{padding-left:20px}
+.course-faqs{max-width:900px;margin:40px auto 0}
+.course-faqs h2{font-size:26px;margin:0 0 12px}
+.course-faqs ul{padding-left:20px;margin:0 0 10px}
+.course-faqs li{margin:0 0 6px}
+@media (max-width:990px){.faq-cards{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.faq-cards{grid-template-columns:1fr}.faq-hub h1{font-size:30px}}

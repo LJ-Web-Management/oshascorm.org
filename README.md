@@ -28,6 +28,11 @@ the rebuilt `docs/` with the change; Pages serves exactly what is committed.
 | Blog | `/blogs/resources`, 56 articles | 57 |
 | Cart, checkout, search | `/cart`, `/checkout`, `/search` | |
 
+**FAQs**: `/pages/faq` and one page per category at `/pages/faq/<slug>`, from
+`scripts/content/faqs/*.json` (see [`scripts/content/faqs/README.md`](scripts/content/faqs/README.md)).
+Check the content with `python3 scripts/check_faqs.py` before building. The 27 Shopify FAQ
+questions now live there; `catalog.json` no longer has `faq_groups`.
+
 The resource library includes 50 original guides on LMS uploads, SCORM authoring,
 troubleshooting, reporting, and safety-training administration. Their source files are
 `scripts/content/articles/*.json`; the six imported articles remain in `catalog.json`.
@@ -163,7 +168,7 @@ the English one, so both library entries use it.
 Extra scrapers in `scripts/import/` fill what products.json lacks (`scrape_lms_prices.py`,
 above, is the price source): `scrape_reviews.py`
 (per-product review carousels and ratings), `scrape_collections.py` (collection landing
-sections), `scrape_faq.py` (the grouped `/pages/faq` accordions → `faq_groups`) and
+sections), `scrape_faq.py` (the old grouped `/pages/faq` accordions → `faq_groups`, no longer used: the FAQs are in `scripts/content/faqs/`) and
 `scrape_card_images.py` (thumbnails for the 33 products whose only Shopify media is a video).
 Run `scripts/fetch_images.py` after any of them.
 
