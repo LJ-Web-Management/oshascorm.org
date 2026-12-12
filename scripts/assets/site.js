@@ -128,15 +128,17 @@ document.addEventListener('DOMContentLoaded', function () {
     var start = tiers.findIndex(function (t) { return t[0] === want; });
     show(start >= 0 ? start : 0);
     var addBtn = $('[data-add-to-cart]', box), added = $('[data-added]', box);
+    var plan = 'sub';
     var markInCart = function () {
       var line = Cart.lines().filter(function (l) { return l.key === key; })[0];
-      var same = line && line.seats === tiers[current][0];
-      $('span', addBtn).textContent = !line ? 'Add to cart' : same ? 'In your cart' : 'Update cart (' + tiers[current][0] + ' seats)';
+      var same = line && line.seats === tiers[current][0] && (line.plan || 'sub') === plan;
+      $('span', addBtn).textContent = !line ? 'Add to cart' : same ? 'In your cart' :
+        'Update cart (' + tiers[current][0] + ' seats, ' + (plan === 'once' ? 'one-time' : 'subscription') + ')';
       added.hidden = !line;
     };
     range.addEventListener('input', markInCart);
     addBtn.addEventListener('click', function () {
-      Cart.add(key, tiers[current][0]);
+      Cart.add(key, tiers[current][0], plan);
       markInCart();
       added.classList.toggle('pop', false); void added.offsetWidth; added.classList.toggle('pop', true);
     });
@@ -145,11 +147,16 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // Subscription / one-time switch
     var toggle = $('[data-plan-toggle]', box);
-    var setPlan = function (plan) {
-      toggle.setAttribute('data-plan', plan);
-      $$('input', toggle).forEach(function (r) { r.checked = r.value === plan; });
-      $$('[data-plan-panel]', box).forEach(function (p) { p.hidden = p.getAttribute('data-plan-panel') !== plan; });
+    var setPlan = function (p) {
+      plan = p;
+      toggle.setAttribute('data-plan', p);
+      $$('input', toggle).forEach(function (r) { r.checked = r.value === p; });
+      $$('[data-plan-panel]', box).forEach(function (el) { el.hidden = el.getAttribute('data-plan-panel') !== p; });
+      $$('[data-plan-show]', box).forEach(function (el) { el.hidden = el.getAttribute('data-plan-show') !== p; });
+      markInCart();
     };
+    var inCart = Cart.lines().filter(function (l) { return l.key === key; })[0];
+    if (inCart && inCart.plan === 'once') setPlan('once');
     $$('input', toggle).forEach(function (r) { r.addEventListener('change', function () { if (r.checked) setPlan(r.value); }); });
     $$('[data-plan-go]', box).forEach(function (b) {
       b.addEventListener('click', function () { setPlan(b.getAttribute('data-plan-go')); $('input:checked', toggle).focus(); });
@@ -262,7 +269,7 @@ document.addEventListener('DOMContentLoaded', function () {
         return '<div class="cart-line" data-key="' + esc(r.key) + '">' +
           '<a href="' + B + r.item.u + '"><img src="' + B + (r.item.i || '/images/placeholder.svg') + '" alt="" width="120" height="80" loading="lazy"></a>' +
           '<div class="cl-info"><a href="' + B + r.item.u + '?seats=' + r.tier.seats + '">' + esc(r.item.t) + '</a>' +
-          '<span class="small">' + money(r.tier.perSeat) + ' per seat · per year</span>' +
+          '<span class="small">' + (r.plan === 'once' ? 'One-time purchase · ' + money(r.tier.perSeat) + ' per seat' : 'Subscription · ' + money(r.tier.perSeat) + ' per seat · per year') + '</span>' +
           '<label class="small">Seats <select data-seats>' + opts + '</select></label></div>' +
           '<div class="cl-price">' + (r.tier.regular > r.tier.total ? '<s>' + money(r.tier.regular) + '</s>' : '') + '<strong>' + money(r.tier.total) + '</strong>' +
           '<button type="button" class="link-btn" data-remove>Remove</button></div></div>';

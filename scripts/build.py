@@ -659,31 +659,30 @@ def buy_box(key, title, tiers, duration, langs, lms_link=None, dec=True):
       <li>%(check)s<span><strong>LMS upload support</strong> from our team if a package won&rsquo;t load or track</span></li>
       <li>%(check)s<span><strong>Add seats any time</strong>%(bulk_note)s</span></li>
     </ul>
-    <div class="picker-label"><strong>Select training seats (per year):</strong><small>Drag the slider to choose how many employees you will train each year</small></div>
-    <div class="picker-slider"><input type="range" class="seat-slider" min="1" max="%(n)d" value="1" step="1" aria-label="Number of training seats" data-range>
-      <a href="#" class="need-more" %(tf_quote)s>need more?</a></div>
-    <div class="seat-boxes">
-      <div><span class="lbl">Seats</span><span class="val" data-seats>%(seats)d</span></div>
-      <div><span class="lbl">Cost per seat</span><span class="val"><span data-per>$%(per)s</span>/seat</span></div>
-    </div>
-    <div class="subtotal" role="status">
-      <span class="lbl">Subtotal <small>per year</small></span>
-      <div class="amounts"><s data-reg%(reg_hide)s>$%(reg)s USD</s><span class="total" data-total>$%(total)s USD</span>
-        <span class="saved" data-save-row%(save_hide)s>You save <strong data-save>$%(save)s</strong> <em>vs. the list price of <span data-list>$%(list)s</span>/seat</em></span></div>
-    </div>
-    <button type="button" class="button btn-block add-to-cart" data-add-to-cart>%(cart_icon)s<span>Add to cart</span></button>
-    <p class="cart-added" role="status" data-added hidden>%(check)s<span>Added to your cart. <a href="/cart">View cart</a> or <a href="/checkout">check out now</a></span></p>
   </div>
   <div class="plan-panel" data-plan-panel="once" hidden>
-    <p class="plan-once-text">Buy the current version of this course outright, with no yearly renewal. One-time packages are priced on request, so tell us your seat count and LMS and we&rsquo;ll send a quote.</p>
+    <p class="plan-once-text">Buy the current version of this course outright, with no yearly renewal. Pay by card at checkout, the same as a subscription.</p>
     <ul class="plan-perks plan-perks--once">
       <li>%(check)s<span>Keep the current version with no renewal</span></li>
       <li class="no">%(cross)s<span>No content updates when regulations change</span></li>
       <li class="no">%(cross)s<span>New versions are bought separately</span></li>
     </ul>
-    <button type="button" class="button btn-block" %(tf_bundle)s>Request one-time pricing</button>
-    <p class="plan-switch">Want updates included? <button type="button" class="link-btn" data-plan-go="sub">Switch to subscription</button></p>
   </div>
+  <div class="picker-label"><strong>Select training seats<span data-plan-show="sub"> (per year)</span>:</strong><small>Drag the slider to choose how many employees you will train<span data-plan-show="sub"> each year</span></small></div>
+  <div class="picker-slider"><input type="range" class="seat-slider" min="1" max="%(n)d" value="1" step="1" aria-label="Number of training seats" data-range>
+    <a href="#" class="need-more" %(tf_quote)s>need more?</a></div>
+  <div class="seat-boxes">
+    <div><span class="lbl">Seats</span><span class="val" data-seats>%(seats)d</span></div>
+    <div><span class="lbl">Cost per seat</span><span class="val"><span data-per>$%(per)s</span>/seat</span></div>
+  </div>
+  <div class="subtotal" role="status">
+    <span class="lbl">Subtotal <small data-plan-show="sub">per year</small><small data-plan-show="once" hidden>one-time purchase</small></span>
+    <div class="amounts"><s data-reg%(reg_hide)s>$%(reg)s USD</s><span class="total" data-total>$%(total)s USD</span>
+      <span class="saved" data-save-row%(save_hide)s>You save <strong data-save>$%(save)s</strong> <em>vs. the list price of <span data-list>$%(list)s</span>/seat</em></span></div>
+  </div>
+  <button type="button" class="button btn-block add-to-cart" data-add-to-cart>%(cart_icon)s<span>Add to cart</span></button>
+  <p class="cart-added" role="status" data-added hidden>%(check)s<span>Added to your cart. <a href="/cart">View cart</a> or <a href="/checkout">check out now</a></span></p>
+  <p class="plan-switch" data-plan-show="once" hidden>Want updates included? <button type="button" class="link-btn" data-plan-go="sub">Switch to subscription</button></p>
   <div class="customize">
     <button type="button" class="tf-btn btn-block" %(tf_quote)s>%(edit_icon)s<span>Customize this course for my team</span></button>
     <p class="small">Add your logo and branding, company policies or site-specific procedures. We&rsquo;ll reply with a quote.</p>
@@ -694,7 +693,6 @@ def buy_box(key, title, tiers, duration, langs, lms_link=None, dec=True):
         "dur": ('<div class="duration">Course Duration: %s %s</div>' % (icon("clock", 20), hours_dec(duration) if dec else hours_label(duration))) if duration is not None else "",
         "langs": langs_html(langs), "key": key, "title": esc(title), "data": esc(json.dumps(tiers)), "n": len(tiers),
         "tf_quote": tf_attrs(TF_QUOTE, "Industrial Certified Training, LLC"),
-        "tf_bundle": tf_attrs(TF_BUNDLE, "Bundle/one time SCORM", hidden=False),
         "check": '<svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L19 7"/></svg>',
         "cross": '<svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
         "cart_icon": icon("cart", 20),
@@ -1292,7 +1290,7 @@ def build_cart_checkout_search():
     <aside class="cart-summary" data-cart-summary>
       <p class="row"><span>Subtotal</span><strong data-cart-subtotal></strong></p>
       <p class="row" data-cart-save-row hidden><span>You save</span><strong data-cart-save></strong></p>
-      <p class="small">Seat licenses are per learner, per year. Your SCORM package (ZIP) is emailed within 24 hours of your order.</p>
+      <p class="small">Subscriptions are licensed per learner, per year; one-time purchases have no renewal. Your SCORM package (ZIP) is emailed within 24 hours of your order.</p>
       <a class="button btn-block" href="/checkout">Check out</a>
       <a class="btn btn-outline btn-block" href="/collections/all">Continue shopping</a>
     </aside>
@@ -1340,7 +1338,7 @@ def build_cart_checkout_search():
     <p class="row"><span>Regular price</span><s data-co-regular></s></p>
     <p class="row" data-co-save-row hidden><span>Seat-tier savings</span><strong data-co-save></strong></p>
     <p class="row total"><span>Total (USD)</span><strong data-co-total></strong></p>
-    <p class="muted small">Licensed per learner, per year. Sales tax, if any, is added on the invoice.</p>
+    <p class="muted small">Subscriptions are per learner, per year; one-time purchases have no renewal. Sales tax, if any, is added on the invoice.</p>
   </aside>
 </form>
 <section class="done" id="doneView" hidden tabindex="-1"></section>

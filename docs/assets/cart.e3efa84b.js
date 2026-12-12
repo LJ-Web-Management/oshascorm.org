@@ -1,4 +1,5 @@
-// Browser-saved cart: [{ key: 'p:<product handle>' | 'l:<library handle>', seats: <tier seat count> }].
+// Browser-saved cart: [{ key: 'p:<product handle>' | 'l:<library handle>', seats: <tier seat count>, plan: 'sub' | 'once' }].
+// plan: 'sub' = 12-month subscription with updates, 'once' = one-time purchase (no renewal); both pay by card.
 // Prices are never stored here; cart and checkout look them up in window.OSC_ITEMS (catalog.js).
 (function () {
   var KEY = 'osc_cart_v1';
@@ -38,14 +39,15 @@
 
   window.OSCCart = {
     lines: read,
-    add: function (key, seats) {
+    add: function (key, seats, plan) {
+      plan = plan === 'once' ? 'once' : 'sub';
       var lines = read();
       var found = lines.filter(function (l) { return l.key === key; })[0];
-      if (found) found.seats = Number(seats); else lines.push({ key: key, seats: Number(seats) });
+      if (found) { found.seats = Number(seats); found.plan = plan; } else lines.push({ key: key, seats: Number(seats), plan: plan });
       write(lines);
     },
     setSeats: function (key, seats) {
-      write(read().map(function (l) { return l.key === key ? { key: key, seats: Number(seats) } : l; }));
+      write(read().map(function (l) { return l.key === key ? { key: key, seats: Number(seats), plan: l.plan || 'sub' } : l; }));
     },
     remove: function (key) { write(read().filter(function (l) { return l.key !== key; })); },
     clear: function () { write([]); },
@@ -58,7 +60,7 @@
       read().forEach(function (l) {
         var item = items[l.key];
         var tier = tierFor(item, l.seats);
-        if (item && tier) out.push({ key: l.key, item: item, tier: tier });
+        if (item && tier) out.push({ key: l.key, item: item, tier: tier, plan: l.plan === 'once' ? 'once' : 'sub' });
       });
       return out;
     },
