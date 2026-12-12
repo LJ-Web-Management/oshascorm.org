@@ -71,6 +71,7 @@ SOCIAL = [
 # team" form, also embedded on the contact page, and the bundle / one-time purchase form.
 TF_QUOTE = "LH12ugbu"
 TF_BUNDLE = "iE0yB15i"
+CLARITY_ID = "zrqr4lih92"  # Microsoft Clarity project
 TYPEFORM_JS = "https://embed.typeform.com/next/embed.js"
 GENERATED = ["assets", "products", "collections", "pages", "policies", "blogs", "downloads", "cart", "checkout", "search"]
 
@@ -320,13 +321,6 @@ SOLID = {
     "Instagram": '<path d="M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.5-3.2a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4zM12 2c2.7 0 3 0 4.1.1 1.1 0 1.8.2 2.4.5.7.3 1.2.6 1.8 1.2.6.6.9 1.1 1.2 1.8.2.6.4 1.3.5 2.4V12c0 2.7 0 3-.1 4.1 0 1.1-.2 1.8-.5 2.4-.3.7-.6 1.2-1.2 1.8-.6.6-1.1.9-1.8 1.2-.6.2-1.3.4-2.4.5H12c-2.7 0-3 0-4.1-.1-1.1 0-1.8-.2-2.4-.5a4.9 4.9 0 0 1-1.8-1.2 4.9 4.9 0 0 1-1.2-1.8c-.2-.6-.4-1.3-.5-2.4V12c0-2.7 0-3 .1-4.1 0-1.1.2-1.8.5-2.4.3-.7.6-1.2 1.2-1.8.6-.6 1.1-.9 1.8-1.2.6-.2 1.3-.4 2.4-.5H12zm0 2c-2.7 0-3 0-4 .1-1 0-1.5.2-1.8.3-.5.2-.8.4-1.1.7-.3.3-.6.7-.7 1.1-.1.4-.3.9-.3 1.8V12c0 2.7 0 3 .1 4 0 1 .2 1.5.3 1.8.2.5.4.8.7 1.1.3.3.7.6 1.1.7.4.1.9.3 1.8.3H12c2.7 0 3 0 4-.1 1 0 1.5-.2 1.8-.3.5-.2.8-.4 1.1-.7.3-.3.6-.7.7-1.1.1-.4.3-.9.3-1.8V12c0-2.7 0-3-.1-4 0-1-.2-1.5-.3-1.8a3 3 0 0 0-.7-1.1 3 3 0 0 0-1.1-.7c-.4-.1-.9-.3-1.8-.3H12z"/>',
 }
 # The SCORM delivery steps' icons, as the Shopify block drew them.
-STEP_ICONS = [
-    '<path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>',
-    '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
-    '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>',
-    '<path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="7.5 4.21 12 6.81 16.5 4.21"/><polyline points="7.5 19.79 7.5 14.6 3 12"/><polyline points="21 12 16.5 14.6 16.5 19.79"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/>',
-    '<path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/><circle cx="12" cy="12" r="3"/>',
-]
 FLAGS = {
     "us": '<svg viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" fill="#fff"/><g fill="#b22234">%s</g><rect width="9" height="7.5" fill="#3c3b6e"/></svg>' % "".join(
         '<rect y="%.2f" width="20" height="1.08"/>' % (i * 2.154) for i in range(7)),
@@ -361,7 +355,7 @@ def header(active):
     return """<a class="skip-link" href="#main">Skip to content</a>
 <div class="utility-bar"><div class="page-width utility-inner">
   <div class="utility-contact"><a href="tel:%(tel)s">%(phone_icon)s<span>%(phone)s</span></a><a href="mailto:%(email)s">%(mail_icon)s<span>%(email)s</span></a></div>
-  <div class="utility-right"><a class="utility-link" href="/collections/all"%(lib_current)s>Safety Courses Library</a><div class="utility-social">%(social)s</div></div>
+  <div class="utility-right"><span class="utility-trust">IACET Accredited &middot; SCORM 1.2 &amp; 2004 &middot; English &amp; Spanish</span><a class="utility-link" href="/pages/contact">Get a quote</a></div>
 </div></div>
 <header class="site-header"><div class="page-width header-inner">
   <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Menu">%(menu)s</button>
@@ -378,38 +372,49 @@ def header(active):
   <button type="button" class="close" data-search-close aria-label="Close search">%(close)s</button></form></div></div>
 </header>""" % {
         "tel": PHONE_TEL, "phone": PHONE, "email": EMAIL, "phone_icon": icon("phone", 18), "mail_icon": icon("mail", 18),
-        "lib_current": ' aria-current="page"' if active == "library" else "", "social": social_links(18), "menu": icon("menu", 24),
+        "menu": icon("menu", 24),
         "logo": img(LOGO), "links": links, "search": icon("search", 22), "login": LOGIN_URL, "account": icon("account", 22),
         "cart": icon("cart", 24), "close": icon("close", 22),
     }
 
 
+FOOTER_CATALOG = ["hazwoper-training-29-cfr-1910-120", "osha-10-30-hour-outreach-training", "hazmat-training-dot-iata-imdg-transportation",
+                  "nfpa-70e-electrical-arc-flash-safety", "rcra-hazardous-waste-management", "osha-safety-training-in-spanish"]
+
+
 def footer():
     payments = "".join('<li>%s</li>' % svg for svg in PAYMENT_ICONS.values())
-    return """<footer class="site-footer"><div class="page-width">
-  <div class="footer-top">
-    <div class="footer-brand">
-      <img class="footer-logo" src="%(logo)s" alt="OSHA SCORM" width="280" height="45" loading="lazy">
-      <div class="footer-description"><p><strong>Disclaimer:</strong> OSHASCORM.org is a private company offering OSHA safety training courses in SCORM format. Our courses are compatible with SCORM-supported Learning Management Systems (LMS), but we are not affiliated with the official OSHA website at <a href="https://www.osha.gov/laws-regs" target="_blank" rel="noopener">https://www.osha.gov</a></p>
-      <p class="sub-title">Subsidiary Partnership</p>
-      <p>OSHASCORM.org operates as a subsidiary of <a href="https://ictraining.us/" target="_blank" rel="noopener">Industrial Certified Training, LLC</a>, a company specializing in workplace safety training. We partner with <a href="https://hazwoper-osha.com/" target="_blank" rel="noopener">HAZWOPER OSHA Training, LLC</a> to provide a comprehensive selection of OSHA compliance courses.</p></div>
-    </div>
-    <div class="footer-right">
-      <div class="footer-social">%(social)s</div>
-      <ul class="footer-logos">
-        <li><a href="https://www.bbb.org/us/ca/los-angeles/profile/online-education/hazwoper-osha-training-1216-1424720" target="_blank" rel="noopener"><img src="%(bbb)s" alt="BBB Accredited Business, A+ rating" height="60" loading="lazy"></a></li>
-        <li><a href="https://www.iacet.org/affiliates/accredited-providers-list/accredited-provider-overview/?providerID=131618" target="_blank" rel="noopener"><img src="%(iacet)s" alt="IACET Accredited Provider" height="60" loading="lazy"></a></li>
-      </ul>
-    </div>
+    catalog = "".join('<li><a href="/collections/%s">%s</a></li>' % (h, esc(COLL_BY_HANDLE[h]["title"]))
+                      for h in FOOTER_CATALOG if h in COLL_BY_HANDLE and COLL_BY_HANDLE[h] in COLLECTIONS)
+    return """<footer class="site-footer">
+<div class="page-width footer-top">
+  <div class="footer-brand">
+    <p class="footer-name">OSHASCORM.ORG</p>
+    <p>SCORM 1.2 and 2004 safety training packages for corporate LMS platforms.</p>
+    <p><a href="tel:%(tel)s">%(phone)s</a> &middot; <a href="mailto:%(email)s">%(email)s</a></p>
+    <a class="contact-link" href="/pages/contact">Contact us &rarr;</a>
+    <div class="footer-social">%(social)s</div>
+    <ul class="footer-logos">
+      <li><a href="https://www.bbb.org/us/ca/los-angeles/profile/online-education/hazwoper-osha-training-1216-1424720" target="_blank" rel="noopener"><img src="%(bbb)s" alt="BBB Accredited Business, A+ rating" height="52" loading="lazy"></a></li>
+      <li><a href="https://www.iacet.org/affiliates/accredited-providers-list/accredited-provider-overview/?providerID=131618" target="_blank" rel="noopener"><img src="%(iacet)s" alt="IACET Accredited Provider" height="52" loading="lazy"></a></li>
+    </ul>
   </div>
-  <div class="footer-bottom">
-    <ul class="footer-links"><li><a href="/pages/contact">Contact Us</a></li><li><a href="/pages/faq">FAQs</a></li><li><a href="/pages/about">About Us</a></li><li><a href="/pages/return-policy">Return Policy</a></li><li><a href="/pages/terms-of-service">Terms of Service</a></li></ul>
-    <ul class="payment-icons" aria-label="Payment methods">%(payments)s</ul>
-    <div class="copyright"><span>&copy; 2026 <a href="/" style="color:inherit">OSHA SCORM.ORG</a>, All rights reserved.</span><a href="/policies/refund-policy">Refund policy</a><a href="/policies/terms-of-service">Terms of service</a><a href="/policies/shipping-policy">Shipping policy</a><a href="/policies/contact-information">Contact information</a><a href="/policies/privacy-policy">Privacy policy</a></div>
-    <a href="/pages/courses-directory" class="visually-hidden" tabindex="-1">Courses Directory</a>
-  </div>
-</div></footer>""" % {
-        "logo": img(LOGO), "social": social_links(18), "payments": payments,
+  <div class="footer-col"><h2>Catalog</h2><ul>%(catalog)s<li><a href="/collections">All collections</a></li></ul></div>
+  <div class="footer-col"><h2>Learn</h2><ul><li><a href="/blogs/resources">Resource guides</a></li><li><a href="/collections/all">Safety Courses Library</a></li><li><a href="/pages/courses-directory">Courses directory</a></li><li><a href="/pages/faq">FAQs</a></li></ul></div>
+  <div class="footer-col"><h2>Company</h2><ul><li><a href="/pages/about">About us</a></li><li><a href="/pages/contact">Contact us</a></li><li><a href="/pages/return-policy">Return policy</a></li><li><a href="/pages/terms-of-service">Terms of service</a></li></ul>
+    <ul class="payment-icons" aria-label="Payment methods">%(payments)s</ul></div>
+</div>
+<div class="page-width footer-disclaimer">
+  <p><strong>Disclaimer:</strong> OSHASCORM.org is a private company offering OSHA safety training courses in SCORM format. Our courses are compatible with SCORM-supported Learning Management Systems (LMS), but we are not affiliated with the official OSHA website at <a href="https://www.osha.gov/laws-regs" target="_blank" rel="noopener">https://www.osha.gov</a></p>
+  <p>OSHASCORM.org operates as a subsidiary of <a href="https://ictraining.us/" target="_blank" rel="noopener">Industrial Certified Training, LLC</a>, a company specializing in workplace safety training. We partner with <a href="https://hazwoper-osha.com/" target="_blank" rel="noopener">HAZWOPER OSHA Training, LLC</a> to provide a comprehensive selection of OSHA compliance courses.</p>
+</div>
+<div class="footer-bottom"><div class="page-width copyright">
+  <span>&copy; 2026 OSHASCORM.ORG, all rights reserved.</span>
+  <nav aria-label="Policies"><a href="/policies/refund-policy">Refund policy</a><a href="/policies/terms-of-service">Terms of service</a><a href="/policies/shipping-policy">Shipping policy</a><a href="/policies/contact-information">Contact information</a><a href="/policies/privacy-policy">Privacy policy</a></nav>
+  <a href="/pages/courses-directory" class="visually-hidden" tabindex="-1">Courses Directory</a>
+</div></div>
+</footer>""" % {
+        "tel": PHONE_TEL, "phone": PHONE, "email": EMAIL, "social": social_links(18), "payments": payments, "catalog": catalog,
         "bbb": img("https://oshascorm.org/cdn/shop/files/CornerStone-Services-Better-Business-Bureau-A-Rating_png_eac7ae05-5b3b-4b92-9cb5-7d1c05ae9bba.webp?v=1749975372"),
         "iacet": img("https://oshascorm.org/cdn/shop/files/IACET-small_ceec1b41-1428-4f50-a620-613018b046f2.webp?v=1749975373"),
     }
@@ -472,8 +477,16 @@ def page(path, title, description, body, scripts=("site.js",), jsonld=None, imag
 <meta property="og:url" content="%(canonical)s">
 %(ogimg)s<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="/favicon.png">
-<link rel="preload" href="/fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/assistant-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#02458b">
 <link rel="stylesheet" href="%(css)s">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "%(clarity)s");
+</script>
 %(ld)s</head>
 <body>
 %(header)s
@@ -491,7 +504,7 @@ def page(path, title, description, body, scripts=("site.js",), jsonld=None, imag
         "ogtype": esc(og_type),
         "robots": '<meta name="robots" content="noindex">\n' if noindex or PREVIEW else "",
         "ogimg": '<meta property="og:image" content="%s">\n' % og_img if og_img else "",
-        "css": ASSET_URLS["site.css"], "ld": ld, "header": header(active), "footer": footer(), "body": body,
+        "css": ASSET_URLS["site.css"], "clarity": CLARITY_ID, "ld": ld, "header": header(active), "footer": footer(), "body": body,
         "config": ASSET_URLS["config.js"], "cart": ASSET_URLS["cart.js"], "js": js,
     }
     out = out_file(path)
@@ -625,23 +638,46 @@ def buy_box(key, title, tiers, duration, langs, lms_link=None, dec=True):
         lms_link, t0[0])) if lms_link else ""
     return """<div class="facts">%(dur)s%(langs)s</div>
 <div class="picker" data-picker data-key="%(key)s" data-title="%(title)s" data-tiers="%(data)s">
-  <div class="picker-label"><strong>Select Training Seats (Per year):</strong><small>Drag the slider to select the number of employees you want to train annually</small></div>
-  <div class="picker-slider"><input type="range" class="seat-slider" min="1" max="%(n)d" value="1" step="1" aria-label="Number of training seats" data-range>
-    <a href="#" class="need-more" %(tf_quote)s>need more?</a></div>
-  <div class="seat-boxes">
-    <div><span class="lbl">Seats</span><span class="val" data-seats>%(seats)d</span></div>
-    <div><span class="lbl">Cost per Seat</span><span class="val"><span data-per>$%(per)s</span>/Seat</span></div>
+  <fieldset class="plan-toggle" data-plan-toggle data-plan="sub">
+    <legend class="visually-hidden">Purchase type</legend>
+    <input type="radio" name="plan-%(key)s" id="plan-sub-%(key)s" value="sub" checked><label for="plan-sub-%(key)s">Subscription <span class="plan-badge">Best value</span></label>
+    <input type="radio" name="plan-%(key)s" id="plan-once-%(key)s" value="once"><label for="plan-once-%(key)s">One-time purchase</label>
+  </fieldset>
+  <div class="plan-panel" data-plan-panel="sub">
+    <ul class="plan-perks" aria-label="Included with a subscription">
+      <li>%(check)s<span><strong>Always up to date:</strong> when OSHA, DOT or EPA rules change, you get the revised SCORM package</span></li>
+      <li>%(check)s<span><strong>Updates included</strong> for your whole 12-month term, at no extra cost</span></li>
+      <li>%(check)s<span><strong>LMS upload support</strong> from our team if a package won&rsquo;t load or track</span></li>
+      <li>%(check)s<span><strong>Add seats any time</strong>, with bulk pricing from 2 learners</span></li>
+    </ul>
+    <div class="picker-label"><strong>Select training seats (per year):</strong><small>Drag the slider to choose how many employees you will train each year</small></div>
+    <div class="picker-slider"><input type="range" class="seat-slider" min="1" max="%(n)d" value="1" step="1" aria-label="Number of training seats" data-range>
+      <a href="#" class="need-more" %(tf_quote)s>need more?</a></div>
+    <div class="seat-boxes">
+      <div><span class="lbl">Seats</span><span class="val" data-seats>%(seats)d</span></div>
+      <div><span class="lbl">Cost per seat</span><span class="val"><span data-per>$%(per)s</span>/seat</span></div>
+    </div>
+    <div class="subtotal" role="status">
+      <span class="lbl">Subtotal <small>per year</small></span>
+      <div class="amounts"><s data-reg%(reg_hide)s>$%(reg)s USD</s><span class="total" data-total>$%(total)s USD</span>
+        <span class="saved" data-save-row%(save_hide)s>You save <strong data-save>$%(save)s</strong> <em>over minimum seat pricing</em></span></div>
+    </div>
+    <button type="button" class="button btn-block add-to-cart" data-add-to-cart>%(cart_icon)s<span>Add to cart</span></button>
+    <p class="cart-added" role="status" data-added hidden>%(check)s<span>Added to your cart. <a href="/cart">View cart</a> or <a href="/checkout">check out now</a></span></p>
   </div>
-  <div class="subtotal" role="status">
-    <span class="lbl">Subtotal:</span>
-    <div class="amounts"><s data-reg%(reg_hide)s>$%(reg)s USD</s><span class="total" data-total>$%(total)s USD</span>
-      <span class="saved" data-save-row%(save_hide)s>You save <strong data-save>$%(save)s</strong> <em>over minimum seat pricing</em></span></div>
+  <div class="plan-panel" data-plan-panel="once" hidden>
+    <p class="plan-once-text">Buy the current version of this course outright, with no yearly renewal. One-time packages are priced on request, so tell us your seat count and LMS and we&rsquo;ll send a quote.</p>
+    <ul class="plan-perks plan-perks--once">
+      <li>%(check)s<span>Keep the current version with no renewal</span></li>
+      <li class="no">%(cross)s<span>No content updates when regulations change</span></li>
+      <li class="no">%(cross)s<span>New versions are bought separately</span></li>
+    </ul>
+    <button type="button" class="button btn-block" %(tf_bundle)s>Request one-time pricing</button>
+    <p class="plan-switch">Want updates included? <button type="button" class="link-btn" data-plan-go="sub">Switch to subscription</button></p>
   </div>
-  <div class="buy-buttons">
-    <button type="button" class="tf-btn" %(tf_quote)s>Tailor for My team</button>
-    <button type="button" class="button buy-now" data-buy-now>Buy Now</button>
-    <button type="button" class="tf-btn" %(tf_bundle1)s>Buy Multiple Courses</button>
-    <button type="button" class="tf-btn" %(tf_bundle2)s>A One-time Purchase</button>
+  <div class="customize">
+    <button type="button" class="tf-btn btn-block" %(tf_quote)s>%(edit_icon)s<span>Customize this course for my team</span></button>
+    <p class="small">Add your logo and branding, company policies or site-specific procedures. We&rsquo;ll reply with a quote.</p>
   </div>
   %(less)s
   <p class="sample">To ensure compatibility, feel free to <a href="%(sample)s" target="_blank" rel="noopener">download our free sample SCORM 1.2 package</a> and test it within your own LMS.</p>
@@ -649,7 +685,11 @@ def buy_box(key, title, tiers, duration, langs, lms_link=None, dec=True):
         "dur": ('<div class="duration">Course Duration: %s %s</div>' % (icon("clock", 20), hours_dec(duration) if dec else hours_label(duration))) if duration is not None else "",
         "langs": langs_html(langs), "key": key, "title": esc(title), "data": esc(json.dumps(tiers)), "n": len(tiers),
         "tf_quote": tf_attrs(TF_QUOTE, "Industrial Certified Training, LLC"),
-        "tf_bundle1": tf_attrs(TF_BUNDLE, "Bundle/one time SCORM", hidden=False), "tf_bundle2": tf_attrs(TF_BUNDLE, "Bundle/one time SCORM", hidden=False),
+        "tf_bundle": tf_attrs(TF_BUNDLE, "Bundle/one time SCORM", hidden=False),
+        "check": '<svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L19 7"/></svg>',
+        "cross": '<svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+        "cart_icon": icon("cart", 20),
+        "edit_icon": '<svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>',
         "seats": t0[0], "per": money(per_seat(t0)), "reg": money(t0[2]), "total": money(t0[1]), "save": money(save),
         "reg_hide": "" if save > 0 else " hidden", "save_hide": "" if save > 0 else " hidden", "less": less, "sample": SAMPLE_SCORM_URL,
     }
@@ -907,99 +947,115 @@ HOME_LOGOS = [("fbi-logo.svg?v=1713947091", "FBI"), ("us-army-logo.svg?v=1713947
 HERO = "https://oshascorm.org/cdn/shop/files/safety_scorm_d24e94bd-7610-4bf9-8c33-40e88916285f_1.webp?v=1749627612"
 
 
-MOBILE_SLIDE1 = "https://oshascorm.org/cdn/shop/files/AdobeStock_543734675.jpg?v=1721864130"
+
+HOME_HERO_BG = "https://oshascorm.org/cdn/shop/files/AdobeStock_867181340_copy.webp?v=1779201340"
+HOME_BAND_BG = "https://oshascorm.org/cdn/shop/files/AdobeStock_924889218_copy.jpg?v=1737952306"
+HOME_FACTS = [
+    ('<path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/>', "IACET Accredited Provider"),
+    ('<path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/>', "SCORM 1.2 &amp; 2004 packages"),
+    ('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>', "SCORM ZIP delivered within 24 hours"),
+    ('<path d="M4 19.5V5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-1.5z"/><path d="M8 7h6M8 11h6"/>', "White-label branding available"),
+]
+HOME_LMS = [("Moodle", "how-to-upload-scorm-to-moodle"), ("TalentLMS", "how-to-upload-scorm-to-talentlms"),
+            ("Blackboard", "how-to-upload-scorm-to-blackboard"), ("Canvas", "how-to-upload-scorm-to-canvas"),
+            ("Docebo", "how-to-upload-scorm-to-docebo"), ("Absorb", "how-to-upload-scorm-to-absorb"),
+            ("Brightspace", "how-to-upload-scorm-to-brightspace"), ("LearnUpon", "how-to-upload-scorm-to-learnupon")]
+HOME_COLUMN_LINKS = [("/pages/contact", "White-label options"), ("/collections/all", "Explore trainings"), ("#lms", "See compatible LMSs")]
 
 
 def build_home():
     H = img
-    slides = [
-        # Slide 1 shows a different picture below 750px, as Shopify's <picture> does.
-        ("https://oshascorm.org/cdn/shop/files/AdobeStock_867181340_copy.webp?v=1779201340", True, "h1",
-         "Empower your workforce with OSHA-compliant SCORM trainings designed for corporate LMS platforms",
-         "<p>Our courses help organizations ensure workplace safety, regulatory compliance, and standardized employee training through ready-to-deploy SCORM packages into your LMS</p>"),
-        ("https://oshascorm.org/cdn/shop/files/AdobeStock_924889218_copy.jpg?v=1737952306", False, "h2",
-         "Benefits of SCORM for OSHA Training",
-         "<p><strong>Convenient, Flexible, and Cost-Effective OSHA Online Training. </strong>Streamline your safety compliance with SCORM-based eLearning solutions that offer easy tracking, comprehensive reporting, and effective training outcomes.</p>"),
-        ("https://oshascorm.org/cdn/shop/files/OSHA_SCORM_slide3_61541fb5-07df-4f26-8c49-72728df830cf_1.webp?v=1749626734", False, "h2",
-         "Trusted OSHA Training, Designed for Success",
-         "<p>Join countless organizations that trust our OSHA SCORM packages to deliver high-quality, engaging, and effective training to their employees.</p>"),
-    ]
-    slides_html = []
-    for i, (bg, dim, tag, heading, text) in enumerate(slides):
-        video = ""
-        if i == 0:
-            video = ('<div class="video-poster"><img src="%s" alt="Safety SCORM training" width="750" height="422">'
-                     '<a class="play-button" href="%s" data-video aria-label="Play video">%s</a></div>') % (H(HERO), INTRO_VIDEO, icon("play", 30))
-        slides_html.append("""<div class="slide" role="group" aria-roledescription="slide" aria-label="%(n)d of 3"%(hidden)s>
-  <div class="slide-media%(dim)s"><picture>%(mobile)s<img src="%(bg)s" alt="" width="1400" height="625"%(prio)s></picture></div>
-  <div class="page-width slide-content"><div class="slide-text"><%(tag)s%(cls)s>%(heading)s</%(tag)s>%(text)s<a class="button" href="/collections">ENROLL NOW</a></div>%(video)s</div>
-</div>""" % {"n": i + 1, "hidden": "" if i == 0 else ' aria-hidden="true"', "dim": " dim" if dim else "", "bg": H(bg),
-             "mobile": '<source media="(max-width: 749px)" srcset="%s">' % H(MOBILE_SLIDE1) if i == 0 else "",
-             "prio": ' fetchpriority="high"' if i == 0 else ' loading="lazy"', "tag": tag, "cls": "" if i == 0 else ' class="small-h"',
-             "heading": esc(heading), "text": text, "video": video})
-    dots = "".join('<button type="button" aria-label="Show slide %d"%s></button>' % (i + 1, ' aria-current="true"' if i == 0 else "") for i in range(3))
-    columns = "".join('<li class="mc-card"><h3>%s</h3><div class="rte">%s</div></li>' % (esc(t), h) for t, h in HOME_COLUMNS)
-    features = "".join('<li class="mc-card"><img class="mc-icon" src="%s" alt="" width="56" height="56" loading="lazy"><h3>%s</h3><div class="rte">%s</div></li>' % (
+    article_handles = {a["handle"] for a in ARTICLES}
+    facts = "".join('<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">%s</svg>%s</li>' % (p, t)
+                    for p, t in HOME_FACTS)
+    columns = "".join('<li class="mc-card"><h3>%s</h3><div class="rte">%s</div><a class="mc-link" href="%s">%s &rarr;</a></li>' % (
+        esc(t), h, href, label) for (t, h), (href, label) in zip(HOME_COLUMNS, HOME_COLUMN_LINKS))
+    features = "".join('<li class="mc-card"><span class="mc-icon"><img src="%s" alt="" width="30" height="30" loading="lazy"></span><h3>%s</h3><div class="rte">%s</div></li>' % (
         H(u), esc(t), h) for u, t, h in HOME_FEATURES)
-    steps = "".join('<li class="step"><span class="step-n">%d</span><div class="step-icon"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">%s</svg></div><h3>%s</h3><p>%s</p></li>' % (
-        i + 1, STEP_ICONS[i], esc(t), esc(d)) for i, (t, d) in enumerate(HOME_STEPS))
+    steps = "".join('<li class="step"><span class="step-n">%d</span><h3>%s</h3><p>%s</p></li>' % (i + 1, esc(t), esc(d)) for i, (t, d) in enumerate(HOME_STEPS))
     series = "".join('<li class="series-card"><a href="/collections/%s"><img src="%s" alt="" width="700" height="467" loading="lazy"><div class="overlay"><h3>%s%s</h3></div></a></li>' % (
         h, H(u), esc(COLL_BY_HANDLE[h]["title"]), icon("arrow", 30)) for h, u in HOME_SERIES)
     best = "".join(product_card(PROD_BY_HANDLE[h]) for h in BEST_SELLING[:8])
-    reviews = "".join('<li class="review"><p class="review-text">%s</p><div class="review-who"><img src="%s" alt="" width="60" height="60" loading="lazy"><div><h3>%s</h3><span>%s</span></div></div></li>' % (
+    reviews = "".join('<li class="review"><p class="review-text">%s</p><div class="review-who"><img src="%s" alt="" width="52" height="52" loading="lazy"><div><h3>%s</h3><span>%s</span></div></div></li>' % (
         esc(q), H("https://oshascorm.org/cdn/shop/files/" + f), esc(n), esc(r)) for n, r, f, q in HOME_REVIEWS)
-    logos = "".join('<li class="logo-slide"><img src="%s" alt="%s" width="100" height="100" loading="lazy"></li>' % (
+    logos = "".join('<li><img src="%s" alt="%s" width="100" height="100" loading="lazy"></li>' % (
         H("https://oshascorm.org/cdn/shop/files/" + f), esc(a)) for f, a in HOME_LOGOS)
-    body = """<section class="slideshow" data-slideshow aria-roledescription="carousel" aria-label="Home slider">
-<div class="slides">%(slides)s</div>
-<div class="slide-dots">%(dots)s</div>
+    lms = "".join(('<li><a href="/blogs/resources/%s">%s</a></li>' % (h, esc(n))) if h in article_handles else '<li><span>%s</span></li>' % esc(n)
+                  for n, h in HOME_LMS)
+    body = """<section class="hero">
+  <div class="hero-bg"><img src="%(hero_bg)s" alt="" width="1400" height="625" fetchpriority="high"></div>
+  <div class="page-width hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">SCORM safety training for corporate LMS platforms</p>
+      <h1>Empower your workforce with OSHA-compliant SCORM trainings designed for corporate LMS platforms</h1>
+      <p class="lead">Our courses help organizations ensure workplace safety, regulatory compliance, and standardized employee training through ready-to-deploy SCORM packages into your LMS. HAZWOPER, RCRA, DOT Hazmat, NFPA 70E and more, licensed per learner seat.</p>
+      <div class="hero-actions"><a class="button" href="/collections">Browse the catalog</a><a class="button button--ghost" href="/blogs/resources">Read the guides</a></div>
+      <p class="hero-note">Delivered within 24 hours &middot; White-label branding available &middot; Works in any SCORM LMS</p>
+    </div>
+    <div class="hero-media">
+      <div class="hero-frame"><div class="video-poster"><img src="%(poster)s" alt="Safety SCORM training" width="750" height="422">
+        <a class="play-button" href="%(video)s" data-video aria-label="Play video">%(play)s</a></div></div>
+      <span class="hero-chip c1">SCORM 1.2 &amp; 2004</span>
+      <span class="hero-chip c2">IACET accredited</span>
+      <span class="hero-chip c3">English &middot; Spanish</span>
+    </div>
+  </div>
 </section>
-<section class="multicolumn"><div class="page-width">
-  <h2 class="section-title">Who Is This For</h2>
-  <ul class="mc-grid">%(columns)s</ul>
-  <div class="section-cta"><a class="button button--wide" href="/collections/all">Explore Trainings</a></div>
+<section class="facts-bar" aria-label="Key facts"><ul class="page-width">%(facts)s</ul></section>
+<section class="logos-section"><div class="page-width">
+  <p class="eyebrow">Trusted by organizations of every size</p>
+  <ul class="logos-grid">%(logos)s</ul>
 </div></section>
-<section class="steps-section">
-  <h2>How SCORM Delivery Works</h2>
-  <p class="steps-sub">Simple, LMS-Ready Training in 5 Steps</p>
+<section class="multicolumn"><div class="page-width">
+  <div class="section-head"><p class="eyebrow">Who is this for</p><h2>Built for the teams that run safety training</h2></div>
+  <ul class="mc-grid topline">%(columns)s</ul>
+</div></section>
+<section class="steps-section"><div class="page-width">
+  <div class="section-head center center"><p class="eyebrow">How SCORM delivery works</p><h2>LMS-ready training in 5 steps</h2></div>
   <ol class="steps">%(steps)s</ol>
-</section>
-<section class="multicolumn"><div class="page-width">
-  <h2 class="section-title">Built for Safety. Designed for Scalability.</h2>
-  <ul class="mc-grid">%(features)s</ul>
-  <div class="section-cta"><a class="button button--wide" href="/pages/faq">Read our Frequently Asked Questions</a></div>
-</div></section>
-<section class="section" style="padding:60px 0 36px"><div class="page-width">
-  <h2 class="section-title">Industrial Training and Compliance Series</h2>
-  <ul class="series-grid">%(series)s</ul>
-  <div class="section-cta"><a class="button button--wide" href="/collections">View all</a></div>
 </div></section>
 <section class="section"><div class="page-width">
-  <h2 class="section-title" style="margin-bottom:25px">Best Selling Safety Courses</h2>
+  <div class="section-head"><p class="eyebrow">Best sellers</p><h2>Best-selling safety courses</h2><p>Price per learner seat for a 12-month license, with bulk pricing from 2 seats.</p></div>
   %(best)s
+  <div class="section-cta"><a class="button button--ghost button--wide" href="/collections/all">View the full library</a></div>
+</div></section>
+<section class="section section--grey"><div class="page-width">
+  <div class="section-head"><p class="eyebrow">Course series</p><h2>Industrial training and compliance series</h2></div>
+  <ul class="series-grid">%(series)s</ul>
+  <div class="section-cta"><a class="button button--wide" href="/collections">View all collections</a></div>
+</div></section>
+<section class="multicolumn"><div class="page-width">
+  <div class="section-head"><p class="eyebrow">Why OSHASCORM.ORG</p><h2>Built for safety. Designed for scalability.</h2></div>
+  <ul class="mc-grid">%(features)s</ul>
+</div></section>
+<section class="section section--grey lms-section" id="lms"><div class="page-width">
+  <span class="pill">LMS compatibility</span>
+  <h2 class="section-title">Works in the LMS you already use</h2>
+  <ul class="lms-chips"><li><span class="std">SCORM 1.2</span></li><li><span class="std">SCORM 2004</span></li>%(lms)s</ul>
+  <p class="lms-note">Step-by-step upload guides for each platform are in our <a href="/blogs/resources">Resources</a> library.</p>
 </div></section>
 <section class="section"><div class="page-width">
-  <h2 class="section-title" style="margin-bottom:20px">Customer Reviews</h2>
+  <div class="section-head"><p class="eyebrow">Customer reviews</p><h2>What safety leaders say</h2></div>
   %(reviews)s
 </div></section>
-<section class="cta"><div class="page-width cta-inner">
-  <div class="cta-text"><h2>Ready to be Trained</h2><p>If so, start by creating an account and you&rsquo;ll be on your way to certification!</p><a class="button button--dark" href="/collections">Enroll Now</a></div>
-  <img src="%(cta)s" alt="" width="520" height="420" loading="lazy">
-</div></section>
-<section class="logos-section"><div class="page-width">
-  <h2 class="section-title">Trusted by Organizations</h2>
-  <p class="section-sub" style="margin-top:0">Become a member of our community, along with thousands of businesses of all sizes.</p>
-  %(logos)s
-</div></section>
-<section class="faq-section">
-  <h2>FAQ</h2>
+<section class="faq-section section--grey">
+  <div class="section-head center" style="text-align:center"><p class="eyebrow">FAQ</p><h2>Frequently asked questions</h2></div>
   <div class="faq">%(faq)s</div>
-  <div class="faq-more"><a class="button" href="/pages/faq">Read More</a></div>
+  <div class="faq-more"><a class="button button--ghost" href="/pages/faq">Read all FAQs</a></div>
+</section>
+<section class="photo-band">
+  <img src="%(band_bg)s" alt="" width="1400" height="625" loading="lazy">
+  <div class="page-width">
+    <p class="eyebrow">IACET accredited &middot; Delivered within 24 hours</p>
+    <h2>Put compliant safety training in your LMS this week</h2>
+    <p>HAZWOPER, NFPA 70E, DOT Hazmat and more as SCORM 1.2 or 2004 packages, in English and Spanish.</p>
+    <div class="actions"><a class="button button--light" href="/collections">Enroll now</a><a class="button button--outline-light" href="/pages/contact">Get a seat quote</a></div>
+  </div>
 </section>""" % {
-        "slides": "".join(slides_html), "dots": dots, "columns": columns, "steps": steps, "features": features, "series": series,
+        "hero_bg": H(HOME_HERO_BG), "poster": H(HERO), "video": INTRO_VIDEO, "play": icon("play", 30), "facts": facts,
+        "columns": columns, "steps": steps, "features": features, "series": series, "lms": lms,
         "best": carousel(best, "", "Best selling safety courses"), "reviews": carousel(reviews, "three", "Customer reviews"),
-        "cta": H("https://oshascorm.org/cdn/shop/files/ChatGPT_Image_Sep_7_2026_09_05_47_PM_1.png?v=1788797252"),
-        "logos": carousel(logos, "five", "Organizations that trust us"), "faq": faq_items(CAT.get("home_faq", [])),
+        "band_bg": H(HOME_BAND_BG), "logos": logos, "faq": faq_items(CAT.get("home_faq", [])),
     }
     org = {"@context": "https://schema.org", "@type": "Organization", "name": "OSHA SCORM", "url": SITE_URL + "/",
            "logo": SITE_URL + H(LOGO), "email": EMAIL, "telephone": PHONE,
