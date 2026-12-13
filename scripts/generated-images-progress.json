@@ -1,6 +1,6 @@
 {
   "total": 834,
-  "completed": 300,
+  "completed": 310,
   "images": {
     "125": {
       "status": "generated",
@@ -2401,14 +2401,94 @@
       "review": "checked",
       "review_outcome": "regenerated_and_rechecked",
       "review_date": "2026-12-13"
+    },
+    "249": {
+      "status": "generated",
+      "sha256": "0484dbec4761bde5a938bd18b52d600eea7d873572db8d89982e8fcd790f47c7",
+      "bytes": 193188,
+      "review": "checked",
+      "review_date": "2026-12-13",
+      "review_outcome": "passed"
+    },
+    "250": {
+      "status": "generated",
+      "sha256": "0eb79b12fc5593e3a665d2b247cc591fee0c74bae4451f036b8c7f9eea9e2f37",
+      "bytes": 239432,
+      "review": "checked",
+      "review_date": "2026-12-13",
+      "review_outcome": "passed"
+    },
+    "251": {
+      "status": "generated",
+      "sha256": "699f6eb460be0140c1c2998339723c5a3777c0b84b9c9919d645d623c253f7af",
+      "bytes": 264650,
+      "review": "checked",
+      "review_date": "2026-12-13",
+      "review_outcome": "passed"
+    },
+    "252": {
+      "status": "generated",
+      "sha256": "652d2bec1b31fa41131bf9dc9d50bd09bc88be76f741b95e55414f0d2ddc2fdd",
+      "bytes": 219086,
+      "review": "checked",
+      "review_date": "2026-12-13",
+      "review_outcome": "passed"
+    },
+    "253": {
+      "status": "generated",
+      "sha256": "933ab991c2f81f48b182648cc69278e74e68297fc3956f5181a71ca070ba2582",
+      "bytes": 207702,
+      "review": "checked",
+      "review_date": "2026-12-13",
+      "review_outcome": "passed"
+    },
+    "254": {
+      "status": "generated",
+      "sha256": "455d4003f1a67f34b540beafdc564beab48cdf8e74575df4b51dad41104e1f94",
+      "bytes": 200044,
+      "review": "checked",
+      "review_date": "2026-12-13",
+      "review_outcome": "passed"
+    },
+    "255": {
+      "status": "generated",
+      "sha256": "ff9a315fc00e558e6d450c527f3fcb57f2985608a308a08e13b07345aeb19dc4",
+      "bytes": 141206,
+      "review": "checked",
+      "review_outcome": "regenerated_and_rechecked",
+      "review_date": "2026-12-13"
+    },
+    "256": {
+      "status": "generated",
+      "sha256": "6ee82baa702078804ae3815650bba3f42284170d37f25330f55ba009dae3690c",
+      "bytes": 217330,
+      "review": "checked",
+      "review_date": "2026-12-13",
+      "review_outcome": "passed"
+    },
+    "257": {
+      "status": "generated",
+      "sha256": "cafece1b3a30387a54593a2ab920ac5565832b026c78097c5edf10e1d017c919",
+      "bytes": 171958,
+      "review": "checked",
+      "review_outcome": "regenerated_and_rechecked",
+      "review_date": "2026-12-13"
+    },
+    "258": {
+      "status": "generated",
+      "sha256": "870e16c60766c9ee3d6ef677bb20d6e0b2ad4bf5c079d9ddbf33029bce9285bc",
+      "bytes": 193026,
+      "review": "checked",
+      "review_date": "2026-12-13",
+      "review_outcome": "passed"
     }
   },
   "generation_paused": false,
   "review_audit": {
     "status": "current",
-    "reviewed": 300,
-    "repository_images": 300,
+    "reviewed": 310,
+    "repository_images": 310,
     "local_drafts": 0,
-    "regenerated": 103
+    "regenerated": 105
   }
 }

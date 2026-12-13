@@ -2400,7 +2400,87 @@
       "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
       "location": "repository",
       "sha256": "31251655f052434da007d2af11abcb212f36bfd07c414356b1dd38bc52859384"
+    },
+    "249": {
+      "id": 249,
+      "name": "Aircraft Painting and Coatings Safety Training (Isocyanates)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "0484dbec4761bde5a938bd18b52d600eea7d873572db8d89982e8fcd790f47c7"
+    },
+    "250": {
+      "id": 250,
+      "name": "Autoclave Safety for Composite Curing Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "0eb79b12fc5593e3a665d2b247cc591fee0c74bae4451f036b8c7f9eea9e2f37"
+    },
+    "251": {
+      "id": 251,
+      "name": "Composite Materials Manufacturing Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "699f6eb460be0140c1c2998339723c5a3777c0b84b9c9919d645d623c253f7af"
+    },
+    "252": {
+      "id": 252,
+      "name": "Confined Space Entry for Aircraft Fuel Tanks Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "652d2bec1b31fa41131bf9dc9d50bd09bc88be76f741b95e55414f0d2ddc2fdd"
+    },
+    "253": {
+      "id": 253,
+      "name": "FAA Repair Station Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "933ab991c2f81f48b182648cc69278e74e68297fc3956f5181a71ca070ba2582"
+    },
+    "254": {
+      "id": 254,
+      "name": "Non-Destructive Testing (NDT) Safety in Aerospace Manufacturing",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "455d4003f1a67f34b540beafdc564beab48cdf8e74575df4b51dad41104e1f94"
+    },
+    "255": {
+      "id": 255,
+      "name": "Titanium and Exotic Metals Machining Fire Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "ff9a315fc00e558e6d450c527f3fcb57f2985608a308a08e13b07345aeb19dc4"
+    },
+    "256": {
+      "id": 256,
+      "name": "Cal/OSHA Active Shooter and Workplace Violence Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "6ee82baa702078804ae3815650bba3f42284170d37f25330f55ba009dae3690c"
+    },
+    "257": {
+      "id": 257,
+      "name": "Cal/OSHA Chemical Handling Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "cafece1b3a30387a54593a2ab920ac5565832b026c78097c5edf10e1d017c919"
+    },
+    "258": {
+      "id": 258,
+      "name": "Cal/OSHA Cleanroom Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "870e16c60766c9ee3d6ef677bb20d6e0b2ad4bf5c079d9ddbf33029bce9285bc"
     }
   },
-  "reviewed": 300
+  "reviewed": 310
 }
