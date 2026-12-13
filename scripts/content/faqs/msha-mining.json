@@ -1,0 +1,499 @@
+{
+  "slug": "msha-mining",
+  "title": "MSHA Training FAQs",
+  "h1": "MSHA Part 46 and Part 48 Training: Frequently Asked Questions",
+  "seo_title": "MSHA Training FAQs: Part 46 vs Part 48, Refreshers, 5000-23",
+  "description": "Answers on MSHA miner training: Part 46 vs Part 48, new miner hours, annual refresher, task training, Form 5000-23, contractors, online training and silica.",
+  "intro": "<p>For mine operators, contractors and miners at surface and underground mines. Answers cite MSHA's training rules in 30 CFR Parts 46 and 48 and MSHA guidance. Your mine's approved training plan sets the specifics.</p>",
+  "collections": [],
+  "guides": [],
+  "hub": null,
+  "links": [],
+  "featured": [
+    "what-is-the-difference-between-msha-part-46-and-part-48",
+    "how-long-is-msha-training-good-for",
+    "what-is-msha-form-5000-23"
+  ],
+  "sections": [
+    {
+      "heading": "MSHA basics",
+      "faqs": [
+        {
+          "id": "what-is-msha",
+          "q": "What is MSHA?",
+          "answer": "<p>MSHA stands for the Mine Safety and Health Administration, the agency in the U.S. Department of Labor that enforces safety and health standards at mines under the Federal Mine Safety and Health Act of 1977. It inspects every underground mine at least four times a year and every surface mine at least twice a year, and sets miner training rules.</p><p>MSHA covers coal, metal and nonmetal mines, including sand, gravel and stone operations, and the contractors who work at them.</p>",
+          "sources": [
+            {
+              "title": "MSHA: About MSHA",
+              "url": "https://www.msha.gov/about"
+            }
+          ],
+          "courses": [
+            "l:msha-part-46-new-miner-site-entry-training-part-1",
+            "l:msha-part-48-new-miner-training"
+          ],
+          "related": [
+            "what-is-the-difference-between-msha-and-osha",
+            "what-is-msha-certification"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what does msha stand for\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-difference-between-msha-and-osha",
+          "q": "Does MSHA or OSHA cover my worksite?",
+          "answer": "<p>MSHA regulates mines and mining operations, including milling, under the Mine Act, while OSHA regulates most other workplaces under the OSH Act. Both are in the Department of Labor. Work on mine property generally falls under MSHA, with training under 30 CFR Parts 46 and 48 instead of OSHA's training rules.</p><p>The two agencies have an interagency agreement that sets the boundary for operations near mines, such as some processing plants.</p>",
+          "sources": [
+            {
+              "title": "MSHA: About MSHA",
+              "url": "https://www.msha.gov/about"
+            },
+            {
+              "title": "30 CFR 46.1",
+              "url": "https://www.ecfr.gov/current/title-30/section-46.1"
+            },
+            {
+              "title": "30 CFR 48.1",
+              "url": "https://www.ecfr.gov/current/title-30/section-48.1"
+            }
+          ],
+          "courses": [
+            "l:msha-part-46-new-miner-site-entry-training-part-1",
+            "l:msha-part-48-new-miner-training"
+          ],
+          "related": [
+            "what-is-msha"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"msha vs osha\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-msha-certification",
+          "q": "What is MSHA certification?",
+          "answer": "<p>MSHA certification usually refers to the record showing a miner completed required MSHA training, such as new miner, refresher or task training, typically on MSHA Form 5000-23. It is not a license. Certain jobs, such as some coal mine examiners and electricians, need separate MSHA or state certifications.</p><p>Each mine operator or contractor must keep training records for its miners and give miners a copy on request and when they leave.</p>",
+          "sources": [
+            {
+              "title": "30 CFR 46.9",
+              "url": "https://www.ecfr.gov/current/title-30/section-46.9"
+            },
+            {
+              "title": "30 CFR 48.9",
+              "url": "https://www.ecfr.gov/current/title-30/section-48.9"
+            }
+          ],
+          "courses": [
+            "l:msha-part-46-8-hour-refresher-training",
+            "l:msha-part-48-new-miner-training"
+          ],
+          "related": [
+            "what-is-msha-form-5000-23",
+            "how-to-get-msha-certification"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is msha certification\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-to-get-msha-certification",
+          "q": "How do you get MSHA certified?",
+          "answer": "<p>Complete the MSHA training that applies to your mine type: Part 46 new miner training for surface sand, gravel, stone, clay and similar mines, or Part 48 training for underground mines and other surface mines. The training must follow an MSHA training plan and be given by a competent person under Part 46 or an MSHA-approved instructor under Part 48.</p><p>After training, you receive a completion record, usually Form 5000-23. Some employers hire only miners who already hold it.</p>",
+          "sources": [
+            {
+              "title": "30 CFR 46.3",
+              "url": "https://www.ecfr.gov/current/title-30/section-46.3"
+            },
+            {
+              "title": "30 CFR 48.3",
+              "url": "https://www.ecfr.gov/current/title-30/section-48.3"
+            },
+            {
+              "title": "30 CFR 48.23",
+              "url": "https://www.ecfr.gov/current/title-30/section-48.23"
+            }
+          ],
+          "courses": [
+            "l:msha-part-46-new-miner-site-entry-training-part-1",
+            "l:msha-part-46-new-miner-general-safety-and-health-training-part-2",
+            "l:msha-part-48-new-miner-training"
+          ],
+          "related": [
+            "what-is-msha-certification",
+            "what-is-the-difference-between-msha-part-46-and-part-48"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how to get msha certification\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Part 46 and Part 48",
+      "faqs": [
+        {
+          "id": "what-is-the-difference-between-msha-part-46-and-part-48",
+          "q": "What is the difference between MSHA Part 46 and Part 48?",
+          "answer": "<p>Part 46 covers training at shell dredging, sand, gravel, surface stone, surface clay, colloidal phosphate and surface limestone mines, and lets operators use competent persons and their own training plans. Part 48 covers underground mines and all other surface mines, such as coal and surface metal mines, and requires MSHA-approved plans and instructors.</p><p>Both require new miner, experienced miner, task and annual refresher training, but the hours and plan approval rules differ.</p>",
+          "sources": [
+            {
+              "title": "30 CFR 46.2",
+              "url": "https://www.ecfr.gov/current/title-30/section-46.2"
+            },
+            {
+              "title": "30 CFR 48.1",
+              "url": "https://www.ecfr.gov/current/title-30/section-48.1"
+            },
+            {
+              "title": "30 CFR 48.21",
+              "url": "https://www.ecfr.gov/current/title-30/section-48.21"
+            }
+          ],
+          "courses": [
+            "l:msha-part-46-new-miner-site-entry-training-part-1",
+            "l:msha-part-48-new-miner-training"
+          ],
+          "related": [
+            "what-is-msha-part-46-training",
+            "what-is-msha-part-48-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"msha part 46 vs part 48\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-msha-part-46-training",
+          "q": "Which mines follow MSHA Part 46, and what does it require?",
+          "answer": "<p>MSHA Part 46, 30 CFR Part 46, sets training requirements for miners at surface sand, gravel, stone, clay, colloidal phosphate and limestone mines and shell dredging. It requires a written training plan, 24 hours of new miner training, newly hired experienced miner training, new task training, 8 hours of annual refresher training, and site-specific hazard awareness training.</p><p>Training is given by competent persons designated by the operator. Records are kept on Form 5000-23 or an equivalent form.</p>",
+          "sources": [
+            {
+              "title": "30 CFR 46.3",
+              "url": "https://www.ecfr.gov/current/title-30/section-46.3"
+            },
+            {
+              "title": "30 CFR 46.5",
+              "url": "https://www.ecfr.gov/current/title-30/section-46.5"
+            },
+            {
+              "title": "30 CFR 46.8",
+              "url": "https://www.ecfr.gov/current/title-30/section-46.8"
+            }
+          ],
+          "courses": [
+            "l:msha-part-46-new-miner-site-entry-training-part-1",
+            "l:msha-part-46-new-miner-general-safety-and-health-training-part-2",
+            "l:msha-part-46-8-hour-refresher-training"
+          ],
+          "related": [
+            "what-is-msha-part-46-new-miner-training",
+            "what-is-the-difference-between-msha-part-46-and-part-48"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"msha part 46 training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-msha-part-48-training",
+          "q": "What training does MSHA Part 48 require for underground and surface miners?",
+          "answer": "<p>MSHA Part 48 sets training requirements for underground miners in Subpart A and for surface miners at mines not covered by Part 46 in Subpart B. It requires MSHA-approved training plans and instructors, new miner training of 40 hours underground or 24 hours on the surface, experienced miner training, task training and an 8-hour annual refresher.</p><p>Part 48 training must follow the approved plan's course content and methods.</p>",
+          "sources": [
+            {
+              "title": "30 CFR 48.5",
+              "url": "https://www.ecfr.gov/current/title-30/section-48.5"
+            },
+            {
+              "title": "30 CFR 48.25",
+              "url": "https://www.ecfr.gov/current/title-30/section-48.25"
+            },
+            {
+              "title": "30 CFR 48.8",
+              "url": "https://www.ecfr.gov/current/title-30/section-48.8"
+            }
+          ],
+          "courses": [
+            "l:msha-part-48-subpart-a-underground-new-miner-training-coal-metal-nonmetal",
+            "l:msha-part-48-subpart-b-surface-miner-training-coal-surface-m-nm",
+            "l:msha-part-48-new-miner-training"
+          ],
+          "related": [
+            "what-is-the-difference-between-msha-part-46-and-part-48"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"msha part 48\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-msha-part-46-new-miner-training",
+          "q": "What is MSHA Part 46 new miner training?",
+          "answer": "<p>Under 30 CFR 46.5, a new miner needs at least 24 hours of training. At least 4 hours, covering hazard recognition, self-rescue, emergency procedures and the miner's rights, must come before starting work. The rest, including task training, must be done within 90 calendar days of starting work.</p><p>Miners must work under the observation of an experienced miner until they complete new miner training.</p>",
+          "sources": [
+            {
+              "title": "30 CFR 46.5",
+              "url": "https://www.ecfr.gov/current/title-30/section-46.5"
+            }
+          ],
+          "courses": [
+            "l:msha-part-46-new-miner-site-entry-training-part-1",
+            "l:msha-part-46-new-miner-general-safety-and-health-training-part-2"
+          ],
+          "related": [
+            "what-is-msha-new-miner-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"msha part 46 new miner training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-msha-new-miner-training",
+          "q": "How many hours is MSHA new miner training?",
+          "answer": "<p>It depends on the mine. Part 46 surface mines require at least 24 hours, with 4 before work begins. Part 48 surface mines require 24 hours before work, and Part 48 underground mines require 40 hours before work, including at least 8 hours at the mine site, under 30 CFR 46.5, 48.25 and 48.5.</p><p>Your mine's training plan lists the exact courses and hours for each type of new miner.</p>",
+          "sources": [
+            {
+              "title": "30 CFR 46.5",
+              "url": "https://www.ecfr.gov/current/title-30/section-46.5"
+            },
+            {
+              "title": "30 CFR 48.5",
+              "url": "https://www.ecfr.gov/current/title-30/section-48.5"
+            },
+            {
+              "title": "30 CFR 48.25",
+              "url": "https://www.ecfr.gov/current/title-30/section-48.25"
+            }
+          ],
+          "courses": [
+            "l:msha-part-46-new-miner-site-entry-training-part-1",
+            "l:msha-part-48-subpart-a-underground-new-miner-training-coal-metal-nonmetal",
+            "l:msha-part-48-subpart-b-surface-miner-training-coal-surface-m-nm"
+          ],
+          "related": [
+            "what-is-msha-part-46-new-miner-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"msha new miner training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-msha-task-training",
+          "q": "What is MSHA task training?",
+          "answer": "<p>Task training teaches a miner the health and safety aspects and safe work procedures of a new job or task before they do it, including any equipment involved. MSHA requires it for miners assigned to new tasks they have not been trained on, under 30 CFR 46.7 and 48.7 or 48.27.</p><p>Miners who have not been task trained may do the task only under the observation of an experienced, trained miner.</p>",
+          "sources": [
+            {
+              "title": "30 CFR 46.7",
+              "url": "https://www.ecfr.gov/current/title-30/section-46.7"
+            },
+            {
+              "title": "30 CFR 48.7",
+              "url": "https://www.ecfr.gov/current/title-30/section-48.7"
+            },
+            {
+              "title": "30 CFR 48.27",
+              "url": "https://www.ecfr.gov/current/title-30/section-48.27"
+            }
+          ],
+          "courses": [
+            "l:msha-task-training-for-newly-assigned-tasks"
+          ],
+          "related": [
+            "what-is-msha-part-46-training"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "who-needs-site-specific-hazard-awareness-training",
+          "q": "Do contractors and visitors need MSHA training?",
+          "answer": "<p>Contractor employees who do mining work are miners and need full Part 46 or Part 48 training. Others at a Part 46 mine, such as delivery drivers, vendors and visitors, need site-specific hazard awareness training before they are exposed to mine hazards, under 30 CFR 46.11. Part 48 has similar hazard training in 48.11 and 48.31.</p><p>Hazard training covers the site's hazards, emergency procedures and required PPE.</p>",
+          "sources": [
+            {
+              "title": "30 CFR 46.11",
+              "url": "https://www.ecfr.gov/current/title-30/section-46.11"
+            },
+            {
+              "title": "30 CFR 48.31",
+              "url": "https://www.ecfr.gov/current/title-30/section-48.31"
+            }
+          ],
+          "courses": [
+            "l:msha-part-46-new-miner-site-entry-training-part-1"
+          ],
+          "related": [
+            "what-is-msha-part-46-training"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Refreshers, records and online training",
+      "faqs": [
+        {
+          "id": "how-long-is-msha-training-good-for",
+          "q": "How long is MSHA training good for?",
+          "answer": "<p>MSHA training does not expire, but miners must complete at least 8 hours of annual refresher training every 12 months to keep working, under 30 CFR 46.8 and 48.8 or 48.28. A miner who misses the refresher deadline must complete it before returning to mining work.</p><p>Under Part 46, the first refresher is due no later than 12 months after the miner begins work.</p>",
+          "sources": [
+            {
+              "title": "30 CFR 46.8",
+              "url": "https://www.ecfr.gov/current/title-30/section-46.8"
+            },
+            {
+              "title": "30 CFR 48.8",
+              "url": "https://www.ecfr.gov/current/title-30/section-48.8"
+            },
+            {
+              "title": "30 CFR 48.28",
+              "url": "https://www.ecfr.gov/current/title-30/section-48.28"
+            }
+          ],
+          "courses": [
+            "l:msha-part-46-8-hour-refresher-training"
+          ],
+          "related": [
+            "what-is-msha-annual-refresher-training",
+            "what-is-msha-form-5000-23"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how long is msha training good for\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-msha-annual-refresher-training",
+          "q": "What is MSHA annual refresher training?",
+          "answer": "<p>Annual refresher training is at least 8 hours of training every 12 months on topics such as changes at the mine, mandatory health and safety standards, transportation and communication controls, hazard recognition, emergency procedures and other subjects the training plan lists, under 30 CFR 46.8 and 48.8 or 48.28.</p><p>Part 46 allows the 8 hours to be split into sessions during the year.</p>",
+          "sources": [
+            {
+              "title": "30 CFR 46.8",
+              "url": "https://www.ecfr.gov/current/title-30/section-46.8"
+            },
+            {
+              "title": "30 CFR 48.8",
+              "url": "https://www.ecfr.gov/current/title-30/section-48.8"
+            },
+            {
+              "title": "30 CFR 48.28",
+              "url": "https://www.ecfr.gov/current/title-30/section-48.28"
+            }
+          ],
+          "courses": [
+            "l:msha-part-46-8-hour-refresher-training"
+          ],
+          "related": [
+            "how-long-is-msha-training-good-for"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"msha annual refresher training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-msha-form-5000-23",
+          "q": "What is MSHA Form 5000-23?",
+          "answer": "<p>MSHA Form 5000-23 is the Certificate of Training used to record a miner's completed MSHA training, such as new miner, experienced miner, task, refresher or hazard training. Part 48 requires it, and Part 46 allows it or an equivalent form, under 30 CFR 48.9, 48.29 and 46.9.</p><p>The operator must give the miner a copy on request and when the miner leaves. Records are kept while the miner works at the mine and for set periods afterward.</p>",
+          "sources": [
+            {
+              "title": "30 CFR 46.9",
+              "url": "https://www.ecfr.gov/current/title-30/section-46.9"
+            },
+            {
+              "title": "30 CFR 48.9",
+              "url": "https://www.ecfr.gov/current/title-30/section-48.9"
+            },
+            {
+              "title": "30 CFR 48.29",
+              "url": "https://www.ecfr.gov/current/title-30/section-48.29"
+            }
+          ],
+          "courses": [
+            "l:msha-part-46-8-hour-refresher-training",
+            "l:msha-part-48-new-miner-training"
+          ],
+          "related": [
+            "what-is-msha-certification",
+            "how-long-is-msha-training-good-for"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"msha form 5000-23\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-msha-training-be-done-online",
+          "q": "Is online MSHA training allowed?",
+          "answer": "<p>Online or computer-based training can be part of MSHA training if the mine's training plan provides for it. Under Part 46, the operator's plan sets the methods and a competent person must oversee the training. Under Part 48, training must follow the MSHA-approved plan and use MSHA-approved instructors, so online courses must be built into that plan.</p><p>Task training and site-specific hazard training still need hands-on, site-specific instruction.</p>",
+          "sources": [
+            {
+              "title": "30 CFR 46.3",
+              "url": "https://www.ecfr.gov/current/title-30/section-46.3"
+            },
+            {
+              "title": "30 CFR 46.4",
+              "url": "https://www.ecfr.gov/current/title-30/section-46.4"
+            },
+            {
+              "title": "30 CFR 48.3",
+              "url": "https://www.ecfr.gov/current/title-30/section-48.3"
+            }
+          ],
+          "courses": [
+            "l:msha-part-46-8-hour-refresher-training",
+            "l:msha-part-46-new-miner-site-entry-training-part-1"
+          ],
+          "related": [
+            "how-long-is-msha-training-good-for",
+            "what-is-msha-task-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"msha training online\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-an-msha-training-plan",
+          "q": "What is an MSHA training plan?",
+          "answer": "<p>A training plan is each mine operator's written description of its training program: the company and mine, the person responsible, the courses and hours, the teaching methods, and the competent persons or approved instructors. Part 46 plans are kept by the operator, under 30 CFR 46.3; Part 48 plans must be approved by MSHA, under 48.3 and 48.23.</p><p>Miners' representatives must receive a copy of the plan.</p>",
+          "sources": [
+            {
+              "title": "30 CFR 46.3",
+              "url": "https://www.ecfr.gov/current/title-30/section-46.3"
+            },
+            {
+              "title": "30 CFR 48.3",
+              "url": "https://www.ecfr.gov/current/title-30/section-48.3"
+            },
+            {
+              "title": "30 CFR 48.23",
+              "url": "https://www.ecfr.gov/current/title-30/section-48.23"
+            }
+          ],
+          "courses": [
+            "l:msha-part-46-new-miner-site-entry-training-part-1",
+            "l:msha-part-48-new-miner-training"
+          ],
+          "related": [
+            "can-msha-training-be-done-online"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"msha training plan\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Mining hazards",
+      "faqs": [
+        {
+          "id": "what-is-the-msha-silica-standard",
+          "q": "What is the status of MSHA's silica standard?",
+          "answer": "<p>MSHA's 2024 silica rule set a 50 micrograms per cubic meter exposure limit and a 25 microgram action level for all mines, with compliance dates of April 14, 2025 for coal and April 8, 2026 for metal and nonmetal mines. A federal appeals court stayed those compliance deadlines on April 11, 2025, so MSHA has delayed enforcement.</p><p>In November 2026, MSHA proposed changes to the rule. Check MSHA's silica updates page for current enforcement policy.</p>",
+          "sources": [
+            {
+              "title": "MSHA: Silica updates",
+              "url": "https://www.msha.gov/regulations/rulemaking/silicaupdates"
+            },
+            {
+              "title": "MSHA PIB P26-01: Silica enforcement",
+              "url": "https://www.msha.gov/compliance-and-enforcement/compliance-assistance/program-information-bulletins/p26-01"
+            },
+            {
+              "title": "Federal Register: MSHA silica proposed rule (Nov 12, 2026)",
+              "url": "https://www.federalregister.gov/documents/2026/11/12/2026-23048/respirable-crystalline-silica-and-respiratory-protection"
+            }
+          ],
+          "courses": [
+            "l:msha-respirable-crystalline-silica-compliance-training-2024-silica-rule"
+          ],
+          "related": [
+            "what-is-msha"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"msha silica standard\"",
+          "added": "2026-12-12"
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12-12"
+}
