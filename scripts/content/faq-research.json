@@ -5090,5 +5090,227 @@
       "ahrefs-keywords-explorer-us"
     ],
     "checked": "2026-12-12"
+  },
+  "how-to-upload-scorm-to-moodle": {
+    "seed": "how to upload scorm package in moodle",
+    "found_in": [
+      "google-autocomplete",
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-to-upload-scorm-to-canvas": {
+    "seed": "how to upload scorm package to canvas",
+    "found_in": [
+      "google-autocomplete",
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-to-upload-scorm-to-talentlms": {
+    "seed": "how to upload scorm file to talentlms",
+    "found_in": [
+      "google-autocomplete",
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-to-upload-scorm-to-docebo": {
+    "seed": "how to upload scorm to docebo",
+    "found_in": [
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-to-upload-scorm-to-absorb": {
+    "seed": "how to upload scorm to absorb lms",
+    "found_in": [
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-to-upload-scorm-to-blackboard": {
+    "seed": "how to upload scorm to blackboard",
+    "found_in": [
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-to-upload-scorm-to-brightspace": {
+    "seed": "how to upload scorm to brightspace",
+    "found_in": [
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-to-upload-scorm-to-learnupon": {
+    "seed": "how to upload scorm to learnupon",
+    "found_in": [
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "can-you-host-scorm-on-sharepoint": {
+    "seed": "sharepoint scorm player",
+    "found_in": [
+      "google-autocomplete",
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "can-you-use-scorm-courses-in-wordpress": {
+    "seed": "wordpress scorm player",
+    "found_in": [
+      "google-autocomplete",
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-to-move-scorm-courses-to-a-new-lms": {
+    "seed": "move scorm courses to new lms",
+    "found_in": [
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-to-reduce-scorm-file-size": {
+    "seed": "reduce scorm file size",
+    "found_in": [
+      "google-autocomplete",
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-to-test-a-scorm-package-before-rollout": {
+    "seed": "scorm testing checklist",
+    "found_in": [
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-the-difference-between-completed-and-passed-in-scorm": {
+    "seed": "scorm completion status completed vs passed",
+    "found_in": [
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-quiz-results-can-scorm-report": {
+    "seed": "scorm quiz reporting",
+    "found_in": [
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-does-scorm-track-time-spent": {
+    "seed": "scorm time tracking",
+    "found_in": [
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-do-scorm-attempts-and-retakes-work": {
+    "seed": "scorm attempts retakes",
+    "found_in": [
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-to-set-up-scorm-expiration-and-recertification": {
+    "seed": "scorm course expiration recertification",
+    "found_in": [
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-to-update-a-scorm-package-without-losing-progress": {
+    "seed": "update scorm package without losing progress",
+    "found_in": [
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "why-is-my-scorm-course-not-completing": {
+    "seed": "scorm course not completing",
+    "found_in": [
+      "google-autocomplete",
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "why-is-my-scorm-course-not-saving-progress": {
+    "seed": "scorm progress tracking not saving",
+    "found_in": [
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "why-is-my-scorm-score-not-reporting": {
+    "seed": "scorm score not reporting to lms",
+    "found_in": [
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-to-fix-scorm-api-not-found": {
+    "seed": "scorm api not found",
+    "found_in": [
+      "google-autocomplete",
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-to-fix-an-invalid-scorm-file-error": {
+    "seed": "invalid scorm file imsmanifest.xml not found",
+    "found_in": [
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "why-is-my-scorm-course-showing-a-blank-screen": {
+    "seed": "scorm not loading",
+    "found_in": [
+      "google-autocomplete",
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-to-fix-a-blocked-scorm-pop-up": {
+    "seed": "scorm pop up blocked",
+    "found_in": [
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "why-is-my-scorm-video-not-playing": {
+    "seed": "scorm video not playing",
+    "found_in": [
+      "google-autocomplete",
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "why-is-scorm-not-working-on-mobile": {
+    "seed": "how to open scorm files in mobile",
+    "found_in": [
+      "google-autocomplete",
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-the-scorm-suspend-data-limit": {
+    "seed": "scorm suspend data limit",
+    "found_in": [
+      "google-autocomplete",
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-to-read-a-scorm-debug-log": {
+    "seed": "scorm debug log",
+    "found_in": [
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
   }
 }
