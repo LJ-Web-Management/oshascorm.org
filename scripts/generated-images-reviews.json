@@ -2000,7 +2000,87 @@
       "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
       "location": "repository",
       "sha256": "3c8096ef80c3193ee9cc9f9c30c4b1b58beb9770c8e29e3b4d77b1a21edb025d"
+    },
+    "199": {
+      "id": 199,
+      "name": "OSHA Silica Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "f0b6796ec28e4bc5dd20669d07c50153730d4e065d0f1d468587fdfef3c3d0ab"
+    },
+    "200": {
+      "id": 200,
+      "name": "OSHA Spill Prevention and Response Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "38107c201c7daa8f6a24b216141fdbe05d80b206b14a4868b257d2de1ba4e880"
+    },
+    "201": {
+      "id": 201,
+      "name": "OSHA Steel Erection Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "95280a8ab3d63c76ddd209a04f417cb42f5b96a1017568d4e765c33b5fb38044"
+    },
+    "202": {
+      "id": 202,
+      "name": "OSHA Warehouse Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "7173eb3197229cbf81f3b24139341ec1ddf5f7ce3f9dda91772b5b6450c72363"
+    },
+    "203": {
+      "id": 203,
+      "name": "OSHA Welding, Cutting, and Brazing for Construction Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "3eb655e00339fba97ea7aea49bdca71ce4b05d05802ccde6dc1d36b23b9e304c"
+    },
+    "204": {
+      "id": 204,
+      "name": "OSHA Workplace Violence Prevention Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "83976d369c455da402723dcb2136771135b2490038428bc9cd2528f27b9f5cc9"
+    },
+    "205": {
+      "id": 205,
+      "name": "OSHA-ANSI Lockout/Tagout (LOTO) Certificate Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "3b72faa0206d1183a357f3745cf2ce33aa9e33d0762257fa52a76812c54a2e07"
+    },
+    "206": {
+      "id": 206,
+      "name": "Pallet Jack (Manual, Electric) Online Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "b5a83b09b57ddea04872322d82e074038b418487b1cf8255d5d17bac6c249b7e"
+    },
+    "207": {
+      "id": 207,
+      "name": "Pandemic Awareness, Preparedness, and Response Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "4283018dbf7fd4ce7df79b81e8d59d0f785b6fb018706c1e3ee9b7c0bce7a33a"
+    },
+    "208": {
+      "id": 208,
+      "name": "Purging and Piping Strategies for Ammonia Refrigeration Systems Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "01dfbf8386f0e9e6dccc1b487aa47f430eb995b697a443eb1930910772d105eb"
     }
   },
-  "reviewed": 250
+  "reviewed": 260
 }
