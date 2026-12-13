@@ -3040,7 +3040,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "8d08fcf01b4a23cf8f432a6b218770f4acf25b9f7764929070ab3107eef2e611"
+    },
+    "337": {
+      "id": 337,
+      "name": "Multi-Employer Worksite Safety Coordination Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "93c088686ea0abd1f189948c542e4574749b22bb1359f8ded69e65921ec028e6"
+    },
+    "338": {
+      "id": 338,
+      "name": "OSHA Competent Person for Concrete and Masonry Construction Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "ceba50563709fa0251a70537c5770e3739ec70e7a68bce9627d5d0e32def0601"
+    },
+    "339": {
+      "id": 339,
+      "name": "Post-Tensioned and Pre-Stressed Concrete Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "8fa073a3dbacf7372c79d0fe0ee2d9aa5080db9dfc11d38238428fa8752e2066"
+    },
+    "341": {
+      "id": 341,
+      "name": "Tower Crane Erection and Dismantling Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "00e16ea955d9fb76f4cfd2f2c4dce752af78fb280ae492f628125db9ebbd7c88"
+    },
+    "342": {
+      "id": 342,
+      "name": "Trenchless Technology and Directional Boring Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "668d2e544ad05b4d348ce86f5a8badd275e002abe4a7be8bddc324f760c4b925"
+    },
+    "343": {
+      "id": 343,
+      "name": "Utility Locating and Ground Disturbance Safety Training (Call 811)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "08a7cb76855cd1c6b8057114a4664c4e6bfb2b2d23bc4f612b0929636db18f2d"
+    },
+    "344": {
+      "id": 344,
+      "name": "Blasting and Use of Explosives in Construction Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "ed2aad6635637cac3d21a41283ab89226aba8e4d2032499c909f0637fb1554fa"
+    },
+    "345": {
+      "id": 345,
+      "name": "Construction Hoists, Elevators, and Conveyors Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "ac690c2cf66a029c1582ef33d51872e7352f288c893b3042b853d47eab0c11f0"
+    },
+    "346": {
+      "id": 346,
+      "name": "Construction Housekeeping and Site Access Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "2bdf12c41f17ee60eb9224fa4769cacf43b6bc1b1864b32cc0d2dc975f373124"
+    },
+    "347": {
+      "id": 347,
+      "name": "Construction Materials Handling, Storage, Use, and Disposal Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "3ce28a17108b44f3fcaaf84045bc9b90d1f418e3c892f2f7575f56e8e842e296"
     }
   },
-  "reviewed": 380
+  "reviewed": 390
 }
