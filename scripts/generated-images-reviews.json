@@ -2560,7 +2560,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "2a05ac08f07ca4140eb17ec20dcb9a160575e3c3c6f2dc85eea9f825c097092b"
+    },
+    "269": {
+      "id": 269,
+      "name": "Cal/OSHA Injury and Illness Prevention Program (IIPP) Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "707976c23524d25a8959883a4b635291e4dc06cc082e775ada67442a010f5652"
+    },
+    "270": {
+      "id": 270,
+      "name": "Cal/OSHA Lockout/Tagout (LOTO) Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "b4edceba9f40fb1d73af310c891958534813d504aeb79c9d4f6c75e7f87e932d"
+    },
+    "271": {
+      "id": 271,
+      "name": "Cal/OSHA Machine Guarding Safety",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "281f65fee6c14c07d8f5f55aa5ba16117cb35c5d044d4a4778f21a04e93219de"
+    },
+    "272": {
+      "id": 272,
+      "name": "Cal/OSHA Material Handling Safety",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "d66ecc74260648ddb1b6153c01a911a29c6944d73c238e0f3d9472daee31f9fd"
+    },
+    "273": {
+      "id": 273,
+      "name": "Cal/OSHA Office Ergonomics Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "b596ec30c79653e7af595655bc34b622d06e92bd32f4887603ecde772d535812"
+    },
+    "274": {
+      "id": 274,
+      "name": "Cal/OSHA Personal Protective Equipment (PPE) Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "a762c8384e44c47235f10633afc53a437ba2b7ff7711e2ee8ca32d80ba817386"
+    },
+    "275": {
+      "id": 275,
+      "name": "Cal/OSHA RCRA Hazardous Waste Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "24b6072f41ccca80f200f1b7c9f1a6ca6e3c46a82a6440a7b17d278acf6c9044"
+    },
+    "276": {
+      "id": 276,
+      "name": "Cal/OSHA Respiratory Protection Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "4cac99ab9fa1711a41e6e8db3bbd143809d769166bd9b9e4d5a7aeab9af05c5c"
+    },
+    "277": {
+      "id": 277,
+      "name": "Cal/OSHA Safety Leadership Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "5efc19f23a051a1ef9c5685ac3120ce99bb1094d874e9b61e7de468a88fdda18"
+    },
+    "278": {
+      "id": 278,
+      "name": "Cal/OSHA Spill Prevention and Response Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "aab3e205b556cb0bb177d7efd99c939de767e59a8fbb821c307ab8e2d1d65b12"
     }
   },
-  "reviewed": 320
+  "reviewed": 330
 }
