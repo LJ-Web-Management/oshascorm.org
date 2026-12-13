@@ -1,0 +1,722 @@
+{
+  "slug": "healthcare-bloodborne",
+  "title": "Bloodborne Pathogens and Healthcare Safety FAQs",
+  "h1": "Bloodborne Pathogens, Healthcare Safety and HIPAA: Frequently Asked Questions",
+  "seo_title": "Bloodborne Pathogens, Healthcare Safety and HIPAA FAQs",
+  "description": "Answers on OSHA's bloodborne pathogens rule: BBP, OPIM, exposure plans, hepatitis B vaccine, sharps, training, plus HIPAA awareness basics.",
+  "intro": "<p>For healthcare employers, first-aid responders, tattoo studios, janitorial teams and others with blood exposure, and for staff who handle health information. Answers cite OSHA's Bloodborne Pathogens Standard (29 CFR 1910.1030) and HHS's HIPAA rules (45 CFR Parts 160 and 164). This is not legal advice.</p>",
+  "collections": [
+    "healthcare-industry-training"
+  ],
+  "guides": [],
+  "hub": null,
+  "links": [],
+  "featured": [
+    "what-are-bloodborne-pathogens",
+    "how-often-is-bloodborne-pathogen-training-required",
+    "how-often-is-hipaa-training-required"
+  ],
+  "sections": [
+    {
+      "heading": "Bloodborne pathogen basics",
+      "faqs": [
+        {
+          "id": "what-are-bloodborne-pathogens",
+          "q": "What are bloodborne pathogens?",
+          "answer": "<p>Bloodborne pathogens are microorganisms in human blood that can cause disease in people. OSHA's definition in 29 CFR 1910.1030(b) names hepatitis B virus (HBV), hepatitis C virus (HCV) and human immunodeficiency virus (HIV), but includes other pathogens carried in blood. Workers can be infected through needlesticks, cuts or splashes to the eyes, nose or mouth.</p><p>OSHA's Bloodborne Pathogens Standard protects employees who can reasonably be expected to contact blood or other potentially infectious materials as part of their job.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1030(b)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1030"
+            },
+            {
+              "title": "OSHA: Bloodborne pathogens and needlestick prevention",
+              "url": "https://www.osha.gov/bloodborne-pathogens"
+            }
+          ],
+          "courses": [
+            "p:osha-bloodborne-pathogens-training",
+            "l:osha-bloodborne-pathogens-certification-training"
+          ],
+          "related": [
+            "what-are-the-most-common-bloodborne-pathogens",
+            "what-is-opim"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what are bloodborne pathogens\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-the-most-common-bloodborne-pathogens",
+          "q": "What are the three most common bloodborne pathogens?",
+          "answer": "<p>The three bloodborne pathogens of most concern at work are hepatitis B virus (HBV), hepatitis C virus (HCV) and human immunodeficiency virus (HIV), the three OSHA names in its definition. HBV is the only one of the three with a vaccine, which OSHA requires employers to offer to exposed employees.</p><p>Other bloodborne diseases, such as syphilis and malaria, exist but are less common occupational risks in the United States.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1030(b) and (f)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1030"
+            },
+            {
+              "title": "OSHA: Bloodborne pathogens and needlestick prevention",
+              "url": "https://www.osha.gov/bloodborne-pathogens"
+            }
+          ],
+          "courses": [
+            "p:osha-bloodborne-pathogens-training"
+          ],
+          "related": [
+            "what-bloodborne-pathogen-can-be-prevented-with-vaccination",
+            "what-are-bloodborne-pathogens"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what are the most common bloodborne pathogens?\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-bloodborne-pathogen-can-be-prevented-with-vaccination",
+          "q": "What bloodborne pathogen can be prevented with vaccination?",
+          "answer": "<p>Hepatitis B can be prevented with vaccination. There is no vaccine for hepatitis C or HIV. OSHA requires employers to offer the hepatitis B vaccine series at no cost to every employee with occupational exposure, within 10 working days of initial assignment, under 29 CFR 1910.1030(f)(2).</p><p>Employees may decline by signing the declination statement in Appendix A, and can still get the vaccine later if they change their mind.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1030(f) and Appendix A",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1030"
+            }
+          ],
+          "courses": [
+            "p:osha-bloodborne-pathogens-training"
+          ],
+          "related": [
+            "is-the-hepatitis-b-vaccine-required-by-osha"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what bloodborne pathogen can be prevented with vaccination\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "which-bloodborne-pathogen-attacks-the-immune-system",
+          "q": "Which bloodborne pathogen attacks the body's immune system?",
+          "answer": "<p>HIV, the human immunodeficiency virus, attacks the body's immune system by destroying certain white blood cells, and untreated it can lead to AIDS. HIV is one of the bloodborne pathogens named in OSHA's standard. Hepatitis B and C mainly attack the liver.</p><p>Prompt post-exposure evaluation after a needlestick or splash matters because preventive treatment for HIV works best when started quickly.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1030(b) and (f)(3)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1030"
+            },
+            {
+              "title": "OSHA: Bloodborne pathogens and needlestick prevention",
+              "url": "https://www.osha.gov/bloodborne-pathogens"
+            }
+          ],
+          "courses": [
+            "p:osha-bloodborne-pathogens-training"
+          ],
+          "related": [
+            "what-should-you-do-after-a-needlestick-injury"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"which type of bloodborne pathogen attacks the body's immune system?\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-are-bloodborne-pathogens-transmitted",
+          "q": "How are bloodborne pathogens transmitted?",
+          "answer": "<p>At work, bloodborne pathogens are mainly spread when infected blood or body fluids enter the body through needlesticks and cuts from contaminated sharps, through broken skin, or by splashes to the eyes, nose or mouth. OSHA calls these routes parenteral contact and mucous membrane contact.</p><p>They are not spread by casual contact, coughing or sharing tools that have no blood on them.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1030(b)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1030"
+            },
+            {
+              "title": "OSHA: Bloodborne pathogens and needlestick prevention",
+              "url": "https://www.osha.gov/bloodborne-pathogens"
+            }
+          ],
+          "courses": [
+            "p:osha-bloodborne-pathogens-training",
+            "l:needlestick-safety-and-sharps-injury-prevention-training"
+          ],
+          "related": [
+            "are-tuberculosis-and-mrsa-bloodborne-pathogens"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how are bloodborne pathogens transmitted\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "are-tuberculosis-and-mrsa-bloodborne-pathogens",
+          "q": "Is tuberculosis a bloodborne pathogen?",
+          "answer": "<p>No. Tuberculosis spreads through the air when an infected person coughs or speaks, so it is an airborne disease, not a bloodborne one. MRSA, influenza and hepatitis A are also not bloodborne pathogens; they spread mainly by contact, droplets or the fecal-oral route.</p><p>OSHA's bloodborne pathogens standard covers diseases carried in blood, such as HBV, HCV and HIV. TB hazards are addressed through respiratory protection and the General Duty Clause.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1030(b)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1030"
+            },
+            {
+              "title": "CDC: About tuberculosis",
+              "url": "https://www.cdc.gov/tb/about/index.html"
+            }
+          ],
+          "courses": [
+            "p:osha-bloodborne-pathogens-training"
+          ],
+          "related": [
+            "what-are-bloodborne-pathogens"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"is tuberculosis a bloodborne pathogen\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-opim",
+          "q": "What is OPIM?",
+          "answer": "<p>OPIM stands for other potentially infectious materials. Under 29 CFR 1910.1030(b), it includes human body fluids such as semen, vaginal secretions, cerebrospinal, synovial, pleural, pericardial, peritoneal and amniotic fluid, saliva in dental procedures, any body fluid visibly contaminated with blood, and all body fluids where you cannot tell them apart.</p><p>OPIM also includes unfixed human tissues or organs and certain HIV- or HBV-containing cultures and research materials.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1030(b)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1030"
+            }
+          ],
+          "courses": [
+            "p:osha-bloodborne-pathogens-training"
+          ],
+          "related": [
+            "what-are-bloodborne-pathogens",
+            "what-are-universal-precautions"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is opim\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Exposure control and precautions",
+      "faqs": [
+        {
+          "id": "what-is-an-exposure-control-plan",
+          "q": "What is an exposure control plan?",
+          "answer": "<p>An exposure control plan is the written plan OSHA requires for every employer with employees who have occupational exposure to blood or OPIM. It must identify job classifications and tasks with exposure, the schedule and methods for meeting the standard, and the procedure for evaluating exposure incidents, under 29 CFR 1910.1030(c).</p><p>The plan must be reviewed and updated at least annually, reflect new safer medical devices, and include input from frontline employees.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1030(c)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1030"
+            }
+          ],
+          "courses": [
+            "p:osha-bloodborne-pathogens-training",
+            "l:osha-bloodborne-pathogens-certification-training"
+          ],
+          "related": [
+            "what-are-universal-precautions",
+            "who-needs-bloodborne-pathogen-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is an exposure control plan\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-universal-precautions",
+          "q": "What are universal precautions?",
+          "answer": "<p>Universal precautions is the practice of treating all human blood and certain body fluids as if they were known to be infectious for HIV, HBV and other bloodborne pathogens. OSHA requires universal precautions to prevent contact with blood or OPIM, under 29 CFR 1910.1030(d)(1).</p><p>Where body fluids cannot be told apart, all of them must be treated as potentially infectious.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1030(b) and (d)(1)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1030"
+            }
+          ],
+          "courses": [
+            "p:osha-bloodborne-pathogens-training"
+          ],
+          "related": [
+            "what-is-the-difference-between-universal-and-standard-precautions"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what are universal precautions\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-difference-between-universal-and-standard-precautions",
+          "q": "What is the difference between universal and standard precautions?",
+          "answer": "<p>Universal precautions, required by OSHA, treat blood and certain body fluids as infectious. Standard precautions, used in healthcare under CDC guidance, go further, treating all blood, body fluids, secretions and excretions except sweat, plus non-intact skin and mucous membranes, as potentially infectious. They add hand hygiene, respiratory etiquette and safe injection practices.</p><p>Healthcare employers that follow standard precautions generally also meet OSHA's universal precautions requirement.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1030(d)(1)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1030"
+            },
+            {
+              "title": "CDC: Precautions to prevent transmission of infectious agents",
+              "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/precautions.html"
+            }
+          ],
+          "courses": [
+            "p:osha-bloodborne-pathogens-training"
+          ],
+          "related": [
+            "what-are-universal-precautions",
+            "what-are-transmission-based-precautions"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is the difference between universal and standard precautions\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-transmission-based-precautions",
+          "q": "What are transmission-based precautions?",
+          "answer": "<p>Transmission-based precautions are extra infection control steps used in healthcare, in addition to standard precautions, for patients known or suspected to have certain infections. CDC groups them into contact, droplet and airborne precautions, each with specific PPE and room requirements.</p><p>For example, airborne precautions for tuberculosis call for an airborne infection isolation room and fit-tested respirators for staff.</p>",
+          "sources": [
+            {
+              "title": "CDC: Transmission-based precautions",
+              "url": "https://www.cdc.gov/infection-control/hcp/basics/transmission-based-precautions.html"
+            }
+          ],
+          "courses": [
+            "p:osha-bloodborne-pathogens-training"
+          ],
+          "related": [
+            "what-is-the-difference-between-universal-and-standard-precautions"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what are transmission based precautions\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-sharps-container",
+          "q": "What is a sharps container?",
+          "answer": "<p>A sharps container is a closable, puncture-resistant, leakproof container for disposing of contaminated needles, scalpels and other sharps. OSHA requires sharps containers to be labeled or color-coded, kept upright and easily accessible near where sharps are used, replaced routinely, and not allowed to overfill, under 1910.1030(d)(4)(iii)(A).</p><p>Never recap, bend or break contaminated needles unless no alternative is feasible and a one-handed or mechanical method is used.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1030(d)(2) and (d)(4)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1030"
+            }
+          ],
+          "courses": [
+            "l:needlestick-safety-and-sharps-injury-prevention-training",
+            "p:osha-bloodborne-pathogens-training"
+          ],
+          "related": [
+            "what-color-is-a-biohazard-bag",
+            "what-is-the-needlestick-safety-and-prevention-act"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a sharps container\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-color-is-a-biohazard-bag",
+          "q": "What color is a biohazard bag?",
+          "answer": "<p>OSHA allows red bags or containers for regulated waste and other contaminated materials as a substitute for labels. Otherwise, containers must carry the biohazard label, which is fluorescent orange or orange-red with the symbol and lettering in a contrasting color, under 29 CFR 1910.1030(g)(1)(i).</p><p>State medical waste rules may add requirements for storage, transport and treatment of regulated waste.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1030(g)(1)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1030"
+            }
+          ],
+          "courses": [
+            "p:osha-bloodborne-pathogens-training"
+          ],
+          "related": [
+            "what-is-a-sharps-container"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what color is a biohazard bag\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-needlestick-safety-and-prevention-act",
+          "q": "What is the Needlestick Safety and Prevention Act?",
+          "answer": "<p>The Needlestick Safety and Prevention Act of 2000 directed OSHA to revise its Bloodborne Pathogens Standard. The changes require employers to consider and use safer medical devices, such as needleless systems and sharps with engineered injury protections, involve frontline workers in choosing them, and keep a sharps injury log.</p><p>These requirements appear in 29 CFR 1910.1030(c)(1)(iv), (c)(1)(v) and (h)(5).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1030(c) and (h)(5)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1030"
+            },
+            {
+              "title": "OSHA: Bloodborne pathogens and needlestick prevention",
+              "url": "https://www.osha.gov/bloodborne-pathogens"
+            }
+          ],
+          "courses": [
+            "l:needlestick-safety-and-sharps-injury-prevention-training",
+            "p:osha-bloodborne-pathogens-training"
+          ],
+          "related": [
+            "what-is-a-sharps-container",
+            "what-should-you-do-after-a-needlestick-injury"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is the needlestick safety and prevention act\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-should-you-do-after-a-needlestick-injury",
+          "q": "What should you do after a needlestick injury?",
+          "answer": "<p>Wash the area with soap and water, flush splashes to the eyes, nose or mouth with water, and report the exposure to your supervisor right away. OSHA requires the employer to provide a confidential medical evaluation and follow-up at no cost, including testing the source person's blood when consent is obtained, under 1910.1030(f)(3).</p><p>Prompt evaluation matters because preventive treatment may be recommended. The employer must record the case in the sharps injury log if it keeps OSHA 300 records.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1030(f)(3) and (h)(5)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1030"
+            },
+            {
+              "title": "OSHA: Bloodborne pathogens and needlestick prevention",
+              "url": "https://www.osha.gov/bloodborne-pathogens"
+            }
+          ],
+          "courses": [
+            "l:needlestick-safety-and-sharps-injury-prevention-training",
+            "p:osha-bloodborne-pathogens-training"
+          ],
+          "related": [
+            "what-is-the-needlestick-safety-and-prevention-act"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what to do after a needlestick injury\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-the-hepatitis-b-vaccine-required-by-osha",
+          "q": "Is the hepatitis B vaccine required by OSHA?",
+          "answer": "<p>OSHA requires employers to offer the hepatitis B vaccine, free of charge, to all employees with occupational exposure within 10 working days of initial assignment, under 1910.1030(f)(2). Employees do not have to accept it. Those who decline must sign the declination statement in Appendix A and can request the vaccine later.</p><p>The vaccine must be given by or under the supervision of a licensed healthcare professional.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1030(f) and Appendix A",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1030"
+            }
+          ],
+          "courses": [
+            "p:osha-bloodborne-pathogens-training"
+          ],
+          "related": [
+            "what-bloodborne-pathogen-can-be-prevented-with-vaccination"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"which bloodborne pathogen has a vaccine\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Bloodborne pathogen training",
+      "faqs": [
+        {
+          "id": "who-needs-bloodborne-pathogen-training",
+          "q": "Who needs bloodborne pathogen training?",
+          "answer": "<p>Every employee with occupational exposure, meaning they can reasonably be expected to contact blood or OPIM while doing their job, must receive bloodborne pathogens training under 29 CFR 1910.1030(g)(2). That includes nurses, doctors, lab staff, dental workers, first responders, designated first-aid providers, housekeepers in healthcare and tattoo artists who are employees.</p><p>Training must be given at no cost and during working hours.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1030(b) and (g)(2)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1030"
+            }
+          ],
+          "courses": [
+            "p:osha-bloodborne-pathogens-training",
+            "l:osha-bloodborne-pathogens-certification-training"
+          ],
+          "related": [
+            "how-often-is-bloodborne-pathogen-training-required",
+            "do-tattoo-artists-need-bloodborne-pathogen-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"who needs bloodborne pathogen training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-often-is-bloodborne-pathogen-training-required",
+          "q": "How often is bloodborne pathogen training required?",
+          "answer": "<p>OSHA requires bloodborne pathogens training at the time of initial assignment to tasks with occupational exposure and at least annually after that, within one year of the previous training, under 29 CFR 1910.1030(g)(2)(ii). Additional training is needed when tasks or procedures change and affect exposure.</p><p>Training records must include dates, contents, trainer names and qualifications, and attendee names and job titles, and be kept for three years.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1030(g)(2) and (h)(2)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1030"
+            }
+          ],
+          "courses": [
+            "p:osha-bloodborne-pathogens-training",
+            "l:osha-bloodborne-pathogens-certification-training"
+          ],
+          "related": [
+            "who-needs-bloodborne-pathogen-training",
+            "can-bloodborne-pathogen-training-be-done-online"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how often is bloodborne pathogen training required\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-bloodborne-pathogen-training-be-done-online",
+          "q": "Can bloodborne pathogen training be done online?",
+          "answer": "<p>Yes, with conditions. OSHA's standard requires an opportunity for interactive questions and answers with the person conducting the training, under 1910.1030(g)(2)(vii)(N). OSHA has said a generic online program must be supplemented with site-specific information and a knowledgeable person accessible to answer questions, such as by phone.</p><p>The employer must also cover its own exposure control plan and procedures. There is no government bloodborne pathogens certification; the employer documents training.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1030(g)(2)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1030"
+            },
+            {
+              "title": "OSHA interpretation (1992-04-16): bloodborne pathogens training with interactive programs",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/1992-04-16"
+            },
+            {
+              "title": "OSHA interpretation (1999-01-15-0): trainer accessibility during online training",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/1999-01-15-0"
+            }
+          ],
+          "courses": [
+            "l:osha-bloodborne-pathogens-certification-training",
+            "p:osha-bloodborne-pathogens-training"
+          ],
+          "related": [
+            "how-often-is-bloodborne-pathogen-training-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how to get bloodborne pathogens certification\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-tattoo-artists-need-bloodborne-pathogen-training",
+          "q": "Do tattoo artists need bloodborne pathogen training?",
+          "answer": "<p>Tattoo artists who are employees have occupational exposure to blood, so OSHA's Bloodborne Pathogens Standard requires their employer to provide training, an exposure control plan, the hepatitis B vaccine offer and other protections. Self-employed artists are not covered by OSHA, but many state and local health departments require bloodborne pathogen training for tattoo licensing.</p><p>Check your state or county health department's body art rules for the specific course they accept.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1030(a) and (g)(2)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1030"
+            }
+          ],
+          "courses": [
+            "l:osha-bloodborne-pathogens-certification-training",
+            "p:osha-bloodborne-pathogens-training"
+          ],
+          "related": [
+            "who-needs-bloodborne-pathogen-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"bloodborne pathogens training for tattoo artists\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Healthcare workplace safety",
+      "faqs": [
+        {
+          "id": "what-is-workplace-violence-in-healthcare",
+          "q": "What is workplace violence in healthcare?",
+          "answer": "<p>Workplace violence in healthcare includes physical assaults, threats and verbal abuse against workers by patients, visitors, coworkers or others. OSHA's guidelines for healthcare and social service workers recommend a written violence prevention program with management commitment, worksite analysis, hazard controls, training and recordkeeping.</p><p>Federal OSHA has no specific healthcare workplace violence standard, but it can cite serious hazards under the General Duty Clause. California has its own healthcare workplace violence rule.</p>",
+          "sources": [
+            {
+              "title": "OSHA 3148: Guidelines for Preventing Workplace Violence for Healthcare and Social Service Workers",
+              "url": "https://www.osha.gov/sites/default/files/publications/osha3148.pdf"
+            }
+          ],
+          "courses": [
+            "p:osha-workplace-violence-prevention-training"
+          ],
+          "related": [
+            "what-are-bloodborne-pathogens"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is workplace violence in healthcare\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "HIPAA awareness",
+      "faqs": [
+        {
+          "id": "what-is-hipaa",
+          "q": "What is HIPAA?",
+          "answer": "<p>HIPAA is the Health Insurance Portability and Accountability Act of 1996, a federal law whose rules, enforced by HHS, protect the privacy and security of individuals' health information. The Privacy Rule sets limits on using and disclosing protected health information, the Security Rule protects electronic health information, and the Breach Notification Rule requires notice of breaches.</p><p>HIPAA applies to covered entities, meaning health plans, healthcare clearinghouses and most healthcare providers, and to their business associates.</p>",
+          "sources": [
+            {
+              "title": "HHS: Summary of the HIPAA Privacy Rule",
+              "url": "https://www.hhs.gov/hipaa/for-professionals/privacy/laws-regulations/index.html"
+            },
+            {
+              "title": "HHS: Covered entities and business associates",
+              "url": "https://www.hhs.gov/hipaa/for-professionals/covered-entities/index.html"
+            }
+          ],
+          "courses": [
+            "p:hipaa-general-awareness-training"
+          ],
+          "related": [
+            "what-is-phi",
+            "what-is-the-hipaa-privacy-rule"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is hipaa\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-phi",
+          "q": "What is PHI under HIPAA?",
+          "answer": "<p>PHI, or protected health information, is individually identifiable health information held or sent by a HIPAA covered entity or business associate, in any form: electronic, paper or oral. It covers information about a person's health condition, care or payment for care that identifies them or could reasonably be used to identify them, such as name, address or record numbers.</p><p>Employment records held by a covered entity as an employer, and de-identified information, are not PHI.</p>",
+          "sources": [
+            {
+              "title": "HHS: Summary of the HIPAA Privacy Rule",
+              "url": "https://www.hhs.gov/hipaa/for-professionals/privacy/laws-regulations/index.html"
+            },
+            {
+              "title": "45 CFR 160.103",
+              "url": "https://www.ecfr.gov/current/title-45/section-160.103"
+            }
+          ],
+          "courses": [
+            "p:hipaa-general-awareness-training"
+          ],
+          "related": [
+            "what-is-hipaa",
+            "what-is-the-minimum-necessary-rule"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is phi\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-hipaa-privacy-rule",
+          "q": "What is the HIPAA Privacy Rule?",
+          "answer": "<p>The HIPAA Privacy Rule sets national standards for when covered entities and business associates may use and disclose protected health information, and gives individuals rights over their information, including the right to see and get copies of their records and request corrections. It is in 45 CFR Part 164, Subpart E.</p><p>Uses for treatment, payment and healthcare operations are generally allowed; most other uses need the individual's written authorization.</p>",
+          "sources": [
+            {
+              "title": "HHS: Summary of the HIPAA Privacy Rule",
+              "url": "https://www.hhs.gov/hipaa/for-professionals/privacy/laws-regulations/index.html"
+            },
+            {
+              "title": "45 CFR 164.502",
+              "url": "https://www.ecfr.gov/current/title-45/section-164.502"
+            }
+          ],
+          "courses": [
+            "p:hipaa-general-awareness-training"
+          ],
+          "related": [
+            "what-is-the-hipaa-security-rule",
+            "what-is-the-minimum-necessary-rule"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is the hipaa privacy rule\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-hipaa-security-rule",
+          "q": "What does the HIPAA Security Rule protect?",
+          "answer": "<p>The HIPAA Security Rule requires covered entities and business associates to protect electronic protected health information with administrative, physical and technical safeguards. That includes risk analysis, access controls, audit controls, workforce security awareness training and policies for devices and facilities, under 45 CFR Part 164, Subpart C.</p><p>The rule is flexible, so safeguards should fit the organization's size, systems and risks.</p>",
+          "sources": [
+            {
+              "title": "HHS: Summary of the HIPAA Security Rule",
+              "url": "https://www.hhs.gov/hipaa/for-professionals/security/laws-regulations/index.html"
+            },
+            {
+              "title": "45 CFR 164.308",
+              "url": "https://www.ecfr.gov/current/title-45/section-164.308"
+            }
+          ],
+          "courses": [
+            "l:hipaa-security-rule-training-for-it-and-administrative-staff",
+            "p:hipaa-general-awareness-training"
+          ],
+          "related": [
+            "what-is-the-hipaa-privacy-rule",
+            "what-is-a-hipaa-breach"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is the hipaa security rule\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-minimum-necessary-rule",
+          "q": "What is the minimum necessary rule?",
+          "answer": "<p>The HIPAA minimum necessary rule requires covered entities and business associates to make reasonable efforts to use, disclose and request only the minimum amount of protected health information needed for the purpose. It does not apply to disclosures to a provider for treatment, to the individual, or under a valid authorization.</p><p>In practice, workforce members should access only the records their job requires. The rule is at 45 CFR 164.502(b) and 164.514(d).</p>",
+          "sources": [
+            {
+              "title": "HHS: Minimum necessary requirement",
+              "url": "https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/minimum-necessary-requirement/index.html"
+            },
+            {
+              "title": "45 CFR 164.502(b)",
+              "url": "https://www.ecfr.gov/current/title-45/section-164.502"
+            }
+          ],
+          "courses": [
+            "p:hipaa-general-awareness-training"
+          ],
+          "related": [
+            "what-is-phi",
+            "what-is-a-hipaa-violation"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is the minimum necessary rule\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-hipaa-violation",
+          "q": "What is a HIPAA violation?",
+          "answer": "<p>A HIPAA violation is any failure to follow the Privacy, Security or Breach Notification Rules, such as accessing records without a work reason, sharing PHI with someone not authorized, losing an unencrypted laptop, failing to give patients access to their records, or not doing a security risk analysis. HHS's Office for Civil Rights enforces HIPAA and can impose civil penalties.</p><p>Some knowing misuse of PHI can also be a federal crime. Report suspected violations to your privacy officer.</p>",
+          "sources": [
+            {
+              "title": "HHS: Summary of the HIPAA Privacy Rule",
+              "url": "https://www.hhs.gov/hipaa/for-professionals/privacy/laws-regulations/index.html"
+            },
+            {
+              "title": "HHS: Summary of the HIPAA Security Rule",
+              "url": "https://www.hhs.gov/hipaa/for-professionals/security/laws-regulations/index.html"
+            }
+          ],
+          "courses": [
+            "p:hipaa-general-awareness-training"
+          ],
+          "related": [
+            "what-is-a-hipaa-breach",
+            "how-often-is-hipaa-training-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a hipaa violation\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-hipaa-breach",
+          "q": "What is a HIPAA breach?",
+          "answer": "<p>A HIPAA breach is an impermissible use or disclosure of protected health information that compromises its security or privacy. It is presumed to be a breach unless a risk assessment shows a low probability that the information was compromised. Covered entities must notify affected individuals without unreasonable delay and no later than 60 days after discovery.</p><p>They must also notify HHS, and the media when a breach affects more than 500 residents of a state or jurisdiction, under 45 CFR 164.400 to 164.414.</p>",
+          "sources": [
+            {
+              "title": "HHS: Breach Notification Rule",
+              "url": "https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html"
+            },
+            {
+              "title": "45 CFR 164.402",
+              "url": "https://www.ecfr.gov/current/title-45/section-164.402"
+            }
+          ],
+          "courses": [
+            "p:hipaa-general-awareness-training",
+            "l:hipaa-security-rule-training-for-it-and-administrative-staff"
+          ],
+          "related": [
+            "what-is-a-hipaa-violation"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a hipaa breach\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "who-needs-hipaa-training",
+          "q": "Which workers must receive HIPAA training?",
+          "answer": "<p>Covered entities must train all members of their workforce, including employees, volunteers, trainees and contractors under their direct control, on HIPAA privacy policies as necessary for their jobs, under 45 CFR 164.530(b). Business associates must provide security awareness training to their own workforce under the Security Rule.</p><p>Training should match each role; front desk staff, billing staff and IT staff need different detail.</p>",
+          "sources": [
+            {
+              "title": "45 CFR 164.530(b)",
+              "url": "https://www.ecfr.gov/current/title-45/section-164.530"
+            },
+            {
+              "title": "45 CFR 164.308(a)(5)",
+              "url": "https://www.ecfr.gov/current/title-45/section-164.308"
+            }
+          ],
+          "courses": [
+            "p:hipaa-general-awareness-training",
+            "l:hipaa-security-rule-training-for-it-and-administrative-staff"
+          ],
+          "related": [
+            "how-often-is-hipaa-training-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"who needs hipaa training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-often-is-hipaa-training-required",
+          "q": "Does HIPAA require annual training?",
+          "answer": "<p>HIPAA does not set a fixed annual training schedule. The Privacy Rule requires training for new workforce members within a reasonable time after they join and when material policy changes affect their jobs, under 45 CFR 164.530(b). The Security Rule requires an ongoing security awareness and training program, under 164.308(a)(5).</p><p>Many organizations train annually as a best practice and document each session, because training must be documented.</p>",
+          "sources": [
+            {
+              "title": "45 CFR 164.530(b)",
+              "url": "https://www.ecfr.gov/current/title-45/section-164.530"
+            },
+            {
+              "title": "45 CFR 164.308(a)(5)",
+              "url": "https://www.ecfr.gov/current/title-45/section-164.308"
+            }
+          ],
+          "courses": [
+            "p:hipaa-general-awareness-training",
+            "l:hipaa-security-rule-training-for-it-and-administrative-staff"
+          ],
+          "related": [
+            "who-needs-hipaa-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how often is hipaa training required\"",
+          "added": "2026-12-12"
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12-12"
+}
