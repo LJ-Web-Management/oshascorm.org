@@ -1,0 +1,861 @@
+{
+  "slug": "construction-safety",
+  "title": "Construction Safety FAQs",
+  "h1": "Construction Safety: Frequently Asked Questions",
+  "seo_title": "Construction Safety FAQs: Trenches, Silica, EM 385-1-1",
+  "description": "Answers on construction safety: competent persons, trenching and excavation, soil types, silica rules and Table 1, the Focus Four, PPE and EM 385-1-1.",
+  "intro": "<p>For contractors, superintendents and workers on construction sites, including Army Corps of Engineers projects. Answers cite OSHA's construction standards in 29 CFR 1926 and USACE EM 385-1-1. Fall protection and confined spaces have their own FAQ pages.</p>",
+  "collections": [
+    "em385-trainings",
+    "osha-construction-safety-training-series"
+  ],
+  "guides": [],
+  "hub": null,
+  "links": [],
+  "featured": [
+    "what-is-a-competent-person",
+    "at-what-depth-is-a-trench-box-required",
+    "what-is-the-osha-pel-for-respirable-crystalline-silica"
+  ],
+  "sections": [
+    {
+      "heading": "Competent persons and construction standards",
+      "faqs": [
+        {
+          "id": "what-is-a-competent-person",
+          "q": "What is a competent person under OSHA?",
+          "answer": "<p>OSHA defines a competent person as someone who can identify existing and predictable hazards in the surroundings or working conditions that are unsanitary, hazardous or dangerous to employees, and who has authorization to take prompt corrective measures to eliminate them, under 29 CFR 1926.32(f). Both parts are required.</p><p>Knowing the hazards is not enough without authority to stop work and fix them. The employer designates competent persons, and some standards add specific knowledge requirements.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.32(f)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.32"
+            }
+          ],
+          "courses": [
+            "p:osha-competent-person-for-excavation-trenching-and-shoring-training",
+            "p:osha-competent-person-for-silica-training"
+          ],
+          "related": [
+            "which-osha-standards-require-a-competent-person",
+            "how-do-you-become-a-competent-person"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a competent person\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "which-osha-standards-require-a-competent-person",
+          "q": "Which OSHA construction standards require a competent person?",
+          "answer": "<p>Many construction standards require a competent person, including excavations (1926.651), scaffolds (1926.451), fall protection training (1926.503), ladders (1926.1053), silica (1926.1153), confined spaces (1926.1203), cranes (1926.1412) and steel erection. The duties vary, from daily inspections to supervising erection or training workers.</p><p>Check each standard for what the competent person must do on your site, and make sure that person is present when the work happens.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.651(k)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.651"
+            },
+            {
+              "title": "29 CFR 1926.451(f)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.451"
+            },
+            {
+              "title": "29 CFR 1926.1153(g)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.1153"
+            }
+          ],
+          "courses": [
+            "p:osha-competent-person-for-excavation-trenching-and-shoring-training",
+            "p:osha-competent-person-for-silica-training",
+            "l:construction-safety-manager-and-superintendent-certification-training"
+          ],
+          "related": [
+            "what-is-a-competent-person"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha competent person\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-do-you-become-a-competent-person",
+          "q": "How do you become a competent person?",
+          "answer": "<p>Your employer designates you as a competent person once you have the knowledge to identify the hazards of the specific work and the authority to correct them. OSHA does not issue competent person cards. Most employers combine field experience with a competent person course for the topic, such as excavation or scaffolds.</p><p>Being competent for trenching does not make someone competent for scaffolds; the designation is task-specific.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.32(f)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.32"
+            }
+          ],
+          "courses": [
+            "p:osha-competent-person-for-excavation-trenching-and-shoring-training",
+            "p:osha-competent-person-for-silica-training",
+            "p:osha-competent-person-for-fall-protection-training"
+          ],
+          "related": [
+            "what-is-a-competent-person"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how to become a competent person\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-osha-construction-standards",
+          "q": "What are OSHA's construction standards?",
+          "answer": "<p>OSHA's construction standards are in 29 CFR Part 1926, organized into subparts such as Subpart M (fall protection), P (excavations), L (scaffolds), K (electrical), CC (cranes) and AA (confined spaces). They apply to construction, alteration and repair work, including painting and decorating.</p><p>Some general industry standards in Part 1910 also apply to construction where incorporated. Maintenance work usually falls under Part 1910 instead.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.10",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.10"
+            },
+            {
+              "title": "29 CFR 1910.12",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.12"
+            }
+          ],
+          "courses": [
+            "l:construction-safety-manager-and-superintendent-certification-training"
+          ],
+          "related": [
+            "which-osha-standards-require-a-competent-person"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha 29 cfr 1926 construction standards\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Excavation and trenching",
+      "faqs": [
+        {
+          "id": "what-is-the-difference-between-a-trench-and-an-excavation",
+          "q": "How does OSHA define a trench and an excavation?",
+          "answer": "<p>OSHA defines an excavation as any man-made cut, cavity, trench or depression in the earth's surface formed by removing earth. A trench is a narrow excavation below the surface that is deeper than it is wide, with a width at the bottom of no more than 15 feet, under 29 CFR 1926.650(b).</p><p>All trenches are excavations, but not all excavations are trenches. Both are covered by Subpart P, 1926.650 to 1926.652.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.650(b)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.650"
+            }
+          ],
+          "courses": [
+            "p:osha-excavation-trenching-and-shoring-safety-training",
+            "l:osha-excavation-trenching-safety-training"
+          ],
+          "related": [
+            "what-are-osha-excavation-requirements",
+            "at-what-depth-is-a-trench-box-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha defines a trench as\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-osha-excavation-requirements",
+          "q": "What are OSHA's excavation requirements?",
+          "answer": "<p>Key rules: locate utilities before digging, protect workers in excavations 5 feet or deeper with sloping, shoring or shielding, provide a ladder or ramp in trenches 4 feet or deeper within 25 feet of workers, keep spoil at least 2 feet from the edge, test for hazardous atmospheres, and have a competent person inspect daily.</p><p>These requirements are in 29 CFR 1926.651 and 1926.652. Excavations 20 feet or deeper need protective systems designed by a registered professional engineer.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.651",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.651"
+            },
+            {
+              "title": "29 CFR 1926.652",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.652"
+            }
+          ],
+          "courses": [
+            "p:osha-excavation-trenching-and-shoring-safety-training",
+            "p:osha-competent-person-for-excavation-trenching-and-shoring-training"
+          ],
+          "related": [
+            "at-what-depth-is-a-trench-box-required",
+            "what-are-the-main-excavation-hazards"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha excavation requirements\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-the-main-excavation-hazards",
+          "q": "What are the main excavation hazards?",
+          "answer": "<p>The biggest excavation hazard is a cave-in, which can bury and crush workers in seconds. Other hazards include falling loads or equipment, falls into the excavation, hazardous atmospheres, water accumulation, contact with underground utilities, and mobile equipment near the edge. OSHA addresses each in 1926.651 and 1926.652.</p><p>Protective systems, daily competent person inspections, utility locates and safe access and egress are the main controls.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.651",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.651"
+            },
+            {
+              "title": "29 CFR 1926.652",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.652"
+            }
+          ],
+          "courses": [
+            "p:osha-excavation-trenching-and-shoring-safety-training",
+            "l:osha-excavation-trenching-safety-training"
+          ],
+          "related": [
+            "what-are-osha-excavation-requirements"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"which of the following is an excavation hazard?\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "at-what-depth-is-a-trench-box-required",
+          "q": "At what depth is a trench box or other protective system required?",
+          "answer": "<p>OSHA requires a protective system, such as a trench box, shoring or sloping, for excavations 5 feet deep or more, unless the excavation is entirely in stable rock, under 1926.652(a)(1). Below 5 feet, a competent person must examine the ground and find no indication of a potential cave-in.</p><p>Excavations 20 feet deep or more must have protective systems designed by a registered professional engineer or based on tabulated data approved by one.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.652(a) and (b)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.652"
+            }
+          ],
+          "courses": [
+            "p:osha-competent-person-for-excavation-trenching-and-shoring-training",
+            "p:osha-excavation-trenching-and-shoring-safety-training"
+          ],
+          "related": [
+            "what-is-a-trench-box",
+            "what-is-shoring-in-excavation"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"at what depth is a trench box required\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-trench-box",
+          "q": "What is a trench box?",
+          "answer": "<p>A trench box, or trench shield, is a steel or aluminum structure placed in a trench to protect workers from cave-ins. It does not stop the walls from collapsing; it shields workers inside if they do. OSHA calls this shielding, one of the protective system options in 29 CFR 1926.652(c)(3).</p><p>Shields must be used within the manufacturer's tabulated data, workers must stay inside them, and they may not be moved while workers are inside.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.652(c) and (g)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.652"
+            }
+          ],
+          "courses": [
+            "p:osha-competent-person-for-excavation-trenching-and-shoring-training",
+            "p:osha-excavation-trenching-and-shoring-safety-training"
+          ],
+          "related": [
+            "at-what-depth-is-a-trench-box-required",
+            "what-is-shoring-in-excavation"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a trench box\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-shoring-in-excavation",
+          "q": "What is shoring in excavation?",
+          "answer": "<p>Shoring is a support system of uprights, wales and cross braces, often hydraulic or timber, installed against trench walls to hold the soil in place and prevent cave-ins. Unlike a trench box, shoring actively supports the walls. OSHA covers shoring design options in 1926.652(c) and Appendices C and D.</p><p>Shoring must be installed from the top down and removed from the bottom up, and workers must not enter until it is in place.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.652(c) and (e)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.652"
+            }
+          ],
+          "courses": [
+            "p:osha-competent-person-for-excavation-trenching-and-shoring-training"
+          ],
+          "related": [
+            "what-is-a-trench-box",
+            "what-are-osha-soil-types"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is shoring in excavation\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-osha-soil-types",
+          "q": "How does OSHA classify soil, and what counts as Type A?",
+          "answer": "<p>Type A soil is cohesive soil, such as clay, with an unconfined compressive strength of 1.5 tons per square foot or more. It cannot be Type A if it is fissured, subject to vibration, previously disturbed or has seeping water. OSHA's soil classes, in Appendix A to Subpart P, are stable rock, Type A, Type B and Type C.</p><p>The maximum allowable slope for Type A soil in excavations less than 20 feet deep is 3/4 horizontal to 1 vertical, about 53 degrees, under Appendix B.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.652Appendix A and B",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.652"
+            }
+          ],
+          "courses": [
+            "p:osha-competent-person-for-excavation-trenching-and-shoring-training"
+          ],
+          "related": [
+            "what-is-type-c-soil",
+            "what-is-shoring-in-excavation"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is type a soil\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-type-c-soil",
+          "q": "What is Type C soil?",
+          "answer": "<p>Type C soil is the least stable class: cohesive soil with an unconfined compressive strength of 0.5 tons per square foot or less, granular soils such as gravel and sand, submerged soil, or soil with freely seeping water. Under Appendix B to Subpart P, its maximum slope is 1.5 horizontal to 1 vertical, about 34 degrees.</p><p>If a competent person cannot classify the soil, treat it as Type C. Type B falls between, at 0.5 to 1.5 tons per square foot, with a 1 to 1 slope.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.652Appendix A and B",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.652"
+            }
+          ],
+          "courses": [
+            "p:osha-competent-person-for-excavation-trenching-and-shoring-training"
+          ],
+          "related": [
+            "what-are-osha-soil-types"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is type c soil\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-osha-trench-box-requirements",
+          "q": "Who must inspect a trench, and how often?",
+          "answer": "<p>A competent person must inspect excavations, adjacent areas and protective systems such as trench boxes daily before work starts and as needed throughout the shift, and after every rainstorm or other event that increases hazards, under 29 CFR 1926.651(k). If there is a hazard, workers must be removed until it is fixed.</p><p>Inspections cover possible cave-ins, failed protective systems, hazardous atmospheres and water accumulation.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.651(k)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.651"
+            },
+            {
+              "title": "29 CFR 1926.652(g)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.652"
+            }
+          ],
+          "courses": [
+            "p:osha-competent-person-for-excavation-trenching-and-shoring-training"
+          ],
+          "related": [
+            "what-is-a-trench-box",
+            "what-are-osha-excavation-requirements"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha trench box requirements\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-you-have-to-call-811-before-digging",
+          "q": "Do you have to call 811 before digging?",
+          "answer": "<p>Yes. OSHA requires the estimated location of underground utilities, such as sewer, phone, fuel, electric and water lines, to be determined before excavation begins, and utility owners to be contacted, under 1926.651(b). Calling 811 is the national way to request free utility locates a few days before you dig.</p><p>When digging near located utilities, find their exact position by safe and acceptable means, and protect or support them while the excavation is open.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.651(b)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.651"
+            },
+            {
+              "title": "PHMSA: Call 811 before you dig",
+              "url": "https://www.phmsa.dot.gov/safety-awareness/pipeline/call-811-you-dig"
+            }
+          ],
+          "courses": [
+            "p:osha-excavation-trenching-and-shoring-safety-training"
+          ],
+          "related": [
+            "what-are-osha-excavation-requirements"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"call before you dig 811\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Silica",
+      "faqs": [
+        {
+          "id": "what-is-crystalline-silica",
+          "q": "What is crystalline silica at work?",
+          "answer": "<p>Crystalline silica is a common mineral found in sand, stone, concrete, mortar, brick and engineered stone. Cutting, grinding, drilling or crushing these materials creates respirable silica dust, particles small enough to reach deep into the lungs. OSHA regulates it in construction under 29 CFR 1926.1153.</p><p>General industry and maritime have a separate silica standard, 1910.1053. Quartz is the most common form.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.1153",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.1153"
+            },
+            {
+              "title": "OSHA: Silica health effects",
+              "url": "https://www.osha.gov/silica-crystalline/health-effects"
+            }
+          ],
+          "courses": [
+            "p:osha-silica-awareness-training"
+          ],
+          "related": [
+            "is-silica-dust-bad-for-you",
+            "what-is-silicosis"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is crystalline silica\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-silica-dust-bad-for-you",
+          "q": "Is silica dust bad for you?",
+          "answer": "<p>Yes. Breathing respirable crystalline silica can cause silicosis, an incurable lung disease, as well as lung cancer, chronic obstructive pulmonary disease and kidney disease, according to OSHA. The risk comes from inhaling fine dust from cutting or grinding stone and concrete, not from touching sand or eating silica gel.</p><p>Water, vacuum dust collection and respirators reduce exposure. OSHA's rule sets exposure limits and Table 1 controls for common tasks.</p>",
+          "sources": [
+            {
+              "title": "OSHA: Silica health effects",
+              "url": "https://www.osha.gov/silica-crystalline/health-effects"
+            },
+            {
+              "title": "29 CFR 1926.1153",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.1153"
+            }
+          ],
+          "courses": [
+            "p:osha-silica-awareness-training",
+            "p:osha-competent-person-for-silica-training"
+          ],
+          "related": [
+            "what-is-silicosis",
+            "what-is-osha-silica-table-1"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"is silica bad for you\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-silicosis",
+          "q": "What is silicosis?",
+          "answer": "<p>Silicosis is an incurable, progressive lung disease caused by breathing respirable crystalline silica dust. The particles scar lung tissue, making it hard to breathe, and the disease can be disabling or fatal. It usually develops after years of exposure, but very high exposure can cause acute silicosis within months.</p><p>OSHA's silica standard requires medical exams, including chest X-rays and lung function tests, for workers who must wear respirators for silica 30 or more days a year.</p>",
+          "sources": [
+            {
+              "title": "OSHA: Silica health effects",
+              "url": "https://www.osha.gov/silica-crystalline/health-effects"
+            },
+            {
+              "title": "29 CFR 1926.1153",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.1153"
+            }
+          ],
+          "courses": [
+            "p:osha-silica-awareness-training"
+          ],
+          "related": [
+            "is-silica-dust-bad-for-you"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is silicosis\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-osha-pel-for-respirable-crystalline-silica",
+          "q": "What is the permissible exposure limit for respirable crystalline silica?",
+          "answer": "<p>OSHA's permissible exposure limit for respirable crystalline silica is 50 micrograms per cubic meter of air, averaged over an 8-hour shift, under 29 CFR 1926.1153(d) for construction and 1910.1053(c) for general industry. Employers must keep exposures at or below that level.</p><p>Construction employers who fully follow Table 1 for a task do not have to measure exposure for that task.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.1153",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.1153"
+            },
+            {
+              "title": "29 CFR 1910.1053",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1053"
+            }
+          ],
+          "courses": [
+            "p:osha-silica-awareness-training",
+            "p:osha-competent-person-for-silica-training"
+          ],
+          "related": [
+            "what-is-the-osha-action-level-for-silica",
+            "what-is-osha-silica-table-1"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is the permissible exposure limit for respirable crystalline silica\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-osha-action-level-for-silica",
+          "q": "What is the OSHA action level for respirable crystalline silica?",
+          "answer": "<p>The action level is 25 micrograms per cubic meter as an 8-hour time-weighted average, half the permissible exposure limit. If exposure may be at or above the action level, employers that are not using Table 1 must assess exposures and repeat monitoring as the standard requires, under 1926.1153(d)(2).</p><p>In general industry, medical surveillance is triggered when workers are exposed at or above the action level for 30 or more days a year.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.1153",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.1153"
+            },
+            {
+              "title": "29 CFR 1910.1053",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1053"
+            }
+          ],
+          "courses": [
+            "p:osha-competent-person-for-silica-training"
+          ],
+          "related": [
+            "what-is-the-osha-pel-for-respirable-crystalline-silica"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is the osha action level for respirable crystalline silica\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-osha-silica-table-1",
+          "q": "What is OSHA silica Table 1?",
+          "answer": "<p>Table 1 in the construction silica standard lists 18 common tasks, such as cutting with saws, grinding, drilling and jackhammering, with the dust controls and respirator protection required for each. Employers who fully and properly implement the Table 1 controls for a task do not have to measure exposure for it, under 1926.1153(c).</p><p>Controls usually mean water delivery or a vacuum dust collector, plus a respirator for some tasks or durations over 4 hours.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.1153",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.1153"
+            }
+          ],
+          "courses": [
+            "p:osha-competent-person-for-silica-training",
+            "p:osha-silica-awareness-training"
+          ],
+          "related": [
+            "what-is-the-osha-silica-standard-for-construction"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha silica table 1\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-osha-silica-standard-for-construction",
+          "q": "What does OSHA's silica standard for construction require?",
+          "answer": "<p>OSHA's construction silica standard, 1926.1153, requires employers to follow Table 1 or measure exposure and keep it below the limit, provide respirators where needed, have a written exposure control plan, designate a competent person, restrict dry sweeping and compressed air cleaning, offer medical exams for respirator users, train workers and keep records.</p><p>The written plan must describe tasks with silica exposure, the controls used and housekeeping measures, and be reviewed at least yearly.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.1153",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.1153"
+            }
+          ],
+          "courses": [
+            "p:osha-competent-person-for-silica-training",
+            "l:silica-exposure-control-plan-development-training"
+          ],
+          "related": [
+            "what-is-osha-silica-table-1",
+            "who-needs-a-silica-exposure-control-plan"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha silica standard\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "who-needs-a-silica-exposure-control-plan",
+          "q": "Who needs a silica exposure control plan?",
+          "answer": "<p>Every construction employer covered by 1926.1153 must have a written exposure control plan, under paragraph (g). The standard applies to all occupational exposures to respirable crystalline silica, except where exposure will stay below 25 micrograms per cubic meter under any foreseeable conditions.</p><p>The plan must also describe procedures to restrict access to areas of high exposure, and it must be available to employees.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.1153",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.1153"
+            }
+          ],
+          "courses": [
+            "l:silica-exposure-control-plan-development-training",
+            "p:osha-competent-person-for-silica-training"
+          ],
+          "related": [
+            "what-is-the-osha-silica-standard-for-construction"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha silica rule\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Focus Four and site hazards",
+      "faqs": [
+        {
+          "id": "what-are-the-fatal-four-in-construction",
+          "q": "What are the Focus Four (Fatal Four) hazards in construction?",
+          "answer": "<p>OSHA's Focus Four hazards, often called the Fatal Four, are falls, struck-by, caught-in or between, and electrocution. They cause a large share of construction worker deaths, and OSHA's Outreach construction courses must cover each one, including how to recognize and prevent it.</p><p>The OSHA 10-hour construction course must include Focus Four hazard training, and employers should address each hazard in site safety plans.</p>",
+          "sources": [
+            {
+              "title": "OSHA: Construction Focus Four training",
+              "url": "https://www.osha.gov/training/outreach/construction/focus-four"
+            }
+          ],
+          "courses": [
+            "l:osha-focus-four-struck-by-hazards-prevention-for-construction-training",
+            "l:construction-safety-manager-and-superintendent-certification-training"
+          ],
+          "related": [
+            "what-is-a-struck-by-hazard",
+            "what-is-an-assured-equipment-grounding-conductor-program"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what are the fatal four in construction\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-struck-by-hazard",
+          "q": "What is a struck-by hazard?",
+          "answer": "<p>A struck-by hazard is the risk of being hit by a moving object: flying objects such as debris from tools, falling objects such as dropped materials, swinging loads from cranes, or rolling objects such as vehicles and heavy equipment. It is one of OSHA's construction Focus Four hazards.</p><p>Controls include traffic control plans, high-visibility clothing, barricades, toe boards and debris nets, hard hats, and keeping workers out from under suspended loads.</p>",
+          "sources": [
+            {
+              "title": "OSHA: Construction Focus Four training",
+              "url": "https://www.osha.gov/training/outreach/construction/focus-four"
+            },
+            {
+              "title": "29 CFR 1926.651(e)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.651"
+            }
+          ],
+          "courses": [
+            "l:osha-focus-four-struck-by-hazards-prevention-for-construction-training"
+          ],
+          "related": [
+            "what-are-the-fatal-four-in-construction"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is struck by hazard\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-an-assured-equipment-grounding-conductor-program",
+          "q": "What is an assured equipment grounding conductor program?",
+          "answer": "<p>An assured equipment grounding conductor program is OSHA's alternative to GFCIs for protecting construction workers using cord sets and portable tools. It requires a written program, a competent person to run it, visual inspections before each day's use, and periodic continuity and polarity tests with records, under 29 CFR 1926.404(b)(1)(iii).</p><p>Most employers instead use ground-fault circuit interrupters on all 120-volt, single-phase, 15- and 20-amp receptacle outlets that are not part of permanent wiring, under 1926.404(b)(1)(ii).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.404(b)(1)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.404"
+            }
+          ],
+          "courses": [
+            "l:osha-electrical-safety-related-work-practices-training"
+          ],
+          "related": [
+            "what-are-the-fatal-four-in-construction"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"assured equipment grounding conductor program\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-ppe-in-construction",
+          "q": "What PPE is required in construction?",
+          "answer": "<p>Construction PPE commonly includes hard hats, safety glasses or face shields, high-visibility vests, gloves, safety-toe boots, hearing protection, respirators and fall protection gear. OSHA requires employers to provide PPE where hazards exist, at no cost in most cases, under 1926.95, with specific rules in 1926.100 to 1926.107.</p><p>Choose PPE based on the hazards of each task, train workers in its use, and replace damaged equipment.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.95",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.95"
+            },
+            {
+              "title": "29 CFR 1926.100",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.100"
+            }
+          ],
+          "courses": [
+            "l:osha-ppe-personal-protective-equipment-training"
+          ],
+          "related": [
+            "do-hard-hats-expire"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is ppe in construction\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-hard-hats-expire",
+          "q": "Do hard hats expire under OSHA rules?",
+          "answer": "<p>OSHA does not set an expiration date for hard hats. It requires head protection that meets the ANSI Z89.1 consensus standard and is replaced when damaged, under 1926.100. Manufacturers usually give a service life for the shell and suspension, so follow their instructions and inspect hard hats before use.</p><p>Replace any hard hat that has been struck, cracked, dented or exposed to heat or chemicals that could weaken it.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.100",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.100"
+            },
+            {
+              "title": "29 CFR 1910.135",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.135"
+            }
+          ],
+          "courses": [
+            "l:osha-ppe-personal-protective-equipment-training"
+          ],
+          "related": [
+            "what-is-ppe-in-construction"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"hard hat expiration osha\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-osha-drinking-water-requirements-for-construction",
+          "q": "What are OSHA's drinking water requirements for construction?",
+          "answer": "<p>Construction employers must provide an adequate supply of potable drinking water at all places of employment, under 29 CFR 1926.51(a). Portable containers must be tightly closable, have a tap, be clearly marked, and not be used for anything else. Common drinking cups are prohibited.</p><p>If single-use cups are provided, there must be a sanitary container for unused cups and a receptacle for used ones.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.51(a)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.51"
+            }
+          ],
+          "courses": [
+            "l:construction-safety-manager-and-superintendent-certification-training"
+          ],
+          "related": [
+            "what-is-ppe-in-construction"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha drinking water requirements construction\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-signs-does-osha-require-on-construction-sites",
+          "q": "What signs does OSHA require on construction sites?",
+          "answer": "<p>OSHA's construction sign rules in 29 CFR 1926.200 cover danger signs for immediate hazards, caution signs for potential hazards, exit signs, safety instruction signs, directional signs, and traffic signs and devices that meet the Manual on Uniform Traffic Control Devices. Accident prevention tags are covered in 1926.200(h).</p><p>Signs must be visible while hazards exist and removed or covered when they no longer apply.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.200",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.200"
+            }
+          ],
+          "courses": [
+            "l:construction-safety-manager-and-superintendent-certification-training"
+          ],
+          "related": [
+            "what-are-the-fatal-four-in-construction"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha construction signs\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-jha",
+          "q": "What is a JHA?",
+          "answer": "<p>A JHA, or job hazard analysis, is a step-by-step review of a task to identify the hazards at each step and the controls needed to prevent injuries. OSHA's guide to JHAs recommends starting with jobs that have the highest injury rates or potential for severe injury and involving the workers who do the job.</p><p>In Army Corps of Engineers work, a similar document called an activity hazard analysis is required for each definable feature of work under EM 385-1-1.</p>",
+          "sources": [
+            {
+              "title": "OSHA 3071: Job Hazard Analysis",
+              "url": "https://www.osha.gov/sites/default/files/publications/osha3071.pdf"
+            },
+            {
+              "title": "USACE EM 385-1-1 (15 March 2024)",
+              "url": "https://www.publications.usace.army.mil/Portals/76/EM%20385-1-1%20_EFFECTIVE%2015March2024.pdf"
+            }
+          ],
+          "courses": [
+            "p:osha-job-hazard-analysis-training",
+            "l:osha-job-hazard-analysis-for-construction-supervisors"
+          ],
+          "related": [
+            "what-is-an-activity-hazard-analysis"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a jha\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "EM 385-1-1 (Army Corps of Engineers)",
+      "faqs": [
+        {
+          "id": "what-is-em-385-1-1",
+          "q": "What is EM 385-1-1?",
+          "answer": "<p>EM 385-1-1 is the U.S. Army Corps of Engineers Safety and Occupational Health Requirements manual. It sets safety rules that USACE employees and contractors on USACE projects must follow, often stricter than OSHA. The current edition took effect March 15, 2024, and added new requirements for Site Safety and Health Officers.</p><p>Contracts typically incorporate EM 385-1-1 by reference, so contractors must meet both it and OSHA.</p>",
+          "sources": [
+            {
+              "title": "USACE EM 385-1-1 (15 March 2024)",
+              "url": "https://www.publications.usace.army.mil/Portals/76/EM%20385-1-1%20_EFFECTIVE%2015March2024.pdf"
+            },
+            {
+              "title": "USACE: Overview of the updated EM 385-1-1 (2024)",
+              "url": "https://www.spa.usace.army.mil/Portals/16/docs/business/Safety%20Office/USACE_EM_385-1-1_2024_Contractor_Significant_Changes.pdf?ver=irKNw4xhhywhLQ1cV19BLw%3D%3D"
+            }
+          ],
+          "courses": [
+            "p:em-385-1-1-40-hour-training",
+            "p:em-385-1-1-24-hour-training"
+          ],
+          "related": [
+            "who-must-follow-em-385-1-1",
+            "what-is-a-ssho"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is em 385-1-1\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "who-must-follow-em-385-1-1",
+          "q": "Who must follow EM 385-1-1?",
+          "answer": "<p>EM 385-1-1 applies to USACE activities and to contractors and subcontractors working on USACE contracts that include it, as well as other federal projects whose contracts reference it. Supervisors must give their employees all safety and health training required by the manual and by federal, state and local rules.</p><p>Check your contract for the edition and any project-specific requirements.</p>",
+          "sources": [
+            {
+              "title": "USACE EM 385-1-1 (15 March 2024)",
+              "url": "https://www.publications.usace.army.mil/Portals/76/EM%20385-1-1%20_EFFECTIVE%2015March2024.pdf"
+            }
+          ],
+          "courses": [
+            "p:em-385-1-1-16-hour-training-for-workers",
+            "p:em-385-1-1-40-hour-training"
+          ],
+          "related": [
+            "what-is-em-385-1-1"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"usace em 385-1-1\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-ssho",
+          "q": "What is an SSHO?",
+          "answer": "<p>An SSHO, or Site Safety and Health Officer, is the contractor employee responsible for overseeing the prime contractor's safety and health program on a USACE project. The 2024 EM 385-1-1 sets three SSHO levels with different experience, training and duty requirements, and the SSHO must have authority to stop work.</p><p>The SSHO is designated in writing on ENG Form 6282 and submitted with the Accident Prevention Plan.</p>",
+          "sources": [
+            {
+              "title": "USACE EM 385-1-1 (15 March 2024)",
+              "url": "https://www.publications.usace.army.mil/Portals/76/EM%20385-1-1%20_EFFECTIVE%2015March2024.pdf"
+            },
+            {
+              "title": "USACE ENG Form 6282: SSHO designation letter",
+              "url": "https://www.publications.usace.army.mil/Portals/76/Eng_Form_6282_Site%20Safety%20&%20Health%20Officer%20(SSHO)%20Designation%20Letter_2024%20Aug%20-%20FINAL.pdf"
+            },
+            {
+              "title": "USACE: Overview of the updated EM 385-1-1 (2024)",
+              "url": "https://www.spa.usace.army.mil/Portals/16/docs/business/Safety%20Office/USACE_EM_385-1-1_2024_Contractor_Significant_Changes.pdf?ver=irKNw4xhhywhLQ1cV19BLw%3D%3D"
+            }
+          ],
+          "courses": [
+            "p:em-385-1-1-40-hour-training",
+            "p:em-385-1-1-8-hour-refresher-training-for-site-safety-and-health-officers-sshos"
+          ],
+          "related": [
+            "what-training-does-an-ssho-need"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a ssho\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-training-does-an-ssho-need",
+          "q": "What training does an SSHO need under EM 385-1-1?",
+          "answer": "<p>An SSHO needs an OSHA 30-hour general industry or construction course, documented by an instructor-signed card or completion certificate, plus 24 hours of documented safety and health training within the period set for their level, and the required years of safety experience, under EM 385-1-1 and ENG Form 6282.</p><p>Many contractors meet the competency training with a 40-hour or 24-hour EM 385-1-1 course and keep it current with refresher courses. The contracting officer's safety office decides what is accepted.</p>",
+          "sources": [
+            {
+              "title": "USACE EM 385-1-1 (15 March 2024)",
+              "url": "https://www.publications.usace.army.mil/Portals/76/EM%20385-1-1%20_EFFECTIVE%2015March2024.pdf"
+            },
+            {
+              "title": "USACE ENG Form 6282: SSHO designation letter",
+              "url": "https://www.publications.usace.army.mil/Portals/76/Eng_Form_6282_Site%20Safety%20&%20Health%20Officer%20(SSHO)%20Designation%20Letter_2024%20Aug%20-%20FINAL.pdf"
+            },
+            {
+              "title": "USACE: Overview of the updated EM 385-1-1 (2024)",
+              "url": "https://www.spa.usace.army.mil/Portals/16/docs/business/Safety%20Office/USACE_EM_385-1-1_2024_Contractor_Significant_Changes.pdf?ver=irKNw4xhhywhLQ1cV19BLw%3D%3D"
+            }
+          ],
+          "courses": [
+            "p:em-385-1-1-40-hour-training",
+            "p:em-385-1-1-24-hour-training",
+            "p:em-385-1-1-8-hour-refresher-training-for-site-safety-and-health-officers-sshos"
+          ],
+          "related": [
+            "what-is-a-ssho",
+            "is-there-an-em-385-1-1-certification"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"em 385 40 hour training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-there-an-em-385-1-1-certification",
+          "q": "Is there an EM 385-1-1 certification?",
+          "answer": "<p>USACE does not issue an EM 385-1-1 certification or card. Training providers issue certificates for EM 385-1-1 courses, and contractors use them to document the training and competency the manual requires. The government's safety office reviews those records when approving SSHOs and the Accident Prevention Plan.</p><p>Keep certificates, OSHA 30 cards and continuing education records together for submittals.</p>",
+          "sources": [
+            {
+              "title": "USACE EM 385-1-1 (15 March 2024)",
+              "url": "https://www.publications.usace.army.mil/Portals/76/EM%20385-1-1%20_EFFECTIVE%2015March2024.pdf"
+            },
+            {
+              "title": "USACE ENG Form 6282: SSHO designation letter",
+              "url": "https://www.publications.usace.army.mil/Portals/76/Eng_Form_6282_Site%20Safety%20&%20Health%20Officer%20(SSHO)%20Designation%20Letter_2024%20Aug%20-%20FINAL.pdf"
+            }
+          ],
+          "courses": [
+            "p:em-385-1-1-40-hour-training",
+            "p:em-385-1-1-24-hour-training",
+            "p:em-385-1-1-8-hour-refresher-training-for-workers"
+          ],
+          "related": [
+            "what-training-does-an-ssho-need"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"em 385-1-1 certification\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-an-activity-hazard-analysis",
+          "q": "What is an activity hazard analysis?",
+          "answer": "<p>An activity hazard analysis, or AHA, is the EM 385-1-1 document that breaks each definable feature of work into steps, identifies the hazards of each step and lists the controls, equipment and training needed. Contractors prepare AHAs before work begins and review them with workers.</p><p>AHAs must be updated when conditions change and kept at the site. They work like an OSHA job hazard analysis but are required on USACE projects.</p>",
+          "sources": [
+            {
+              "title": "USACE EM 385-1-1 (15 March 2024)",
+              "url": "https://www.publications.usace.army.mil/Portals/76/EM%20385-1-1%20_EFFECTIVE%2015March2024.pdf"
+            }
+          ],
+          "courses": [
+            "p:em-385-1-1-16-hour-training-for-workers",
+            "l:osha-job-hazard-analysis-for-construction-supervisors"
+          ],
+          "related": [
+            "what-is-a-jha",
+            "what-is-em-385-1-1"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is an activity hazard analysis\"",
+          "added": "2026-12-12"
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12-12"
+}
