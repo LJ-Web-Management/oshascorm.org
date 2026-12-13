@@ -2080,7 +2080,87 @@
       "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
       "location": "repository",
       "sha256": "01dfbf8386f0e9e6dccc1b487aa47f430eb995b697a443eb1930910772d105eb"
+    },
+    "209": {
+      "id": 209,
+      "name": "Qualified SWPPP Practitioner (QSP) Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "dbe488ef2f8cd416a820056941ce1e9b96e1be11d4656621fffc0604be1ea907"
+    },
+    "210": {
+      "id": 210,
+      "name": "Qualified SWPPP Preparer Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "c1413d9c7b0e66af390ae4b1f940b9a824eb99387abdab59c382cfaac0a219c5"
+    },
+    "211": {
+      "id": 211,
+      "name": "RCRA Hazardous Waste Generator Refresher Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "1e2d8bbe2ed2b8b7675899624a5a14a82836fdccbaddb6c0fded3323d4a27fc7"
+    },
+    "212": {
+      "id": 212,
+      "name": "RCRA Hazardous Waste Generator Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "f39e692861520e876c321be9291436b309d44127fc9256e1ff1e03764754836b"
+    },
+    "213": {
+      "id": 213,
+      "name": "Shipping Lithium Batteries: Excepted Cells and Batteries (U.S. DOT, ICAO/IATA, IMO/IMDG)",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "465dc3fe9d3d299bb341bac553e1678761511fea0df4c239662c7f80b03d3736"
+    },
+    "214": {
+      "id": 214,
+      "name": "Shipping Lithium Batteries: Fully Regulated and Excepted Cells and Batteries Training (U.S. DOT, ICAO/IATA, IMO/IMDG)",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "fd7c125ac83caf43e7338a8ad2b385f30fd2192b02f2f44bb1e008d3330bf01f"
+    },
+    "215": {
+      "id": 215,
+      "name": "Shipping Lithium Batteries: Fully Regulated Cells and Batteries (U.S. DOT, ICAO/IATA, IMO/IMDG)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "fe96903092763770a9005f80c1d4f96847bef846c3a41c1a05f5924ce603a853"
+    },
+    "216": {
+      "id": 216,
+      "name": "AI Bias, Fairness & Ethics Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "d6ed2f625e6f7c5ab0622f5f99733724fbe2cbf80aea24944b2470ca8233df0c"
+    },
+    "217": {
+      "id": 217,
+      "name": "AI Fundamentals for the Workplace",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "f9044f85f2c4bd7bb5de08f7de922947592178d6886cd36a3b1f9cdad06ee6d2"
+    },
+    "218": {
+      "id": 218,
+      "name": "AI Governance & Risk Management for Compliance Teams",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "96ff815684c900f8f03f7886cf56f99f00e2b9eadfb985fc0622dbeef820e3d8"
     }
   },
-  "reviewed": 260
+  "reviewed": 270
 }
