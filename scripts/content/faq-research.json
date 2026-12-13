@@ -5312,5 +5312,36 @@
       "keyword-research.json"
     ],
     "checked": "2026-12-12"
+  },
+  "where-can-i-buy-off-the-shelf-scorm-courses": {
+    "seed": "buy scorm courses",
+    "found_in": [
+      "google-autocomplete",
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "are-there-free-scorm-courses": {
+    "seed": "free scorm courses",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-are-scorm-courses-licensed": {
+    "seed": "scorm license",
+    "found_in": [
+      "google-autocomplete",
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "can-a-scorm-course-be-translated": {
+    "seed": "translate scorm files",
+    "found_in": [
+      "google-autocomplete",
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
   }
 }
