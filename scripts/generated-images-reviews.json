@@ -2240,7 +2240,87 @@
       "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
       "location": "repository",
       "sha256": "4bb185912757f61e466c585b603e3cbd7771eeb3a8fdcce7026d34a2bc5365ea"
+    },
+    "229": {
+      "id": 229,
+      "name": "Grain Bin Entry and Engulfment Prevention Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "f2fd9808ec5fa164947c62327805c6eaa9dafc09d514b05fd60870c16561e215"
+    },
+    "230": {
+      "id": 230,
+      "name": "Grain Handling Facility Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "0309869f74ba1a566760403e305a9837311309402892069e59d1c410e2a2dd16"
+    },
+    "231": {
+      "id": 231,
+      "name": "Greenhouse and Nursery Worker Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "be011d46cb6f1b58aa8f09fbd186e21328e1af35e9a2b9cc195cb7213447d794"
+    },
+    "232": {
+      "id": 232,
+      "name": "Livestock Handling Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "1b12c90ad589d45419984844f255be9de262f7bde33eb2db80be9dbb9f44ba1e"
+    },
+    "233": {
+      "id": 233,
+      "name": "Logging Operations Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "78516904671fd514dab90377a8d6a6d270233e31020ca0c2bc4f99a666c1234c"
+    },
+    "234": {
+      "id": 234,
+      "name": "OSHA Agricultural Field Sanitation Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "bf3429d1cdfb431ed47242d7ca785ed4e33f37b91240aadcdee26003adb961b2"
+    },
+    "235": {
+      "id": 235,
+      "name": "Rollover Protective Structures (ROPS) and Tractor Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "182b58efb945572f268d416e88d8f30a29b00027f664faa765fe7876cb2a8e1a"
+    },
+    "236": {
+      "id": 236,
+      "name": "Slow-Moving Vehicle and Farm Equipment Road Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "40debd855966167c23ba2475529360b1a6d49bfd73e9a24561992ea0c218a233"
+    },
+    "237": {
+      "id": 237,
+      "name": "Ammonia Refrigeration Basics and Safety Awareness Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "2c5d97ddcb2265c94136845f9819c248873e11d8d891f59a246b1f5e9a5a6408"
+    },
+    "238": {
+      "id": 238,
+      "name": "Design and Operation of Ammonia Evaporators, Condensers, and Controls Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "d4a7d9f87598951d807c60223a523deb9bd5d7b74cb18047a114f0447b8b9522"
     }
   },
-  "reviewed": 280
+  "reviewed": 290
 }
