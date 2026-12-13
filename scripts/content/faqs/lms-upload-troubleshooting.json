@@ -88,6 +88,235 @@
           ],
           "evidence": "migrated from the previous oshascorm.org /pages/faq",
           "added": "2026-12-12"
+        },
+        {
+          "id": "how-to-upload-scorm-to-moodle",
+          "q": "How do I add a SCORM package activity in Moodle?",
+          "answer": "<p>In Moodle, turn editing on in the course, choose Add an activity or resource, then SCORM package, and upload the published ZIP in the Package section without extracting it. Then review the Appearance, Grade, Attempts management and Activity completion settings before showing the activity to learners.</p><p>Moodle's standard SCORM activity supports SCORM 1.2, so order or publish SCORM 1.2 packages for Moodle rather than assuming a SCORM 2004 export will track correctly.</p>",
+          "sources": [
+            {
+              "title": "How to upload a SCORM package to Moodle",
+              "url": "/blogs/resources/how-to-upload-scorm-to-moodle"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-do-i-integrate-a-scorm-package-with-my-lms",
+            "how-to-upload-scorm-to-canvas"
+          ],
+          "evidence": "google-autocomplete; keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-to-upload-scorm-to-canvas",
+          "q": "Where is the SCORM import option in Canvas?",
+          "answer": "<p>Canvas imports SCORM through its SCORM integration, which an administrator must enable at the account level. Open SCORM in Course Navigation, upload the ZIP and choose whether it becomes a graded assignment or a page. Uploading the ZIP to Files alone does not create a tracked SCORM item.</p><p>If you cannot see SCORM in the course navigation, ask your Canvas administrator to enable the integration.</p>",
+          "sources": [
+            {
+              "title": "How to upload a SCORM package to Canvas",
+              "url": "/blogs/resources/how-to-upload-scorm-to-canvas"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-to-upload-scorm-to-moodle",
+            "how-to-upload-scorm-to-brightspace"
+          ],
+          "evidence": "google-autocomplete; keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-to-upload-scorm-to-talentlms",
+          "q": "How do I add a SCORM unit to a TalentLMS course?",
+          "answer": "<p>In TalentLMS, open the course, choose Add, then Learning Activities, select SCORM | xAPI | cmi5 and upload the original published ZIP. Wait for the import to finish, then review the unit title and completion settings. TalentLMS supports SCORM 1.2, so publish or order packages in that format.</p><p>Test the unit with a learner account to confirm completion and score appear in the course report.</p>",
+          "sources": [
+            {
+              "title": "How to upload a SCORM package to TalentLMS",
+              "url": "/blogs/resources/how-to-upload-scorm-to-talentlms"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-to-upload-scorm-to-docebo",
+            "how-do-i-integrate-a-scorm-package-with-my-lms"
+          ],
+          "evidence": "google-autocomplete; keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-to-upload-scorm-to-docebo",
+          "q": "How is a SCORM ZIP added as training material in Docebo?",
+          "answer": "<p>In Docebo, add the published SCORM ZIP as training material in an e-learning course, or through the central repository if your team shares materials across courses. Confirm the supported SCORM version with your administrator, upload to a restricted test course first, and check player and completion behavior.</p><p>A Docebo course can require several training materials, so completing one package may not complete the whole course.</p>",
+          "sources": [
+            {
+              "title": "How to upload a SCORM package to Docebo",
+              "url": "/blogs/resources/how-to-upload-scorm-to-docebo"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-to-upload-scorm-to-absorb",
+            "how-to-upload-scorm-to-talentlms"
+          ],
+          "evidence": "keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-to-upload-scorm-to-absorb",
+          "q": "How do I import SCORM as a lesson in Absorb LMS?",
+          "answer": "<p>In Absorb LMS, import the SCORM ZIP as a third-party lesson inside an Online Course. The ZIP holds the learning content, while the Online Course controls enrollment, availability and other settings, so test both layers with a draft course or test group before assigning it to workers.</p><p>Ask your supplier for the SCORM version, release number, passing score and completion trigger before import.</p>",
+          "sources": [
+            {
+              "title": "How to upload a SCORM package to Absorb LMS",
+              "url": "/blogs/resources/how-to-upload-scorm-to-absorb"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-to-upload-scorm-to-docebo"
+          ],
+          "evidence": "keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-to-upload-scorm-to-blackboard",
+          "q": "How do I create a SCORM item in Blackboard Ultra or Original?",
+          "answer": "<p>In Blackboard Ultra, use the plus menu in Course Content and choose the option to create a SCORM package, then upload the ZIP; Original courses have an equivalent content tool. Review grading and player settings, and test with a hidden item before releasing it to students.</p><p>Confirm whether your course uses Ultra or Original first, because the menus differ by course view and institution settings.</p>",
+          "sources": [
+            {
+              "title": "How to upload a SCORM package to Blackboard",
+              "url": "/blogs/resources/how-to-upload-scorm-to-blackboard"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-to-upload-scorm-to-brightspace"
+          ],
+          "evidence": "keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-to-upload-scorm-to-brightspace",
+          "q": "How do I add a SCORM object to Brightspace content?",
+          "answer": "<p>In Brightspace, open Content, select the module, choose Upload/Create and then New SCORM Object/xAPI Object, upload the ZIP and add the imported object to the course. Then set grading and version-linking options carefully, because a package can be reused across courses.</p><p>An update to a shared SCORM object may affect every course that uses it, so check where it is linked before replacing it.</p>",
+          "sources": [
+            {
+              "title": "How to upload a SCORM package to Brightspace",
+              "url": "/blogs/resources/how-to-upload-scorm-to-brightspace"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-to-upload-scorm-to-canvas",
+            "how-to-upload-scorm-to-blackboard"
+          ],
+          "evidence": "keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-to-upload-scorm-to-learnupon",
+          "q": "Where do I upload SCORM files in a LearnUpon course?",
+          "answer": "<p>In LearnUpon, open the course's Content tab, choose Add SCORM or Tin Can, then Upload File, select the published ZIP and save once processing finishes. Keep your original ZIP separately, because LearnUpon notes an imported file cannot simply be downloaded again for editing or use elsewhere.</p><p>Test with a course limited to testers and compare the results with your expected pass mark and completion rule.</p>",
+          "sources": [
+            {
+              "title": "How to upload a SCORM package to LearnUpon",
+              "url": "/blogs/resources/how-to-upload-scorm-to-learnupon"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-to-upload-scorm-to-docebo"
+          ],
+          "evidence": "keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-you-host-scorm-on-sharepoint",
+          "q": "Can you host SCORM packages on SharePoint?",
+          "answer": "<p>You can store a SCORM ZIP in a SharePoint document library, but SharePoint is not a SCORM player. Tracked learning needs a launch session, a run-time API and a system that saves each learner's results. Extracting the ZIP and linking to its launch page will not record completions.</p><p>To deliver tracked courses through Microsoft 365, use an LMS or SCORM player integration that supports it.</p>",
+          "sources": [
+            {
+              "title": "Can you host SCORM packages on SharePoint?",
+              "url": "/blogs/resources/host-scorm-on-sharepoint"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "can-you-use-scorm-courses-in-wordpress",
+            "what-is-a-scorm-player"
+          ],
+          "evidence": "google-autocomplete; keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-you-use-scorm-courses-in-wordpress",
+          "q": "Can you use SCORM courses in WordPress?",
+          "answer": "<p>Yes, with an LMS plugin or SCORM player that explicitly supports SCORM. Uploading the ZIP to the Media Library or embedding extracted HTML does not create per-learner progress or assessment records. Check that the LMS plugin, SCORM add-on, WordPress version and hosting all work together for your SCORM version.</p><p>Test completion and score reporting with a learner account before launching.</p>",
+          "sources": [
+            {
+              "title": "How to use SCORM courses in WordPress",
+              "url": "/blogs/resources/use-scorm-in-wordpress"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "can-you-host-scorm-on-sharepoint"
+          ],
+          "evidence": "google-autocomplete; keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-to-move-scorm-courses-to-a-new-lms",
+          "q": "How do you move SCORM courses to a new LMS?",
+          "answer": "<p>Moving a SCORM ZIP to a new LMS does not move learner records or unfinished attempts. Treat content and records as separate tasks: collect the original ZIPs and confirm your license covers the new LMS, upload and test each package, then export completion history from the old system and import or archive it as the new LMS allows.</p><p>Schedule the cutover so learners finish open attempts first, and keep old records available for audits.</p>",
+          "sources": [
+            {
+              "title": "How to move SCORM courses to a new LMS",
+              "url": "/blogs/resources/migrate-scorm-between-lms"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "can-i-deploy-the-scorm-content-on-multiple-lmss-or-only-one",
+            "how-to-update-a-scorm-package-without-losing-progress"
+          ],
+          "evidence": "keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-to-reduce-scorm-file-size",
+          "q": "How do you reduce SCORM file size?",
+          "answer": "<p>Reduce SCORM file size by optimizing video, audio and large images in the authoring source and republishing, which usually saves far more than recompressing the ZIP. First ask your LMS administrator about the upload limit, extracted-package limit and any per-file restrictions, since a ZIP can upload but fail during extraction.</p><p>Keep the original source and an approved release copy before making changes.</p>",
+          "sources": [
+            {
+              "title": "How to reduce SCORM file size before LMS upload",
+              "url": "/blogs/resources/reduce-scorm-file-size"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "is-there-a-file-size-limit-for-scorm-packages-when-uploading-to-an-lms"
+          ],
+          "evidence": "google-autocomplete; keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-to-test-a-scorm-package-before-rollout",
+          "q": "How do you test a SCORM package before rollout?",
+          "answer": "<p>Test both the learner experience and the LMS record: launch the course, complete it, fail and pass the assessment, exit midway and resume, and check what the LMS stores for completion, score and time each time. Record the package version, SCORM version, browser and device for every test.</p><p>Use SCORM Cloud as a comparison when results in your LMS look wrong.</p>",
+          "sources": [
+            {
+              "title": "SCORM package testing checklist",
+              "url": "/blogs/resources/test-scorm-package-checklist"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "can-i-test-a-sample-scorm-package-on-my-lms-before-purchasing",
+            "what-is-scorm-cloud"
+          ],
+          "evidence": "keyword-research.json",
+          "added": "2026-12-12"
         }
       ]
     },
@@ -148,6 +377,112 @@
           ],
           "evidence": "migrated from the previous oshascorm.org /pages/faq",
           "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-difference-between-completed-and-passed-in-scorm",
+          "q": "What is the difference between completed and passed in SCORM?",
+          "answer": "<p>Completed means the learner finished the required activity; passed means they met the success criterion, such as a passing quiz score. SCORM 1.2 reports both in one lesson_status field, while SCORM 2004 separates completion_status from success_status. Your LMS rule decides which one counts for the assignment.</p><p>Make sure the course's reporting setting matches the LMS completion rule to avoid courses stuck in progress.</p>",
+          "sources": [
+            {
+              "title": "SCORM completed vs passed",
+              "url": "/blogs/resources/scorm-completed-vs-passed"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "why-is-my-scorm-course-not-completing",
+            "what-quiz-results-can-scorm-report"
+          ],
+          "evidence": "keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-quiz-results-can-scorm-report",
+          "q": "What quiz results can SCORM report to an LMS?",
+          "answer": "<p>SCORM can report an overall score and pass or fail status and, if the course sends them, question-level interaction data such as question IDs, learner responses, correct answers and timing. What you can see depends on both the authoring tool's output and your LMS's reports.</p><p>Decide what evidence you need before buying, and avoid collecting more employee detail than necessary.</p>",
+          "sources": [
+            {
+              "title": "What quiz results can SCORM report to an LMS?",
+              "url": "/blogs/resources/scorm-quiz-reporting"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "why-is-my-scorm-score-not-reporting",
+            "how-can-i-track-detailed-learner-analytics-with-scorm-reporting"
+          ],
+          "evidence": "keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-does-scorm-track-time-spent",
+          "q": "How does SCORM track time spent in a course?",
+          "answer": "<p>SCORM courses report session time for each launch, and the LMS adds sessions together into total time. The figure depends on how the course measures time and how the LMS records it, and an open browser window is not proof of active attention. Field names and formats differ between SCORM 1.2 and 2004.</p><p>If you need minimum seat time, use course design, such as timed slides, rather than relying only on reported time.</p>",
+          "sources": [
+            {
+              "title": "How SCORM tracks time spent in a course",
+              "url": "/blogs/resources/scorm-time-tracking"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-quiz-results-can-scorm-report"
+          ],
+          "evidence": "keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-do-scorm-attempts-and-retakes-work",
+          "q": "How do SCORM attempts and retakes work?",
+          "answer": "<p>Resume continues an unfinished attempt with saved data, a retry lets the learner answer the quiz again within the same attempt, and a retake starts a new LMS attempt that can reset the saved data. The course controls quiz retries; the LMS controls new attempts.</p><p>Set the LMS attempt policy deliberately so learners do not lose progress by accidentally starting a new attempt.</p>",
+          "sources": [
+            {
+              "title": "How SCORM attempts, retries and retakes work",
+              "url": "/blogs/resources/scorm-attempts-and-retakes"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "why-is-my-scorm-course-not-saving-progress",
+            "how-to-set-up-scorm-expiration-and-recertification"
+          ],
+          "evidence": "keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-to-set-up-scorm-expiration-and-recertification",
+          "q": "How do you set up SCORM course expiration and recertification?",
+          "answer": "<p>SCORM has no built-in expiration switch. Recertification is set up in your LMS with recurring assignments, due dates and certificate renewal periods, based on your training policy or the regulation, such as annual refreshers. Access expiry, by contrast, comes from your content license.</p><p>Keep the old completion records when assigning the new cycle so you have a history for audits.</p>",
+          "sources": [
+            {
+              "title": "SCORM course expiration and recertification",
+              "url": "/blogs/resources/scorm-expiration-recertification"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-do-scorm-attempts-and-retakes-work"
+          ],
+          "evidence": "keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-to-update-a-scorm-package-without-losing-progress",
+          "q": "How do you update a SCORM package without losing learner progress?",
+          "answer": "<p>Nothing guarantees that a replacement package keeps unfinished progress. The LMS must keep the existing registration, and the new course must understand the data saved by the old one. Small text fixes usually work; new lessons, rewritten quizzes or changed identifiers may reset saved state. Test the update with in-progress test learners first.</p><p>Use your LMS's replace or version option rather than deleting and re-adding the course, which can remove records.</p>",
+          "sources": [
+            {
+              "title": "How to update a SCORM package without losing learner progress",
+              "url": "/blogs/resources/update-scorm-without-losing-progress"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-does-scorm-handle-version-control-when-updating-course-content",
+            "how-to-move-scorm-courses-to-a-new-lms"
+          ],
+          "evidence": "keyword-research.json",
+          "added": "2026-12-12"
         }
       ]
     },
@@ -190,6 +525,207 @@
             "do-you-provide-support-for-installing-the-scorm-package-in-our-lms"
           ],
           "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Troubleshooting",
+      "faqs": [
+        {
+          "id": "why-is-my-scorm-course-not-completing",
+          "q": "Why is my SCORM course not completing in the LMS?",
+          "answer": "<p>A SCORM course stays in progress when it never sends a completion result, sends a status that does not match the LMS rule, or another required activity is unfinished. Find out exactly what triggers completion, such as viewing all slides or passing the quiz, and reproduce that path with a test learner.</p><p>Compare the course's reported status with the LMS completion setting; a course that reports passed may not satisfy a rule that expects completed.</p>",
+          "sources": [
+            {
+              "title": "SCORM course not completing in the LMS",
+              "url": "/blogs/resources/scorm-course-not-completing"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-is-the-difference-between-completed-and-passed-in-scorm",
+            "why-is-my-scorm-course-not-saving-progress"
+          ],
+          "evidence": "google-autocomplete; keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "why-is-my-scorm-course-not-saving-progress",
+          "q": "Why is my SCORM course not saving progress?",
+          "answer": "<p>Lost progress usually comes from the learner starting a new attempt instead of resuming, the course not saving its bookmark or suspend data, or the session ending before data was saved. Reproduce it with a test account: stop at a checkpoint, exit with the course's own exit button, relaunch and see where it opens.</p><p>Check the LMS attempt settings and whether the course's saved data exceeds the version's suspend data limit.</p>",
+          "sources": [
+            {
+              "title": "Why a SCORM course is not saving progress",
+              "url": "/blogs/resources/scorm-course-not-saving-progress"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-is-the-scorm-suspend-data-limit",
+            "why-is-my-scorm-course-not-completing"
+          ],
+          "evidence": "keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "why-is-my-scorm-score-not-reporting",
+          "q": "Why is my SCORM score not reporting to the LMS?",
+          "answer": "<p>If the course shows a score but the LMS does not, the package may be tracking the wrong quiz or results slide, not sending the score at all, or the LMS may be set to ignore scores. Confirm which assessment the published course tracks, then test with a known number of correct answers and compare.</p><p>Republishing with the correct results object selected fixes many cases.</p>",
+          "sources": [
+            {
+              "title": "SCORM score not reporting to the LMS",
+              "url": "/blogs/resources/scorm-score-not-reporting"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-quiz-results-can-scorm-report",
+            "why-is-my-scorm-course-not-completing"
+          ],
+          "evidence": "keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-to-fix-scorm-api-not-found",
+          "q": "How do you fix a SCORM API not found error?",
+          "answer": "<p>SCORM API not found means the course could not find the JavaScript interface its LMS player should provide, so tracking cannot start. Make sure the course was imported as SCORM content and launched from an enrolled learner's course page, not opened from an extracted HTML file or a direct file link.</p><p>If it still appears, check browser pop-up and cross-domain settings and compare the package in SCORM Cloud.</p>",
+          "sources": [
+            {
+              "title": "How to fix SCORM API not found errors",
+              "url": "/blogs/resources/scorm-api-not-found"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-to-fix-an-invalid-scorm-file-error",
+            "why-is-my-scorm-course-showing-a-blank-screen"
+          ],
+          "evidence": "google-autocomplete; keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-to-fix-an-invalid-scorm-file-error",
+          "q": "How do you fix an invalid SCORM file or missing manifest error?",
+          "answer": "<p>An invalid SCORM file or manifest not found error usually means imsmanifest.xml is not at the top level of the ZIP. Open a copy of the ZIP: if everything sits inside an extra outer folder, or it is a web or HTML export instead of a SCORM export, republish as SCORM or rezip so the manifest is at the root.</p><p>Also confirm you uploaded the original ZIP, not one your computer extracted and rezipped incorrectly.</p>",
+          "sources": [
+            {
+              "title": "Fix invalid SCORM file and missing manifest errors",
+              "url": "/blogs/resources/scorm-invalid-file-manifest-error"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-to-fix-scorm-api-not-found",
+            "what-is-a-scorm-file"
+          ],
+          "evidence": "keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "why-is-my-scorm-course-showing-a-blank-screen",
+          "q": "Why is my SCORM course showing a blank screen?",
+          "answer": "<p>A blank screen means the player, the launch page or the course scripts did not load. Note whether you see an empty LMS frame, an empty new tab or a stuck loading icon, then check pop-up blockers, browser console errors, network or firewall blocks on course files, and whether the same package works in SCORM Cloud.</p><p>Record the browser, device and course version so the LMS or course supplier can reproduce it.</p>",
+          "sources": [
+            {
+              "title": "SCORM not loading or showing a blank screen",
+              "url": "/blogs/resources/scorm-not-loading-blank-screen"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-to-fix-a-blocked-scorm-pop-up",
+            "how-to-fix-scorm-api-not-found"
+          ],
+          "evidence": "google-autocomplete; keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-to-fix-a-blocked-scorm-pop-up",
+          "q": "How do you fix a blocked SCORM pop-up?",
+          "answer": "<p>If clicking Launch seems to do nothing, the browser may have blocked the course window. Look for a blocked pop-up icon in the address bar and allow pop-ups for the LMS site only, then launch again. Administrators can also set the course to open in the same window if the LMS allows it.</p><p>Avoid turning off pop-up blocking for all sites.</p>",
+          "sources": [
+            {
+              "title": "SCORM pop-up blocked: how to restore course launch",
+              "url": "/blogs/resources/scorm-pop-up-blocked"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "why-is-my-scorm-course-showing-a-blank-screen"
+          ],
+          "evidence": "keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "why-is-my-scorm-video-not-playing",
+          "q": "Why is the video in my SCORM course not playing?",
+          "answer": "<p>Treat video problems separately from SCORM tracking: the course can save status while a video request fails, the encoding is unsupported, or the browser waits for a click before playing sound. Note whether the area is blank, buffers or stops at the same point, and test other browsers and networks.</p><p>Firewall rules that block media hosts and very large video files are common causes.</p>",
+          "sources": [
+            {
+              "title": "SCORM video not playing: a troubleshooting checklist",
+              "url": "/blogs/resources/scorm-video-not-playing"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-to-reduce-scorm-file-size",
+            "why-is-scorm-not-working-on-mobile"
+          ],
+          "evidence": "google-autocomplete; keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "why-is-scorm-not-working-on-mobile",
+          "q": "Why is SCORM not working on mobile?",
+          "answer": "<p>SCORM support does not guarantee a course works on a phone. Mobile delivery depends on the LMS player or app, the course layout and interactions, browser behavior and how the learner signs in. Test the whole path on the devices workers use, through the normal LMS enrollment, in both the mobile browser and the LMS app if there is one.</p><p>Courses built with responsive authoring tools usually work better on small screens.</p>",
+          "sources": [
+            {
+              "title": "SCORM not working on mobile: what to test",
+              "url": "/blogs/resources/scorm-mobile-not-working"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "can-scorm-content-be-accessed-on-mobile-devices-and-tablets",
+            "why-is-my-scorm-video-not-playing"
+          ],
+          "evidence": "google-autocomplete; keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-scorm-suspend-data-limit",
+          "q": "What is the SCORM suspend data limit?",
+          "answer": "<p>Suspend data is where a course saves state for resuming. The minimum sizes LMSs must support are 4,096 characters in SCORM 1.2, 4,000 in SCORM 2004 2nd Edition and 64,000 in SCORM 2004 3rd and 4th Editions. Long courses that exceed the limit may resume at an earlier point or restart.</p><p>Some LMSs allow more, but do not rely on it; publishing in SCORM 2004 3rd or 4th Edition or splitting a long course can help.</p>",
+          "sources": [
+            {
+              "title": "SCORM suspend data limits and resume problems",
+              "url": "/blogs/resources/scorm-suspend-data-limit"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "why-is-my-scorm-course-not-saving-progress"
+          ],
+          "evidence": "google-autocomplete; keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-to-read-a-scorm-debug-log",
+          "q": "How do you read a SCORM debug log?",
+          "answer": "<p>Read a SCORM debug log as a timeline: start at initialization, then follow each value the course reads and writes, the result codes returned, and how the session ends. Searching only for the final status can miss an earlier error that stopped tracking. Capture a focused test with one symptom and a test learner.</p><p>SCORM Cloud and many LMSs provide debug logs you can share with the course supplier.</p>",
+          "sources": [
+            {
+              "title": "How to read a SCORM debug log",
+              "url": "/blogs/resources/scorm-debug-log-guide"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-to-fix-scorm-api-not-found",
+            "what-is-scorm-cloud"
+          ],
+          "evidence": "keyword-research.json",
           "added": "2026-12-12"
         }
       ]
