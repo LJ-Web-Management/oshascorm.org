@@ -3120,7 +3120,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "3ce28a17108b44f3fcaaf84045bc9b90d1f418e3c892f2f7575f56e8e842e296"
+    },
+    "348": {
+      "id": 348,
+      "name": "Demolition Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "cc6391f3db5f09ec162713b8fe3e05c979287138e8138926e32d99040eef875a"
+    },
+    "349": {
+      "id": 349,
+      "name": "Electric Power Transmission and Distribution Line Construction Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "811a2af35a494afe42a944405790b18bc55adda9bc2d70f35510ed0a6c635c08"
+    },
+    "353": {
+      "id": 353,
+      "name": "Rollover Protective Structures and Overhead Protection for Construction Equipment Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "b8a1bfd1dba6e92d9b8fdd4743d0637f28e7b015994dffbfa57bf6f86e8f08a3"
+    },
+    "354": {
+      "id": 354,
+      "name": "Signs, Signals, and Barricades Training for Construction",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "8b2f923136a646f40dc14c44cbaa740a891c8ec98cdeb59f11b96012366a0dbf"
+    },
+    "355": {
+      "id": 355,
+      "name": "Stairways in Construction Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "f8e030d1d4df980a884ddb2a8b5c200bf298bb02e0037eadf26f494f95de9dc0"
+    },
+    "356": {
+      "id": 356,
+      "name": "Temporary Power Safety for Construction Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "10697a8b3739f42c962f46c90a2cee30a6e427870d50a1b89f97d47501ec6b6f"
+    },
+    "357": {
+      "id": 357,
+      "name": "Underground Construction, Caissons, Cofferdams, and Compressed Air Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "f1c7b4a67c5c002358df93ea18cab5b58f45537d8c7b3d26e13fd9f931df9eda"
+    },
+    "358": {
+      "id": 358,
+      "name": "Emergency Action Plan Micro-Module: Accounting for Personnel After Evacuation",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "886a941b2f51e3cfdfbad758cc44c5da89273b6707ab99690f9221f4a5a34a02"
+    },
+    "359": {
+      "id": 359,
+      "name": "Emergency Action Plan Micro-Module: Shelter-in-Place Procedures",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "a8ec207d6c46fc48dddeccbf4469b9808c961a32052a2f29c6bc079452fcb6e5"
+    },
+    "360": {
+      "id": 360,
+      "name": "Hazard Communication (HazCom) with the Globally Harmonized System (GHS) for Automotive Repair",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "ea7793edef243d22f6a8eac916a4edb51daf7fba9a74b58c6d2b44c59c068ccc"
     }
   },
-  "reviewed": 390
+  "reviewed": 400
 }
