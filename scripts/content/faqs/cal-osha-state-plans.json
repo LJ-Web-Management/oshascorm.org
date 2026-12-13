@@ -1,0 +1,887 @@
+{
+  "slug": "cal-osha-state-plans",
+  "title": "Cal/OSHA and State Plan FAQs",
+  "h1": "Cal/OSHA and State Plan Requirements: Frequently Asked Questions",
+  "seo_title": "Cal/OSHA FAQs: IIPP, Heat Illness, SB 553, State Plans",
+  "description": "Answers on Cal/OSHA and OSHA State Plans: IIPP, outdoor and indoor heat illness rules, SB 553 workplace violence plans, logs, training and complaints.",
+  "intro": "<p>For employers and safety staff in California and other State Plan states. Answers cite California's Title 8 regulations and Labor Code requirements as Cal/OSHA explains them, plus federal OSHA's State Plan information. Other State Plans have their own rules.</p>",
+  "collections": [],
+  "guides": [],
+  "hub": null,
+  "links": [],
+  "featured": [
+    "what-is-an-iipp",
+    "what-is-sb-553",
+    "what-does-cal-osha-heat-illness-rule-require"
+  ],
+  "sections": [
+    {
+      "heading": "Cal/OSHA and State Plans",
+      "faqs": [
+        {
+          "id": "what-is-cal-osha",
+          "q": "What is Cal/OSHA?",
+          "answer": "<p>Cal/OSHA is California's workplace safety and health program, run by the Division of Occupational Safety and Health within the state Department of Industrial Relations. It is a federally approved State Plan that covers most private and public employers in California and enforces the safety standards in Title 8 of the California Code of Regulations.</p><p>Cal/OSHA standards must be at least as effective as federal OSHA's, and several, such as the IIPP, heat illness and workplace violence rules, go further.</p>",
+          "sources": [
+            {
+              "title": "OSHA: State Plans",
+              "url": "https://www.osha.gov/stateplans"
+            },
+            {
+              "title": "The Guide to Cal/OSHA",
+              "url": "https://www.dir.ca.gov/dosh/dosh_publications/osha_userguide.pdf"
+            }
+          ],
+          "courses": [
+            "l:cal-osha-general-industry-safety-training",
+            "l:cal-osha-injury-and-illness-prevention-program-iipp-training"
+          ],
+          "related": [
+            "what-is-dosh",
+            "which-states-have-osha-state-plans"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is cal osha\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-dosh",
+          "q": "What does DOSH mean in California workplace safety?",
+          "answer": "<p>DOSH is the California Division of Occupational Safety and Health, the agency within the Department of Industrial Relations that runs the Cal/OSHA program. It enforces Title 8 safety standards through inspections, investigates complaints and accidents, and offers free consultation services to employers.</p><p>Standards themselves are adopted by a separate body, the Occupational Safety and Health Standards Board. Washington State also uses the name DOSH for its program.</p>",
+          "sources": [
+            {
+              "title": "The Guide to Cal/OSHA",
+              "url": "https://www.dir.ca.gov/dosh/dosh_publications/osha_userguide.pdf"
+            }
+          ],
+          "courses": [
+            "l:cal-osha-general-industry-safety-training"
+          ],
+          "related": [
+            "what-is-cal-osha"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is dosh\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "which-states-have-osha-state-plans",
+          "q": "Which states have OSHA State Plans?",
+          "answer": "<p>Federal OSHA lists 22 State Plans that cover both private and public employers: Alaska, Arizona, California, Hawaii, Indiana, Iowa, Kentucky, Maryland, Michigan, Minnesota, Nevada, New Mexico, North Carolina, Oregon, Puerto Rico, South Carolina, Tennessee, Utah, Vermont, Virginia, Washington and Wyoming.</p><p>Seven more cover only state and local government workers: Connecticut, Illinois, Maine, Massachusetts, New Jersey, New York and the U.S. Virgin Islands. Federal OSHA covers private employers there. State Plans must be at least as effective as federal OSHA.</p>",
+          "sources": [
+            {
+              "title": "OSHA: State Plans",
+              "url": "https://www.osha.gov/stateplans"
+            }
+          ],
+          "courses": [
+            "l:cal-osha-general-industry-safety-training"
+          ],
+          "related": [
+            "what-is-cal-osha"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha state plan states\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-training-does-cal-osha-require",
+          "q": "What training does Cal/OSHA require?",
+          "answer": "<p>Every California employer must train workers under its Injury and Illness Prevention Program when they are hired, given new assignments, or exposed to new hazards, under 8 CCR 3203. On top of that, specific Title 8 standards require training, such as heat illness, hazard communication, respirators and, for most employers, workplace violence prevention.</p><p>Training must be effective and understandable to employees. Supervisors must also be trained on the hazards their crews may face.</p>",
+          "sources": [
+            {
+              "title": "8 CCR 3203: Injury and Illness Prevention Program",
+              "url": "https://www.dir.ca.gov/title8/3203.html"
+            },
+            {
+              "title": "8 CCR 3395: Heat illness prevention (outdoor)",
+              "url": "https://www.dir.ca.gov/title8/3395.html"
+            },
+            {
+              "title": "Cal/OSHA fact sheet: Workplace violence prevention for employers",
+              "url": "https://www.dir.ca.gov/dosh/dosh_publications/WPV-General-Industry-for-employers-fs.pdf"
+            }
+          ],
+          "courses": [
+            "l:cal-osha-injury-and-illness-prevention-program-iipp-training",
+            "l:cal-osha-general-industry-safety-training",
+            "l:cal-osha-supervisor-safety-responsibilities-training"
+          ],
+          "related": [
+            "what-is-an-iipp",
+            "what-must-be-included-in-training-under-sb-553"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"cal osha training requirements\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-there-a-cal-osha-30-hour-card",
+          "q": "Is there a Cal/OSHA 30-hour card?",
+          "answer": "<p>Cal/OSHA does not issue its own 10-hour or 30-hour cards. Those cards come from the federal OSHA Outreach Training Program and are issued through authorized trainers. Some training providers offer 30-hour courses that cover California's Title 8 rules, but the course content, not the card, is what makes them California-specific.</p><p>Whatever card you hold, California employers still owe the site-specific training required by the IIPP and other Title 8 standards.</p>",
+          "sources": [
+            {
+              "title": "OSHA: Outreach Training Program",
+              "url": "https://www.osha.gov/training/outreach"
+            },
+            {
+              "title": "8 CCR 3203: Injury and Illness Prevention Program",
+              "url": "https://www.dir.ca.gov/title8/3203.html"
+            }
+          ],
+          "courses": [
+            "l:cal-osha-general-industry-safety-training",
+            "l:cal-osha-injury-and-illness-prevention-program-iipp-training"
+          ],
+          "related": [
+            "what-training-does-cal-osha-require"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"cal osha 30\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-cal-osha-form-300-log",
+          "q": "What is the Cal/OSHA Form 300 log?",
+          "answer": "<p>The Cal/OSHA Form 300 is California's log of work-related injuries and illnesses, required under 8 CCR 14300 for employers that are not exempt by size or industry. Recordable cases go on the log within seven calendar days, and the annual summary, Form 300A, must be posted from February 1 to April 30.</p><p>Keep the logs for five years. Workplace violence incidents also go on the separate SB 553 violent incident log, and on Form 300 only if they meet the recording criteria.</p>",
+          "sources": [
+            {
+              "title": "8 CCR 14300: Recording and reporting occupational injuries and illnesses",
+              "url": "https://www.dir.ca.gov/title8/14300.html"
+            },
+            {
+              "title": "Cal/OSHA: Workplace violence prevention FAQ (general industry)",
+              "url": "https://www.dir.ca.gov/dosh/Workplace-Violence/FAQ.html"
+            },
+            {
+              "title": "Cal/OSHA: Workplace violence prevention in general industry",
+              "url": "https://www.dir.ca.gov/dosh/Workplace-Violence/General-Industry.html"
+            }
+          ],
+          "courses": [
+            "l:cal-osha-incident-reporting-procedures-training"
+          ],
+          "related": [
+            "do-workplace-violence-incidents-go-on-the-cal-osha-300-log"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"cal osha 300 log\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-do-you-file-a-cal-osha-complaint",
+          "q": "How do you file a Cal/OSHA complaint?",
+          "answer": "<p>You can file a workplace safety complaint online from Cal/OSHA's website or by calling or emailing the Cal/OSHA district office that serves your worksite. You do not have to give your name, and if you do, Cal/OSHA keeps it confidential. Workers have this right regardless of immigration status.</p><p>Include the worksite address, type of business, a manager's name and a detailed description of the hazard. Retaliation for filing a complaint is illegal.</p>",
+          "sources": [
+            {
+              "title": "Cal/OSHA: How to file a complaint",
+              "url": "https://www.dir.ca.gov/dosh/dosh_publications/File-Calosha-Complaint.pdf"
+            },
+            {
+              "title": "DIR: FAQ for workers in California",
+              "url": "https://www.dir.ca.gov/California-Worker/FAQ-for-California-Workers.html"
+            }
+          ],
+          "courses": [
+            "l:cal-osha-general-industry-safety-training"
+          ],
+          "related": [
+            "what-is-cal-osha"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"cal osha complaint\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Injury and Illness Prevention Program (IIPP)",
+      "faqs": [
+        {
+          "id": "what-is-an-iipp",
+          "q": "What is an IIPP?",
+          "answer": "<p>An IIPP, or Injury and Illness Prevention Program, is the written safety program every California employer must have under 8 CCR 3203. It must name the person responsible, and set up systems for compliance, communication, hazard assessment, accident investigation, hazard correction, training and recordkeeping.</p><p>Employers with fewer than 10 employees may communicate and keep some records more simply, for example orally. Construction employers also follow 8 CCR 1509.</p>",
+          "sources": [
+            {
+              "title": "8 CCR 3203: Injury and Illness Prevention Program",
+              "url": "https://www.dir.ca.gov/title8/3203.html"
+            },
+            {
+              "title": "The Guide to Cal/OSHA",
+              "url": "https://www.dir.ca.gov/dosh/dosh_publications/osha_userguide.pdf"
+            }
+          ],
+          "courses": [
+            "l:cal-osha-injury-and-illness-prevention-program-iipp-training"
+          ],
+          "related": [
+            "who-must-have-an-iipp-in-california",
+            "what-is-iipp-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is iipp\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "who-must-have-an-iipp-in-california",
+          "q": "Who must have an IIPP in California?",
+          "answer": "<p>Every employer in California must establish, implement and maintain an effective written IIPP, under 8 CCR 3203(a). That includes small businesses, nonprofits and public agencies covered by Cal/OSHA. There is no minimum size, though employers with fewer than 10 employees have simpler documentation options.</p><p>The program must actually be carried out; a written plan that sits on a shelf does not meet the rule.</p>",
+          "sources": [
+            {
+              "title": "8 CCR 3203: Injury and Illness Prevention Program",
+              "url": "https://www.dir.ca.gov/title8/3203.html"
+            }
+          ],
+          "courses": [
+            "l:cal-osha-injury-and-illness-prevention-program-iipp-training"
+          ],
+          "related": [
+            "what-is-an-iipp",
+            "is-an-iipp-required-in-all-states"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"the iipp is required by\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-an-iipp-required-in-all-states",
+          "q": "Is an IIPP required by all states?",
+          "answer": "<p>No. The IIPP is a California requirement under 8 CCR 3203. Federal OSHA has no general safety program standard for most employers, though it recommends that every workplace have a safety and health program. Some other states have their own program rules, so check your state's requirements.</p><p>Federal OSHA publishes Recommended Practices for Safety and Health Programs, which follow a similar structure to the IIPP.</p>",
+          "sources": [
+            {
+              "title": "8 CCR 3203: Injury and Illness Prevention Program",
+              "url": "https://www.dir.ca.gov/title8/3203.html"
+            },
+            {
+              "title": "OSHA: Recommended Practices for Safety and Health Programs",
+              "url": "https://www.osha.gov/safety-management"
+            }
+          ],
+          "courses": [
+            "l:cal-osha-injury-and-illness-prevention-program-iipp-training"
+          ],
+          "related": [
+            "who-must-have-an-iipp-in-california"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"is iipp required by all states\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-iipp-training",
+          "q": "What is IIPP training?",
+          "answer": "<p>IIPP training is the safety training an IIPP must provide: when the program is first set up, to new employees, when workers get new assignments without prior training, when new substances, processes, equipment or hazards are introduced, and for supervisors on the hazards their employees face, under 8 CCR 3203(a)(7).</p><p>Training must be in a form employees understand. Many employers also use IIPP training to explain how to report hazards without fear of reprisal.</p>",
+          "sources": [
+            {
+              "title": "8 CCR 3203: Injury and Illness Prevention Program",
+              "url": "https://www.dir.ca.gov/title8/3203.html"
+            }
+          ],
+          "courses": [
+            "l:cal-osha-injury-and-illness-prevention-program-iipp-training",
+            "l:cal-osha-supervisor-safety-responsibilities-training"
+          ],
+          "related": [
+            "what-is-an-iipp",
+            "what-training-does-cal-osha-require"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is iipp training\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Heat illness prevention",
+      "faqs": [
+        {
+          "id": "what-does-cal-osha-heat-illness-rule-require",
+          "q": "What does Cal/OSHA's heat illness rule require?",
+          "answer": "<p>For outdoor work, 8 CCR 3395 requires free, cool drinking water, shade when temperatures exceed 80°F, cool-down rest breaks, close observation of new workers and during heat waves, emergency response procedures, training, and a written Heat Illness Prevention Plan. High-heat procedures apply at 95°F in listed industries.</p><p>The plan must be in English and the language most workers speak and be available at the worksite. Indoor workplaces follow a separate rule, 8 CCR 3396.</p>",
+          "sources": [
+            {
+              "title": "8 CCR 3395: Heat illness prevention (outdoor)",
+              "url": "https://www.dir.ca.gov/title8/3395.html"
+            },
+            {
+              "title": "Cal/OSHA: Heat illness prevention Q&A",
+              "url": "https://www.dir.ca.gov/dosh/heatillnessqa.html"
+            }
+          ],
+          "courses": [
+            "p:cal-osha-heat-illness-prevention-training-for-construction",
+            "l:cal-osha-heat-illness-prevention-training-general-industry"
+          ],
+          "related": [
+            "when-is-shade-required-under-cal-osha",
+            "what-are-cal-osha-high-heat-procedures"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"cal osha heat illness prevention\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-much-water-must-employers-provide-for-heat",
+          "q": "How much water must employers provide under Cal/OSHA's heat rule?",
+          "answer": "<p>Employers must provide free, fresh, pure and suitably cool drinking water located as close as practicable to where employees work. If water is not continuously supplied, there must be enough for each employee to drink at least one quart per hour for the whole shift, under 8 CCR 3395(c).</p><p>Employers may start with less if they have effective procedures to refill during the shift, and they must encourage frequent drinking.</p>",
+          "sources": [
+            {
+              "title": "8 CCR 3395: Heat illness prevention (outdoor)",
+              "url": "https://www.dir.ca.gov/title8/3395.html"
+            },
+            {
+              "title": "Cal/OSHA: Heat illness prevention Q&A",
+              "url": "https://www.dir.ca.gov/dosh/heatillnessqa.html"
+            }
+          ],
+          "courses": [
+            "p:cal-osha-heat-illness-prevention-training-for-construction",
+            "l:cal-osha-heat-illness-prevention-training-general-industry"
+          ],
+          "related": [
+            "what-does-cal-osha-heat-illness-rule-require"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "when-is-shade-required-under-cal-osha",
+          "q": "When is shade required under Cal/OSHA's heat rule?",
+          "answer": "<p>Shade must be present when the temperature exceeds 80°F, enough for all employees on a rest or meal break to sit comfortably without touching each other, under 8 CCR 3395(d). At or below 80°F, employers must provide shade or timely access to it when an employee asks.</p><p>Shade must block direct sunlight and be close to where people work. Non-agricultural employers may use other cooling, such as misting, if they show it works as well.</p>",
+          "sources": [
+            {
+              "title": "8 CCR 3395: Heat illness prevention (outdoor)",
+              "url": "https://www.dir.ca.gov/title8/3395.html"
+            },
+            {
+              "title": "Cal/OSHA: Heat illness prevention Q&A",
+              "url": "https://www.dir.ca.gov/dosh/heatillnessqa.html"
+            }
+          ],
+          "courses": [
+            "p:cal-osha-heat-illness-prevention-training-for-construction",
+            "l:cal-osha-heat-illness-prevention-training-general-industry"
+          ],
+          "related": [
+            "what-does-cal-osha-heat-illness-rule-require"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-cal-osha-high-heat-procedures",
+          "q": "What are Cal/OSHA's high-heat procedures?",
+          "answer": "<p>When the temperature reaches 95°F, employers in agriculture, construction, landscaping, oil and gas extraction and certain transportation work must use high-heat procedures: effective communication, observing workers for symptoms, a designated person to call emergency services, reminders to drink water and pre-shift meetings, under 8 CCR 3395(e).</p><p>Observation can be a supervisor watching 20 or fewer employees, a buddy system, or regular contact with lone workers by radio or phone.</p>",
+          "sources": [
+            {
+              "title": "8 CCR 3395: Heat illness prevention (outdoor)",
+              "url": "https://www.dir.ca.gov/title8/3395.html"
+            },
+            {
+              "title": "Cal/OSHA: Heat illness prevention Q&A",
+              "url": "https://www.dir.ca.gov/dosh/heatillnessqa.html"
+            }
+          ],
+          "courses": [
+            "p:cal-osha-heat-illness-prevention-training-for-construction"
+          ],
+          "related": [
+            "when-must-agricultural-workers-get-cool-down-rests"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "when-must-agricultural-workers-get-cool-down-rests",
+          "q": "When must agricultural workers get preventative cool-down rests?",
+          "answer": "<p>When the temperature is 95°F or higher, agricultural employers must give each employee a net 10-minute preventative cool-down rest at least every two hours, under 8 CCR 3395(e). The rest counts as hours worked, and additional rests are required on shifts longer than 8 and 10 hours.</p><p>Any worker may also take a cool-down rest in the shade whenever they feel the need, at any temperature.</p>",
+          "sources": [
+            {
+              "title": "8 CCR 3395: Heat illness prevention (outdoor)",
+              "url": "https://www.dir.ca.gov/title8/3395.html"
+            },
+            {
+              "title": "Cal/OSHA: Heat illness prevention Q&A",
+              "url": "https://www.dir.ca.gov/dosh/heatillnessqa.html"
+            }
+          ],
+          "courses": [
+            "p:cal-osha-heat-illness-prevention-training-for-construction",
+            "l:cal-osha-heat-illness-prevention-training-general-industry"
+          ],
+          "related": [
+            "what-are-cal-osha-high-heat-procedures"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-does-cal-osha-indoor-heat-rule-require",
+          "q": "What does Cal/OSHA's indoor heat rule require?",
+          "answer": "<p>California's indoor heat standard, 8 CCR 3396, took effect July 23, 2024. It applies to indoor work areas at 82°F or above, requiring water, cool-down areas, acclimatization, training, emergency procedures and a written plan. At 87°F, or 82°F with restrictive clothing or high radiant heat, employers must also assess and control the heat.</p><p>Exceptions include teleworkers at locations they choose and brief exposures under 95°F lasting less than 15 minutes in any hour.</p>",
+          "sources": [
+            {
+              "title": "8 CCR 3396: Heat illness prevention in indoor places of employment",
+              "url": "https://www.dir.ca.gov/title8/3396.html"
+            }
+          ],
+          "courses": [
+            "l:cal-osha-heat-illness-prevention-training-general-industry"
+          ],
+          "related": [
+            "what-does-cal-osha-heat-illness-rule-require"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"cal osha indoor heat rule\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-acclimatization-in-heat-illness-prevention",
+          "q": "What is acclimatization in heat illness prevention?",
+          "answer": "<p>Acclimatization is the body's gradual adjustment to working in heat, which usually takes about 4 to 14 days. Cal/OSHA requires employers to closely observe all employees during a heat wave and to closely observe new employees in high-heat areas for their first 14 days, under 8 CCR 3395(g) and 3396.</p><p>Easing workloads and shortening shifts for new or returning workers helps prevent heat illness, which strikes new workers most often.</p>",
+          "sources": [
+            {
+              "title": "8 CCR 3395: Heat illness prevention (outdoor)",
+              "url": "https://www.dir.ca.gov/title8/3395.html"
+            },
+            {
+              "title": "8 CCR 3396: Heat illness prevention in indoor places of employment",
+              "url": "https://www.dir.ca.gov/title8/3396.html"
+            },
+            {
+              "title": "Cal/OSHA: Heat illness prevention Q&A",
+              "url": "https://www.dir.ca.gov/dosh/heatillnessqa.html"
+            }
+          ],
+          "courses": [
+            "p:cal-osha-heat-illness-prevention-training-for-construction",
+            "l:cal-osha-heat-illness-prevention-training-general-industry"
+          ],
+          "related": [
+            "what-does-cal-osha-heat-illness-rule-require"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-heat-illness",
+          "q": "What is heat illness?",
+          "answer": "<p>Heat illness is a group of medical conditions caused when the body cannot cool itself enough, including heat stroke, heat exhaustion, heat cramps, heat syncope, heat rash and rhabdomyolysis. Hot weather, hard work, humidity and protective clothing all raise the risk, and symptoms can worsen quickly.</p><p>OSHA's advice is: when in doubt, cool the worker and call 911. California's rules require training on heat illness types, symptoms and first aid.</p>",
+          "sources": [
+            {
+              "title": "OSHA: Heat-related illnesses and first aid",
+              "url": "https://www.osha.gov/heat-exposure/illness-first-aid"
+            },
+            {
+              "title": "8 CCR 3395: Heat illness prevention (outdoor)",
+              "url": "https://www.dir.ca.gov/title8/3395.html"
+            }
+          ],
+          "courses": [
+            "p:cal-osha-heat-illness-prevention-training-for-construction",
+            "l:cal-osha-heat-illness-prevention-training-general-industry"
+          ],
+          "related": [
+            "what-is-the-most-serious-heat-related-illness",
+            "what-are-early-signs-of-heat-illness"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is heat illness\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-most-serious-heat-related-illness",
+          "q": "What is the most serious heat-related illness?",
+          "answer": "<p>Heat stroke is the most serious heat-related illness. Signs include confusion, slurred speech, unconsciousness, seizures, very high body temperature and a rapid heart rate, with heavy sweating or hot, dry skin. It is a medical emergency: call 911 and cool the worker right away, ideally in an ice bath.</p><p>Never leave a worker with heat illness symptoms alone or send them home without offering first aid or emergency care.</p>",
+          "sources": [
+            {
+              "title": "OSHA: Heat-related illnesses and first aid",
+              "url": "https://www.osha.gov/heat-exposure/illness-first-aid"
+            },
+            {
+              "title": "8 CCR 3395: Heat illness prevention (outdoor)",
+              "url": "https://www.dir.ca.gov/title8/3395.html"
+            }
+          ],
+          "courses": [
+            "p:cal-osha-heat-illness-prevention-training-for-construction",
+            "l:cal-osha-heat-illness-prevention-training-general-industry"
+          ],
+          "related": [
+            "what-is-heat-illness"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is the most serious heat related illness\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-early-signs-of-heat-illness",
+          "q": "What are the early signs of heat illness?",
+          "answer": "<p>Early signs of heat illness include heavy sweating, fatigue, thirst, irritability, dizziness, muscle cramps and nausea, which point to heat cramps or heat exhaustion. A worker with these symptoms should stop work, move to shade or a cool area, drink water and be watched closely.</p><p>Confusion, slurred speech or fainting are signs of heat stroke, which needs 911 immediately.</p>",
+          "sources": [
+            {
+              "title": "OSHA: Heat-related illnesses and first aid",
+              "url": "https://www.osha.gov/heat-exposure/illness-first-aid"
+            },
+            {
+              "title": "8 CCR 3395: Heat illness prevention (outdoor)",
+              "url": "https://www.dir.ca.gov/title8/3395.html"
+            }
+          ],
+          "courses": [
+            "p:cal-osha-heat-illness-prevention-training-for-construction",
+            "l:cal-osha-heat-illness-prevention-training-general-industry"
+          ],
+          "related": [
+            "what-is-the-most-serious-heat-related-illness",
+            "how-can-heat-illness-be-prevented"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what are early signs of heat illness\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-can-heat-illness-be-prevented",
+          "q": "How can heat illness be prevented?",
+          "answer": "<p>Prevent heat illness with water, rest and shade: drink water often, take cool-down breaks in shade or air conditioning, and build up heat tolerance over the first one to two weeks. Employers should plan work for cooler hours, use buddy systems, train workers and have an emergency plan.</p><p>In California, these steps are required by 8 CCR 3395 outdoors and 3396 indoors, including a written plan.</p>",
+          "sources": [
+            {
+              "title": "OSHA: Heat-related illnesses and first aid",
+              "url": "https://www.osha.gov/heat-exposure/illness-first-aid"
+            },
+            {
+              "title": "8 CCR 3395: Heat illness prevention (outdoor)",
+              "url": "https://www.dir.ca.gov/title8/3395.html"
+            },
+            {
+              "title": "8 CCR 3396: Heat illness prevention in indoor places of employment",
+              "url": "https://www.dir.ca.gov/title8/3396.html"
+            }
+          ],
+          "courses": [
+            "p:cal-osha-heat-illness-prevention-training-for-construction",
+            "l:cal-osha-heat-illness-prevention-training-general-industry"
+          ],
+          "related": [
+            "what-does-cal-osha-heat-illness-rule-require"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how to prevent heat illness\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-must-a-heat-illness-prevention-plan-include",
+          "q": "What must a heat illness prevention plan include?",
+          "answer": "<p>A Cal/OSHA Heat Illness Prevention Plan must be written and site-specific, covering access to water and shade, high-heat procedures, emergency response, acclimatization and close observation of new workers, under 8 CCR 3395. It must be in English and the language most employees understand, and be available at the worksite.</p><p>The plan may be part of the IIPP. Indoor workplaces covered by 3396 need a written plan that adds their control measures.</p>",
+          "sources": [
+            {
+              "title": "8 CCR 3395: Heat illness prevention (outdoor)",
+              "url": "https://www.dir.ca.gov/title8/3395.html"
+            },
+            {
+              "title": "Cal/OSHA: Heat illness prevention Q&A",
+              "url": "https://www.dir.ca.gov/dosh/heatillnessqa.html"
+            },
+            {
+              "title": "8 CCR 3396: Heat illness prevention in indoor places of employment",
+              "url": "https://www.dir.ca.gov/title8/3396.html"
+            }
+          ],
+          "courses": [
+            "p:cal-osha-heat-illness-prevention-training-for-construction",
+            "l:cal-osha-heat-illness-prevention-training-general-industry",
+            "l:cal-osha-injury-and-illness-prevention-program-iipp-training"
+          ],
+          "related": [
+            "what-does-cal-osha-heat-illness-rule-require"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "SB 553 workplace violence prevention",
+      "faqs": [
+        {
+          "id": "what-is-sb-553",
+          "q": "What is SB 553 in California?",
+          "answer": "<p>SB 553 is the California law, signed September 30, 2023, that requires most employers to adopt a written workplace violence prevention plan, keep a violent incident log, train employees and keep records. It added Labor Code section 6401.9, which became enforceable on July 1, 2024. Cal/OSHA enforces it.</p><p>Cal/OSHA is also developing a general industry workplace violence regulation, as the law requires.</p>",
+          "sources": [
+            {
+              "title": "Cal/OSHA: Workplace violence prevention laws in general industry",
+              "url": "https://dir.ca.gov/dosh/Workplace-Violence/Laws-in-General-Industry.html"
+            },
+            {
+              "title": "Cal/OSHA fact sheet: Workplace violence prevention for employers",
+              "url": "https://www.dir.ca.gov/dosh/dosh_publications/WPV-General-Industry-for-employers-fs.pdf"
+            }
+          ],
+          "courses": [
+            "l:cal-osha-workplace-violence-prevention-plan-training-sb-553",
+            "p:osha-workplace-violence-prevention-training"
+          ],
+          "related": [
+            "what-must-a-california-workplace-violence-prevention-plan-include",
+            "which-employers-are-not-covered-by-sb-553"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is sb 553\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-a-workplace-violence-prevention-plan-required",
+          "q": "Is a workplace violence prevention plan required in California?",
+          "answer": "<p>Yes, for most California employers. Since July 1, 2024, Labor Code section 6401.9 requires employers to establish, implement and maintain an effective written workplace violence prevention plan at all times in all work areas, unless they fall under one of the law's exceptions. Health care settings follow 8 CCR 3342 instead.</p><p>The plan may be part of the IIPP or a separate document, and each worksite needs content specific to its hazards.</p>",
+          "sources": [
+            {
+              "title": "Cal/OSHA fact sheet: Workplace violence prevention for employers",
+              "url": "https://www.dir.ca.gov/dosh/dosh_publications/WPV-General-Industry-for-employers-fs.pdf"
+            },
+            {
+              "title": "Cal/OSHA: Workplace violence prevention FAQ (general industry)",
+              "url": "https://www.dir.ca.gov/dosh/Workplace-Violence/FAQ.html"
+            }
+          ],
+          "courses": [
+            "l:cal-osha-workplace-violence-prevention-plan-training-sb-553"
+          ],
+          "related": [
+            "which-employers-are-not-covered-by-sb-553",
+            "what-must-a-california-workplace-violence-prevention-plan-include"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"is a workplace violence prevention plan required\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "which-employers-are-not-covered-by-sb-553",
+          "q": "Which employers are not covered by SB 553?",
+          "answer": "<p>Exceptions include health care facilities covered by 8 CCR 3342, employers that comply with 3342, certain correctional facilities, law enforcement agencies, employees teleworking from a location of their choice that the employer does not control, and places with fewer than 10 employees present that are not open to the public and comply with the IIPP rule.</p><p>Everyone else, including small businesses open to the public, must have a plan. Check the exact wording of each exception before relying on it.</p>",
+          "sources": [
+            {
+              "title": "Cal/OSHA: Workplace violence prevention FAQ (general industry)",
+              "url": "https://www.dir.ca.gov/dosh/Workplace-Violence/FAQ.html"
+            },
+            {
+              "title": "Cal/OSHA: Workplace violence draft standard compared to Labor Code 6401.9",
+              "url": "https://www.dir.ca.gov/dosh/doshreg/Workplace-Violence-in-General-Industry/WPV-Draft-Revisions-July-15-2024.pdf"
+            }
+          ],
+          "courses": [
+            "l:cal-osha-workplace-violence-prevention-plan-training-sb-553"
+          ],
+          "related": [
+            "is-a-workplace-violence-prevention-plan-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"which employers are not covered by sb 553\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-must-a-california-workplace-violence-prevention-plan-include",
+          "q": "What must a California workplace violence prevention plan include?",
+          "answer": "<p>The written plan must name the people responsible, involve employees, coordinate with other employers, explain how it is enforced, accept and respond to reports of violence, prohibit retaliation, cover communication, emergency response and training, and set procedures to identify, evaluate and correct hazards, investigate incidents and review the plan.</p><p>Cal/OSHA offers a model plan, but employers must tailor it to each worksite; using the model alone does not guarantee compliance.</p>",
+          "sources": [
+            {
+              "title": "Cal/OSHA: Workplace violence prevention in general industry",
+              "url": "https://www.dir.ca.gov/dosh/Workplace-Violence/General-Industry.html"
+            },
+            {
+              "title": "Cal/OSHA fact sheet: Workplace violence prevention for employers",
+              "url": "https://www.dir.ca.gov/dosh/dosh_publications/WPV-General-Industry-for-employers-fs.pdf"
+            },
+            {
+              "title": "Cal/OSHA: Workplace violence prevention FAQ (general industry)",
+              "url": "https://www.dir.ca.gov/dosh/Workplace-Violence/FAQ.html"
+            }
+          ],
+          "courses": [
+            "l:cal-osha-workplace-violence-prevention-plan-training-sb-553"
+          ],
+          "related": [
+            "what-is-sb-553",
+            "what-is-the-violent-incident-log-under-sb-553"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"workplace violence prevention plan california\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-violent-incident-log-under-sb-553",
+          "q": "What does log refer to under SB 553?",
+          "answer": "<p>Under SB 553, the log is the violent incident log: a record the employer must keep of every workplace violence incident, even those with no injury. It records details such as the date, time and location, the type of violence, a description of what happened and its consequences, without personal identifying information.</p><p>Violent incident logs must be kept for at least five years. Employers may design their own log as long as it captures the required information.</p>",
+          "sources": [
+            {
+              "title": "Cal/OSHA: Workplace violence prevention laws in general industry",
+              "url": "https://dir.ca.gov/dosh/Workplace-Violence/Laws-in-General-Industry.html"
+            },
+            {
+              "title": "Cal/OSHA fact sheet: Workplace violence prevention for employers",
+              "url": "https://www.dir.ca.gov/dosh/dosh_publications/WPV-General-Industry-for-employers-fs.pdf"
+            },
+            {
+              "title": "Cal/OSHA: Workplace violence prevention FAQ (general industry)",
+              "url": "https://www.dir.ca.gov/dosh/Workplace-Violence/FAQ.html"
+            }
+          ],
+          "courses": [
+            "l:cal-osha-workplace-violence-prevention-plan-training-sb-553"
+          ],
+          "related": [
+            "do-workplace-violence-incidents-go-on-the-cal-osha-300-log",
+            "what-records-does-sb-553-require"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"under sb 553 a log refers to\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-must-be-included-in-training-under-sb-553",
+          "q": "What must be included in training under SB 553?",
+          "answer": "<p>SB 553 training must cover the employer's plan and how to take part in it, the requirements of Labor Code 6401.9, how to report incidents without fear of retaliation, the job's workplace violence hazards and how to avoid them, the violent incident log, and an interactive chance to ask questions.</p><p>Training is required when the plan is first set up, annually after that, and when a new hazard or plan change arises.</p>",
+          "sources": [
+            {
+              "title": "Cal/OSHA fact sheet: Workplace violence prevention for employers",
+              "url": "https://www.dir.ca.gov/dosh/dosh_publications/WPV-General-Industry-for-employers-fs.pdf"
+            },
+            {
+              "title": "Cal/OSHA: Safety in agricultural field operations (WVPP training topics)",
+              "url": "https://www.dir.ca.gov/dosh/dosh_publications/ag-field-operations.pdf"
+            }
+          ],
+          "courses": [
+            "l:cal-osha-workplace-violence-prevention-plan-training-sb-553"
+          ],
+          "related": [
+            "how-often-is-sb-553-training-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"which of the following must be included in training under sb 553?\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-often-is-sb-553-training-required",
+          "q": "How often is SB 553 workplace violence training required?",
+          "answer": "<p>Employers must provide workplace violence training when the plan is first established, annually after that, and additional training when a new or previously unrecognized hazard is identified or the plan changes. Training records must be kept for at least one year under Labor Code 6401.9.</p><p>Cal/OSHA says employers must train employees who work in California, and the requirement has been enforceable since July 1, 2024.</p>",
+          "sources": [
+            {
+              "title": "Cal/OSHA fact sheet: Workplace violence prevention for employers",
+              "url": "https://www.dir.ca.gov/dosh/dosh_publications/WPV-General-Industry-for-employers-fs.pdf"
+            },
+            {
+              "title": "Cal/OSHA fact sheet: Workplace violence prevention in agricultural operations",
+              "url": "https://www.dir.ca.gov/dosh/dosh_publications/WPV-Agricultural-for-workers.pdf"
+            },
+            {
+              "title": "Cal/OSHA: Workplace violence prevention FAQ (general industry)",
+              "url": "https://www.dir.ca.gov/dosh/Workplace-Violence/FAQ.html"
+            }
+          ],
+          "courses": [
+            "l:cal-osha-workplace-violence-prevention-plan-training-sb-553"
+          ],
+          "related": [
+            "what-must-be-included-in-training-under-sb-553"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"cal osha workplace violence training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-records-does-sb-553-require",
+          "q": "What records does SB 553 require, and for how long?",
+          "answer": "<p>Employers must keep records of workplace violence hazard identification, evaluation and correction for at least five years, training records for at least one year, violent incident logs for at least five years, and incident investigation records for at least five years, according to Cal/OSHA's summary of Labor Code 6401.9.</p><p>Records must be made available to employees and their representatives on request, and to Cal/OSHA.</p>",
+          "sources": [
+            {
+              "title": "Cal/OSHA: Workplace violence prevention in general industry",
+              "url": "https://www.dir.ca.gov/dosh/Workplace-Violence/General-Industry.html"
+            },
+            {
+              "title": "Cal/OSHA fact sheet: Workplace violence prevention for employers",
+              "url": "https://www.dir.ca.gov/dosh/dosh_publications/WPV-General-Industry-for-employers-fs.pdf"
+            }
+          ],
+          "courses": [
+            "l:cal-osha-workplace-violence-prevention-plan-training-sb-553"
+          ],
+          "related": [
+            "what-is-the-violent-incident-log-under-sb-553"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-workplace-violence-incidents-go-on-the-cal-osha-300-log",
+          "q": "Do workplace violence incidents go on the Cal/OSHA 300 log?",
+          "answer": "<p>Only if they meet the usual recording criteria. Every workplace violence incident goes on the SB 553 violent incident log, but only injuries that meet Cal/OSHA's Form 300 recording rules, such as medical treatment beyond first aid or days away, also go on the Form 300 log, according to Cal/OSHA's FAQ.</p><p>Keep the two logs separate; the violent incident log must not include personal identifying information.</p>",
+          "sources": [
+            {
+              "title": "Cal/OSHA: Workplace violence prevention FAQ (general industry)",
+              "url": "https://www.dir.ca.gov/dosh/Workplace-Violence/FAQ.html"
+            },
+            {
+              "title": "8 CCR 14300: Recording and reporting occupational injuries and illnesses",
+              "url": "https://www.dir.ca.gov/title8/14300.html"
+            }
+          ],
+          "courses": [
+            "l:cal-osha-workplace-violence-prevention-plan-training-sb-553",
+            "l:cal-osha-incident-reporting-procedures-training"
+          ],
+          "related": [
+            "what-is-the-violent-incident-log-under-sb-553",
+            "what-is-the-cal-osha-form-300-log"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-each-work-location-need-its-own-workplace-violence-plan",
+          "q": "Does each work location need its own workplace violence plan?",
+          "answer": "<p>Each work area and operation needs a plan that addresses its own hazards and corrective measures, according to Cal/OSHA. A company can use a common corporate framework, but it must include site-specific information for each location, and the plan must be available to employees at all times.</p><p>The plan can be kept in a binder in a common area or on the company website, as long as employees can always reach it.</p>",
+          "sources": [
+            {
+              "title": "Cal/OSHA: Workplace violence prevention FAQ (general industry)",
+              "url": "https://www.dir.ca.gov/dosh/Workplace-Violence/FAQ.html"
+            }
+          ],
+          "courses": [
+            "l:cal-osha-workplace-violence-prevention-plan-training-sb-553"
+          ],
+          "related": [
+            "what-must-a-california-workplace-violence-prevention-plan-include"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-the-workplace-violence-plan-be-part-of-the-iipp",
+          "q": "Can the workplace violence plan be part of the IIPP?",
+          "answer": "<p>Yes, but it does not have to be. Cal/OSHA says the workplace violence prevention plan can be a separate section within the IIPP or a separate document. Either way, it must meet all of the plan requirements in Labor Code 6401.9 and be specific to the workplace.</p><p>Since September 30, 2023, the IIPP rule in Labor Code 6401.7 has referred to the workplace violence plan, so the two programs should work together.</p>",
+          "sources": [
+            {
+              "title": "Cal/OSHA: Workplace violence prevention FAQ (general industry)",
+              "url": "https://www.dir.ca.gov/dosh/Workplace-Violence/FAQ.html"
+            },
+            {
+              "title": "8 CCR 3203: Injury and Illness Prevention Program",
+              "url": "https://www.dir.ca.gov/title8/3203.html"
+            }
+          ],
+          "courses": [
+            "l:cal-osha-workplace-violence-prevention-plan-training-sb-553",
+            "l:cal-osha-injury-and-illness-prevention-program-iipp-training"
+          ],
+          "related": [
+            "what-is-an-iipp",
+            "is-a-workplace-violence-prevention-plan-required"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-the-four-types-of-workplace-violence",
+          "q": "What are the four types of workplace violence under SB 553?",
+          "answer": "<p>Type 1 is violence by someone with no legitimate business at the worksite, such as a robber. Type 2 is violence by customers, clients, patients, students, inmates or visitors. Type 3 is violence by a current or former employee, supervisor or manager. Type 4 is violence by someone with a personal relationship with an employee.</p><p>Workplace violence includes threats and the use of physical force or weapons, but not lawful self-defense or defense of others.</p>",
+          "sources": [
+            {
+              "title": "Cal/OSHA: Workplace violence prevention in general industry",
+              "url": "https://www.dir.ca.gov/dosh/Workplace-Violence/General-Industry.html"
+            },
+            {
+              "title": "Cal/OSHA: Workplace violence prevention FAQ (general industry)",
+              "url": "https://www.dir.ca.gov/dosh/Workplace-Violence/FAQ.html"
+            }
+          ],
+          "courses": [
+            "l:cal-osha-workplace-violence-prevention-plan-training-sb-553",
+            "p:osha-workplace-violence-prevention-training"
+          ],
+          "related": [
+            "what-must-a-california-workplace-violence-prevention-plan-include"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12-12"
+}
