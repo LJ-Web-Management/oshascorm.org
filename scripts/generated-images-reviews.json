@@ -2800,7 +2800,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "611f82e21e28235745c9b94e0b2a27e1675cd118fc04f97c44fc0e15dcbf07c1"
+    },
+    "302": {
+      "id": 302,
+      "name": "OSHA/ANSI 4,4'-Methylenebis(2-Chloroaniline) (MBOCA) Exposure Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "79a6be676f0d413c54988de2322f03dbb692943cd40d3f9d9624e7b92880cafc"
+    },
+    "303": {
+      "id": 303,
+      "name": "OSHA/ANSI 4,4'-Methylenedianiline (MDA) Exposure Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "54440a871a0501d2de3934540ff1174a42d1850220765ee02a204c87471491fb"
+    },
+    "304": {
+      "id": 304,
+      "name": "OSHA/ANSI Acrylonitrile Exposure Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "a4c9e578696951205e998352b44a234310b86ec3b59bcf56cad2e3e7f7e144ba"
+    },
+    "305": {
+      "id": 305,
+      "name": "OSHA/ANSI Arsenic (Inorganic) Exposure Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "70f9901abdc5b01225e10f48977df76850e09db643f7f38a4291294d9f52352b"
+    },
+    "306": {
+      "id": 306,
+      "name": "OSHA/ANSI Beryllium Exposure Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "ff763afa478875767c04fb538634a7ab1dfe81006596da7eadce17479b27b146"
+    },
+    "307": {
+      "id": 307,
+      "name": "OSHA/ANSI Coke Oven Emissions Exposure Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "820231f4411e47bf8fa964a48574f8de21823133f31895b4466fdc2d3e5c8ef0"
+    },
+    "308": {
+      "id": 308,
+      "name": "OSHA/ANSI Cotton Dust Exposure Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "2334859ff2bc9467157c1e472155fa52d2fde6625f3e4c9bacf05e883237d53e"
+    },
+    "309": {
+      "id": 309,
+      "name": "OSHA/ANSI Diacetyl (Flavorings-Related Lung Disease) Exposure Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "0c2d805a14ec2201b94eba42d36149f5d261e84aca90332c8f37dfbdd06ec465"
+    },
+    "310": {
+      "id": 310,
+      "name": "OSHA/ANSI Ethylene Glycol Exposure Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "de11bf03ef7b2b42be7eb8f2aabce51d9c6292a27100dd2c3c9baa0bc29e985b"
+    },
+    "311": {
+      "id": 311,
+      "name": "OSHA/ANSI Ethylene Oxide Exposure Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "07a684438eb3ee32e42e65c02af8aff7ebf4ebe7e98eb64dbec03588268dde17"
     }
   },
-  "reviewed": 350
+  "reviewed": 360
 }
