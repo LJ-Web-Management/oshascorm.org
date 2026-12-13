@@ -1,0 +1,1258 @@
+{
+  "slug": "fall-protection",
+  "title": "Fall Protection FAQs",
+  "h1": "Fall Protection, Scaffolds and Ladders: Frequently Asked Questions",
+  "seo_title": "Fall Protection FAQs: Heights, Scaffolds, Ladders, Lifts",
+  "description": "Answers on OSHA fall protection: required heights, guardrails, harnesses and anchors, scaffolds, ladders, aerial and scissor lifts, and training.",
+  "intro": "<p>For safety managers, foremen and workers who work at height. Answers cite OSHA's general industry rules in 29 CFR 1910 Subparts D and I, the construction rules in 29 CFR 1926 Subparts L, M and X, and OSHA interpretations. State plans can be stricter.</p>",
+  "collections": [
+    "competent-person-training"
+  ],
+  "guides": [],
+  "hub": null,
+  "links": [],
+  "featured": [
+    "at-what-height-is-fall-protection-required",
+    "fall-protection-must-be-provided-for-scaffolds-over-how-many-feet",
+    "how-often-is-fall-protection-training-required"
+  ],
+  "sections": [
+    {
+      "heading": "Fall protection basics",
+      "faqs": [
+        {
+          "id": "what-is-fall-protection",
+          "q": "What does fall protection mean?",
+          "answer": "<p>Fall protection is any system or practice that keeps workers from falling to a lower level or stops a fall safely. OSHA recognizes guardrails, safety nets, hole covers, personal fall arrest, travel restraint and positioning systems, plus warning lines and safety monitoring in limited roofing and leading edge cases.</p><p>OSHA's construction rules are in 29 CFR 1926 Subpart M, and the general industry rules are in 1910 Subpart D, with equipment criteria in 1910.140. The right method depends on the task, the height and whether the hazard can be removed.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.502",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.502"
+            },
+            {
+              "title": "29 CFR 1910.28",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.28"
+            }
+          ],
+          "courses": [
+            "p:osha-fall-protection-safety-training"
+          ],
+          "related": [
+            "what-are-the-4-methods-of-fall-protection",
+            "at-what-height-is-fall-protection-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is fall protection\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-the-4-methods-of-fall-protection",
+          "q": "What are the 4 methods of fall protection?",
+          "answer": "<p>Safety professionals usually group fall protection into four approaches: eliminate the hazard, prevent falls with barriers such as guardrails and covers, restrain workers so they cannot reach an edge, and arrest falls with nets or personal fall arrest systems. OSHA's rules list the specific systems allowed for each situation.</p><p>Elimination, such as doing work on the ground, and passive barriers protect everyone without relying on each worker. Fall arrest stops a fall that has already started, so it needs a rescue plan and enough clearance below.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.28",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.28"
+            },
+            {
+              "title": "29 CFR 1926.502",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.502"
+            }
+          ],
+          "courses": [
+            "p:osha-fall-protection-safety-training"
+          ],
+          "related": [
+            "what-is-passive-fall-protection",
+            "what-is-the-preferred-method-of-fall-protection"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what are the 4 methods of fall protection\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-passive-fall-protection",
+          "q": "What is passive fall protection?",
+          "answer": "<p>Passive fall protection is protection that works without the worker doing anything, such as wearing or connecting equipment. Guardrails, safety nets, hole covers and parapets are common examples. OSHA does not use the term passive in its rules, but it lists these systems as acceptable ways to protect workers.</p><p>Passive systems protect everyone in the area at once and do not depend on correct harness use, which is why many employers prefer them where they are practical. Guardrails must meet the height and strength criteria in 1910.29(b) or 1926.502(b).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.29",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.29"
+            },
+            {
+              "title": "29 CFR 1926.502(b) and (c)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.502"
+            }
+          ],
+          "courses": [
+            "p:osha-fall-protection-safety-training"
+          ],
+          "related": [
+            "what-is-an-example-of-an-active-fall-protection-system",
+            "what-are-osha-guardrail-requirements"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is passive fall protection\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-an-example-of-an-active-fall-protection-system",
+          "q": "What is an example of an active fall protection system?",
+          "answer": "<p>A personal fall arrest system is the classic example of active fall protection: a full body harness, a connector such as a lanyard or self-retracting lifeline, and an anchorage. Travel restraint and positioning systems are also active, because the worker must wear and connect the equipment correctly for it to work.</p><p>Active systems need training, inspection before each use, and a plan to rescue a worker after a fall. Criteria for these systems are in 1910.140 and 1926.502(d) and (e).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.140",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.140"
+            },
+            {
+              "title": "29 CFR 1926.502(d) and (e)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.502"
+            }
+          ],
+          "courses": [
+            "p:osha-fall-protection-safety-training",
+            "p:osha-competent-person-for-fall-protection-training"
+          ],
+          "related": [
+            "what-is-passive-fall-protection",
+            "what-is-an-srl-in-fall-protection"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is an example of an active fall protection system\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-preferred-method-of-fall-protection",
+          "q": "What is the preferred method of fall protection?",
+          "answer": "<p>The preferred method is to eliminate the fall hazard, for example by doing work at ground level or prefabricating assemblies. Next best is passive protection such as guardrails or covers, then travel restraint, then fall arrest. This follows the hierarchy of controls used across safety practice.</p><p>OSHA lets employers choose among the systems its rules allow, so you are not cited for using fall arrest instead of guardrails. Lower-ranked methods do depend more on worker behavior and equipment condition.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.28",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.28"
+            },
+            {
+              "title": "29 CFR 1926.501",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.501"
+            }
+          ],
+          "courses": [
+            "p:osha-fall-protection-safety-training",
+            "p:osha-competent-person-for-fall-protection-training"
+          ],
+          "related": [
+            "what-are-the-4-methods-of-fall-protection"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is the preferred method of fall protection\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "are-guardrails-considered-fall-protection",
+          "q": "Are guardrails considered fall protection?",
+          "answer": "<p>Yes. A guardrail system is one of OSHA's main fall protection options at unprotected sides and edges, holes and many scaffolds. It counts only if it meets OSHA's criteria for height, strength and openings in 1910.29(b) for general industry or 1926.502(b) for construction.</p><p>Guardrails are a fall prevention system, so workers behind them do not need harnesses. Gaps, missing midrails, or rails that cannot hold 200 pounds mean the system no longer counts.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.29(b)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.29"
+            },
+            {
+              "title": "29 CFR 1926.502(b)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.502"
+            }
+          ],
+          "courses": [
+            "p:osha-fall-protection-safety-training"
+          ],
+          "related": [
+            "what-are-osha-guardrail-requirements",
+            "what-is-passive-fall-protection"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"are guardrails considered fall protection\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-leading-edge-in-fall-protection",
+          "q": "What is a leading edge in fall protection?",
+          "answer": "<p>A leading edge is the edge of a floor, roof or formwork that changes location as more of it is built, such as the edge of decking being laid. It is an unprotected side by its nature. In construction, 1926.501(b)(2) requires guardrails, nets or personal fall arrest when it is 6 feet or more up.</p><p>If the employer can show those systems are infeasible or more hazardous, a qualified person may write a site-specific fall protection plan under 1926.502(k).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.500(b)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.500"
+            },
+            {
+              "title": "29 CFR 1926.501(b)(2)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.501"
+            }
+          ],
+          "courses": [
+            "p:osha-competent-person-for-fall-protection-training"
+          ],
+          "related": [
+            "what-should-be-included-in-a-fall-protection-plan"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a leading edge in fall protection\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-should-be-included-in-a-fall-protection-plan",
+          "q": "What should be included in a fall protection plan?",
+          "answer": "<p>Under 1926.502(k), a fall protection plan must be written by a qualified person for the specific site, explain why conventional systems are infeasible or more hazardous, describe the alternative measures, name each location where they apply, and identify the competent person who carries out the safety monitoring system.</p><p>Only workers doing leading edge, precast concrete or residential construction work may use such a plan. Changes must be approved by a qualified person, and the plan must be kept up to date at the jobsite.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.502(k)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.502"
+            }
+          ],
+          "courses": [
+            "p:osha-competent-person-for-fall-protection-training"
+          ],
+          "related": [
+            "what-is-a-leading-edge-in-fall-protection",
+            "what-is-conventional-fall-protection"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what should be included in a fall protection plan\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-conventional-fall-protection",
+          "q": "When must employers provide conventional fall protection?",
+          "answer": "<p>Conventional fall protection means guardrails, safety nets or personal fall arrest systems. In construction, employers must provide one of these whenever workers are exposed at the trigger heights in 1926.501, usually 6 feet. A written fall protection plan may replace them only for leading edge, precast and residential work.</p><p>Even then, the employer must show that conventional systems are infeasible or create a greater hazard. General industry has similar rules in 1910.28.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.501",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.501"
+            },
+            {
+              "title": "29 CFR 1926.502(k)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.502"
+            }
+          ],
+          "courses": [
+            "p:osha-competent-person-for-fall-protection-training"
+          ],
+          "related": [
+            "what-should-be-included-in-a-fall-protection-plan",
+            "when-is-fall-protection-required-in-the-construction-industry"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"when must employers provide conventional fall protection\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "when-is-100-percent-fall-protection-required",
+          "q": "When is 100 percent fall protection required?",
+          "answer": "<p>OSHA does not use the phrase 100 percent fall protection. The idea, used by many employers, is that workers stay protected at all times while exposed to a fall, including while moving between anchors. OSHA's rules already require protection whenever a worker is exposed at or above the trigger height.</p><p>In practice this often means twin-leg lanyards or continuous guardrails, so a worker is never disconnected while exposed. Your company or client policy may set this rule explicitly.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.501(a) and (b)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.501"
+            },
+            {
+              "title": "29 CFR 1910.28(b)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.28"
+            }
+          ],
+          "courses": [
+            "p:osha-fall-protection-safety-training"
+          ],
+          "related": [
+            "at-what-height-is-fall-protection-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"when is 100 percent fall protection required\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Required heights",
+      "faqs": [
+        {
+          "id": "at-what-height-is-fall-protection-required",
+          "q": "At what height is fall protection required?",
+          "answer": "<p>OSHA requires fall protection at 4 feet in general industry, 6 feet in construction and 10 feet on construction scaffolds. Workers above dangerous equipment, such as machines or open vats, need protection at any height. Shipyards and longshoring have their own trigger heights in 29 CFR Parts 1915 and 1918.</p><p>General industry heights are in 1910.28, construction in 1926.501 and scaffolds in 1926.451(g)(1). Steel erection uses 15 feet under Subpart R, and ladders follow 1926.1053.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.28(b)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.28"
+            },
+            {
+              "title": "29 CFR 1926.501(b)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.501"
+            },
+            {
+              "title": "29 CFR 1926.451(g)(1)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.451"
+            }
+          ],
+          "courses": [
+            "p:osha-fall-protection-safety-training"
+          ],
+          "related": [
+            "when-is-fall-protection-required-in-the-construction-industry",
+            "is-fall-protection-required-when-working-over-dangerous-equipment"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"at what height is fall protection required\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "when-is-fall-protection-required-in-the-construction-industry",
+          "q": "When is fall protection required in the construction industry?",
+          "answer": "<p>In construction, fall protection is required when a worker is on a walking or working surface with an unprotected side or edge 6 feet or more above a lower level, under 29 CFR 1926.501(b)(1). The same 6-foot rule covers holes, leading edges, excavation edges, roofs and residential construction.</p><p>Scaffolds use 10 feet under 1926.451, steel erection uses 15 feet under Subpart R, and ladders follow 1926.1053. Workers above dangerous equipment must be protected at any height.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.501(b)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.501"
+            },
+            {
+              "title": "29 CFR 1926.451(g)(1)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.451"
+            }
+          ],
+          "courses": [
+            "p:osha-fall-protection-safety-training",
+            "p:osha-competent-person-for-fall-protection-training"
+          ],
+          "related": [
+            "at-what-height-is-fall-protection-required",
+            "what-is-conventional-fall-protection"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"when is fall protection required in the construction industry\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "at-what-height-is-fall-protection-required-in-general-industry",
+          "q": "What is the general industry fall protection height?",
+          "answer": "<p>General industry employers must protect workers on any walking-working surface with an unprotected side or edge 4 feet or more above a lower level, under 29 CFR 1910.28(b)(1). Allowed systems are guardrails, safety nets and personal fall protection systems such as fall arrest or travel restraint.</p><p>Holes 4 feet or more above a lower level need covers, guardrails, restraint or arrest under 1910.28(b)(3). Low-slope roofs have distance-based options in 1910.28(b)(13).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.28(b)(1) and (b)(3)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.28"
+            }
+          ],
+          "courses": [
+            "p:osha-fall-protection-safety-training"
+          ],
+          "related": [
+            "at-what-height-is-fall-protection-required",
+            "what-are-osha-roof-fall-protection-requirements"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"at what height is fall protection required in general industry\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-fall-protection-required-when-working-over-dangerous-equipment",
+          "q": "Is fall protection required when working over dangerous equipment?",
+          "answer": "<p>Yes, at any height. In general industry, a worker less than 4 feet above dangerous equipment needs a guardrail or travel restraint unless the equipment is covered or guarded, and at 4 feet or more needs a guardrail, net, restraint or fall arrest system, under 1910.28(b)(6).</p><p>Construction has the same approach in 1926.501(b)(8). Dangerous equipment includes machines, open vats of chemicals, and anything with exposed moving parts that could injure a falling worker.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.28(b)(6)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.28"
+            },
+            {
+              "title": "29 CFR 1926.501(b)(8)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.501"
+            }
+          ],
+          "courses": [
+            "p:osha-fall-protection-safety-training"
+          ],
+          "related": [
+            "at-what-height-is-fall-protection-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"when working over dangerous equipment fall protection must be provided\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-osha-roof-fall-protection-requirements",
+          "q": "What are OSHA's roof fall protection requirements?",
+          "answer": "<p>In construction, workers on low-slope roofs with edges 6 feet or more above a lower level need guardrails, nets, fall arrest, or a combination with warning lines or safety monitors, under 1926.501(b)(10). Steep roofs need guardrails with toeboards, nets or personal fall arrest under 1926.501(b)(11).</p><p>In general industry, 1910.28(b)(13) sets rules by distance from the edge: conventional protection within 6 feet; a designated area allowed from 6 to 15 feet for infrequent, temporary work; and beyond 15 feet, infrequent and temporary work needs only an enforced work rule.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.501(b)(10) and (b)(11)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.501"
+            },
+            {
+              "title": "29 CFR 1910.28(b)(13)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.28"
+            }
+          ],
+          "courses": [
+            "p:osha-fall-protection-safety-training"
+          ],
+          "related": [
+            "what-are-osha-warning-line-requirements",
+            "at-what-height-is-fall-protection-required-in-general-industry"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha roof fall protection requirements\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-osha-warning-line-requirements",
+          "q": "What are OSHA's warning line requirements?",
+          "answer": "<p>In construction roofing work on low-slope roofs, a warning line must be set at least 6 feet back from the roof edge, flagged at least every 6 feet, and 34 to 39 inches high, under 1926.502(f). Mechanical equipment operations need 10 feet on the sides parallel to travel.</p><p>Workers outside the line need no other protection, but anyone working between the line and the edge must use guardrails, nets, fall arrest or a safety monitoring system. In general industry, designated areas use similar warning lines under 1910.29(d).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.502(f)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.502"
+            },
+            {
+              "title": "29 CFR 1910.29(d)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.29"
+            }
+          ],
+          "courses": [
+            "p:osha-competent-person-for-fall-protection-training"
+          ],
+          "related": [
+            "what-are-osha-roof-fall-protection-requirements"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha warning line requirements\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-osha-hole-cover-requirements",
+          "q": "How strong must a hole cover be under OSHA rules?",
+          "answer": "<p>In construction, a hole cover must support at least twice the weight of workers, equipment and materials that may be on it, be secured so it cannot move, and be color coded or marked HOLE or COVER, under 1926.502(i). Covers on roadways must hold twice the maximum axle load of vehicles that may cross.</p><p>Holes 6 feet or more above a lower level, including skylights, need covers, guardrails or fall arrest under 1926.501(b)(4). General industry hole rules are in 1910.28(b)(3).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.502(i)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.502"
+            },
+            {
+              "title": "29 CFR 1926.501(b)(4)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.501"
+            },
+            {
+              "title": "29 CFR 1910.28(b)(3)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.28"
+            }
+          ],
+          "courses": [
+            "p:osha-fall-protection-safety-training"
+          ],
+          "related": [
+            "what-are-osha-guardrail-requirements"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha hole cover requirements\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-osha-guardrail-requirements",
+          "q": "What are OSHA's guardrail requirements?",
+          "answer": "<p>OSHA guardrails must have a top rail 42 inches high, plus or minus 3 inches, withstand a 200-pound force applied outward or downward, and have midrails, screens or other members so openings are no larger than 19 inches. These criteria are in 1910.29(b) and 1926.502(b).</p><p>Midrails must withstand 150 pounds. Rails must be smooth enough to prevent cuts and snagging and at least 0.25 inch thick. Scaffold guardrails follow their own rules in 1926.451(g)(4).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.29(b)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.29"
+            },
+            {
+              "title": "29 CFR 1926.502(b)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.502"
+            }
+          ],
+          "courses": [
+            "p:osha-fall-protection-safety-training"
+          ],
+          "related": [
+            "are-guardrails-considered-fall-protection",
+            "fall-protection-must-be-provided-for-scaffolds-over-how-many-feet"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha guardrail requirements\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Harnesses, anchors and equipment",
+      "faqs": [
+        {
+          "id": "how-much-weight-must-a-fall-protection-anchor-hold",
+          "q": "How much weight must a fall protection anchor hold?",
+          "answer": "<p>An anchorage for personal fall arrest must support at least 5,000 pounds for each worker attached, or be designed, installed and used as part of a complete system with a safety factor of at least two under the supervision of a qualified person. That rule is in 1910.140(c)(13) and 1926.502(d)(15).</p><p>Anchorages must be independent of anything used to support or suspend platforms.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.140(c)(13)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.140"
+            },
+            {
+              "title": "29 CFR 1926.502(d)(15)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.502"
+            }
+          ],
+          "courses": [
+            "p:osha-fall-protection-safety-training",
+            "p:osha-competent-person-for-fall-protection-training"
+          ],
+          "related": [
+            "what-is-an-srl-in-fall-protection",
+            "what-are-osha-requirements-for-a-full-body-harness"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how much static weight fall protection\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-osha-requirements-for-a-full-body-harness",
+          "q": "What are OSHA's requirements for a full body harness?",
+          "answer": "<p>OSHA requires a full body harness, not a body belt, for personal fall arrest; body belts have been banned for fall arrest in construction since 1998. The attachment point must be in the center of the back near shoulder level or above the head, under 1926.502(d)(17) and 1910.140(d).</p><p>The system must limit arresting force to 1,800 pounds, free fall to 6 feet, and keep the worker from striking a lower level. Inspect the harness before each use and remove it from service after a fall.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.502(d)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.502"
+            },
+            {
+              "title": "29 CFR 1910.140(d)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.140"
+            }
+          ],
+          "courses": [
+            "p:osha-fall-protection-safety-training"
+          ],
+          "related": [
+            "how-often-should-fall-protection-equipment-be-inspected",
+            "do-fall-protection-harnesses-expire"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha harness requirements\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-an-srl-in-fall-protection",
+          "q": "What is an SRL in fall protection?",
+          "answer": "<p>SRL stands for self-retracting lifeline, a deceleration device with a drum-wound line that pays out and retracts as the worker moves and locks quickly when a fall starts. Because it locks within a short distance, it limits free fall and reduces the clearance needed below the worker.</p><p>Under 1926.502(d)(12), SRLs that limit free fall to 2 feet or less must have components with at least 3,000 pounds tensile strength. Others need 5,000 pounds. Follow the manufacturer's rules on anchor height and leading edges.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.502(d)(12)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.502"
+            },
+            {
+              "title": "29 CFR 1910.140(b) and (c)(9)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.140"
+            }
+          ],
+          "courses": [
+            "p:osha-fall-protection-safety-training"
+          ],
+          "related": [
+            "what-is-clearance-distance-in-fall-protection"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is an srl in fall protection\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-clearance-distance-in-fall-protection",
+          "q": "What is clearance distance in fall protection?",
+          "answer": "<p>Clearance distance is the space needed below a worker's anchor so a fall is stopped before the worker hits the ground or an obstruction. It adds up the free fall, deceleration distance, harness stretch and D-ring shift, the worker's height below the D-ring, and a safety margin. OSHA requires no contact with a lower level.</p><p>Deceleration distance may not exceed 3.5 feet, and free fall is limited to 6 feet under 1926.502(d)(16) and 1910.140(d)(1). Check the manufacturer's clearance charts for your lanyard or SRL.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.502(d)(16)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.502"
+            },
+            {
+              "title": "29 CFR 1910.140(d)(1)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.140"
+            }
+          ],
+          "courses": [
+            "p:osha-fall-protection-safety-training",
+            "p:osha-competent-person-for-fall-protection-training"
+          ],
+          "related": [
+            "what-is-an-srl-in-fall-protection",
+            "how-much-weight-must-a-fall-protection-anchor-hold"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is clearance distance in fall protection\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-often-should-fall-protection-equipment-be-inspected",
+          "q": "How often should fall protection equipment be inspected?",
+          "answer": "<p>Workers must inspect personal fall protection equipment before each use, or in general industry before initial use in each work shift, for wear, damage and deterioration, under 1926.502(d)(21) and 1910.140(c)(18). Damaged or defective equipment must be removed from service right away.</p><p>Any equipment that has stopped a fall must be removed from service until a competent person inspects it and finds it safe. Many manufacturers also require periodic inspection by a competent person, often at least yearly.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.502(d)(19) and (d)(21)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.502"
+            },
+            {
+              "title": "29 CFR 1910.140(c)(18)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.140"
+            }
+          ],
+          "courses": [
+            "p:osha-fall-protection-safety-training",
+            "p:osha-competent-person-for-fall-protection-training"
+          ],
+          "related": [
+            "do-fall-protection-harnesses-expire"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how often should fall protection equipment be inspected\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-fall-protection-harnesses-expire",
+          "q": "Do fall protection harnesses expire?",
+          "answer": "<p>OSHA does not set an expiration date for harnesses or lanyards. A harness stays in service as long as it passes inspection and meets the manufacturer's instructions, which may include a service life. It must be removed immediately if it is damaged, defective or has arrested a fall.</p><p>Check the label for the manufacture date and the maker's guidance, and record periodic competent person inspections. UV exposure, chemicals and heat shorten webbing life.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.140(c)(18)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.140"
+            },
+            {
+              "title": "29 CFR 1926.502(d)(19) and (d)(21)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.502"
+            }
+          ],
+          "courses": [
+            "p:osha-fall-protection-safety-training"
+          ],
+          "related": [
+            "how-often-should-fall-protection-equipment-be-inspected"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"do fall protection harnesses expire\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Scaffolds",
+      "faqs": [
+        {
+          "id": "fall-protection-must-be-provided-for-scaffolds-over-how-many-feet",
+          "q": "Fall protection must be provided for scaffolds over how many feet?",
+          "answer": "<p>Fall protection is required for each employee on a scaffold more than 10 feet above a lower level, under 29 CFR 1926.451(g)(1). Depending on the scaffold type, that means guardrails, personal fall arrest, or both. General industry scaffolds follow 1910.27 and the 4-foot rule.</p><p>Suspended single-point and two-point scaffolds need both guardrails and personal fall arrest. During erection and dismantling, a competent person must decide whether fall protection is feasible, under 1926.451(g)(2).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.451(g)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.451"
+            }
+          ],
+          "courses": [
+            "p:osha-scaffolding-safety-training",
+            "p:osha-scaffolding-erection-and-inspection-training-for-competent-person"
+          ],
+          "related": [
+            "who-is-authorized-to-inspect-a-scaffold",
+            "is-fall-protection-required-on-a-scissor-lift"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"fall protection must be provided for scaffolds over how many feet?\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-scaffold",
+          "q": "What is a scaffold?",
+          "answer": "<p>A scaffold is any temporary elevated platform, and its supporting structure and anchors, used to support employees, materials or both. OSHA's construction scaffold rules are in 29 CFR 1926 Subpart L, sections 1926.450 to 1926.454, and general industry rules are in 1910.27.</p><p>OSHA groups scaffolds into supported scaffolds, which stand on legs, frames or outriggers; suspended scaffolds, which hang from ropes; and aerial lifts. Scissor lifts are treated as mobile supported scaffolds.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.450(b)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.450"
+            },
+            {
+              "title": "29 CFR 1910.27",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.27"
+            }
+          ],
+          "courses": [
+            "p:osha-scaffolding-safety-training"
+          ],
+          "related": [
+            "what-are-the-main-types-of-scaffolds",
+            "what-is-a-frame-or-fabricated-scaffold"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a scaffold\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-the-main-types-of-scaffolds",
+          "q": "What type of scaffold is an interior hung scaffold?",
+          "answer": "<p>An interior hung scaffold is a suspended scaffold: OSHA defines it as one suspended from the ceiling or roof structure. Suspended scaffolds hang from ropes or other non-rigid supports, while supported scaffolds stand on rigid supports such as frames, poles or outriggers. Aerial lifts form the third group.</p><p>Other suspended types include single-point, two-point (swing stage), multi-point and catenary scaffolds. Supported types include frame, tube and coupler, pole, mobile and pump jack scaffolds. Definitions are in 1926.450(b).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.450(b)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.450"
+            },
+            {
+              "title": "29 CFR 1926.452",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.452"
+            }
+          ],
+          "courses": [
+            "p:osha-scaffolding-safety-training",
+            "p:osha-competent-person-for-swing-stage-suspended-scaffold-training"
+          ],
+          "related": [
+            "what-is-a-scaffold"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"an interior hung scaffold is an example of which type of scaffolding\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-frame-or-fabricated-scaffold",
+          "q": "What is a frame or fabricated scaffold?",
+          "answer": "<p>A frame or fabricated frame scaffold is a supported scaffold made of prefabricated end frames with horizontal bearers and intermediate members, connected by cross braces. It is the most common scaffold on building sites. Rules specific to it are in 29 CFR 1926.452(c).</p><p>Frames and panels must be connected by cross, horizontal or diagonal braces so they stay plumb and square. Frame scaffolds over 125 feet above their base plates must be designed by a registered professional engineer.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.450(b)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.450"
+            },
+            {
+              "title": "29 CFR 1926.452(c)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.452"
+            }
+          ],
+          "courses": [
+            "p:osha-scaffolding-safety-training",
+            "p:osha-scaffolding-erection-and-inspection-training-for-competent-person"
+          ],
+          "related": [
+            "what-is-the-maximum-height-of-a-scaffold",
+            "what-are-the-main-types-of-scaffolds"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a frame or fabricated scaffold\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "who-is-responsible-for-designing-a-scaffold",
+          "q": "Who is responsible for designing a scaffold?",
+          "answer": "<p>A qualified person must design every scaffold, under 29 CFR 1926.451(a)(6), and the scaffold must be built and loaded according to that design. A qualified person has a recognized degree, certificate or professional standing, or extensive knowledge and experience, and can solve problems related to the work.</p><p>Some scaffolds need a registered professional engineer, such as frame and tube and coupler scaffolds over 125 feet high, and pole scaffolds over 60 feet. Erection, moving and dismantling must be supervised by a competent person.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.451(a)(6)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.451"
+            },
+            {
+              "title": "29 CFR 1926.452",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.452"
+            },
+            {
+              "title": "29 CFR 1926.450(b)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.450"
+            }
+          ],
+          "courses": [
+            "p:osha-qualified-person-for-scaffolding-safety-training",
+            "p:osha-scaffolding-erection-and-inspection-training-for-competent-person"
+          ],
+          "related": [
+            "who-is-authorized-to-inspect-a-scaffold",
+            "what-is-the-maximum-height-of-a-scaffold"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"who is responsible for designing a scaffold?\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "who-is-authorized-to-inspect-a-scaffold",
+          "q": "Who is authorized to inspect a scaffold?",
+          "answer": "<p>A competent person must inspect scaffolds and scaffold components for visible defects before each work shift and after any occurrence that could affect structural integrity, under 29 CFR 1926.451(f)(3). A competent person can identify hazards and has authority to take prompt corrective action.</p><p>Damaged parts must be repaired, replaced or removed from service right away. Many sites use tag systems to show inspection status, but OSHA does not set tag colors.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.451(f)(3)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.451"
+            },
+            {
+              "title": "29 CFR 1926.32(f)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.32"
+            }
+          ],
+          "courses": [
+            "p:osha-scaffolding-erection-and-inspection-training-for-competent-person"
+          ],
+          "related": [
+            "what-should-be-confirmed-before-climbing-on-a-scaffold",
+            "who-is-responsible-for-designing-a-scaffold"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"who is authorized to inspect a scaffold?\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-must-every-scaffold-be-able-to-support",
+          "q": "What must every scaffold be able to support?",
+          "answer": "<p>Each scaffold and scaffold component must support, without failure, its own weight and at least four times the maximum intended load applied or transmitted to it, under 29 CFR 1926.451(a)(1). The maximum intended load is the total of all people, equipment, tools, materials and other loads reasonably expected at one time.</p><p>Suspension ropes and connecting hardware for suspended scaffolds must support at least six times the intended load. Never load a scaffold beyond its rated capacity.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.451(a)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.451"
+            },
+            {
+              "title": "29 CFR 1926.450(b)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.450"
+            }
+          ],
+          "courses": [
+            "p:osha-scaffolding-safety-training",
+            "p:osha-qualified-person-for-scaffolding-safety-training"
+          ],
+          "related": [
+            "who-is-responsible-for-designing-a-scaffold"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what must every scaffold be able to support\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "which-type-of-scaffold-is-prohibited",
+          "q": "Which type of scaffold is prohibited?",
+          "answer": "<p>OSHA prohibits shore scaffolds and lean-to scaffolds, under 29 CFR 1926.451(f)(13). A shore scaffold is supported by props, and a lean-to scaffold is propped against a structure. OSHA also bans makeshift supports such as barrels, boxes, loose brick or concrete blocks.</p><p>Unstable objects may not be used to support scaffolds or planks, under 1926.451(c)(2)(ii). Ladders cannot be placed on scaffold platforms to increase working height unless the rules in 1926.451(f)(15) are met.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.451(c)(2) and (f)(13)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.451"
+            }
+          ],
+          "courses": [
+            "p:osha-scaffolding-safety-training"
+          ],
+          "related": [
+            "what-should-be-confirmed-before-climbing-on-a-scaffold"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"which type of scaffold is prohibited\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-should-be-confirmed-before-climbing-on-a-scaffold",
+          "q": "What should be confirmed before climbing on a scaffold?",
+          "answer": "<p>Before climbing on a scaffold, confirm that a competent person inspected it that shift, that it sits on firm base plates and mudsills, that platforms are fully planked, that guardrails or fall arrest are in place above 10 feet, and that there is safe access such as a ladder or stair tower.</p><p>Do not climb cross braces. Access is required when a platform is more than 2 feet above or below a point of access, under 1926.451(e)(1). Stay off scaffolds covered with ice or snow, and in high winds unless a competent person allows it.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.451(b), (c), (e), (f) and (g)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.451"
+            }
+          ],
+          "courses": [
+            "p:osha-scaffolding-safety-training"
+          ],
+          "related": [
+            "who-is-authorized-to-inspect-a-scaffold",
+            "fall-protection-must-be-provided-for-scaffolds-over-how-many-feet"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what should be confirmed before climbing on a scaffold\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-maximum-height-of-a-scaffold",
+          "q": "What is the maximum height at which a scaffold can be built?",
+          "answer": "<p>OSHA sets no single maximum height, but a qualified person must design every scaffold, and some must be designed by a registered professional engineer: frame and tube and coupler scaffolds over 125 feet and pole scaffolds over 60 feet. Supported scaffolds taller than four times their base width must be tied or braced.</p><p>Ties start at the closest horizontal member to the 4:1 height and repeat vertically, under 1926.451(c)(1).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.451(c)(1)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.451"
+            },
+            {
+              "title": "29 CFR 1926.452",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.452"
+            }
+          ],
+          "courses": [
+            "p:osha-qualified-person-for-scaffolding-safety-training",
+            "p:osha-scaffolding-erection-and-inspection-training-for-competent-person"
+          ],
+          "related": [
+            "who-is-responsible-for-designing-a-scaffold",
+            "what-is-a-frame-or-fabricated-scaffold"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"the maximum height at which a scaffold should be placed\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Ladders and stairs",
+      "faqs": [
+        {
+          "id": "what-are-osha-ladder-requirements",
+          "q": "What are the basic OSHA rules for using a ladder?",
+          "answer": "<p>OSHA's main ladder rules are 1910.23 for general industry and 1926.1053 for construction. Key points: rungs 10 to 14 inches apart, ladders used only as designed and within their load rating, side rails extending 3 feet above landings, inspection for defects, and workers facing the ladder with secure footing.</p><p>Construction also requires a ladder or stairway at any break in elevation of 19 inches or more under 1926.1051(a), and training by a competent person under 1926.1060.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.23",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.23"
+            },
+            {
+              "title": "29 CFR 1926.1053",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.1053"
+            },
+            {
+              "title": "29 CFR 1926.1051",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.1051"
+            }
+          ],
+          "courses": [
+            "p:osha-ladder-safety-training"
+          ],
+          "related": [
+            "what-is-the-4-to-1-ladder-rule",
+            "how-often-must-ladders-be-inspected"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha ladder requirements\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-4-to-1-ladder-rule",
+          "q": "What is the 4 to 1 ladder rule?",
+          "answer": "<p>The 4 to 1 rule says a non-self-supporting ladder, such as an extension ladder, should be set so the base is 1 foot out from the wall for every 4 feet of working length up to the top support. OSHA requires this angle in 1926.1053(b)(5)(i) and 1910.23(c).</p><p>That puts the ladder at about 75 degrees. Wood job-made ladders with spliced rails use 1 to 8. Too steep and the ladder can tip back; too shallow and the base can slide out.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.1053(b)(5)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.1053"
+            },
+            {
+              "title": "29 CFR 1910.23(c)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.23"
+            }
+          ],
+          "courses": [
+            "p:osha-ladder-safety-training"
+          ],
+          "related": [
+            "how-far-must-a-ladder-extend-above-the-roof-or-landing",
+            "how-can-you-prevent-a-ladder-from-moving"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is the 4 to 1 ladder rule\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-far-must-a-ladder-extend-above-the-roof-or-landing",
+          "q": "How far must a ladder extend above the roof or landing?",
+          "answer": "<p>A portable ladder used to reach an upper landing such as a roof must have side rails that extend at least 3 feet above the landing surface, under 1926.1053(b)(1) and 1910.23(c). If that is not possible, secure the ladder at the top and provide a grab rail.</p><p>In construction, a grasping device such as a grab rail may be used instead, and the ladder must not deflect under load so it slips off its support.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.1053(b)(1)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.1053"
+            },
+            {
+              "title": "29 CFR 1910.23(c)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.23"
+            }
+          ],
+          "courses": [
+            "p:osha-ladder-safety-training"
+          ],
+          "related": [
+            "what-is-the-4-to-1-ladder-rule"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha roof access ladder requirements\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-can-you-prevent-a-ladder-from-moving",
+          "q": "How can you prevent a ladder from moving?",
+          "answer": "<p>Set ladders on stable, level surfaces, and secure them when they could be moved: tie off the top, use slip-resistant feet, or hold the base. OSHA requires ladders on slippery surfaces to be secured, stabilized or have slip-resistant feet, under 1926.1053(b)(6) and 1910.23(c).</p><p>Ladders in passageways, doorways or driveways must be secured or protected with a barricade so traffic cannot knock them over, under 1926.1053(b)(8).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.1053(b)(6) to (b)(8)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.1053"
+            },
+            {
+              "title": "29 CFR 1910.23(c)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.23"
+            }
+          ],
+          "courses": [
+            "p:osha-ladder-safety-training"
+          ],
+          "related": [
+            "what-is-the-4-to-1-ladder-rule",
+            "what-is-the-three-points-of-contact-rule-for-ladders"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how can you prevent a ladder from moving osha\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-three-points-of-contact-rule-for-ladders",
+          "q": "What is the three points of contact rule for ladders?",
+          "answer": "<p>Three points of contact means keeping two hands and one foot, or two feet and one hand, on the ladder at all times while climbing. OSHA's rules require workers to face the ladder and use at least one hand to grasp it when climbing up or down, under 1926.1053(b)(20) and (b)(21) and 1910.23(b)(11).</p><p>Workers may not carry any object or load that could cause them to lose balance and fall, under 1926.1053(b)(22). Use a tool belt or hoist materials instead.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.1053(b)(20) to (b)(22)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.1053"
+            },
+            {
+              "title": "29 CFR 1910.23(b)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.23"
+            }
+          ],
+          "courses": [
+            "p:osha-ladder-safety-training"
+          ],
+          "related": [
+            "how-can-you-prevent-a-ladder-from-moving"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha ladder three points of contact\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-often-must-ladders-be-inspected",
+          "q": "How often must ladders be inspected?",
+          "answer": "<p>In general industry, ladders must be inspected before initial use in each work shift, and more often as needed, for visible defects, under 1910.23(b)(9). In construction, a competent person must inspect ladders periodically and after any occurrence that could make them unsafe, under 1926.1053(b)(15).</p><p>Defective ladders must be tagged Do Not Use or marked and removed from service until repaired, under 1926.1053(b)(16) and 1910.22(d).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.23(b)(9)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.23"
+            },
+            {
+              "title": "29 CFR 1926.1053(b)(15) and (b)(16)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.1053"
+            }
+          ],
+          "courses": [
+            "p:osha-ladder-safety-training"
+          ],
+          "related": [
+            "what-are-osha-ladder-requirements"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha ladder inspection requirements\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-osha-fixed-ladder-requirements",
+          "q": "When does a fixed ladder need fall protection?",
+          "answer": "<p>Fixed ladders that extend more than 24 feet above a lower level need fall protection under 1910.28(b)(9). Ladders installed on or after November 19, 2018 need a ladder safety system or personal fall arrest system, and by November 18, 2036 every fixed ladder over 24 feet must have one.</p><p>Until 2036, older ladders may still rely on cages or wells. Rungs must be 10 to 14 inches apart with at least 16 inches clear width, and side rails must extend 42 inches above the landing, under 1910.23(d).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.28(b)(9)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.28"
+            },
+            {
+              "title": "29 CFR 1910.23(d)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.23"
+            }
+          ],
+          "courses": [
+            "p:osha-ladder-safety-training",
+            "p:osha-fall-protection-safety-training"
+          ],
+          "related": [
+            "when-is-a-ladder-cage-required",
+            "what-is-a-ladder-safety-system"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha fixed ladder requirements\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "when-is-a-ladder-cage-required",
+          "q": "When is a ladder cage required by OSHA?",
+          "answer": "<p>Under the 2016 general industry rule, cages are no longer required and are being phased out as fall protection. A cage or well still satisfies the rule on fixed ladders over 24 feet that were installed before November 19, 2018, but only until November 18, 2036, when a ladder safety system or fall arrest system is required.</p><p>Any new fixed ladder over 24 feet, or replaced section, must have a ladder safety system or personal fall arrest system. A cage can stay in place but does not count after 2036.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.28(b)(9)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.28"
+            }
+          ],
+          "courses": [
+            "p:osha-ladder-safety-training"
+          ],
+          "related": [
+            "what-are-osha-fixed-ladder-requirements",
+            "what-is-a-ladder-safety-system"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha ladder cage requirements\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-ladder-safety-system",
+          "q": "What is a ladder safety system?",
+          "answer": "<p>A ladder safety system is a fall arrest system for fixed ladders: a carrier such as a rail or cable, a safety sleeve or grab that travels along it, a lanyard, connectors and a body harness. It stops a climber who falls, without the climber having to reconnect while moving.</p><p>OSHA defines it in 1910.21(b) and sets criteria in 1910.29(i). It is the required replacement for ladder cages on fixed ladders over 24 feet by November 18, 2036.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.21(b)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.21"
+            },
+            {
+              "title": "29 CFR 1910.29(i)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.29"
+            }
+          ],
+          "courses": [
+            "p:osha-ladder-safety-training"
+          ],
+          "related": [
+            "what-are-osha-fixed-ladder-requirements"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a ladder safety system\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-osha-requirements-for-stairs",
+          "q": "When does OSHA require stairs and stair rails?",
+          "answer": "<p>In construction, a stairway or ladder is required at any break in elevation of 19 inches or more, under 1926.1051(a). Stairways with four or more risers or rising more than 30 inches need at least one handrail and stair rails on each unprotected side, under 1926.1052(c).</p><p>In general industry, 1910.25 sets dimensions for standard stairs: riser heights of 9.5 inches maximum, tread depths of at least 9.5 inches and widths of at least 22 inches. Stair rail and handrail rules are in 1910.28(b)(11) and 1910.29(f).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.1051",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.1051"
+            },
+            {
+              "title": "29 CFR 1926.1052",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.1052"
+            },
+            {
+              "title": "29 CFR 1910.25",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.25"
+            }
+          ],
+          "courses": [
+            "p:osha-ladder-safety-training"
+          ],
+          "related": [
+            "what-are-osha-ladder-requirements"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha stairs requirements\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Aerial and scissor lifts",
+      "faqs": [
+        {
+          "id": "what-fall-protection-is-required-on-an-aerial-lift",
+          "q": "What fall protection is required by OSHA when working on an aerial lift?",
+          "answer": "<p>On boom-type aerial lifts, workers must wear a body harness with a lanyard attached to the boom or basket, not to a nearby pole or structure, under 29 CFR 1926.453(b)(2)(v). General industry has the same rule in 1910.67(c)(2)(v). Workers must stand firmly on the basket floor.</p><p>Sitting or climbing on the basket edge, or using planks or ladders inside it, is not allowed. Body belts may be used only for travel restraint, not fall arrest.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.453(b)(2)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.453"
+            },
+            {
+              "title": "29 CFR 1910.67(c)(2)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.67"
+            }
+          ],
+          "courses": [
+            "p:osha-aerial-and-scissor-lift-safety-training"
+          ],
+          "related": [
+            "is-fall-protection-required-on-a-scissor-lift",
+            "do-you-need-certification-to-operate-a-scissor-lift"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what fall protection is required by osha when working on an aerial lift?\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-fall-protection-required-on-a-scissor-lift",
+          "q": "Is fall protection required on a scissor lift?",
+          "answer": "<p>Yes, but guardrails usually satisfy it. OSHA treats scissor lifts as mobile supported scaffolds, not aerial lifts, so workers more than 10 feet up must be protected by guardrails or personal fall arrest. OSHA has said workers on a scissor lift with proper guardrails do not need to tie off.</p><p>Some manufacturers or employers still require a harness, and you must follow the equipment's instructions. Never stand on the guardrails, and keep the gate or chain closed.</p>",
+          "sources": [
+            {
+              "title": "OSHA interpretation (1998-07-21): fall protection for scissor lifts",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/1998-07-21"
+            },
+            {
+              "title": "OSHA interpretation (2000-08-01-0): scissor lifts are considered scaffolds",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2000-08-01-0"
+            },
+            {
+              "title": "29 CFR 1926.451(g)(1)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.451"
+            }
+          ],
+          "courses": [
+            "p:osha-aerial-and-scissor-lift-safety-training"
+          ],
+          "related": [
+            "what-fall-protection-is-required-on-an-aerial-lift",
+            "fall-protection-must-be-provided-for-scaffolds-over-how-many-feet"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"is fall protection required on a scissor lift\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-you-need-certification-to-operate-a-scissor-lift",
+          "q": "Do you need certification to operate a scissor lift?",
+          "answer": "<p>OSHA does not issue scissor lift licenses or certifications, but employers must train operators before they use the equipment. Because scissor lifts are scaffolds, 1926.454 requires training by a qualified person on hazards, safe use, load capacity and fall protection. Aerial lift operators must also be trained under 1926.453(b)(2)(ii).</p><p>Your training certificate documents this. Retrain when equipment, worksite hazards or a worker's performance shows the need.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.454",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.454"
+            },
+            {
+              "title": "29 CFR 1926.453(b)(2)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.453"
+            },
+            {
+              "title": "OSHA interpretation (2000-08-01-0): scissor lifts are considered scaffolds",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2000-08-01-0"
+            }
+          ],
+          "courses": [
+            "p:osha-aerial-and-scissor-lift-safety-training"
+          ],
+          "related": [
+            "is-fall-protection-required-on-a-scissor-lift",
+            "how-often-is-fall-protection-training-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha scissor lift certification\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Fall protection training",
+      "faqs": [
+        {
+          "id": "when-should-workers-be-trained-on-fall-protection",
+          "q": "When should workers be trained on fall protection?",
+          "answer": "<p>Workers must be trained before they are exposed to fall hazards. In construction, 1926.503 requires a competent person to train each worker who might be exposed to recognize fall hazards and use fall protection. In general industry, 1910.30 requires a qualified person to train workers before they use fall protection.</p><p>Training covers the nature of fall hazards, how to set up, inspect and use the systems, the employer's procedures, and the role of each worker. Training must be in a language the worker understands.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.503",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.503"
+            },
+            {
+              "title": "29 CFR 1910.30",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.30"
+            }
+          ],
+          "courses": [
+            "p:osha-fall-protection-safety-training",
+            "p:osha-competent-person-for-fall-protection-training"
+          ],
+          "related": [
+            "how-often-is-fall-protection-training-required",
+            "how-to-become-a-certified-fall-protection-trainer"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"when should workers be trained on fall protection\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-often-is-fall-protection-training-required",
+          "q": "How often is fall protection training required?",
+          "answer": "<p>OSHA does not set a fixed refresher interval or expiration date for fall protection training. Employers must retrain workers when workplace changes or new equipment make earlier training obsolete, or when a worker shows they lack the needed understanding or skill, under 1926.503(c) and 1910.30(c).</p><p>In construction, the employer must keep a written certification for each trained worker showing the name, training date and the employer's or trainer's signature. Many companies retrain every year or two by policy.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.503(b) and (c)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.503"
+            },
+            {
+              "title": "29 CFR 1910.30(c)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.30"
+            }
+          ],
+          "courses": [
+            "p:osha-fall-protection-safety-training",
+            "p:osha-competent-person-for-fall-protection-training"
+          ],
+          "related": [
+            "when-should-workers-be-trained-on-fall-protection"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how often is fall protection training required\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-to-become-a-certified-fall-protection-trainer",
+          "q": "How do you become a certified fall protection trainer?",
+          "answer": "<p>OSHA does not certify fall protection trainers. In construction, training must be given by a competent person qualified in the fall hazards and protection systems involved, under 1926.503(a)(2). In general industry, a qualified person must train workers on equipment use, under 1910.30(a)(2).</p><p>Employers decide who meets those definitions, usually based on experience plus a train-the-trainer or competent person course. Keep records showing the trainer's qualifications.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.503(a)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.503"
+            },
+            {
+              "title": "29 CFR 1910.30(a)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.30"
+            }
+          ],
+          "courses": [
+            "l:fall-protection-train-the-trainer-certification",
+            "p:osha-competent-person-for-fall-protection-training"
+          ],
+          "related": [
+            "when-should-workers-be-trained-on-fall-protection"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how to become a certified fall protection trainer\"",
+          "added": "2026-12-12"
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12-12"
+}
