@@ -2880,7 +2880,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "07a684438eb3ee32e42e65c02af8aff7ebf4ebe7e98eb64dbec03588268dde17"
+    },
+    "312": {
+      "id": 312,
+      "name": "OSHA/ANSI Formaldehyde Exposure Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "fa77b7967345ce8cd152cfc0d2d1963a5cc92d310c05fae5639c3424af01ae1d"
+    },
+    "313": {
+      "id": 313,
+      "name": "OSHA/ANSI Hydrogen Cyanide Exposure Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "3331f559401ed4c751d16b8e292e7c97442be5c773ab37395d2e1d74c7b70da2"
+    },
+    "314": {
+      "id": 314,
+      "name": "OSHA/ANSI Isocyanates (MDI/TDI) Exposure Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "7853649f758bc28ccf3566cc836262961481c7c4e22363e28125be5eaf7af630"
+    },
+    "315": {
+      "id": 315,
+      "name": "OSHA/ANSI Manganese and Manganese Compounds Exposure Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "a392d4862e97f5c2f59c54ea18b7b953c44ef73c841ae3c5a31eb1d9e260af0c"
+    },
+    "316": {
+      "id": 316,
+      "name": "OSHA/ANSI Methylene Chloride Exposure Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "64020cf46fe188012cf5cf118dd5da814a07726f67d24200787ca29301e5eec9"
+    },
+    "317": {
+      "id": 317,
+      "name": "OSHA/ANSI Nitrogen Dioxide / Nitrous Fumes Exposure Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "2de7516f8afcd012786d1aed1f98020dc5d6722fac622b8988c6502d6cd831cf"
+    },
+    "318": {
+      "id": 318,
+      "name": "OSHA/ANSI Perchloroethylene (PERC) Exposure Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "cbd4d60c4cef05f494d07b5d5d20f7e5fa4607f598009a65f0e00fc6c5656998"
+    },
+    "319": {
+      "id": 319,
+      "name": "OSHA/ANSI Styrene Exposure Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "eb9cb9836297107c5d95e9895dff8e04a798afed99e24b6bfbe61a774b85b9a4"
+    },
+    "320": {
+      "id": 320,
+      "name": "OSHA/ANSI Toluene Exposure Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "1cde0338b069399368bcc5ea2a9f4ca9513a2aa1bedb9dce97db01ace6f53312"
+    },
+    "321": {
+      "id": 321,
+      "name": "OSHA/ANSI Trichloroethylene (TCE) Exposure Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "6dbda23eb25395ed5f5889b69968bd4fede2cfde5927fdcecc3c6e8a17c96db8"
     }
   },
-  "reviewed": 360
+  "reviewed": 370
 }
