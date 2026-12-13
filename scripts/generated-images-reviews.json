@@ -2160,7 +2160,87 @@
       "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
       "location": "repository",
       "sha256": "96ff815684c900f8f03f7886cf56f99f00e2b9eadfb985fc0622dbeef820e3d8"
+    },
+    "219": {
+      "id": 219,
+      "name": "AI in Communication & Coordination - Workplace Task Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "f787f54e49bce300651edd26561e0e785bfddd32782d92889afd9010833fb2b8"
+    },
+    "220": {
+      "id": 220,
+      "name": "AI in Customer & Client Interaction - Workplace Task Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "894d106cdf149bffc2375f3f4071d59f1cb6d7e2b8fcbfb4a560b94111d95a28"
+    },
+    "221": {
+      "id": 221,
+      "name": "AI in Documentation & Reporting - Workplace Task Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "e5a46f44fb41d3543f20c77ac02ec0c337846d6a9af8881a7d791b8a803f6ce1"
+    },
+    "222": {
+      "id": 222,
+      "name": "AI in Management & Leadership Productivity - Workplace Task Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "5ea22188ae83e4126e386b161fce110ff1de2d24305175008574f498e41dd0cd"
+    },
+    "223": {
+      "id": 223,
+      "name": "AI in Operations & Workflow Support - Workplace Task Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "3f4e2af46b1be4636aace23ac74eed3b6fde539820636568ca5d3f28d237a201"
+    },
+    "224": {
+      "id": 224,
+      "name": "AI in Sales & Business Development - Workplace Task Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "9f5f463f532b959c8ef2c37e4988929c0d45ce9b1f5a88d705b5633a29d5f781"
+    },
+    "225": {
+      "id": 225,
+      "name": "Generative AI Acceptable Use Policy Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "bf8ad98f27b52eb1f6cab1ad6546db82e0990e3065e7c0aff61a81af80859c2d"
+    },
+    "226": {
+      "id": 226,
+      "name": "Responsible AI Use for Managers & Leadership",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "2e147d5a55394661d3a890258fe2662a887999f2e4a9b6688fad03615bfaf328"
+    },
+    "227": {
+      "id": 227,
+      "name": "Agricultural Equipment Guarding Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "f9bbd6c156e8bb4f5c96055c659ec5bbf6244e8bce7f46633ee9b972b51c2344"
+    },
+    "228": {
+      "id": 228,
+      "name": "Anhydrous Ammonia Handling in Agriculture Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "4bb185912757f61e466c585b603e3cbd7771eeb3a8fdcce7026d34a2bc5365ea"
     }
   },
-  "reviewed": 270
+  "reviewed": 280
 }
