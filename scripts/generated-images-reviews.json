@@ -2720,7 +2720,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "18a2166784e0e9471a3df9d092400fd52570ab81efb7fab7e972fde0c91ab89a"
+    },
+    "291": {
+      "id": 291,
+      "name": "OSHA Combustible Dust Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "0eef594acc8a2a2c8ff177a0dd949b7a639c0ac177d2335e6350eb107a07515f"
+    },
+    "292": {
+      "id": 292,
+      "name": "OSHA Compressed Gas Cylinder Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "595d2e5b7718e4181eb26c23be20ba2261b1a009ad750d1e3140fbb10be1eb95"
+    },
+    "293": {
+      "id": 293,
+      "name": "OSHA Flammable and Combustible Liquids Awareness Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "5273186e24c77680bcf6f7d32f70d45f62d38159b9c51593451afe378dc297c6"
+    },
+    "294": {
+      "id": 294,
+      "name": "OSHA Hexavalent Chromium Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "a14a2dc33b0d40c51f59d0e64dd2bdbe83c91039aa054eddd6ac2f075affb39f"
+    },
+    "295": {
+      "id": 295,
+      "name": "OSHA Hexavalent Chromium Safety and Remediation Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "4d1515dca98e83347ad87683d9d60012c22958fe104b5d810166084e49274e58"
+    },
+    "296": {
+      "id": 296,
+      "name": "OSHA Hydrogen Sulfide (H2S) 1-Hour Refresher Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "e6de8f73227fc5af2a10e6d4ef31c23e1263b513ddf22fafd5707d6c0c995644"
+    },
+    "298": {
+      "id": 298,
+      "name": "OSHA Hydrogen Sulfide (H2S) Training (International)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "f5d911d85ffceccbcea74b46b083821338cde03c64b88571ca290be8cdee1140"
+    },
+    "299": {
+      "id": 299,
+      "name": "OSHA Toxic and Hazardous Substances Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "9a7055d7dc761b71131e2eb0e1c0f2b31e2ec88f3d31a2c8e97ffa9e08c5ae6f"
+    },
+    "300": {
+      "id": 300,
+      "name": "OSHA/ANSI 1,2-Dibromo-3-Chloropropane (DBCP) Exposure Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "0afeadab6e4f87b9eaf012f2aec45f0dd76375f85e2820be1b3a193c0a2ee9d2"
+    },
+    "301": {
+      "id": 301,
+      "name": "OSHA/ANSI 1,3-Butadiene Exposure Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "611f82e21e28235745c9b94e0b2a27e1675cd118fc04f97c44fc0e15dcbf07c1"
     }
   },
-  "reviewed": 340
+  "reviewed": 350
 }
