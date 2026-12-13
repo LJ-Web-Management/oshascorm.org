@@ -5343,5 +5343,71 @@
       "keyword-research.json"
     ],
     "checked": "2026-12-12"
+  },
+  "does-osha-approve-online-safety-training": {
+    "seed": "does osha accept online training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "can-online-training-meet-osha-requirements": {
+    "seed": "Are online training programs acceptable for compliance with OSHA's worker training requirements?",
+    "found_in": [
+      "osha-interpretation"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-should-a-safety-training-certificate-include": {
+    "seed": "scorm certificate",
+    "found_in": [
+      "google-autocomplete",
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-iacet": {
+    "seed": "what is iacet",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-a-ceu": {
+    "seed": "what is a ceu",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-long-should-osha-training-records-be-kept": {
+    "seed": "osha training records retention",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-to-track-employee-safety-training": {
+    "seed": "how to track employee safety training",
+    "found_in": [
+      "ahrefs-keywords-explorer-us"
+    ],
+    "checked": "2026-12-12"
+  },
+  "what-is-a-safety-training-matrix": {
+    "seed": "safety training matrix template",
+    "found_in": [
+      "google-autocomplete",
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
+  },
+  "how-to-roll-out-scorm-safety-training-in-an-lms": {
+    "seed": "safety training lms",
+    "found_in": [
+      "google-autocomplete",
+      "keyword-research.json"
+    ],
+    "checked": "2026-12-12"
   }
 }
