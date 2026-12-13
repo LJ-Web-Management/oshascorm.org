@@ -108,6 +108,50 @@
           "related": [],
           "evidence": "migrated from the previous oshascorm.org /pages/faq",
           "added": "2026-12-12"
+        },
+        {
+          "id": "where-can-i-buy-off-the-shelf-scorm-courses",
+          "q": "Where can I buy off-the-shelf SCORM courses?",
+          "answer": "<p>You can buy off-the-shelf SCORM courses from course libraries and training providers that deliver ZIP packages for your own LMS, including OSHASCORM for safety, hazmat and environmental training. Before buying, check that the course covers your workers' tasks, that the license fits your learner count and LMS, and that it works in your LMS.</p><p>Every OSHASCORM course page has a free sample SCORM package you can test first. Our buying guide lists what to compare between providers.</p>",
+          "sources": [
+            {
+              "title": "How to buy off-the-shelf SCORM courses",
+              "url": "/blogs/resources/buy-off-the-shelf-scorm-courses"
+            },
+            {
+              "title": "SCORM package testing checklist",
+              "url": "/blogs/resources/test-scorm-package-checklist"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "can-i-test-a-sample-scorm-package-on-my-lms-before-purchasing",
+            "how-are-scorm-courses-licensed"
+          ],
+          "evidence": "google-autocomplete; keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "are-there-free-scorm-courses",
+          "q": "Are there free SCORM courses?",
+          "answer": "<p>Yes, some organizations publish free SCORM sample packages and short courses, often to show how their content works. Check the license before using one with employees, since free content may not allow commercial use, may not be maintained, and may not cover your regulatory needs. OSHASCORM offers a free sample SCORM 1.2 package on every course page.</p><p>Use free samples to test your LMS, then choose full courses that match your training requirements.</p>",
+          "sources": [
+            {
+              "title": "SCORM course licensing",
+              "url": "/blogs/resources/scorm-course-licensing"
+            },
+            {
+              "title": "SCORM package testing checklist",
+              "url": "/blogs/resources/test-scorm-package-checklist"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "where-can-i-buy-off-the-shelf-scorm-courses",
+            "can-i-test-a-sample-scorm-package-on-my-lms-before-purchasing"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"free scorm courses\"",
+          "added": "2026-12-12"
         }
       ]
     },
@@ -150,6 +194,28 @@
             "can-i-share-or-resell-my-scorm-package-with-a-third-party"
           ],
           "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-are-scorm-courses-licensed",
+          "q": "How are SCORM courses licensed?",
+          "answer": "<p>SCORM is a technical format, not a license, so the supplier's agreement sets your rights. Common models are per-seat licenses for a set number of learners, annual subscriptions and one-time purchases. Ask how a seat is counted, which LMS and organization the license covers, and whether updates, editing or redistribution are allowed.</p><p>OSHASCORM sells a 12-month per-seat subscription that includes updates, or a one-time purchase of the current version. See our licensing guide for questions to ask any supplier.</p>",
+          "sources": [
+            {
+              "title": "SCORM course licensing: per seat, annual and unlimited",
+              "url": "/blogs/resources/scorm-course-licensing"
+            },
+            {
+              "title": "OSHASCORM return policy and guarantee",
+              "url": "/pages/return-policy"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "can-i-buy-unlimited-access-or-is-pricing-per-seat",
+            "can-i-share-or-resell-my-scorm-package-with-a-third-party"
+          ],
+          "evidence": "google-autocomplete; keyword-research.json",
           "added": "2026-12-12"
         }
       ]
@@ -232,6 +298,24 @@
             "how-do-i-get-my-safety-training-scorm-package-updated-when-regulations-change"
           ],
           "evidence": "migrated from the previous oshascorm.org /pages/faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-a-scorm-course-be-translated",
+          "q": "Can a SCORM course be translated into another language?",
+          "answer": "<p>Yes, but translate from the course's editable source, then publish and test a new SCORM package. Editing text inside a published ZIP can miss hidden labels, break scripts and leave quizzes or audio untranslated. Confirm that your license allows translation and decide who maintains each language version when the course changes.</p><p>OSHASCORM courses are offered in English and Spanish where listed on the course page; contact us about other languages.</p>",
+          "sources": [
+            {
+              "title": "How to translate a SCORM course for multilingual learners",
+              "url": "/blogs/resources/translate-scorm-courses"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "do-the-scorm-courses-come-in-any-other-languages-besides-english",
+            "can-you-customize-the-scorm-package-for-us"
+          ],
+          "evidence": "google-autocomplete; keyword-research.json",
           "added": "2026-12-12"
         }
       ]
