@@ -1,0 +1,767 @@
+{
+  "slug": "general-industry-safety",
+  "title": "General Industry Safety FAQs",
+  "h1": "General Industry Safety: Frequently Asked Questions",
+  "seo_title": "General Industry FAQs: LOTO, Guarding, PPE, OSHA 300 Logs",
+  "description": "Answers on OSHA general industry rules: lockout/tagout, machine guarding, PPE, noise, first aid, eyewash, fire extinguishers, 300 logs, reporting and rates.",
+  "intro": "<p>For safety managers, supervisors and HR staff in manufacturing, warehousing and other general industry workplaces. Answers cite OSHA's general industry standards in 29 CFR 1910 and recordkeeping rules in 29 CFR 1904. State plans can be stricter.</p>",
+  "collections": [
+    "osha-general-safety-training-series"
+  ],
+  "guides": [],
+  "hub": null,
+  "links": [],
+  "featured": [
+    "what-is-lockout-tagout",
+    "what-is-the-osha-300-log",
+    "how-to-calculate-trir"
+  ],
+  "sections": [
+    {
+      "heading": "OSHA basics",
+      "faqs": [
+        {
+          "id": "what-does-osha-stand-for",
+          "q": "What is OSHA, and what does the acronym mean?",
+          "answer": "<p>OSHA stands for the Occupational Safety and Health Administration, the agency in the U.S. Department of Labor that sets and enforces workplace safety and health standards. It was created by the Occupational Safety and Health Act of 1970, which is often called the OSH Act.</p><p>OSHA covers most private employers in the states and territories, either directly or through approved State Plans, and provides training, outreach and assistance.</p>",
+          "sources": [
+            {
+              "title": "OSHA: About OSHA",
+              "url": "https://www.osha.gov/aboutosha"
+            }
+          ],
+          "courses": [
+            "l:osha-10-hour-general-industry-outreach-training-with-dol-card"
+          ],
+          "related": [
+            "what-is-osha-1910",
+            "what-is-the-general-duty-clause"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what does osha stand for\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-osha-1910",
+          "q": "What does 29 CFR 1910 cover?",
+          "answer": "<p>OSHA 1910 refers to 29 CFR Part 1910, OSHA's Occupational Safety and Health Standards for general industry: manufacturing, warehousing, healthcare, retail and most workplaces other than construction, agriculture and maritime. It includes rules on walking surfaces, exits, PPE, lockout/tagout, machine guarding, hazard communication and more.</p><p>Construction follows Part 1926, and recordkeeping for all industries is in Part 1904.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1"
+            },
+            {
+              "title": "29 CFR 1910.5",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.5"
+            }
+          ],
+          "courses": [
+            "l:osha-10-hour-general-industry-outreach-training-with-dol-card"
+          ],
+          "related": [
+            "what-does-osha-stand-for"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is osha 1910\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-general-duty-clause",
+          "q": "What is the General Duty Clause?",
+          "answer": "<p>The General Duty Clause, Section 5(a)(1) of the OSH Act, requires each employer to provide a workplace free from recognized hazards that are causing or likely to cause death or serious physical harm. OSHA uses it to cite serious hazards that no specific standard addresses, such as some heat or workplace violence hazards.</p><p>Section 5(b) also requires employees to comply with the safety rules and standards that apply to their own conduct.</p>",
+          "sources": [
+            {
+              "title": "OSH Act of 1970, Section 5",
+              "url": "https://www.osha.gov/laws-regs/oshact/section5-duties"
+            }
+          ],
+          "courses": [
+            "l:osha-10-hour-general-industry-outreach-training-with-dol-card"
+          ],
+          "related": [
+            "what-does-osha-stand-for"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is the general duty clause\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-near-miss",
+          "q": "What is a near miss in workplace safety?",
+          "answer": "<p>A near miss is an incident where no one was hurt and nothing was damaged, but given a slight change in timing or position, injury or damage could easily have happened. OSHA encourages employers to report and investigate near misses along with injuries, because they reveal the same root causes before someone gets hurt.</p><p>Near misses are not recorded on the OSHA 300 log, since no injury occurred. Many employers track them as a leading indicator.</p>",
+          "sources": [
+            {
+              "title": "OSHA: Incident investigation",
+              "url": "https://www.osha.gov/incident-investigation"
+            }
+          ],
+          "courses": [
+            "p:osha-incident-investigation-training"
+          ],
+          "related": [
+            "what-is-a-lagging-indicator"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a near miss\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-lagging-indicator",
+          "q": "What is a lagging indicator in safety?",
+          "answer": "<p>A lagging indicator measures outcomes after the fact, such as injury and illness rates, lost workdays and workers' compensation costs. A leading indicator measures activities that prevent harm, such as hazards corrected, near misses reported or training completed. OSHA recommends using leading indicators to improve safety outcomes.</p><p>TRIR and DART rates are common lagging indicators calculated from the OSHA 300 log.</p>",
+          "sources": [
+            {
+              "title": "OSHA: Using leading indicators to improve safety and health outcomes",
+              "url": "https://www.osha.gov/leading-indicators"
+            }
+          ],
+          "courses": [
+            "l:leading-indicators-and-safety-performance-metrics-training"
+          ],
+          "related": [
+            "how-to-calculate-trir",
+            "what-is-a-near-miss"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a lagging indicator\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Lockout/tagout",
+      "faqs": [
+        {
+          "id": "what-is-lockout-tagout",
+          "q": "What is lockout/tagout?",
+          "answer": "<p>Lockout/tagout, or LOTO, is the set of procedures that keeps machines and equipment from starting up or releasing stored energy while workers service or maintain them. OSHA's standard, 29 CFR 1910.147, requires a written energy control program, procedures, locks or tags, training and periodic inspections.</p><p>LOTO stands for lockout/tagout. It covers electrical, mechanical, hydraulic, pneumatic, chemical, thermal and other energy sources.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.147(a) to (c)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.147"
+            }
+          ],
+          "courses": [
+            "p:osha-lockout-tagout-loto-training",
+            "p:osha-ansi-lockout-tagout-loto-certificate-training"
+          ],
+          "related": [
+            "what-are-the-steps-of-lockout-tagout",
+            "what-is-the-difference-between-lockout-and-tagout"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is lockout tagout\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-difference-between-lockout-and-tagout",
+          "q": "What is the difference between lockout and tagout?",
+          "answer": "<p>Lockout places a lock on an energy-isolating device, such as a breaker or valve, so it physically cannot be operated until the lock is removed. Tagout places a warning tag on the device but does not physically block it. OSHA requires lockout when the device can accept a lock, under 1910.147(c)(3).</p><p>Tagout alone is allowed only if the employer shows it gives protection equal to lockout, often by adding steps such as removing a fuse.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.147(b) and (c)(3)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.147"
+            }
+          ],
+          "courses": [
+            "p:osha-lockout-tagout-loto-training"
+          ],
+          "related": [
+            "what-is-lockout-tagout"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is the difference between lockout and tagout\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-the-steps-of-lockout-tagout",
+          "q": "What are the steps of lockout/tagout?",
+          "answer": "<p>OSHA's energy control sequence is: prepare for shutdown, shut down the equipment, isolate it from all energy sources, apply locks or tags, release or restrain stored energy, and verify isolation before starting work, under 1910.147(d). Before restarting, remove tools, check that everyone is clear and notify affected employees.</p><p>Each machine needs written procedures listing these steps for its specific energy sources, unless it meets the narrow exception in 1910.147(c)(4)(i).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.147(c)(4), (d) and (e)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.147"
+            }
+          ],
+          "courses": [
+            "p:osha-lockout-tagout-loto-training",
+            "p:osha-ansi-lockout-tagout-loto-certificate-training"
+          ],
+          "related": [
+            "who-can-remove-a-lockout-tag",
+            "what-is-an-affected-employee"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what are the steps of lockout tagout\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "who-can-remove-a-lockout-tag",
+          "q": "Who can remove a lockout device or tag?",
+          "answer": "<p>Only the authorized employee who applied a lockout or tagout device may remove it, under 29 CFR 1910.147(e)(3). If that person is not available, the employer's specific written procedure for removal by someone else must be followed, including verifying the person is not at the site and informing them before they return to work.</p><p>Never remove another person's lock outside that procedure; it can expose them to sudden startup.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.147(e)(3)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.147"
+            }
+          ],
+          "courses": [
+            "p:osha-lockout-tagout-loto-training",
+            "l:loto-micro-module-group-lockout-procedures"
+          ],
+          "related": [
+            "what-are-the-steps-of-lockout-tagout"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"who can remove a lockout tag\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-an-affected-employee",
+          "q": "What is an affected employee in lockout/tagout?",
+          "answer": "<p>An affected employee is one who operates or uses a machine being serviced under lockout or tagout, or who works in the area where it is done. An authorized employee is the one who actually locks or tags out equipment to service it. Affected employees must be trained on the purpose of the procedure, under 1910.147(c)(7).</p><p>Authorized employees need more detailed training on recognizing energy sources and isolation methods.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.147(b) and (c)(7)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.147"
+            }
+          ],
+          "courses": [
+            "p:osha-lockout-tagout-loto-training"
+          ],
+          "related": [
+            "how-often-is-lockout-tagout-training-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is an affected employee\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-often-is-lockout-tagout-training-required",
+          "q": "How often is lockout/tagout training required?",
+          "answer": "<p>OSHA requires LOTO training when employees are first assigned, and retraining when job assignments, machines, energy control procedures or hazards change, or when a periodic inspection or other information shows deviations or knowledge gaps, under 1910.147(c)(7)(iii). There is no fixed annual retraining requirement.</p><p>Separately, each energy control procedure must be inspected at least annually by an authorized employee, under 1910.147(c)(6), and the training must be certified with names and dates.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.147(c)(6) and (c)(7)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.147"
+            }
+          ],
+          "courses": [
+            "p:osha-lockout-tagout-loto-training",
+            "l:plant-wide-lockout-tagout-program-management-training"
+          ],
+          "related": [
+            "what-is-an-affected-employee",
+            "what-is-lockout-tagout"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how often is lockout tagout training required\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Machine guarding",
+      "faqs": [
+        {
+          "id": "what-is-machine-guarding",
+          "q": "What is machine guarding?",
+          "answer": "<p>Machine guarding means using guards and safety devices to protect workers from hazards created by moving machine parts, such as the point of operation, nip points, rotating parts, flying chips and sparks. OSHA's general requirement is 29 CFR 1910.212, which requires one or more guarding methods on machines that can injure operators or others.</p><p>Specific machines, such as power presses, saws and grinders, have their own rules in 1910 Subpart O.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.212",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.212"
+            },
+            {
+              "title": "OSHA 3170: Safeguarding Equipment and Protecting Employees from Amputations",
+              "url": "https://www.osha.gov/sites/default/files/publications/osha3170.pdf"
+            }
+          ],
+          "courses": [
+            "p:osha-machine-guarding-safety-training"
+          ],
+          "related": [
+            "what-are-the-types-of-machine-guards",
+            "what-is-a-point-of-operation"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is machine guarding\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-the-types-of-machine-guards",
+          "q": "What are the types of machine guards?",
+          "answer": "<p>OSHA describes four main types of guards: fixed guards that are a permanent part of the machine, interlocked guards that shut the machine off when opened, adjustable guards that fit different stock sizes, and self-adjusting guards that move with the stock. Safety devices such as light curtains, two-hand controls and pullbacks are also used.</p><p>Guards must not create new hazards, must be secured to the machine where possible, and must prevent hands from reaching danger zones.</p>",
+          "sources": [
+            {
+              "title": "OSHA 3170: Safeguarding Equipment and Protecting Employees from Amputations",
+              "url": "https://www.osha.gov/sites/default/files/publications/osha3170.pdf"
+            },
+            {
+              "title": "29 CFR 1910.212",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.212"
+            }
+          ],
+          "courses": [
+            "p:osha-machine-guarding-safety-training"
+          ],
+          "related": [
+            "what-is-machine-guarding"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what are the types of machine guards\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-point-of-operation",
+          "q": "What is a point of operation?",
+          "answer": "<p>The point of operation is the area on a machine where work is actually performed on the material, such as where a press bends metal, a saw cuts wood or a drill bores a hole. OSHA requires point of operation guarding on machines where it exposes an employee to injury, under 1910.212(a)(3).</p><p>The guard must keep any part of the operator's body out of the danger zone during the operating cycle.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.212(a)(3)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.212"
+            },
+            {
+              "title": "OSHA 3170: Safeguarding Equipment and Protecting Employees from Amputations",
+              "url": "https://www.osha.gov/sites/default/files/publications/osha3170.pdf"
+            }
+          ],
+          "courses": [
+            "p:osha-machine-guarding-safety-training"
+          ],
+          "related": [
+            "what-is-a-pinch-point",
+            "what-is-machine-guarding"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a point of operation\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-pinch-point",
+          "q": "What is a pinch point?",
+          "answer": "<p>A pinch point is any place where a body part can be caught between a moving part and a stationary part, or between two moving parts, such as rollers, gears, belts and pulleys, or chains and sprockets. OSHA calls the in-running versions nip points. Guarding is required where they can injure workers, under 1910.212.</p><p>Never reach into a machine to clear a jam while it is running; lock it out first.</p>",
+          "sources": [
+            {
+              "title": "OSHA 3170: Safeguarding Equipment and Protecting Employees from Amputations",
+              "url": "https://www.osha.gov/sites/default/files/publications/osha3170.pdf"
+            },
+            {
+              "title": "29 CFR 1910.212",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.212"
+            }
+          ],
+          "courses": [
+            "p:osha-machine-guarding-safety-training"
+          ],
+          "related": [
+            "what-is-a-point-of-operation",
+            "what-is-lockout-tagout"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a pinch point\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "PPE, noise and first aid",
+      "faqs": [
+        {
+          "id": "what-is-ppe",
+          "q": "What is PPE?",
+          "answer": "<p>PPE stands for personal protective equipment: gear worn to reduce exposure to hazards that cause injury or illness, such as safety glasses, face shields, hard hats, gloves, safety shoes, hearing protection, respirators and high-visibility clothing. OSHA's general PPE requirements are in 29 CFR 1910.132 to 1910.140.</p><p>PPE is the last line of defense, used when engineering and administrative controls do not fully remove a hazard.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.132",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.132"
+            }
+          ],
+          "courses": [
+            "l:osha-ppe-personal-protective-equipment-training"
+          ],
+          "related": [
+            "what-is-a-ppe-hazard-assessment",
+            "who-pays-for-ppe"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is ppe\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-ppe-hazard-assessment",
+          "q": "What is a PPE hazard assessment?",
+          "answer": "<p>A PPE hazard assessment is the employer's evaluation of the workplace to find hazards that require PPE, followed by selecting the right PPE for each. OSHA requires it, and a written certification naming the workplace evaluated, the person certifying and the date, under 29 CFR 1910.132(d).</p><p>Employees must then be trained on when PPE is needed, what to wear, how to put it on and adjust it, its limits and its care, under 1910.132(f).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.132(d) and (f)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.132"
+            }
+          ],
+          "courses": [
+            "l:osha-ppe-personal-protective-equipment-training"
+          ],
+          "related": [
+            "what-is-ppe",
+            "who-pays-for-ppe"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a ppe hazard assessment\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "who-pays-for-ppe",
+          "q": "Who pays for PPE?",
+          "answer": "<p>In most cases the employer must pay for PPE required by OSHA standards, under 29 CFR 1910.132(h). Exceptions include ordinary safety-toe footwear and prescription safety eyewear that workers can wear off the job, everyday clothing and weather gear, and replacement of PPE the employee lost or intentionally damaged.</p><p>Employers must pay for replacements of PPE that wears out through normal use.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.132(h)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.132"
+            }
+          ],
+          "courses": [
+            "l:osha-ppe-personal-protective-equipment-training"
+          ],
+          "related": [
+            "what-is-a-ppe-hazard-assessment"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"who pays for ppe\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-osha-require-safety-glasses",
+          "q": "Does OSHA require safety glasses?",
+          "answer": "<p>Yes, where there are eye or face hazards. OSHA requires appropriate eye or face protection when employees are exposed to flying particles, molten metal, liquid chemicals, acids or caustics, chemical gases or vapors, or harmful light, under 29 CFR 1910.133. Side protection is required where flying objects are a hazard.</p><p>Eye protection must meet the ANSI Z87.1 standard, and workers who wear prescription glasses need protection that fits over them or includes the prescription.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.133",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.133"
+            }
+          ],
+          "courses": [
+            "l:osha-ppe-personal-protective-equipment-training"
+          ],
+          "related": [
+            "what-is-ppe"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"does osha require safety glasses\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "when-is-hearing-protection-required-osha",
+          "q": "When is hearing protection required by OSHA?",
+          "answer": "<p>Employers must make hearing protectors available to all workers exposed to noise at or above an 8-hour average of 85 decibels, and require their use when exposure reaches the 90-decibel permissible exposure limit or when a worker at 85 decibels has a hearing threshold shift, under 29 CFR 1910.95(i).</p><p>Above 90 decibels, employers must also use feasible engineering or administrative controls to lower noise.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.95",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.95"
+            }
+          ],
+          "courses": [
+            "l:osha-noise-exposure-and-hearing-conservation-training"
+          ],
+          "related": [
+            "what-is-a-hearing-conservation-program"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"when is hearing protection required osha\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-hearing-conservation-program",
+          "q": "What is a hearing conservation program?",
+          "answer": "<p>A hearing conservation program is required when workers' noise exposure equals or exceeds an 8-hour average of 85 decibels. It includes noise monitoring, employee notification, annual audiometric testing, hearing protectors, annual training and recordkeeping, under 29 CFR 1910.95(c) to (o).</p><p>Employees must get a baseline hearing test within six months of first exposure and annual tests after that.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.95",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.95"
+            }
+          ],
+          "courses": [
+            "l:osha-noise-exposure-and-hearing-conservation-training"
+          ],
+          "related": [
+            "when-is-hearing-protection-required-osha"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a hearing conservation program\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-osha-first-aid-kit-requirements",
+          "q": "What are OSHA's first aid kit requirements?",
+          "answer": "<p>OSHA requires adequate first aid supplies to be readily available, under 29 CFR 1910.151(b), and a person trained in first aid if there is no infirmary, clinic or hospital near the workplace. OSHA does not list exact contents, but Appendix A points to the ANSI/ISEA Z308.1 standard as a guide for a basic kit.</p><p>Size and stock the kit for your workforce and hazards, and check it regularly.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.151",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.151"
+            },
+            {
+              "title": "29 CFR 1910.151Appendix A",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.151"
+            }
+          ],
+          "courses": [
+            "l:first-aid-cpr-and-aed-safety-training"
+          ],
+          "related": [
+            "what-are-osha-eyewash-station-requirements"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha first aid kit requirements\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-osha-eyewash-station-requirements",
+          "q": "Does OSHA require an eyewash station?",
+          "answer": "<p>Where a worker's eyes or body may be exposed to injurious corrosive materials, OSHA requires suitable facilities for quick drenching or flushing within the work area for immediate emergency use, under 29 CFR 1910.151(c). OSHA does not spell out the details, but it refers employers to the ANSI Z358.1 standard for design and placement.</p><p>Use ANSI Z358.1 and the manufacturer's instructions for location, flow, water temperature and testing, and keep the path to the unit clear.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.151(c)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.151"
+            }
+          ],
+          "courses": [
+            "l:first-aid-cpr-and-aed-safety-training"
+          ],
+          "related": [
+            "what-are-osha-first-aid-kit-requirements"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha eyewash station requirements\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-often-should-fire-extinguishers-be-inspected",
+          "q": "How often should fire extinguishers be inspected?",
+          "answer": "<p>OSHA requires portable fire extinguishers to be visually inspected monthly and to receive a maintenance check at least once a year, with records of the annual maintenance kept for one year, under 29 CFR 1910.157(e). Hydrostatic testing is required at the intervals in Table L-1, such as every 5 or 12 years depending on type.</p><p>Employers that provide extinguishers for employee use must also train employees on their use when first hired and annually.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.157(e), (f) and (g)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.157"
+            }
+          ],
+          "courses": [
+            "p:osha-fire-safety-training"
+          ],
+          "related": [
+            "what-are-osha-first-aid-kit-requirements"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how often should fire extinguishers be inspected\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Recordkeeping and reporting",
+      "faqs": [
+        {
+          "id": "what-is-the-osha-300-log",
+          "q": "What is OSHA's Form 300 log of work-related injuries?",
+          "answer": "<p>The OSHA 300 log is the Log of Work-Related Injuries and Illnesses, where covered employers record each recordable case within seven calendar days of learning about it, under 29 CFR 1904.29. Each entry lists the employee, the injury or illness, where and when it happened, and the outcome, such as days away from work.</p><p>It is used with Form 301, the incident report, and Form 300A, the annual summary.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1904.29",
+              "url": "https://www.ecfr.gov/current/title-29/section-1904.29"
+            },
+            {
+              "title": "OSHA: Injury and illness recordkeeping forms (300, 300A, 301)",
+              "url": "https://www.osha.gov/recordkeeping/forms"
+            }
+          ],
+          "courses": [
+            "p:osha-300-recordkeeping-and-reporting-training"
+          ],
+          "related": [
+            "what-is-a-recordable-injury",
+            "who-must-keep-osha-300-logs"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is the osha 300 log\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "who-must-keep-osha-300-logs",
+          "q": "Who must keep OSHA 300 logs?",
+          "answer": "<p>Employers with more than 10 employees at any time during the previous calendar year must keep OSHA injury and illness records, unless their industry is partially exempt under Appendix A to Subpart B of Part 1904, such as many retail, service, finance and real estate businesses. That rule is in 1904.1 and 1904.2.</p><p>Even exempt employers must report fatalities and severe injuries to OSHA, and must keep records if OSHA or the BLS asks them in writing.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1904.1",
+              "url": "https://www.ecfr.gov/current/title-29/section-1904.1"
+            },
+            {
+              "title": "29 CFR 1904.2",
+              "url": "https://www.ecfr.gov/current/title-29/section-1904.2"
+            },
+            {
+              "title": "OSHA: Recordkeeping FAQs",
+              "url": "https://www.osha.gov/recordkeeping/faq"
+            }
+          ],
+          "courses": [
+            "p:osha-300-recordkeeping-and-reporting-training"
+          ],
+          "related": [
+            "what-is-the-osha-300-log"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-recordable-injury",
+          "q": "What is a recordable injury?",
+          "answer": "<p>A recordable injury or illness is a new, work-related case that results in death, days away from work, restricted work or job transfer, medical treatment beyond first aid, loss of consciousness, or a significant diagnosed injury or illness, under 29 CFR 1904.7. Certain cases, such as needlesticks and hearing loss, have their own rules.</p><p>First aid, such as bandages, nonprescription medicine at nonprescription strength or a tetanus shot, does not make a case recordable; the full first aid list is in 1904.7(b)(5)(ii).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1904.7",
+              "url": "https://www.ecfr.gov/current/title-29/section-1904.7"
+            }
+          ],
+          "courses": [
+            "p:osha-300-recordkeeping-and-reporting-training"
+          ],
+          "related": [
+            "what-is-the-osha-300-log",
+            "how-to-calculate-trir"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a recordable injury\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-osha-form-301",
+          "q": "What is OSHA Form 301?",
+          "answer": "<p>OSHA Form 301, the Injury and Illness Incident Report, is the detailed report you complete for each recordable case within seven calendar days of learning about it. It records what the employee was doing, how the injury happened, the injury and body part, and what caused it, under 29 CFR 1904.29(b)(2).</p><p>An equivalent form, such as a workers' compensation first report, may be used if it contains the same information.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1904.29",
+              "url": "https://www.ecfr.gov/current/title-29/section-1904.29"
+            },
+            {
+              "title": "OSHA: Injury and illness recordkeeping forms (300, 300A, 301)",
+              "url": "https://www.osha.gov/recordkeeping/forms"
+            }
+          ],
+          "courses": [
+            "p:osha-300-recordkeeping-and-reporting-training"
+          ],
+          "related": [
+            "what-is-the-osha-300-log"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is osha form 301\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "when-must-the-osha-300a-be-posted",
+          "q": "When must the OSHA 300A be posted?",
+          "answer": "<p>The OSHA 300A annual summary must be posted from February 1 to April 30 each year, in a place where notices to employees are usually posted, under 29 CFR 1904.32(b)(6). A company executive must certify it first, and it must be posted even if there were no recordable cases.</p><p>Keep the 300 log, 300A summary and 301 reports for five years following the end of the calendar year they cover, under 1904.33.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1904.32",
+              "url": "https://www.ecfr.gov/current/title-29/section-1904.32"
+            },
+            {
+              "title": "29 CFR 1904.33",
+              "url": "https://www.ecfr.gov/current/title-29/section-1904.33"
+            }
+          ],
+          "courses": [
+            "p:osha-300-recordkeeping-and-reporting-training"
+          ],
+          "related": [
+            "do-i-need-to-submit-osha-300a-electronically"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"when must the osha 300a be posted\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-i-need-to-submit-osha-300a-electronically",
+          "q": "Do I need to submit OSHA 300A data electronically?",
+          "answer": "<p>Yes, if your establishment has 250 or more employees and must keep records, or has 20 to 249 employees in an industry listed in Appendix A to Subpart E of Part 1904. Data goes through OSHA's Injury Tracking Application by March 2 each year.</p><p>Establishments with 100 or more employees in industries listed in Appendix B must also submit Form 300 and 301 data. These rules are in 29 CFR 1904.41.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1904.41",
+              "url": "https://www.ecfr.gov/current/title-29/section-1904.41"
+            },
+            {
+              "title": "OSHA: Injury Tracking Application",
+              "url": "https://www.osha.gov/injuryreporting"
+            }
+          ],
+          "courses": [
+            "p:osha-300-recordkeeping-and-reporting-training"
+          ],
+          "related": [
+            "when-must-the-osha-300a-be-posted"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"do i need to submit osha 300a electronically\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-injuries-must-be-reported-to-osha",
+          "q": "What injuries must be reported to OSHA, and how fast?",
+          "answer": "<p>Employers must report a work-related fatality to OSHA within 8 hours, and any in-patient hospitalization, amputation or loss of an eye within 24 hours, under 29 CFR 1904.39. Reports can be made by phone to the nearest OSHA office, the 24-hour hotline at 1-800-321-OSHA, or online.</p><p>State Plans may set stricter reporting rules.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1904.39",
+              "url": "https://www.ecfr.gov/current/title-29/section-1904.39"
+            }
+          ],
+          "courses": [
+            "p:osha-300-recordkeeping-and-reporting-training",
+            "p:osha-incident-investigation-training"
+          ],
+          "related": [
+            "what-is-the-osha-300-log"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what injuries must be reported to osha within 24 hours\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-trir",
+          "q": "What is TRIR?",
+          "answer": "<p>TRIR, the total recordable incident rate, shows how many OSHA-recordable injuries and illnesses a company has per 100 full-time workers in a year. It lets companies of different sizes compare safety performance and is commonly requested in contractor prequalification. It uses the cases on your OSHA 300 log.</p><p>A lower TRIR means fewer recordable cases relative to hours worked.</p>",
+          "sources": [
+            {
+              "title": "OSHA: Injury and illness recordkeeping forms (300, 300A, 301)",
+              "url": "https://www.osha.gov/recordkeeping/forms"
+            },
+            {
+              "title": "29 CFR 1904.7",
+              "url": "https://www.ecfr.gov/current/title-29/section-1904.7"
+            }
+          ],
+          "courses": [
+            "p:osha-300-recordkeeping-and-reporting-training",
+            "l:leading-indicators-and-safety-performance-metrics-training"
+          ],
+          "related": [
+            "how-to-calculate-trir",
+            "what-is-a-dart-rate"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is trir\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-to-calculate-trir",
+          "q": "How do you calculate TRIR?",
+          "answer": "<p>Multiply the number of OSHA-recordable cases in the year by 200,000, then divide by the total hours worked by all employees that year. The 200,000 figure represents 100 employees working 40 hours a week for 50 weeks. For example, 4 cases and 400,000 hours give a TRIR of 2.0.</p><p>OSHA's Form 300A worksheet explains how to estimate hours worked. Use the same formula with only DART cases to get a DART rate.</p>",
+          "sources": [
+            {
+              "title": "OSHA: Injury and illness recordkeeping forms (300, 300A, 301)",
+              "url": "https://www.osha.gov/recordkeeping/forms"
+            }
+          ],
+          "courses": [
+            "p:osha-300-recordkeeping-and-reporting-training",
+            "l:leading-indicators-and-safety-performance-metrics-training"
+          ],
+          "related": [
+            "what-is-trir",
+            "what-is-a-dart-rate"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how to calculate trir\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-dart-rate",
+          "q": "What is a DART rate?",
+          "answer": "<p>The DART rate counts recordable cases involving days away from work, restricted work or job transfer per 100 full-time workers. Calculate it by multiplying the number of DART cases by 200,000 and dividing by total hours worked. The case counts come from columns H and I on the OSHA 300 log.</p><p>DART focuses on more serious injuries than TRIR, which counts all recordable cases.</p>",
+          "sources": [
+            {
+              "title": "OSHA: Injury and illness recordkeeping forms (300, 300A, 301)",
+              "url": "https://www.osha.gov/recordkeeping/forms"
+            }
+          ],
+          "courses": [
+            "p:osha-300-recordkeeping-and-reporting-training",
+            "l:leading-indicators-and-safety-performance-metrics-training"
+          ],
+          "related": [
+            "how-to-calculate-trir"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a dart rate\"",
+          "added": "2026-12-12"
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12-12"
+}
