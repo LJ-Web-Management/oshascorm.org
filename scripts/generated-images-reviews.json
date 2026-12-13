@@ -2960,7 +2960,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "6dbda23eb25395ed5f5889b69968bd4fede2cfde5927fdcecc3c6e8a17c96db8"
+    },
+    "322": {
+      "id": 322,
+      "name": "OSHA/ANSI Vinyl Chloride Exposure Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "0f139a2fafdee0f9e59d7117e7904dd2ddaec0ca795958ead1baed30a6725762"
+    },
+    "323": {
+      "id": 323,
+      "name": "Silica Exposure Control Plan Development Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "b02bf5472b4986377d17823c99080ba59c76ba69d9fac9215463a00856537dae"
+    },
+    "325": {
+      "id": 325,
+      "name": "Confined Space Hazards for Construction Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "700f6b8b848baed979afef203289c584468ea925365e553646899a495ed37021"
+    },
+    "326": {
+      "id": 326,
+      "name": "Confined Space Rescue Team Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "3fa53155947a1db8afa28dcec0daf40eb8b27be98b4a6bbe9b697f17c92396aa"
+    },
+    "327": {
+      "id": 327,
+      "name": "OSHA Confined Space Supervisor Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "614cb1852e48e2ccbaeee30c225259e8ef8b8365f0754e87ee62cf94aa182915"
+    },
+    "328": {
+      "id": 328,
+      "name": "OSHA Permit-Required Confined Space Entry Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "6a3c309c4dcfe868565aae87d16825547075c702936acaaface8f57ffe37c28f"
+    },
+    "332": {
+      "id": 332,
+      "name": "OSHA 10-Hour General Industry Outreach Training with DOL Card",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "6e9da94be690cc993cc6238e30799d8eec2862aae100e952a281802f6963cdea"
+    },
+    "333": {
+      "id": 333,
+      "name": "Concrete Formwork and Shoring Systems Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "d221c60b65b5ee397778a26ca2794516388f35a7c268803438d4b8e5adf6ef82"
+    },
+    "335": {
+      "id": 335,
+      "name": "Curtain Wall and Building Envelope Installation Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "4fb7adf355c602884ada65d01afbc86d20a710489ccbf7e13a292bb127d517b3"
+    },
+    "336": {
+      "id": 336,
+      "name": "Modular and Prefabricated Construction Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "8d08fcf01b4a23cf8f432a6b218770f4acf25b9f7764929070ab3107eef2e611"
     }
   },
-  "reviewed": 370
+  "reviewed": 380
 }
