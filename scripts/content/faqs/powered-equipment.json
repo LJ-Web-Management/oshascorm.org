@@ -1,0 +1,1098 @@
+{
+  "slug": "powered-equipment",
+  "title": "Forklift, Aerial Lift and Crane FAQs",
+  "h1": "Forklifts, Aerial Lifts, Cranes and Rigging: Frequently Asked Questions",
+  "seo_title": "Forklift, Aerial Lift, Crane and Rigging FAQs",
+  "description": "Answers on forklift certification and refreshers, operating rules, telehandlers, aerial lifts, crane operator certification, inspections and rigging.",
+  "intro": "<p>For employers, supervisors and operators of powered industrial trucks, aerial lifts, cranes and rigging. Answers cite OSHA's rules in 29 CFR 1910.178, 1910.179, 1910.184, 1926.251, 1926.453 and 1926 Subpart CC. State plans can be stricter.</p>",
+  "collections": [],
+  "guides": [],
+  "hub": null,
+  "links": [],
+  "featured": [
+    "how-to-get-forklift-certified",
+    "how-long-does-forklift-certification-last",
+    "what-are-crane-operator-certification-requirements"
+  ],
+  "sections": [
+    {
+      "heading": "Forklift certification and training",
+      "faqs": [
+        {
+          "id": "how-to-get-forklift-certified",
+          "q": "How do you get forklift certified?",
+          "answer": "<p>You get forklift certified by completing your employer's training program: formal instruction such as a class or online course, practical training on the truck you will drive, and a hands-on evaluation in your workplace. Your employer then certifies that you were trained and evaluated, under 29 CFR 1910.178(l).</p><p>The certification must show your name, the training and evaluation dates, and who trained and evaluated you. OSHA does not issue forklift licenses or cards itself.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.178(l)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.178"
+            }
+          ],
+          "courses": [
+            "p:osha-forklift-safety-training"
+          ],
+          "related": [
+            "does-osha-require-forklift-certification",
+            "how-long-does-forklift-certification-last"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how to get forklift certified\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-osha-require-forklift-certification",
+          "q": "Does OSHA require forklift certification?",
+          "answer": "<p>Yes. OSHA requires employers to make sure every powered industrial truck operator is competent, as shown by completing training and an evaluation, and to certify that each operator has been trained and evaluated, under 1910.178(l)(1) and (l)(6). Operating a forklift without this is a violation for the employer.</p><p>Trainees may operate a truck only under the direct supervision of people qualified to train, and only where it does not endanger them or others. Construction sites follow the same training rule through 1926.602(d).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.178(l)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.178"
+            },
+            {
+              "title": "29 CFR 1926.602(d)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.602"
+            }
+          ],
+          "courses": [
+            "p:osha-forklift-safety-training"
+          ],
+          "related": [
+            "how-to-get-forklift-certified",
+            "is-osha-forklift-certification-legit"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"does osha require forklift certification\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-osha-forklift-certification-legit",
+          "q": "Is an OSHA forklift certification card legit?",
+          "answer": "<p>OSHA does not issue or approve forklift cards, so a card from a website alone does not make you certified. The employer must certify each operator after training and a hands-on evaluation on the type of truck and conditions in that workplace. A course certificate can document the classroom part.</p><p>Be wary of any provider claiming its card is approved by OSHA or valid at every job. Your employer still has to evaluate you before you operate.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.178(l)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.178"
+            },
+            {
+              "title": "OSHA interpretation (2019-07-11): online training",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2019-07-11"
+            }
+          ],
+          "courses": [
+            "p:osha-forklift-safety-training"
+          ],
+          "related": [
+            "can-you-get-forklift-certified-online",
+            "how-to-get-forklift-certified"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"is osha forklift certification legit\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-long-does-forklift-certification-last",
+          "q": "How long does forklift certification last?",
+          "answer": "<p>OSHA requires each forklift operator's performance to be evaluated at least once every three years, under 29 CFR 1910.178(l)(4)(iii). That is why forklift certification is usually treated as good for three years. Refresher training is needed sooner if something shows the operator is not driving safely.</p><p>The three-year evaluation is a hands-on check of the operator's skills; it does not have to be a full repeat of initial training if the operator is still competent.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.178(l)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.178"
+            }
+          ],
+          "courses": [
+            "p:osha-forklift-safety-training"
+          ],
+          "related": [
+            "how-often-is-forklift-training-required",
+            "how-to-get-forklift-certified"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how long does forklift certification last\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-often-is-forklift-training-required",
+          "q": "When do forklift operators need refresher training?",
+          "answer": "<p>Beyond the three-year evaluation, OSHA requires refresher training whenever an operator is seen driving unsafely, has an accident or near miss, receives a poor evaluation, is assigned to a different type of truck, or when workplace conditions change in a way that affects safe operation, under 1910.178(l)(4)(ii).</p><p>Document refresher training and the follow-up evaluation the same way as initial training.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.178(l)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.178"
+            }
+          ],
+          "courses": [
+            "p:osha-forklift-safety-training"
+          ],
+          "related": [
+            "how-long-does-forklift-certification-last"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how often is forklift training required\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-forklift-certification-transfer-to-a-new-employer",
+          "q": "Does forklift certification transfer to a new employer?",
+          "answer": "<p>Not automatically. Each employer must certify its own operators. A new employer may skip training topics you already covered if it confirms the earlier training fits its trucks and workplace and evaluates you as competent, under 1910.178(l)(5). It must still evaluate you and certify you itself.</p><p>Bring your previous training records; they can shorten the process but not replace the new employer's evaluation.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.178(l)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.178"
+            }
+          ],
+          "courses": [
+            "p:osha-forklift-safety-training"
+          ],
+          "related": [
+            "how-to-get-forklift-certified"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"does forklift certification transfer\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-you-get-forklift-certified-online",
+          "q": "Can you get forklift certified online?",
+          "answer": "<p>Only partly. An online course can cover the formal instruction part of forklift training, but OSHA also requires practical training and an evaluation of your driving in the workplace, under 1910.178(l)(2)(ii). Your employer completes those steps and then certifies you.</p><p>OSHA has said online training alone does not satisfy its training requirements without hands-on components. Online courses are useful for consistent classroom content across sites.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.178(l)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.178"
+            },
+            {
+              "title": "OSHA interpretation (2019-07-11): online training",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2019-07-11"
+            }
+          ],
+          "courses": [
+            "p:osha-forklift-safety-training"
+          ],
+          "related": [
+            "is-osha-forklift-certification-legit",
+            "how-long-is-forklift-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"can you get forklift certified online\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-long-is-forklift-training",
+          "q": "How long is forklift training?",
+          "answer": "<p>OSHA sets no minimum number of hours for forklift training. It must be long enough to cover every topic in 1910.178(l)(3) that applies, plus practical training and an evaluation. Classroom portions often take a few hours; OSHASCORM's online forklift course is 4 hours, before hands-on work.</p><p>Experienced operators may need less practical time; new operators usually need more supervised practice before they can pass an evaluation.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.178(l)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.178"
+            }
+          ],
+          "courses": [
+            "p:osha-forklift-safety-training"
+          ],
+          "related": [
+            "can-you-get-forklift-certified-online",
+            "how-much-does-forklift-certification-cost"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how long is forklift training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-much-does-forklift-certification-cost",
+          "q": "What does it cost to get forklift certified?",
+          "answer": "<p>Costs vary by provider, and the employer is responsible for training and evaluating its operators. OSHA does not charge for or issue forklift certification. OSHASCORM's online forklift course, with its per-seat price shown on the course page, covers the classroom part only.</p><p>Budget for supervised practical training and the workplace evaluation, which the employer provides.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.178(l)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.178"
+            }
+          ],
+          "courses": [
+            "p:osha-forklift-safety-training"
+          ],
+          "related": [
+            "how-long-is-forklift-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how much does it cost to get forklift certified\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-to-become-a-forklift-trainer",
+          "q": "How do you become a forklift trainer?",
+          "answer": "<p>OSHA does not certify forklift trainers. It requires that all training and evaluation be done by people who have the knowledge, training and experience to train operators and judge their competence, under 1910.178(l)(2)(iii). The employer decides who meets that test.</p><p>Trainers usually have years of operating experience plus a train-the-trainer course, and keep records of their own qualifications.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.178(l)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.178"
+            }
+          ],
+          "courses": [
+            "p:osha-forklift-safety-training"
+          ],
+          "related": [
+            "how-to-get-forklift-certified"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how to become a forklift trainer\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-old-must-you-be-to-operate-a-forklift",
+          "q": "How old must you be to operate a forklift?",
+          "answer": "<p>You must be at least 18 to operate a forklift in non-agricultural jobs. The Department of Labor's Hazardous Occupations Order No. 7 bars workers under 18 from operating power-driven hoisting equipment, including forklifts, under 29 CFR 570.58. Some limited exceptions apply to certain apprentices and student-learners.</p><p>Agricultural employment has different child labor rules. OSHA's training rule applies to operators of any age.</p>",
+          "sources": [
+            {
+              "title": "DOL: Hazardous Occupations Order No. 7 (29 CFR 570.58)",
+              "url": "https://www.ecfr.gov/current/title-29/section-570.58"
+            }
+          ],
+          "courses": [
+            "p:osha-forklift-safety-training"
+          ],
+          "related": [
+            "do-you-need-a-drivers-license-to-drive-a-forklift"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how old must you be to operate a forklift?\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-you-need-a-drivers-license-to-drive-a-forklift",
+          "q": "Do you need a driver's license to drive a forklift?",
+          "answer": "<p>OSHA's forklift rule does not require a state driver's license. What it requires is operator training, a hands-on evaluation and employer certification under 1910.178(l). Some employers require a driver's license by policy, and driving a forklift on public roads can bring in state vehicle laws.</p><p>A forklift certification is not a driver's license and does not allow you to drive other vehicles.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.178(l)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.178"
+            }
+          ],
+          "courses": [
+            "p:osha-forklift-safety-training"
+          ],
+          "related": [
+            "how-old-must-you-be-to-operate-a-forklift",
+            "how-to-get-forklift-certified"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"do you need a drivers license to drive a forklift\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Forklift operation and safety",
+      "faqs": [
+        {
+          "id": "what-is-a-forklift",
+          "q": "What is a forklift under OSHA rules?",
+          "answer": "<p>OSHA calls forklifts powered industrial trucks: mobile, power-driven trucks used to carry, push, pull, lift, stack or tier materials. The rule in 29 CFR 1910.178 covers fork trucks, platform lift trucks, motorized hand trucks and other specialized industrial trucks powered by electric motors or engines.</p><p>Vehicles meant mainly for earth moving or over-the-road hauling, farm vehicles and compressed-air trucks are outside 1910.178.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.178(a)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.178"
+            },
+            {
+              "title": "OSHA Forklift eTool: Forklift classifications",
+              "url": "https://www.osha.gov/etools/powered-industrial-trucks/types-fundamentals/types/classes"
+            }
+          ],
+          "courses": [
+            "p:osha-forklift-safety-training"
+          ],
+          "related": [
+            "what-are-the-forklift-classes",
+            "is-a-pallet-jack-a-forklift"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a forklift\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-the-forklift-classes",
+          "q": "What are the 7 classes of forklifts?",
+          "answer": "<p>OSHA's forklift eTool lists seven classes: Class I electric motor rider trucks, Class II electric narrow aisle trucks, Class III electric hand or hand/rider trucks, Class IV internal combustion trucks with cushion tires, Class V internal combustion with pneumatic tires, Class VI tractors, and Class VII rough terrain forklifts.</p><p>Operators must be trained and evaluated on each type of truck they drive, so moving to a new class requires additional training under 1910.178(l)(4)(ii).</p>",
+          "sources": [
+            {
+              "title": "OSHA Forklift eTool: Forklift classifications",
+              "url": "https://www.osha.gov/etools/powered-industrial-trucks/types-fundamentals/types/classes"
+            },
+            {
+              "title": "29 CFR 1910.178(l)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.178"
+            }
+          ],
+          "courses": [
+            "p:osha-forklift-safety-training",
+            "l:telehandler-telescopic-forklift-operator-certification-training"
+          ],
+          "related": [
+            "what-is-a-forklift",
+            "is-a-pallet-jack-a-forklift"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a class 4 forklift\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-a-pallet-jack-a-forklift",
+          "q": "Is a pallet jack a forklift?",
+          "answer": "<p>A powered pallet jack is a powered industrial truck under OSHA's rule, so operators need forklift-style training, evaluation and certification under 1910.178(l). OSHA's eTool lists electric hand trucks and hand/rider trucks as Class III. A manual pallet jack moved only by muscle power is not covered by 1910.178.</p><p>Training for a powered pallet jack must cover that type of truck; it does not qualify someone to drive a sit-down counterbalanced forklift.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.178(a) and (l)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.178"
+            },
+            {
+              "title": "OSHA Forklift eTool: Forklift classifications",
+              "url": "https://www.osha.gov/etools/powered-industrial-trucks/types-fundamentals/types/classes"
+            }
+          ],
+          "courses": [
+            "p:osha-forklift-safety-training"
+          ],
+          "related": [
+            "what-are-the-forklift-classes"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"is a pallet jack a forklift\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-often-should-operators-inspect-their-forklift",
+          "q": "How often should operators inspect their forklift?",
+          "answer": "<p>Forklifts must be examined before being placed in service, at least daily, under 29 CFR 1910.178(q)(7). Trucks used around the clock must be examined after each shift. Any defect that affects safe operation must be reported and corrected before the truck is used.</p><p>Many employers use a daily checklist covering brakes, steering, horn, lights, forks, chains, hydraulics, tires, and fuel or battery. Unsafe trucks must be taken out of service under (p)(1).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.178(p) and (q)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.178"
+            }
+          ],
+          "courses": [
+            "p:osha-forklift-safety-training"
+          ],
+          "related": [
+            "what-points-form-a-forklift-stability-triangle"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how often should operators inspect their forklift\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-points-form-a-forklift-stability-triangle",
+          "q": "What points form a forklift stability triangle?",
+          "answer": "<p>On a typical counterbalanced forklift, the stability triangle is formed by the two front wheels' contact points and the pivot point at the center of the rear steer axle. The truck stays upright as long as the combined center of gravity of the truck and load stays inside that triangle.</p><p>Lifting loads high, turning fast or driving on slopes moves the center of gravity and can tip the truck. Appendix A to 1910.178 explains stability principles.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.178Appendix A",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.178"
+            },
+            {
+              "title": "OSHA Forklift eTool: Stability",
+              "url": "https://www.osha.gov/etools/powered-industrial-trucks/types-fundamentals"
+            }
+          ],
+          "courses": [
+            "p:osha-forklift-safety-training"
+          ],
+          "related": [
+            "how-much-can-a-forklift-lift",
+            "how-should-you-drive-a-forklift-on-a-ramp"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what points form a forklift stability triangle\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-much-can-a-forklift-lift",
+          "q": "How much can a forklift lift?",
+          "answer": "<p>A forklift can safely lift only up to the capacity shown on its data plate, at the load center listed there. Capacities range from a few thousand pounds on warehouse trucks to much more on large industrial units. OSHA requires nameplates to stay in place and legible, under 1910.178(a)(6).</p><p>Attachments and modifications that affect capacity need the manufacturer's prior written approval and an updated plate, under 1910.178(a)(4). Only stable, safely arranged loads within the rated capacity may be handled.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.178(a) and (o)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.178"
+            }
+          ],
+          "courses": [
+            "p:osha-forklift-safety-training"
+          ],
+          "related": [
+            "what-points-form-a-forklift-stability-triangle"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how much can a forklift lift\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "when-is-a-forklift-considered-unattended",
+          "q": "When is a forklift considered unattended?",
+          "answer": "<p>A forklift is unattended when the operator is 25 feet or more away and it is out of view, or whenever the operator leaves it and it is not in view, under 1910.178(m)(5)(ii). Before leaving it unattended, fully lower the forks, neutralize the controls, shut off the power and set the brakes.</p><p>Block the wheels if the truck is parked on an incline. If you stay within 25 feet and in view, lower the forks, neutralize controls and set the brakes.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.178(m)(5)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.178"
+            }
+          ],
+          "courses": [
+            "p:osha-forklift-safety-training"
+          ],
+          "related": [
+            "how-should-you-drive-a-forklift-on-a-ramp"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"when is a forklift considered unattended\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-should-you-drive-a-forklift-on-a-ramp",
+          "q": "How should you drive a forklift on a ramp?",
+          "answer": "<p>On grades over 10 percent, drive a loaded forklift with the load facing uphill, which means traveling forward going up and in reverse coming down, under 1910.178(n)(7)(i). On any grade, tilt the load back if possible and raise it only as high as needed to clear the surface.</p><p>Do not turn on a ramp, drive slowly, and follow the manufacturer's instructions for your truck.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.178(n)(7)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.178"
+            }
+          ],
+          "courses": [
+            "p:osha-forklift-safety-training"
+          ],
+          "related": [
+            "what-points-form-a-forklift-stability-triangle",
+            "what-is-the-osha-forklift-speed-limit"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"when traveling down a ramp or incline on a forklift\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-osha-forklift-speed-limit",
+          "q": "What is the OSHA forklift speed limit?",
+          "answer": "<p>OSHA does not set a number. The rule says a forklift must be driven at a speed that lets it be brought to a stop safely under all travel conditions, under 1910.178(n)(8), and operators must follow posted speed limits and traffic rules, keeping about three truck lengths behind the truck ahead.</p><p>Many employers post speed limits such as walking pace near pedestrians and use speed governors.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.178(n)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.178"
+            }
+          ],
+          "courses": [
+            "p:osha-forklift-safety-training"
+          ],
+          "related": [
+            "how-can-forklift-accidents-with-pedestrians-be-prevented"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha forklift speed limit\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-fall-zone",
+          "q": "What is the fall zone in forklift and crane work?",
+          "answer": "<p>OSHA's crane rule defines the fall zone as the area, including but not limited to the area directly beneath the load, in which it is reasonably foreseeable that partially or completely suspended materials could fall in the event of an accident. Only workers essential to the operation may be in it while loads are hooked or unhooked.</p><p>For forklifts, 1910.178(m)(2)(ii) bars anyone from standing or passing under the elevated forks, whether loaded or empty.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.1401",
+              "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1401"
+            },
+            {
+              "title": "29 CFR 1926.1425",
+              "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1425"
+            },
+            {
+              "title": "29 CFR 1910.178(m)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.178"
+            }
+          ],
+          "courses": [
+            "p:osha-forklift-safety-training",
+            "l:osha-crane-and-derrick-safety-training-for-construction"
+          ],
+          "related": [
+            "what-is-a-qualified-rigger",
+            "how-can-forklift-accidents-with-pedestrians-be-prevented"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is the fall zone for a forklift operation\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-should-you-do-before-charging-a-forklift-battery",
+          "q": "What should you do before charging a forklift battery?",
+          "answer": "<p>Position the truck in the designated charging area and set the brakes before changing or charging the battery, under 1910.178(g)(8). Charging areas need ventilation, fire protection, spill cleanup facilities and no smoking, open flames or sparks, under 1910.178(g)(1), (g)(2) and (g)(10).</p><p>Open the battery cover or check vent caps so heat and gas can escape, and when mixing electrolyte, pour acid into water, never water into acid. An eyewash must be available where workers handle corrosive electrolyte, under 1910.151(c).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.178(g)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.178"
+            },
+            {
+              "title": "29 CFR 1910.151(c)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.151"
+            }
+          ],
+          "courses": [
+            "p:osha-forklift-safety-training"
+          ],
+          "related": [
+            "how-often-should-operators-inspect-their-forklift"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what step should you take before charging a forklift battery\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-can-forklift-accidents-with-pedestrians-be-prevented",
+          "q": "How can forklift accidents with pedestrians be prevented?",
+          "answer": "<p>Train and evaluate every operator, keep trucks in good repair, and separate people from forklifts where possible with marked aisles and barriers. OSHA's operating rules require operators to slow down and sound the horn at cross aisles and blind spots, look in the direction of travel, and travel with the load trailing if it blocks the view.</p><p>These travel rules are in 1910.178(n)(4) and (n)(6). Also enforce speed limits, keep floors clear, and never allow riders or anyone under raised forks, under 1910.178(m).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.178(m) and (n)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.178"
+            }
+          ],
+          "courses": [
+            "p:osha-forklift-safety-training",
+            "p:osha-powered-mobile-equipment-safety-training"
+          ],
+          "related": [
+            "what-is-the-osha-forklift-speed-limit"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"forklift pedestrian safety\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-osha-require-steel-toe-boots-for-forklift-operators",
+          "q": "Does OSHA require steel toe boots for forklift operators?",
+          "answer": "<p>Not specifically. OSHA requires protective footwear wherever there is a danger of foot injuries from falling or rolling objects or objects piercing the sole, under 1910.136(a), based on the employer's hazard assessment under 1910.132(d). Forklift areas often meet that test, so many employers require safety-toe shoes.</p><p>Employers generally pay for required PPE, but they do not have to pay for ordinary safety-toe footwear that workers may wear off the job, under 1910.132(h)(2).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.136",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.136"
+            },
+            {
+              "title": "29 CFR 1910.132(d) and (h)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.132"
+            }
+          ],
+          "courses": [
+            "p:osha-forklift-safety-training",
+            "p:osha-powered-mobile-equipment-safety-training"
+          ],
+          "related": [
+            "how-can-forklift-accidents-with-pedestrians-be-prevented"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"does osha require steel toe boots for forklift operators\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Telehandlers and aerial lifts",
+      "faqs": [
+        {
+          "id": "what-is-a-telehandler",
+          "q": "What is a telehandler?",
+          "answer": "<p>A telehandler, or telescopic handler, is a rough terrain forklift with a boom that extends forward and up, so it can place loads high and out in front of the machine. It is common on construction sites and farms. OSHA classes rough terrain forklifts as Class VII powered industrial trucks.</p><p>With a forklift attachment it is a forklift for training purposes; with other attachments, such as a winch or hook, crane rules in Subpart CC can apply.</p>",
+          "sources": [
+            {
+              "title": "OSHA Forklift eTool: Forklift classifications",
+              "url": "https://www.osha.gov/etools/powered-industrial-trucks/types-fundamentals/types/classes"
+            },
+            {
+              "title": "29 CFR 1926.602(d)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.602"
+            }
+          ],
+          "courses": [
+            "l:telehandler-telescopic-forklift-operator-certification-training"
+          ],
+          "related": [
+            "is-a-telehandler-a-forklift"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a telehandler\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-a-telehandler-a-forklift",
+          "q": "Is a telehandler a forklift?",
+          "answer": "<p>Yes. A telehandler used with forks is a rough terrain forklift, a Class VII powered industrial truck in OSHA's eTool. Operators need training, a hands-on evaluation and employer certification on the telehandler itself, under 1910.178(l), which applies to construction through 1926.602(d).</p><p>Training on a warehouse forklift does not cover a telehandler; the employer must add training and evaluation for the different truck type.</p>",
+          "sources": [
+            {
+              "title": "OSHA Forklift eTool: Forklift classifications",
+              "url": "https://www.osha.gov/etools/powered-industrial-trucks/types-fundamentals/types/classes"
+            },
+            {
+              "title": "29 CFR 1910.178(l)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.178"
+            },
+            {
+              "title": "29 CFR 1926.602(d)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.602"
+            }
+          ],
+          "courses": [
+            "l:telehandler-telescopic-forklift-operator-certification-training",
+            "p:osha-forklift-safety-training"
+          ],
+          "related": [
+            "what-is-a-telehandler",
+            "what-are-the-forklift-classes"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"is a telehandler a forklift\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-an-aerial-lift",
+          "q": "What is an aerial lift?",
+          "answer": "<p>An aerial lift is a vehicle-mounted device used to raise workers to elevated jobs. OSHA's rule at 29 CFR 1926.453 covers extensible boom platforms, aerial ladders, articulating boom platforms, vertical towers and combinations of these, whether made of metal, wood or fiberglass, powered or manually operated.</p><p>Scissor lifts are not aerial lifts under OSHA's rules; OSHA treats them as mobile scaffolds. General industry aerial lift rules are in 1910.67.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.453(a)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.453"
+            },
+            {
+              "title": "29 CFR 1910.67",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.67"
+            }
+          ],
+          "courses": [
+            "p:osha-aerial-and-scissor-lift-safety-training"
+          ],
+          "related": [
+            "what-is-a-boom-lift",
+            "what-training-is-required-for-aerial-lifts"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is an aerial lift\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-boom-lift",
+          "q": "What is a boom lift?",
+          "answer": "<p>A boom lift is an aerial lift with a platform or basket on the end of a boom. A telescopic boom extends straight out, and an articulating boom bends at joints so it can reach up and over obstacles. Both are covered by OSHA's aerial lift rule in 1926.453.</p><p>Workers in a boom lift basket must wear a body harness and lanyard attached to the boom or basket, and stand on the basket floor.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.453(a) and (b)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.453"
+            }
+          ],
+          "courses": [
+            "p:osha-aerial-and-scissor-lift-safety-training"
+          ],
+          "related": [
+            "what-is-an-aerial-lift",
+            "what-should-be-checked-before-using-a-boom-lift"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a boom lift\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-training-is-required-for-aerial-lifts",
+          "q": "What training is required for aerial lifts?",
+          "answer": "<p>Only authorized and trained persons may operate an aerial lift, under 29 CFR 1926.453(b)(2)(ii). Training should cover the lift's hazards, controls, load limits, fall protection, electrical clearances and the manufacturer's operating instructions, and include hands-on practice on the model used.</p><p>OSHA does not issue aerial lift licenses. Employers document the training and retrain when equipment changes or an operator shows unsafe practices.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.453(b)(2)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.453"
+            },
+            {
+              "title": "29 CFR 1926.21(b)(2)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.21"
+            }
+          ],
+          "courses": [
+            "p:osha-aerial-and-scissor-lift-safety-training"
+          ],
+          "related": [
+            "what-is-an-aerial-lift",
+            "what-should-be-checked-before-using-a-boom-lift"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"aerial lift training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-should-be-checked-before-using-a-boom-lift",
+          "q": "What should be checked before using a boom lift?",
+          "answer": "<p>Test the lift controls each day before use to make sure they work safely, under 1926.453(b)(2)(i). Also check the work area for drop-offs, holes, overhead power lines and other obstructions, confirm the load limit, set brakes and outriggers where used, and confirm that fall protection gear is in good condition.</p><p>Do not exceed boom and basket load limits, and do not move the truck with the boom elevated and workers in the basket unless the lift is designed for it.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.453(b)(2)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.453"
+            }
+          ],
+          "courses": [
+            "p:osha-aerial-and-scissor-lift-safety-training"
+          ],
+          "related": [
+            "what-training-is-required-for-aerial-lifts"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how to operate a boom lift\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Cranes",
+      "faqs": [
+        {
+          "id": "how-to-become-a-crane-operator",
+          "q": "How do you become a crane operator?",
+          "answer": "<p>To operate most construction cranes, you need training, a certification from an accredited testing organization or an audited employer program (or a valid state or city license where required), and an evaluation by your employer on the equipment you will run, under 29 CFR 1926.1427.</p><p>Trainees may operate only under the continuous monitoring of a qualified trainer and cannot do certain high-risk work, such as hoisting personnel or working near power lines. Many operators start as oilers or riggers and train through apprenticeships or crane schools.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.1427",
+              "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1427"
+            }
+          ],
+          "courses": [
+            "l:mobile-crane-operator-certification-training-nccco-aligned",
+            "l:osha-crane-and-derrick-safety-training-for-construction"
+          ],
+          "related": [
+            "what-are-crane-operator-certification-requirements",
+            "what-is-nccco-crane-certification"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how to become a crane operator\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-crane-operator-certification-requirements",
+          "q": "What are the crane operator certification requirements?",
+          "answer": "<p>Under 1926.1427, construction crane operators must be certified by an accredited testing organization or an audited employer program, or hold a qualifying state or local license. Certification uses written and practical tests, is issued by crane type or type and capacity, and lasts up to 5 years. The employer must pay for it.</p><p>Employers must also evaluate each operator on the equipment and document the evaluation at the worksite. Derricks, sideboom cranes and equipment rated at 2,000 pounds or less are excluded from 1926.1427.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.1427",
+              "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1427"
+            }
+          ],
+          "courses": [
+            "l:mobile-crane-operator-certification-training-nccco-aligned",
+            "l:osha-crane-and-derrick-safety-training-for-construction"
+          ],
+          "related": [
+            "how-to-become-a-crane-operator",
+            "do-you-need-a-license-to-operate-a-crane"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"crane operator certification requirements\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-nccco-crane-certification",
+          "q": "What is NCCCO crane certification?",
+          "answer": "<p>NCCCO, the National Commission for the Certification of Crane Operators, is one of the accredited testing organizations that certify crane operators through written and practical exams. OSHA's construction crane rule accepts certification from an accredited testing organization, and such certifications are portable between employers and last 5 years.</p><p>Certification alone does not make an operator qualified; the employer must still evaluate the operator on its equipment, under 1926.1427(f).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.1427(d) and (f)",
+              "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1427"
+            }
+          ],
+          "courses": [
+            "l:mobile-crane-operator-certification-training-nccco-aligned"
+          ],
+          "related": [
+            "what-are-crane-operator-certification-requirements"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is nccco crane certification\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-you-need-a-license-to-operate-a-crane",
+          "q": "Do you need a license to operate a crane?",
+          "answer": "<p>Some states and cities license crane operators. Where a government license meets OSHA's criteria, it satisfies the federal certification requirement in that jurisdiction, under 1926.1427(c)(1). Elsewhere, operators need certification from an accredited testing organization or an audited employer program instead, plus an employer evaluation.</p><p>A government license can last no longer than 5 years under the OSHA rule. Check your state and city rules before work begins.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.1427(c)",
+              "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1427"
+            }
+          ],
+          "courses": [
+            "l:mobile-crane-operator-certification-training-nccco-aligned"
+          ],
+          "related": [
+            "what-are-crane-operator-certification-requirements"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"do you need a license to operate a crane\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "who-should-do-the-preshift-inspection-of-a-crane",
+          "q": "Who should do the pre-shift inspection of a crane?",
+          "answer": "<p>A competent person must do a visual inspection of a construction crane before each shift, under 29 CFR 1926.1412(d). It covers control mechanisms, air and hydraulic systems, hooks and latches, wire rope, electrical equipment, tires, ground conditions, level and safety devices. The operator is often the competent person.</p><p>If a deficiency is a safety hazard, the crane must be taken out of service until it is corrected.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.1412",
+              "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1412"
+            }
+          ],
+          "courses": [
+            "l:osha-crane-and-derrick-safety-training-for-construction"
+          ],
+          "related": [
+            "when-must-crane-inspections-take-place"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"who should do the preshift inspection of a crane?\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "when-must-crane-inspections-take-place",
+          "q": "When must crane inspections take place?",
+          "answer": "<p>Construction cranes need a competent person's inspection each shift, a monthly inspection that is documented, and an annual comprehensive inspection by a qualified person, under 1926.1412(d), (e) and (f). Inspections are also required after modifications, repairs, assembly and severe service.</p><p>Monthly records are kept for at least three months and annual records for 12 months. Overhead cranes in general industry follow 1910.179.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.1412",
+              "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1412"
+            }
+          ],
+          "courses": [
+            "l:osha-crane-and-derrick-safety-training-for-construction"
+          ],
+          "related": [
+            "who-should-do-the-preshift-inspection-of-a-crane",
+            "how-often-does-a-periodic-crane-inspection-occur"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"when must crane inspections take place\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-often-does-a-periodic-crane-inspection-occur",
+          "q": "How often does a periodic overhead crane inspection occur?",
+          "answer": "<p>For overhead and gantry cranes, OSHA's general industry rule calls for periodic inspections at intervals of 1 to 12 months, depending on how much and how hard the crane is used, under 1910.179(j)(1)(ii)(b). Frequent inspections, done daily to monthly, cover items such as functional operating mechanisms, hooks and hoist chains.</p><p>Periodic inspections look for deformed, cracked or worn parts, loose bolts, worn brakes and other defects, and require records for hooks, ropes and chains.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.179(j)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.179"
+            }
+          ],
+          "courses": [
+            "l:osha-overhead-and-gantry-crane-safety-training",
+            "l:overhead-crane-operator-certification-training"
+          ],
+          "related": [
+            "when-must-crane-inspections-take-place",
+            "what-training-do-overhead-crane-operators-need"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how often does a periodic crane inspection occur\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-training-do-overhead-crane-operators-need",
+          "q": "What training do overhead crane operators need?",
+          "answer": "<p>OSHA's overhead crane rule allows only designated persons to operate a crane, under 1910.179(b)(8). The employer must make sure designated operators are trained and able to run the crane safely. Unlike construction cranes, general industry overhead cranes do not require third-party operator certification.</p><p>Training should cover the crane's controls, rated capacity, hand signals, inspections, rigging and load handling rules in 1910.179(n).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.179(b)(8) and (n)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.179"
+            }
+          ],
+          "courses": [
+            "l:osha-overhead-and-gantry-crane-safety-training",
+            "l:overhead-crane-operator-certification-training"
+          ],
+          "related": [
+            "how-often-does-a-periodic-crane-inspection-occur"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"overhead crane training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-far-should-a-crane-be-from-power-lines",
+          "q": "How far should a crane be from power lines?",
+          "answer": "<p>Under OSHA's construction crane rule, if equipment could come within 20 feet of a line, the employer must deenergize and ground it, keep everything at least 20 feet away, or keep the Table A distance for the voltage. Table A starts at 10 feet for lines up to 50 kV.</p><p>Table A then rises to 15 feet over 50 to 200 kV, 20 feet over 200 to 350 kV, 25 feet over 350 to 500 kV, 35 feet over 500 to 750 kV and 45 feet over 750 to 1,000 kV. Assume lines are energized unless the utility confirms otherwise.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.1408",
+              "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1408"
+            }
+          ],
+          "courses": [
+            "l:osha-crane-and-derrick-safety-training-for-construction",
+            "l:mobile-crane-operator-certification-training-nccco-aligned"
+          ],
+          "related": [
+            "when-must-a-signal-person-be-used-for-a-crane"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how far should a crane be from power lines\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "when-must-a-signal-person-be-used-for-a-crane",
+          "q": "When must a signal person be used for a crane?",
+          "answer": "<p>A signal person is required when the point of operation is not in full view of the operator, when the operator's view is blocked in the direction the equipment is traveling, or when site-specific safety concerns call for one, under 29 CFR 1926.1419(a). The signal person must be qualified under 1926.1428.</p><p>Qualification is shown through a third-party qualified evaluator or the employer's own qualified evaluator, and the signal person must know the signals and the crane's basic operations.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.1419",
+              "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1419"
+            },
+            {
+              "title": "29 CFR 1926.1428",
+              "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1428"
+            }
+          ],
+          "courses": [
+            "l:osha-crane-and-derrick-safety-training-for-construction",
+            "l:rigging-safety-awareness-training"
+          ],
+          "related": [
+            "what-does-dog-everything-mean-in-crane-signals"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"when must a signal person be used for a crane\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-does-dog-everything-mean-in-crane-signals",
+          "q": "What does dog everything mean in crane signals?",
+          "answer": "<p>Dog everything means pause all crane motions and hold the load where it is. In OSHA's standard hand signals for cranes, it is given by clasping both hands together in front of the body. It is different from an emergency stop, which calls for stopping immediately.</p><p>The standard hand signal chart is in Appendix A to 29 CFR 1926 Subpart CC, and signals must be posted at the job site.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.1422",
+              "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1422"
+            },
+            {
+              "title": "29 CFR 1926 Subpart CC, Appendix A: Standard hand signals",
+              "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926SubpartCCAppA"
+            }
+          ],
+          "courses": [
+            "l:osha-crane-and-derrick-safety-training-for-construction",
+            "l:rigging-safety-awareness-training"
+          ],
+          "related": [
+            "when-must-a-signal-person-be-used-for-a-crane"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what does dog everything mean in crane signals\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Rigging",
+      "faqs": [
+        {
+          "id": "what-is-rigging",
+          "q": "What is rigging in construction?",
+          "answer": "<p>Rigging is the equipment and work used to attach a load to a crane or hoist and move it safely: slings, shackles, hooks, eyebolts, spreader bars and other hardware, plus the planning of how the load is connected and balanced. OSHA's rigging equipment rules are in 1926.251 and 1910.184.</p><p>Rigging must be inspected before use, used within its rated capacity, and done by trained workers. Crane hooking and unhooking in the fall zone requires a qualified rigger.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.251",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.251"
+            },
+            {
+              "title": "29 CFR 1910.184",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.184"
+            }
+          ],
+          "courses": [
+            "l:rigging-safety-awareness-training",
+            "l:rigger-level-i-certification-training"
+          ],
+          "related": [
+            "what-is-a-qualified-rigger",
+            "how-often-must-rigging-equipment-be-inspected"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is rigging in construction\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-qualified-rigger",
+          "q": "What is a qualified rigger?",
+          "answer": "<p>A qualified rigger is a rigger who meets OSHA's definition of a qualified person: someone with a recognized degree, certificate or professional standing, or extensive knowledge, training and experience, who can solve rigging problems. OSHA requires qualified riggers for crane assembly and disassembly, and for hooking and unhooking loads in the fall zone.</p><p>Those rules are in 1926.1404(r) and 1926.1425(c). OSHA does not require third-party rigger certification, though employers may use it to show qualification.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.1401",
+              "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1401"
+            },
+            {
+              "title": "29 CFR 1926.1425",
+              "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1425"
+            }
+          ],
+          "courses": [
+            "l:rigger-level-i-certification-training",
+            "p:osha-competent-person-for-basic-rigging-and-inspection-training"
+          ],
+          "related": [
+            "how-to-become-a-rigger",
+            "what-is-rigging"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"qualified rigger\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-to-become-a-rigger",
+          "q": "How do you become a rigger?",
+          "answer": "<p>Most riggers learn through on-the-job training, apprenticeships or union programs, plus courses on slings, hardware, load weights, hitches and hand signals. To work as a qualified rigger on cranes, you must be able to show your employer you meet OSHA's qualified person criteria for the rigging tasks involved.</p><p>Third-party rigger certifications exist, but OSHA does not require a specific one. Signal person qualification under 1926.1428 is a separate requirement.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.1401",
+              "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1401"
+            },
+            {
+              "title": "29 CFR 1926.1425",
+              "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1425"
+            }
+          ],
+          "courses": [
+            "l:rigger-level-i-certification-training",
+            "l:rigger-level-ii-certification-training"
+          ],
+          "related": [
+            "what-is-a-qualified-rigger"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how to become a rigger\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-often-must-rigging-equipment-be-inspected",
+          "q": "How often must rigging equipment be inspected?",
+          "answer": "<p>Rigging equipment must be inspected before use on each shift, and as needed during use, by a competent person, under 29 CFR 1926.251(a)(6). In general industry, slings must be inspected each day before use under 1910.184(d). Damaged or defective rigging must be removed from service immediately.</p><p>Alloy steel chain slings also need a thorough periodic inspection at least once every 12 months, with records kept, under 1910.184(e)(3).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.251(a)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.251"
+            },
+            {
+              "title": "29 CFR 1910.184(d) and (e)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.184"
+            }
+          ],
+          "courses": [
+            "p:osha-competent-person-for-basic-rigging-and-inspection-training",
+            "l:rigging-safety-awareness-training"
+          ],
+          "related": [
+            "what-are-the-rigging-devices-used-to-move-loads"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how often must rigging equipment be inspected\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-the-rigging-devices-used-to-move-loads",
+          "q": "What rigging devices are used to move loads?",
+          "answer": "<p>Common rigging devices include slings made of alloy steel chain, wire rope, metal mesh, natural or synthetic fiber rope, and synthetic web, plus shackles, hooks, eyebolts, turnbuckles, rings and spreader or lifting beams. OSHA's sling rules in 1910.184 and 1926.251 cover each sling type.</p><p>Each sling must show its rated capacity, and must not be loaded beyond it. Below-the-hook lifting devices also need to be marked with their capacity.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.184",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.184"
+            },
+            {
+              "title": "29 CFR 1926.251",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.251"
+            }
+          ],
+          "courses": [
+            "l:rigging-safety-awareness-training",
+            "p:osha-competent-person-for-basic-rigging-and-inspection-training"
+          ],
+          "related": [
+            "how-often-must-rigging-equipment-be-inspected"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what are the rigging devices used to move loads\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-osha-rigging-requirements",
+          "q": "What does OSHA require for rigging equipment?",
+          "answer": "<p>OSHA requires rigging equipment to be inspected before each shift by a competent person, used within its rated capacity, marked with that capacity, and removed from service when damaged. Rules are in 1926.251 for construction and 1910.184 for general industry slings. Crane rigging in the fall zone needs a qualified rigger.</p><p>Other rules include protecting slings from sharp edges, keeping hands clear of loads, never standing under suspended loads, and storing rigging so it is not damaged.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1926.251",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.251"
+            },
+            {
+              "title": "29 CFR 1910.184",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.184"
+            },
+            {
+              "title": "29 CFR 1926.1425",
+              "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1425"
+            }
+          ],
+          "courses": [
+            "p:osha-competent-person-for-basic-rigging-and-inspection-training",
+            "l:rigging-safety-awareness-training"
+          ],
+          "related": [
+            "how-often-must-rigging-equipment-be-inspected",
+            "what-is-a-qualified-rigger"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha rigging requirements\"",
+          "added": "2026-12-12"
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12-12"
+}
