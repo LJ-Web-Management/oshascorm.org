@@ -61,6 +61,212 @@
           "added": "2026-12-12"
         }
       ]
+    },
+    {
+      "heading": "Online training and OSHA",
+      "faqs": [
+        {
+          "id": "does-osha-approve-online-safety-training",
+          "q": "Does OSHA approve online safety training?",
+          "answer": "<p>No. OSHA does not approve or endorse any training program, provider or trainer, online or in person, so a course advertised as approved by OSHA is claiming something OSHA does not do. Online courses can be a valid part of an employer's training, but the employer must make sure training meets each standard, including site-specific content, hands-on practice and access to a qualified trainer.</p><p>The exception is the OSHA Outreach 10- and 30-hour program, whose cards come only from OSHA-authorized trainers and providers.</p>",
+          "sources": [
+            {
+              "title": "Does OSHA approve online safety training?",
+              "url": "/blogs/resources/does-osha-approve-online-safety-training"
+            },
+            {
+              "title": "OSHA interpretation (2019-07-11): online training",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2019-07-11"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "can-online-training-meet-osha-requirements",
+            "what-role-does-scorm-play-in-ensuring-compliance-for-corporate-training-programs"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"does osha accept online training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-online-training-meet-osha-requirements",
+          "q": "Can online training meet OSHA training requirements?",
+          "answer": "<p>Often, in part. OSHA has said online, self-paced training can be a valuable part of a safety program, but online training by itself does not satisfy OSHA's requirements unless it includes interactive and hands-on components. Workers must be able to ask a qualified trainer questions and practice with the equipment they will use.</p><p>Pair an online course with site-specific instruction and a practical evaluation, and document both.</p>",
+          "sources": [
+            {
+              "title": "OSHA interpretation (2019-07-11): online training",
+              "url": "https://www.osha.gov/laws-regs/standardinterpretations/2019-07-11"
+            },
+            {
+              "title": "Does OSHA approve online safety training?",
+              "url": "/blogs/resources/does-osha-approve-online-safety-training"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "does-osha-approve-online-safety-training"
+          ],
+          "evidence": "osha-interpretation",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Certificates, CEUs and records",
+      "faqs": [
+        {
+          "id": "what-should-a-safety-training-certificate-include",
+          "q": "What should a safety training certificate include?",
+          "answer": "<p>A training certificate should name the learner, the exact course title and version, the completion date, the result if there was an assessment, and the issuing organization. It should describe what was actually completed and not claim approvals that do not exist. Some standards add required details, such as trainer names.</p><p>In SCORM delivery, the LMS usually issues the certificate based on the completion or pass result the course reports, so decide which result qualifies first.</p>",
+          "sources": [
+            {
+              "title": "Does a SCORM course include a completion certificate?",
+              "url": "/blogs/resources/scorm-course-certificates"
+            },
+            {
+              "title": "Does OSHA approve online safety training?",
+              "url": "/blogs/resources/does-osha-approve-online-safety-training"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-long-should-osha-training-records-be-kept",
+            "how-do-i-get-my-safety-training-scorm-package-updated-when-regulations-change"
+          ],
+          "evidence": "google-autocomplete; keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-iacet",
+          "q": "What is IACET?",
+          "answer": "<p>IACET, the International Accreditors for Continuing Education and Training, is the organization that accredits continuing education and training providers to the ANSI/IACET standard. An IACET Accredited Provider may issue IACET CEUs for learning events that meet that standard. IACET accredits providers, not individual courses or learners.</p><p>IACET grew from the task force that defined the CEU in 1970 and launched its accreditation program in the 1990s.</p>",
+          "sources": [
+            {
+              "title": "IACET: Home",
+              "url": "https://www.iacet.org/"
+            },
+            {
+              "title": "IACET: About the CEU",
+              "url": "https://www.iacet.org/standards/ansi-iacet-2018-1-standard-for-continuing-education-and-training/continuing-education-unit-ceu/about-the-ceu/"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-is-a-ceu"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is iacet\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-ceu",
+          "q": "What is a CEU, and how many hours is it?",
+          "answer": "<p>A CEU, or continuing education unit, is a standard measure of participation in non-credit continuing education. One CEU equals 10 contact hours of participation in an organized learning experience under responsible sponsorship, capable direction and qualified instruction. So a 2-hour course is 0.2 CEU.</p><p>The term is in the public domain, so check whether CEUs come from an IACET Accredited Provider if your licensing board or employer requires that.</p>",
+          "sources": [
+            {
+              "title": "IACET: About the CEU",
+              "url": "https://www.iacet.org/standards/ansi-iacet-2018-1-standard-for-continuing-education-and-training/continuing-education-unit-ceu/about-the-ceu/"
+            },
+            {
+              "title": "IACET: Home",
+              "url": "https://www.iacet.org/"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-is-iacet"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a ceu\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-long-should-osha-training-records-be-kept",
+          "q": "How long should OSHA training records be kept?",
+          "answer": "<p>OSHA has no single retention period for all training records. Some standards set one, such as three years for bloodborne pathogens training records, and others require a written certification without a set period, such as forklift and fall protection training.</p><p>Check each standard that applies to your workers, and keep records that show who was trained, on what, when and by whom.</p>",
+          "sources": [
+            {
+              "title": "OSHA: Training requirements in OSHA standards (OSHA 2254)",
+              "url": "https://www.osha.gov/sites/default/files/publications/OSHA2254.pdf"
+            },
+            {
+              "title": "29 CFR 1910.1030(h)(2)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1030"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-should-a-safety-training-certificate-include",
+            "how-to-track-employee-safety-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"osha training records retention\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Tracking and refresher training",
+      "faqs": [
+        {
+          "id": "how-to-track-employee-safety-training",
+          "q": "How do you track employee safety training?",
+          "answer": "<p>Start with a training matrix that lists each role, the training it needs, the evidence required and when retraining is due, then assign matching courses in your LMS with due dates and recurring assignments. Use LMS reports to see who is overdue, and record site-specific or hands-on training alongside online completions.</p><p>Review the matrix whenever jobs, equipment or regulations change.</p>",
+          "sources": [
+            {
+              "title": "Safety training matrix template",
+              "url": "/blogs/resources/safety-training-matrix-template"
+            },
+            {
+              "title": "SCORM course expiration and recertification",
+              "url": "/blogs/resources/scorm-expiration-recertification"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-is-a-safety-training-matrix",
+            "how-to-roll-out-scorm-safety-training-in-an-lms"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how to track employee safety training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-safety-training-matrix",
+          "q": "What is a safety training matrix?",
+          "answer": "<p>A safety training matrix is a table that connects each job role and task with the training it requires, the regulation or reason, the evidence needed and the retraining trigger or interval. Build it from the work and the applicable requirements first, then map LMS courses to it, so no hazardous task is left uncovered.</p><p>Our free template lists the fields to include and how to keep it current.</p>",
+          "sources": [
+            {
+              "title": "Safety training matrix template",
+              "url": "/blogs/resources/safety-training-matrix-template"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "how-to-track-employee-safety-training"
+          ],
+          "evidence": "google-autocomplete; keyword-research.json",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-to-roll-out-scorm-safety-training-in-an-lms",
+          "q": "How do you roll out SCORM safety training in an LMS?",
+          "answer": "<p>Connect each course to a defined training requirement in your matrix, test the package and learner workflow in your LMS, assign it by role with due dates, and plan the site-specific instruction and practical evaluations the online module does not cover. Then track completions and follow up on overdue assignments.</p><p>Name an owner for support questions and for the workplace portion of each training.</p>",
+          "sources": [
+            {
+              "title": "How to roll out SCORM safety training in your LMS",
+              "url": "/blogs/resources/safety-training-lms-rollout"
+            }
+          ],
+          "courses": [],
+          "related": [
+            "what-is-a-safety-training-matrix",
+            "how-to-track-employee-safety-training"
+          ],
+          "evidence": "google-autocomplete; keyword-research.json",
+          "added": "2026-12-12"
+        }
+      ]
     }
+  ],
+  "featured": [
+    "does-osha-approve-online-safety-training",
+    "what-is-a-ceu",
+    "how-to-track-employee-safety-training"
   ]
 }
