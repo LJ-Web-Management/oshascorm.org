@@ -2640,7 +2640,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "aab3e205b556cb0bb177d7efd99c939de767e59a8fbb821c307ab8e2d1d65b12"
+    },
+    "279": {
+      "id": 279,
+      "name": "Cal/OSHA Supervisor Safety Responsibilities Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "ba822d93c43e16b8860a05f8a523270a5d6798c3f34ccf13b98ee51cc89c5daf"
+    },
+    "280": {
+      "id": 280,
+      "name": "Cal/OSHA Warehouse Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "a1f93c4da423f0b2fb9f6e1197cef5d96f15bfdfe65739d2dac6f8b65e26abba"
+    },
+    "281": {
+      "id": 281,
+      "name": "Cal/OSHA Wildfire Smoke Safety and Emergency Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "cfed3cdd8237f0ab4c7aa9a283bbbaef1c884461f215928f666196ea2148433d"
+    },
+    "282": {
+      "id": 282,
+      "name": "Cal/OSHA Workplace Violence Prevention Plan Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "1bcdbddab43e07993f609242ae124a034de83bacfbf8dcfc95fbae69d104f5e9"
+    },
+    "283": {
+      "id": 283,
+      "name": "Cal/OSHA 8-Hour Asbestos Abatement and Inspection Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "e95f5e88ad2d73f44abe711a88542cdccb5f6d4e14783b97bc937dfd75d2b053"
+    },
+    "285": {
+      "id": 285,
+      "name": "Dust Disturbance and Mitigation Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "72bed577b0d2ed3ccfa2d74ba797feee8002a7d4d816925dc5627f6107c36a42"
+    },
+    "286": {
+      "id": 286,
+      "name": "EPA Lead Renovation, Repair, and Painting (RRP) Certification Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "96d9ac38a06f4f4629c857c565baa35f4a9cfb60f98e8eb967332b644c47088f"
+    },
+    "288": {
+      "id": 288,
+      "name": "OSHA Asbestos Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "2d659a8b1139d633f125cc8e0b8b604fb9b765ea24737f42c5f101764ad71305"
+    },
+    "289": {
+      "id": 289,
+      "name": "OSHA Benzene Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "86297b63cc65174fed2bc45b7bd126037819b7580df904af68f68be2673cfd4b"
+    },
+    "290": {
+      "id": 290,
+      "name": "OSHA Cadmium Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "18a2166784e0e9471a3df9d092400fd52570ab81efb7fab7e972fde0c91ab89a"
     }
   },
-  "reviewed": 330
+  "reviewed": 340
 }
