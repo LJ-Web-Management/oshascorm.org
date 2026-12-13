@@ -1,0 +1,593 @@
+{
+  "slug": "cdl-eldt-driver-training",
+  "title": "CDL and ELDT FAQs",
+  "h1": "CDL Entry-Level Driver Training (ELDT): Frequently Asked Questions",
+  "seo_title": "CDL and ELDT FAQs: Theory, Permits, Hazmat, Hours of Service",
+  "description": "Answers on FMCSA entry-level driver training: who needs ELDT, theory and behind-the-wheel, the Training Provider Registry, CLPs, hazmat, DOT physicals and HOS.",
+  "intro": "<p>For new commercial drivers, motor carriers and training providers. Answers cite FMCSA's rules in 49 CFR Parts 380, 383, 391, 395 and 382, FMCSA's ELDT guidance, and TSA's hazmat threat assessment rules in 49 CFR Part 1572. State licensing agencies add their own procedures.</p>",
+  "collections": [
+    "cdl-entry-level-driver-training-eldt"
+  ],
+  "guides": [],
+  "hub": null,
+  "links": [],
+  "featured": [
+    "what-is-eldt",
+    "who-must-complete-eldt",
+    "how-long-are-eldt-theory-results-valid"
+  ],
+  "sections": [
+    {
+      "heading": "Entry-level driver training (ELDT)",
+      "faqs": [
+        {
+          "id": "what-is-eldt",
+          "q": "What is ELDT training?",
+          "answer": "<p>ELDT, entry-level driver training, is FMCSA's federal minimum training standard for new commercial drivers. Since February 7, 2022, drivers getting certain CDLs or endorsements must complete theory instruction, and behind-the-wheel training where required, from a provider listed on FMCSA's Training Provider Registry before taking the state test.</p><p>The rules are in 49 CFR Part 380, Subpart F, with curricula in Appendices A to E. Theory requires an overall score of at least 80 percent on the assessment.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 380.600",
+              "url": "https://www.ecfr.gov/current/title-49/section-380.600"
+            },
+            {
+              "title": "FMCSA Training Provider Registry: Training requirements FAQs",
+              "url": "https://tpr.fmcsa.dot.gov/FAQ/Topics/training-requirements"
+            },
+            {
+              "title": "FMCSA: ELDT final rule overview",
+              "url": "https://www.fmcsa.dot.gov/sites/fmcsa.dot.gov/files/docs/ELDT%20Final%20Rule%20Presentation%20Overview.pdf"
+            }
+          ],
+          "courses": [
+            "p:cdl-entry-level-driver-training-eldt-class-a",
+            "p:cdl-entry-level-driver-training-eldt-class-b"
+          ],
+          "related": [
+            "who-must-complete-eldt",
+            "what-is-behind-the-wheel-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is eldt training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "who-must-complete-eldt",
+          "q": "Who must complete ELDT?",
+          "answer": "<p>ELDT applies to drivers seeking a Class A or Class B CDL for the first time, upgrading a Class B CDL to Class A, or getting a school bus (S), passenger (P) or hazardous materials (H) endorsement for the first time, under 49 CFR 380.603. Class A, B, S and P need theory and behind-the-wheel training; H needs theory only.</p><p>Training must come from a provider on the Training Provider Registry, and the state verifies completion before the skills test, or before the knowledge test for H.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 380.603",
+              "url": "https://www.ecfr.gov/current/title-49/section-380.603"
+            },
+            {
+              "title": "FMCSA Training Provider Registry: Training requirements FAQs",
+              "url": "https://tpr.fmcsa.dot.gov/FAQ/Topics/training-requirements"
+            }
+          ],
+          "courses": [
+            "p:cdl-entry-level-driver-training-eldt-class-a",
+            "p:cdl-entry-level-driver-training-eldt-class-b",
+            "p:cdl-entry-level-driver-training-eldt-class-b-to-class-a-upgrade"
+          ],
+          "related": [
+            "do-i-need-eldt-if-i-already-have-a-cdl",
+            "do-i-need-eldt-for-a-tanker-endorsement"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is eldt\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-i-need-eldt-if-i-already-have-a-cdl",
+          "q": "Do I need ELDT if I already have a CDL?",
+          "answer": "<p>Not to keep or renew it. ELDT applies only to people getting a CDL class or one of the covered endorsements for the first time after February 7, 2022. Drivers who held the CDL or endorsement before then, or who held a permit issued before that date and got the CDL before it expired, are not covered, under 380.603.</p><p>If you hold a Class B and want a Class A, or want an S, P or H endorsement you did not have before, ELDT applies to that upgrade or endorsement.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 380.603",
+              "url": "https://www.ecfr.gov/current/title-49/section-380.603"
+            }
+          ],
+          "courses": [
+            "p:cdl-entry-level-driver-training-eldt-class-b-to-class-a-upgrade",
+            "p:cdl-entry-level-driver-training-eldt-hazmat-h-endorsement"
+          ],
+          "related": [
+            "who-must-complete-eldt"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"do i need eldt if i already have a cdl\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-long-are-eldt-theory-results-valid",
+          "q": "How long are my ELDT theory results valid for?",
+          "answer": "<p>Indefinitely. FMCSA says a driver's ELDT certification information in the Training Provider Registry remains valid with no expiration date, and the rules set no deadline for taking the skills or knowledge test after training. A driver who completed ELDT years earlier can still test.</p><p>States and employers may have their own expectations about recent training, so check with your state licensing agency.</p>",
+          "sources": [
+            {
+              "title": "FMCSA: ELDT SDLA frequently asked questions (2022)",
+              "url": "https://tpr.fmcsa.dot.gov/content/Resources/ELDT-SDLA-FAQs_01272022.pdf"
+            }
+          ],
+          "courses": [
+            "p:cdl-entry-level-driver-training-eldt-class-a",
+            "p:cdl-entry-level-driver-training-eldt-class-b",
+            "p:cdl-entry-level-driver-training-eldt-hazmat-h-endorsement"
+          ],
+          "related": [
+            "what-is-the-training-provider-registry"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how long are my eldt theory results valid for\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-long-is-cdl-training",
+          "q": "How long is CDL training?",
+          "answer": "<p>FMCSA sets no minimum number of hours for ELDT theory or behind-the-wheel training. Theory must cover every topic in the curriculum with an overall score of at least 80 percent, and behind-the-wheel instructors must judge the driver proficient in each skill. Program length varies by school, class and the trainee's progress.</p><p>OSHASCORM's ELDT theory courses are self-paced online; behind-the-wheel time depends on how quickly each trainee reaches proficiency.</p>",
+          "sources": [
+            {
+              "title": "FMCSA: ELDT final rule overview",
+              "url": "https://www.fmcsa.dot.gov/sites/fmcsa.dot.gov/files/docs/ELDT%20Final%20Rule%20Presentation%20Overview.pdf"
+            },
+            {
+              "title": "49 CFR 380.609",
+              "url": "https://www.ecfr.gov/current/title-49/section-380.609"
+            }
+          ],
+          "courses": [
+            "p:cdl-entry-level-driver-training-eldt-class-a",
+            "p:cdl-entry-level-driver-training-eldt-class-b"
+          ],
+          "related": [
+            "what-is-behind-the-wheel-training",
+            "can-eldt-theory-be-done-online"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how long is cdl training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-eldt-theory-be-done-online",
+          "q": "Can ELDT theory training be done online?",
+          "answer": "<p>Yes. ELDT theory instruction may be delivered in a classroom or online, and the assessment may be written or electronic, as long as the provider is listed on the Training Provider Registry and covers the full curriculum. Behind-the-wheel training must be done in a vehicle on a range and public roads.</p><p>The CDL permit knowledge test itself is given by your state licensing agency, which decides whether any part can be taken remotely.</p>",
+          "sources": [
+            {
+              "title": "FMCSA: ELDT final rule overview",
+              "url": "https://www.fmcsa.dot.gov/sites/fmcsa.dot.gov/files/docs/ELDT%20Final%20Rule%20Presentation%20Overview.pdf"
+            },
+            {
+              "title": "FMCSA Training Provider Registry: Training requirements FAQs",
+              "url": "https://tpr.fmcsa.dot.gov/FAQ/Topics/training-requirements"
+            },
+            {
+              "title": "49 CFR 380.609",
+              "url": "https://www.ecfr.gov/current/title-49/section-380.609"
+            }
+          ],
+          "courses": [
+            "p:cdl-entry-level-driver-training-eldt-class-a",
+            "p:cdl-entry-level-driver-training-eldt-class-b",
+            "p:cdl-entry-level-driver-training-eldt-hazmat-h-endorsement"
+          ],
+          "related": [
+            "how-long-is-cdl-training",
+            "what-is-the-training-provider-registry"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"can i take my cdl permit test online\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-behind-the-wheel-training",
+          "q": "What is behind-the-wheel training?",
+          "answer": "<p>Behind-the-wheel (BTW) training is the hands-on part of ELDT, done in a vehicle of the right class. It has a range portion, in an area free of public traffic, and a public road portion. There is no minimum hours requirement; the instructor must certify that the trainee is proficient in each required skill.</p><p>BTW is required for Class A, Class B, the upgrade and the S and P endorsements, but not for the H endorsement.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 380.609",
+              "url": "https://www.ecfr.gov/current/title-49/section-380.609"
+            },
+            {
+              "title": "FMCSA: ELDT final rule overview",
+              "url": "https://www.fmcsa.dot.gov/sites/fmcsa.dot.gov/files/docs/ELDT%20Final%20Rule%20Presentation%20Overview.pdf"
+            }
+          ],
+          "courses": [
+            "p:cdl-entry-level-driver-training-eldt-class-a",
+            "p:cdl-entry-level-driver-training-eldt-class-b",
+            "p:cdl-entry-level-driver-training-eldt-class-b-to-class-a-upgrade"
+          ],
+          "related": [
+            "what-is-eldt"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is behind the wheel training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-training-provider-registry",
+          "q": "What is the Training Provider Registry?",
+          "answer": "<p>The Training Provider Registry (TPR) is FMCSA's online list of training providers that self-certify they meet ELDT requirements. Drivers must train with a listed provider, and the provider submits each driver's completion to the TPR, by the end of the second business day after training, so the state can verify it before testing.</p><p>Drivers can search the registry at tpr.fmcsa.dot.gov. FMCSA can remove providers that do not meet the requirements.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 380.717",
+              "url": "https://www.ecfr.gov/current/title-49/section-380.717"
+            },
+            {
+              "title": "FMCSA Training Provider Registry: Training requirements FAQs",
+              "url": "https://tpr.fmcsa.dot.gov/FAQ/Topics/training-requirements"
+            },
+            {
+              "title": "FMCSA: ELDT SDLA frequently asked questions (2022)",
+              "url": "https://tpr.fmcsa.dot.gov/content/Resources/ELDT-SDLA-FAQs_01272022.pdf"
+            }
+          ],
+          "courses": [
+            "p:cdl-entry-level-driver-training-eldt-class-a",
+            "p:cdl-entry-level-driver-training-eldt-class-b"
+          ],
+          "related": [
+            "how-long-are-eldt-theory-results-valid"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is the training provider registry\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-i-need-eldt-for-a-tanker-endorsement",
+          "q": "Do I need ELDT for a tanker endorsement?",
+          "answer": "<p>No. Federal ELDT applies to Class A and B CDLs, the Class B to A upgrade, and the S, P and H endorsements. The tank vehicle (N) endorsement is not on that list, so federal rules require only the state knowledge test for it. The combined hazmat and tank (X) endorsement does require H theory training.</p><p>Some employers and schools still offer tanker theory training to prepare drivers for the test and the work.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 380.603",
+              "url": "https://www.ecfr.gov/current/title-49/section-380.603"
+            },
+            {
+              "title": "49 CFR 383.93",
+              "url": "https://www.ecfr.gov/current/title-49/section-383.93"
+            }
+          ],
+          "courses": [
+            "p:cdl-entry-level-driver-training-eldt-tanker-n-endorsement",
+            "p:cdl-entry-level-driver-training-eldt-hazmat-and-tank-vehicle-x-endorsement"
+          ],
+          "related": [
+            "is-a-tanker-endorsement-the-same-as-hazmat",
+            "who-must-complete-eldt"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"do i need eldt for tanker endorsement\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-class-b-to-class-a-upgrade-curriculum",
+          "q": "What training does a Class B driver need to upgrade to Class A?",
+          "answer": "<p>A Class B CDL holder upgrading to Class A must complete ELDT under the Class B to Class A upgrade curriculum, which covers the theory units specific to combination vehicles, plus behind-the-wheel training in a Class A vehicle. FMCSA created this shorter upgrade curriculum in 2019; drivers may choose the full Class A curriculum instead.</p><p>Only drivers who already hold a Class B CDL may use the upgrade curriculum.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 380.603",
+              "url": "https://www.ecfr.gov/current/title-49/section-380.603"
+            },
+            {
+              "title": "Federal Register: ELDT Class B to A upgrade rule (2019)",
+              "url": "https://public-inspection.federalregister.gov/2019-04044.pdf"
+            }
+          ],
+          "courses": [
+            "p:cdl-entry-level-driver-training-eldt-class-b-to-class-a-upgrade"
+          ],
+          "related": [
+            "who-must-complete-eldt"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Learner's permits and CDL basics",
+      "faqs": [
+        {
+          "id": "what-is-a-clp",
+          "q": "What is a CLP?",
+          "answer": "<p>A CLP, or commercial learner's permit, lets you practice driving a commercial motor vehicle on public roads, but only with a CDL holder with the right class and endorsements seated beside you, or directly behind you on a bus. You get it from your state after passing the required knowledge tests and meeting medical rules, under 49 CFR 383.25.</p><p>You must hold the CLP for at least 14 days before taking the CDL skills test.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 383.25",
+              "url": "https://www.ecfr.gov/current/title-49/section-383.25"
+            }
+          ],
+          "courses": [
+            "p:cdl-entry-level-driver-training-eldt-class-a",
+            "p:cdl-entry-level-driver-training-eldt-class-b"
+          ],
+          "related": [
+            "how-long-is-a-cdl-permit-good-for",
+            "how-old-do-you-have-to-be-to-get-a-cdl"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a clp\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-long-is-a-cdl-permit-good-for",
+          "q": "How long is a CDL permit good for?",
+          "answer": "<p>Under federal rules, a commercial learner's permit may be valid for no more than one year from the date of issue, and a CLP holder must wait at least 14 days after issuance before taking the skills test, under 49 CFR 383.25. States set exact durations and renewal options within that limit.</p><p>Only the P, S and N endorsements may be placed on a CLP, with restrictions; a hazmat endorsement cannot be.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 383.25",
+              "url": "https://www.ecfr.gov/current/title-49/section-383.25"
+            }
+          ],
+          "courses": [
+            "p:cdl-entry-level-driver-training-eldt-class-a",
+            "p:cdl-entry-level-driver-training-eldt-class-b"
+          ],
+          "related": [
+            "what-is-a-clp"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how long is a cdl permit good for\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-old-do-you-have-to-be-to-get-a-cdl",
+          "q": "How old do you have to be to get a CDL?",
+          "answer": "<p>You must be at least 21 to drive a commercial motor vehicle in interstate commerce, under 49 CFR 391.11(b)(1). Most states issue CDLs at 18 for intrastate driving, meaning driving that stays within that one state, subject to state restrictions.</p><p>Check your state licensing agency for its minimum age and any intrastate restrictions.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 391.11",
+              "url": "https://www.ecfr.gov/current/title-49/section-391.11"
+            }
+          ],
+          "courses": [
+            "p:cdl-entry-level-driver-training-eldt-class-a",
+            "p:cdl-entry-level-driver-training-eldt-class-b"
+          ],
+          "related": [
+            "what-is-the-difference-between-class-a-and-class-b-cdl"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how old do you have to be to get a cdl\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-difference-between-class-a-and-class-b-cdl",
+          "q": "What is the difference between a Class A and Class B CDL?",
+          "answer": "<p>A Class A CDL covers combination vehicles with a gross combination weight rating of 26,001 pounds or more where the towed unit is rated over 10,000 pounds. A Class B covers single vehicles rated 26,001 pounds or more, or those towing a unit of 10,000 pounds or less, under 49 CFR 383.91.</p><p>Tractor-trailers need a Class A; straight trucks and most large buses need a Class B.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 383.91",
+              "url": "https://www.ecfr.gov/current/title-49/section-383.91"
+            }
+          ],
+          "courses": [
+            "p:cdl-entry-level-driver-training-eldt-class-a",
+            "p:cdl-entry-level-driver-training-eldt-class-b"
+          ],
+          "related": [
+            "how-old-do-you-have-to-be-to-get-a-cdl",
+            "what-is-the-class-b-to-class-a-upgrade-curriculum"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is the difference between class a and class b cdl\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-dot-physical",
+          "q": "What is a DOT physical?",
+          "answer": "<p>A DOT physical is the medical exam that commercial drivers must pass to show they meet FMCSA's physical qualification standards, given by a medical examiner listed on FMCSA's National Registry. It covers vision, hearing, blood pressure, urinalysis and a review of health history, under 49 CFR 391.41 to 391.45.</p><p>Drivers who pass receive a Medical Examiner's Certificate, which must be kept current.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 391.41",
+              "url": "https://www.ecfr.gov/current/title-49/section-391.41"
+            },
+            {
+              "title": "49 CFR 391.43",
+              "url": "https://www.ecfr.gov/current/title-49/section-391.43"
+            }
+          ],
+          "courses": [
+            "l:dot-physical-qualification-and-medical-certification-training"
+          ],
+          "related": [
+            "how-long-is-a-dot-physical-good-for"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a dot physical\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-long-is-a-dot-physical-good-for",
+          "q": "How long is a DOT physical good for?",
+          "answer": "<p>A DOT medical certificate is valid for up to 24 months, under 49 CFR 391.45. The medical examiner may issue it for a shorter period, such as one year, to monitor a condition like high blood pressure or diabetes. Drivers must get a new exam before the certificate expires to keep driving.</p><p>CDL holders must also keep their state licensing agency informed of their medical certification status.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 391.45",
+              "url": "https://www.ecfr.gov/current/title-49/section-391.45"
+            }
+          ],
+          "courses": [
+            "l:dot-physical-qualification-and-medical-certification-training"
+          ],
+          "related": [
+            "what-is-a-dot-physical"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how long is a dot physical good for\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-drug-and-alcohol-clearinghouse",
+          "q": "What is the Drug and Alcohol Clearinghouse?",
+          "answer": "<p>The FMCSA Drug and Alcohol Clearinghouse is an online database of CDL drivers' drug and alcohol program violations, such as positive tests and refusals. Employers must query it before hiring a CDL driver and at least once a year for each driver they employ, under 49 CFR Part 382, Subpart G.</p><p>Drivers with violations must complete the return-to-duty process before driving again. Drivers register to give electronic consent for full queries.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 382.701",
+              "url": "https://www.ecfr.gov/current/title-49/section-382.701"
+            }
+          ],
+          "courses": [
+            "l:fmcsa-drug-and-alcohol-clearinghouse-training"
+          ],
+          "related": [
+            "what-is-a-dot-physical"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is the drug and alcohol clearinghouse\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-many-hours-can-a-truck-driver-drive",
+          "q": "How many hours can a truck driver drive?",
+          "answer": "<p>Property-carrying drivers may drive up to 11 hours after 10 consecutive hours off duty, only within a 14-hour window, and must take a 30-minute break after 8 cumulative hours of driving. They may not drive after 60 hours on duty in 7 days or 70 hours in 8 days, under 49 CFR 395.3.</p><p>A 34-hour off-duty restart resets the 60- or 70-hour limit. Passenger-carrying drivers have different limits in 395.5.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 395.3",
+              "url": "https://www.ecfr.gov/current/title-49/section-395.3"
+            },
+            {
+              "title": "49 CFR 395.5",
+              "url": "https://www.ecfr.gov/current/title-49/section-395.5"
+            }
+          ],
+          "courses": [
+            "l:dot-hours-of-service-hos-compliance-training"
+          ],
+          "related": [
+            "what-is-the-14-hour-rule"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how many hours can a truck driver drive\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-14-hour-rule",
+          "q": "What is the 14-hour rule for truck drivers?",
+          "answer": "<p>The 14-hour rule says a property-carrying driver may not drive after the 14th consecutive hour after coming on duty following 10 consecutive hours off, under 49 CFR 395.3(a)(2). Breaks, meals and other off-duty time do not extend the window, except as allowed by the sleeper berth provisions.</p><p>Within that window, driving is limited to 11 hours.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 395.3(a)",
+              "url": "https://www.ecfr.gov/current/title-49/section-395.3"
+            }
+          ],
+          "courses": [
+            "l:dot-hours-of-service-hos-compliance-training"
+          ],
+          "related": [
+            "how-many-hours-can-a-truck-driver-drive"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is the 14 hour rule\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Hazmat and tanker endorsements",
+      "faqs": [
+        {
+          "id": "how-to-get-hazmat-endorsement",
+          "q": "How do you get a hazmat endorsement?",
+          "answer": "<p>To get a hazmat (H) endorsement, you must hold or apply for a CDL, complete ELDT hazmat theory training from a registered provider, pass a TSA security threat assessment, which includes fingerprinting and a background check, and pass your state's hazmat knowledge test. ELDT must be completed before the knowledge test.</p><p>The threat assessment rules are in 49 CFR Part 1572, and ELDT for the H endorsement is in 380.603 and 380.605.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 380.605",
+              "url": "https://www.ecfr.gov/current/title-49/section-380.605"
+            },
+            {
+              "title": "49 CFR 1572.5",
+              "url": "https://www.ecfr.gov/current/title-49/section-1572.5"
+            },
+            {
+              "title": "FMCSA: ELDT SDLA frequently asked questions (2022)",
+              "url": "https://tpr.fmcsa.dot.gov/content/Resources/ELDT-SDLA-FAQs_01272022.pdf"
+            }
+          ],
+          "courses": [
+            "p:cdl-entry-level-driver-training-eldt-hazmat-h-endorsement",
+            "p:cdl-entry-level-driver-training-eldt-hazmat-and-tank-vehicle-x-endorsement"
+          ],
+          "related": [
+            "how-long-is-a-hazmat-endorsement-good-for",
+            "can-a-felon-get-a-hazmat-endorsement"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how to get hazmat endorsement\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-long-is-a-hazmat-endorsement-good-for",
+          "q": "How long is a hazmat endorsement good for?",
+          "answer": "<p>A hazmat endorsement is tied to the TSA security threat assessment, which must be renewed at least every five years, under 49 CFR 1572.13. States may set a shorter period. To renew, you repeat the threat assessment and, in most states, the hazmat knowledge test.</p><p>You do not have to repeat ELDT to renew an endorsement you already hold.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 1572.13",
+              "url": "https://www.ecfr.gov/current/title-49/section-1572.13"
+            },
+            {
+              "title": "49 CFR 383.141",
+              "url": "https://www.ecfr.gov/current/title-49/section-383.141"
+            }
+          ],
+          "courses": [
+            "p:cdl-entry-level-driver-training-eldt-hazmat-h-endorsement"
+          ],
+          "related": [
+            "how-to-get-hazmat-endorsement"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how long is hazmat endorsement good for\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-a-felon-get-a-hazmat-endorsement",
+          "q": "Can a felon get a hazmat endorsement?",
+          "answer": "<p>It depends on the offense and when it happened. TSA's rules list permanently disqualifying crimes, such as terrorism and espionage, and interim disqualifying crimes that bar an endorsement if the conviction was within 7 years or release from prison within 5 years, under 49 CFR 1572.103. Many other felonies are not disqualifying.</p><p>Applicants can appeal or request a waiver from TSA in some cases.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 1572.103",
+              "url": "https://www.ecfr.gov/current/title-49/section-1572.103"
+            }
+          ],
+          "courses": [
+            "p:cdl-entry-level-driver-training-eldt-hazmat-h-endorsement"
+          ],
+          "related": [
+            "how-to-get-hazmat-endorsement"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"can a felon get a hazmat endorsement\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-much-hazmat-can-i-carry-without-an-endorsement",
+          "q": "How much hazmat can I carry without an endorsement?",
+          "answer": "<p>A CDL hazmat endorsement is required to haul hazardous materials in amounts that require placards under 49 CFR Part 172, Subpart F, or any quantity of certain select agents and toxins, under the definition in 49 CFR 383.5. For many materials, placards start at 1,001 pounds aggregate gross weight; some materials need placards in any amount.</p><p>The placarding tables are in 49 CFR 172.504. Below the placard threshold, other hazmat rules still apply.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 383.5",
+              "url": "https://www.ecfr.gov/current/title-49/section-383.5"
+            },
+            {
+              "title": "49 CFR 172.504",
+              "url": "https://www.ecfr.gov/current/title-49/section-172.504"
+            }
+          ],
+          "courses": [
+            "p:cdl-entry-level-driver-training-eldt-hazmat-h-endorsement"
+          ],
+          "related": [
+            "how-to-get-hazmat-endorsement"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how much hazmat can i carry without an endorsement\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-a-tanker-endorsement-the-same-as-hazmat",
+          "q": "Is a tanker endorsement the same as a hazmat endorsement?",
+          "answer": "<p>No. The tank vehicle (N) endorsement covers vehicles that haul liquids or gases in tanks, regardless of whether the cargo is hazardous. The hazmat (H) endorsement covers placarded hazardous materials. A driver hauling hazmat in a tank needs both, which some states issue as an X endorsement, under 49 CFR 383.93.</p><p>Only the H endorsement requires a TSA threat assessment and ELDT theory.</p>",
+          "sources": [
+            {
+              "title": "49 CFR 383.93",
+              "url": "https://www.ecfr.gov/current/title-49/section-383.93"
+            },
+            {
+              "title": "49 CFR 383.5",
+              "url": "https://www.ecfr.gov/current/title-49/section-383.5"
+            }
+          ],
+          "courses": [
+            "p:cdl-entry-level-driver-training-eldt-tanker-n-endorsement",
+            "p:cdl-entry-level-driver-training-eldt-hazmat-and-tank-vehicle-x-endorsement",
+            "p:cdl-entry-level-driver-training-eldt-hazmat-h-endorsement"
+          ],
+          "related": [
+            "do-i-need-eldt-for-a-tanker-endorsement"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"is tanker endorsement same as hazmat\"",
+          "added": "2026-12-12"
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12-12"
+}
