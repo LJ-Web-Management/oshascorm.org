@@ -1,0 +1,1130 @@
+{
+  "slug": "hazcom-chemical-exposure",
+  "title": "HazCom, SDS, Respirator and H2S FAQs",
+  "h1": "HazCom, Chemical Exposure and Respiratory Protection: Frequently Asked Questions",
+  "seo_title": "HazCom, SDS, GHS, Respirator and H2S FAQs",
+  "description": "Answers on OSHA HazCom and GHS, safety data sheets, labels and pictograms, exposure limits, respirators and fit testing, and hydrogen sulfide (H2S).",
+  "intro": "<p>For safety managers and workers who handle chemicals or wear respirators. Answers cite OSHA's Hazard Communication Standard (29 CFR 1910.1200), Respiratory Protection Standard (29 CFR 1910.134), exposure limits in 1910.1000, and OSHA and NIOSH guidance. State plans can be stricter.</p>",
+  "collections": [
+    "hazard-communication-hazcom-ghs",
+    "hydrogen-sulfide-h2s-training"
+  ],
+  "guides": [],
+  "hub": null,
+  "links": [],
+  "featured": [
+    "what-does-sds-stand-for",
+    "how-many-sections-are-in-an-sds",
+    "what-is-required-before-using-a-respirator"
+  ],
+  "sections": [
+    {
+      "heading": "Hazard Communication basics",
+      "faqs": [
+        {
+          "id": "what-is-the-hazard-communication-standard",
+          "q": "What is the Hazard Communication Standard?",
+          "answer": "<p>The Hazard Communication Standard, 29 CFR 1910.1200, is OSHA's rule requiring chemical manufacturers and importers to classify chemical hazards and pass that information on through labels and safety data sheets, and requiring employers to give workers a written program, labels, SDS access and training. People often call it HazCom.</p><p>It applies to any workplace where employees may be exposed to hazardous chemicals under normal conditions or in a foreseeable emergency. It is aligned with the UN's Globally Harmonized System (GHS).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1200(a), (b) and (e) to (h)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1200"
+            }
+          ],
+          "courses": [
+            "p:hazard-communication-hazcom-with-the-globally-harmonized-system-ghs-training",
+            "l:osha-hazard-communication-hazcom-ghs-training"
+          ],
+          "related": [
+            "what-does-ghs-stand-for",
+            "what-is-the-purpose-of-a-hazcom-program"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is the hazard communication standard\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-hazcom-the-same-as-right-to-know",
+          "q": "Is the Hazard Communication Standard the same as Right to Know?",
+          "answer": "<p>Yes, in everyday use. The Hazard Communication Standard is often called the worker Right to Know rule because it gives employees the right to know the identities and hazards of the chemicals they work with. OSHA's rule is in 29 CFR 1910.1200, and it uses labels, safety data sheets and training to deliver that information.</p><p>Some states have their own right-to-know laws, and EPA's Emergency Planning and Community Right-to-Know Act is a separate law covering community reporting.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1200(a) and (b)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1200"
+            }
+          ],
+          "courses": [
+            "p:hazard-communication-hazcom-with-the-globally-harmonized-system-ghs-training"
+          ],
+          "related": [
+            "what-is-the-hazard-communication-standard"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"the hazard communication standard is also known as\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-does-ghs-stand-for",
+          "q": "What is GHS in chemical safety?",
+          "answer": "<p>GHS stands for the Globally Harmonized System of Classification and Labelling of Chemicals, a United Nations system that sets common criteria for classifying chemical hazards and a standard format for labels and safety data sheets. OSHA aligned its Hazard Communication Standard with the GHS in 2012 and updated it again in 2024.</p><p>The goal is that a chemical is classified and labeled the same way wherever it is made or used, so workers see consistent pictograms, signal words and hazard statements.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1200(a)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1200"
+            },
+            {
+              "title": "OSHA: Questions and Answers on the 2024 HCS update",
+              "url": "https://www.osha.gov/sites/default/files/HCS_Q-and-As_2026.pdf"
+            }
+          ],
+          "courses": [
+            "p:hazard-communication-hazcom-with-the-globally-harmonized-system-ghs-training"
+          ],
+          "related": [
+            "what-is-a-pictogram",
+            "what-changed-in-osha-2024-hazcom-update"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what does ghs stand for\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-changed-in-osha-2024-hazcom-update",
+          "q": "What are the 2024 HazCom update compliance dates?",
+          "answer": "<p>OSHA's 2024 HazCom update took effect July 19, 2024. After a four-month extension in January 2026, labels and SDSs for substances were due by May 19, 2026, and employers must update workplace labels, programs and training for substances by November 20, 2026. Mixtures follow on November 19, 2027 and May 19, 2028.</p><p>Until those dates, companies may follow either the 2012 or the 2024 version of the standard. The update aligns OSHA's rule with GHS Revision 7, adds rules for small containers and clarifies labels on packages released for shipment.</p>",
+          "sources": [
+            {
+              "title": "OSHA: HCS 2024 compliance date extension",
+              "url": "https://www.osha.gov/hazcom/rulemaking/extension"
+            },
+            {
+              "title": "OSHA: Questions and Answers on the 2024 HCS update",
+              "url": "https://www.osha.gov/sites/default/files/HCS_Q-and-As_2026.pdf"
+            },
+            {
+              "title": "Federal Register: HCS compliance date extension (Jan 15, 2026)",
+              "url": "https://www.federalregister.gov/documents/2026/01/15/2026-00653/hazard-communication-standard"
+            }
+          ],
+          "courses": [
+            "p:hazard-communication-hazcom-with-the-globally-harmonized-system-ghs-training"
+          ],
+          "related": [
+            "what-is-the-hazard-communication-standard"
+          ],
+          "evidence": "agency-faq",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-purpose-of-a-hazcom-program",
+          "q": "What is the purpose of a written HazCom program?",
+          "answer": "<p>A written hazard communication program explains how your workplace meets the HazCom rule. Under 1910.1200(e), it must describe how you handle labels, safety data sheets and employee training, and include a list of the hazardous chemicals present, keyed to their SDSs. It must be available to employees.</p><p>It must also say how employees are told about hazards of non-routine tasks and chemicals in unlabeled pipes, and how information is shared with contractors on multi-employer sites.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1200(e)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1200"
+            }
+          ],
+          "courses": [
+            "p:hazard-communication-hazcom-with-the-globally-harmonized-system-ghs-training",
+            "l:osha-hazard-communication-hazcom-ghs-training"
+          ],
+          "related": [
+            "what-is-the-hazard-communication-standard",
+            "what-is-hazcom-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is the purpose of a hazcom program\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-hazcom-training",
+          "q": "What is HazCom training?",
+          "answer": "<p>HazCom training teaches workers about the hazardous chemicals in their work area. Under 1910.1200(h), it must cover how to detect a release, the physical and health hazards of the chemicals, protective measures, and how to read labels and safety data sheets, along with the employer's written program and where SDSs are kept.</p><p>Training can be by chemical or by hazard category, such as flammables or carcinogens. It must be in a language and vocabulary workers understand.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1200(h)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1200"
+            }
+          ],
+          "courses": [
+            "p:hazard-communication-hazcom-with-the-globally-harmonized-system-ghs-training",
+            "l:osha-hazard-communication-hazcom-ghs-training",
+            "l:hazcom-micro-module-reading-safety-data-sheets-sds"
+          ],
+          "related": [
+            "how-often-is-hazcom-training-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is hazcom training\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-often-is-hazcom-training-required",
+          "q": "When do workers need HazCom training?",
+          "answer": "<p>OSHA requires HazCom training at the time of a worker's initial assignment and whenever a new chemical hazard is introduced into the work area, under 1910.1200(h)(1). There is no annual refresher requirement in the standard, though many employers retrain yearly or when SDSs and labels change.</p><p>Employers must also train workers on the 2024 update's changes by the employer compliance dates, as needed.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1200(h)(1)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1200"
+            },
+            {
+              "title": "OSHA: Questions and Answers on the 2024 HCS update",
+              "url": "https://www.osha.gov/sites/default/files/HCS_Q-and-As_2026.pdf"
+            }
+          ],
+          "courses": [
+            "p:hazard-communication-hazcom-with-the-globally-harmonized-system-ghs-training",
+            "l:osha-hazard-communication-hazcom-ghs-training"
+          ],
+          "related": [
+            "what-is-hazcom-training"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how often is hazcom training required\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Safety data sheets",
+      "faqs": [
+        {
+          "id": "what-does-sds-stand-for",
+          "q": "What does SDS mean in workplace safety?",
+          "answer": "<p>In workplace safety, SDS stands for safety data sheet: a document from the chemical manufacturer, importer or distributor that describes a hazardous chemical's hazards, safe handling, protective measures and emergency steps. OSHA requires an SDS for every hazardous chemical, under 29 CFR 1910.1200(g).</p><p>SDSs replaced the older material safety data sheets, or MSDSs, and follow a standard 16-section format.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1200(g)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1200"
+            }
+          ],
+          "courses": [
+            "p:hazard-communication-hazcom-with-the-globally-harmonized-system-ghs-training",
+            "l:hazcom-micro-module-reading-safety-data-sheets-sds"
+          ],
+          "related": [
+            "what-is-the-purpose-of-a-safety-data-sheet",
+            "how-many-sections-are-in-an-sds"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what does sds stand for\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-purpose-of-a-safety-data-sheet",
+          "q": "What is the purpose of a safety data sheet?",
+          "answer": "<p>A safety data sheet tells workers and emergency responders what a chemical's hazards are and how to work with it safely: identification, hazards, ingredients, first aid, firefighting, spills, handling and storage, exposure limits and PPE. Employers must keep an SDS for each hazardous chemical readily accessible during every shift.</p><p>SDSs can be paper or electronic, as long as there are no barriers to immediate access, under 1910.1200(g)(8).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1200(g)(8)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1200"
+            },
+            {
+              "title": "29 CFR 1910.1200Appendix D",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1200"
+            }
+          ],
+          "courses": [
+            "p:hazard-communication-hazcom-with-the-globally-harmonized-system-ghs-training",
+            "l:hazcom-micro-module-reading-safety-data-sheets-sds"
+          ],
+          "related": [
+            "what-does-sds-stand-for",
+            "how-to-read-an-sds"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is the purpose of a safety data sheet (sds)?\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-many-sections-are-in-an-sds",
+          "q": "How many sections are in an SDS?",
+          "answer": "<p>A safety data sheet has 16 sections in a set order: identification, hazards, composition, first aid, firefighting, accidental release, handling and storage, exposure controls and PPE, physical and chemical properties, stability and reactivity, toxicology, ecology, disposal, transport, regulatory information and other information.</p><p>The required content of each section is listed in Appendix D to 1910.1200. Sections 12 to 15 are included for GHS consistency, but OSHA does not enforce their content.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1200(g)(2)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1200"
+            },
+            {
+              "title": "29 CFR 1910.1200Appendix D",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1200"
+            }
+          ],
+          "courses": [
+            "p:hazard-communication-hazcom-with-the-globally-harmonized-system-ghs-training",
+            "l:hazcom-micro-module-reading-safety-data-sheets-sds"
+          ],
+          "related": [
+            "which-sds-sections-are-not-mandatory",
+            "how-to-read-an-sds"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how many sections in sds\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "which-sds-sections-are-not-mandatory",
+          "q": "Which SDS sections are not mandatory?",
+          "answer": "<p>Sections 12 through 15 of a safety data sheet, covering ecological information, disposal, transport and other regulatory information, must appear on the SDS for GHS consistency, but OSHA does not enforce their content because those topics fall under other agencies. Sections 1 to 11 and 16 are enforced by OSHA.</p><p>That rule is stated in 1910.1200(g)(2). EPA, DOT and other agencies regulate the subjects of sections 12 to 15.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1200(g)(2)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1200"
+            }
+          ],
+          "courses": [
+            "l:hazcom-micro-module-reading-safety-data-sheets-sds"
+          ],
+          "related": [
+            "how-many-sections-are-in-an-sds"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"there are some sections of the sds that are not mandatory.\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-to-read-an-sds",
+          "q": "How do you read an SDS?",
+          "answer": "<p>Start with section 1 to confirm the product and supplier, then section 2 for hazards, pictograms, signal word and precautions. For daily work, sections 7 and 8 cover safe handling, storage, exposure limits and PPE. In an emergency, go to section 4 for first aid, 5 for fire and 6 for spills.</p><p>Sections 9 to 11 give properties, reactivity and health effects. If anything is unclear, ask your supervisor; HazCom training must teach you how to read SDSs.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1200(h)(3)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1200"
+            },
+            {
+              "title": "29 CFR 1910.1200Appendix D",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1200"
+            }
+          ],
+          "courses": [
+            "l:hazcom-micro-module-reading-safety-data-sheets-sds",
+            "p:hazard-communication-hazcom-with-the-globally-harmonized-system-ghs-training"
+          ],
+          "related": [
+            "how-many-sections-are-in-an-sds",
+            "what-is-a-ghs-label"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how to read an sds\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-the-difference-between-msds-and-sds",
+          "q": "What is the difference between an MSDS and an SDS?",
+          "answer": "<p>An SDS is the updated version of the MSDS. Under OSHA's 2012 HazCom update, material safety data sheets with varied formats were replaced by safety data sheets that follow the GHS 16-section format, with standardized hazard classification, pictograms, signal words and hazard statements.</p><p>The terms are often used interchangeably, but current documents should be in the SDS format required by 1910.1200(g) and Appendix D.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1200(g)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1200"
+            },
+            {
+              "title": "29 CFR 1910.1200Appendix D",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1200"
+            }
+          ],
+          "courses": [
+            "p:hazard-communication-hazcom-with-the-globally-harmonized-system-ghs-training",
+            "l:hazcom-micro-module-reading-safety-data-sheets-sds"
+          ],
+          "related": [
+            "what-does-sds-stand-for"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is the difference between msds and sds\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "do-safety-data-sheets-expire",
+          "q": "Do safety data sheets expire?",
+          "answer": "<p>No. OSHA sets no expiration date for safety data sheets. Manufacturers and importers must update an SDS within three months of learning significant new information about a chemical's hazards or protective measures, under 1910.1200(g)(5), and employers should keep the current version on hand.</p><p>OSHA's records rule treats SDSs as employee exposure records. You may discard an old SDS only if you keep another record of the chemical's identity, where and when it was used, for at least 30 years, under 1910.1020(d)(1)(ii)(B).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1200(g)(5)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1200"
+            },
+            {
+              "title": "29 CFR 1910.1020(d)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1020"
+            }
+          ],
+          "courses": [
+            "p:hazard-communication-hazcom-with-the-globally-harmonized-system-ghs-training",
+            "l:hazcom-micro-module-reading-safety-data-sheets-sds"
+          ],
+          "related": [
+            "what-does-sds-stand-for"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"do safety data sheets expire\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Labels and pictograms",
+      "faqs": [
+        {
+          "id": "what-is-a-pictogram",
+          "q": "What is a GHS pictogram?",
+          "answer": "<p>A GHS pictogram is a black symbol on a white background inside a red diamond border that shows a specific type of chemical hazard, such as a flame for flammables or a skull and crossbones for acute toxicity. OSHA requires pictograms on shipped container labels under 1910.1200(f) and Appendix C.</p><p>Each pictogram covers one or more hazard classes, and a label may carry several pictograms.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1200(f) and Appendix C",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1200"
+            },
+            {
+              "title": "OSHA Brief: Hazard Communication Standard pictograms",
+              "url": "https://www.osha.gov/sites/default/files/publications/OSHA3491QuickCardPictogram.pdf"
+            }
+          ],
+          "courses": [
+            "p:hazard-communication-hazcom-with-the-globally-harmonized-system-ghs-training"
+          ],
+          "related": [
+            "how-many-ghs-pictograms-are-there",
+            "what-is-a-ghs-label"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a pictogram\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-many-ghs-pictograms-are-there",
+          "q": "How many GHS pictograms are there?",
+          "answer": "<p>The GHS uses nine pictograms, and OSHA requires eight of them: health hazard, flame, exclamation mark, gas cylinder, corrosion, exploding bomb, flame over circle and skull and crossbones. The ninth, environment, is not mandatory under OSHA's rule because environmental hazards are outside OSHA's authority.</p><p>Pictograms must have red diamond borders on shipped containers. Workplace labels may use other formats that convey the same information.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1200Appendix C",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1200"
+            },
+            {
+              "title": "OSHA Brief: Hazard Communication Standard pictograms",
+              "url": "https://www.osha.gov/sites/default/files/publications/OSHA3491QuickCardPictogram.pdf"
+            }
+          ],
+          "courses": [
+            "p:hazard-communication-hazcom-with-the-globally-harmonized-system-ghs-training"
+          ],
+          "related": [
+            "what-is-a-pictogram",
+            "what-does-the-skull-and-crossbones-pictogram-indicate"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how many ghs pictograms are there\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-does-the-skull-and-crossbones-pictogram-indicate",
+          "q": "What does the skull and crossbones pictogram indicate?",
+          "answer": "<p>The skull and crossbones pictogram indicates acute toxicity in the most severe categories, meaning the chemical can be fatal or toxic after a single or short exposure by swallowing, skin contact or breathing it in. Expect the signal word Danger with hazard statements such as Fatal if inhaled.</p><p>Less severe acute toxicity uses the exclamation mark instead. Long-term health hazards, such as cancer, use the health hazard pictogram.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1200Appendix C",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1200"
+            },
+            {
+              "title": "OSHA Brief: Hazard Communication Standard pictograms",
+              "url": "https://www.osha.gov/sites/default/files/publications/OSHA3491QuickCardPictogram.pdf"
+            }
+          ],
+          "courses": [
+            "p:hazard-communication-hazcom-with-the-globally-harmonized-system-ghs-training"
+          ],
+          "related": [
+            "what-does-the-exclamation-mark-pictogram-indicate",
+            "how-many-ghs-pictograms-are-there"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what does the skull and crossbones pictogram indicate\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-does-the-exclamation-mark-pictogram-indicate",
+          "q": "What does the exclamation mark pictogram indicate?",
+          "answer": "<p>The exclamation mark pictogram indicates less severe hazards: skin and eye irritation, skin sensitization, harmful acute toxicity, narcotic effects such as drowsiness, and respiratory tract irritation. Under the GHS it can also mark hazards to the ozone layer, which OSHA does not require.</p><p>If a chemical carries the skull and crossbones, the exclamation mark is not used for acute toxicity on the same label.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1200Appendix C",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1200"
+            },
+            {
+              "title": "OSHA Brief: Hazard Communication Standard pictograms",
+              "url": "https://www.osha.gov/sites/default/files/publications/OSHA3491QuickCardPictogram.pdf"
+            }
+          ],
+          "courses": [
+            "p:hazard-communication-hazcom-with-the-globally-harmonized-system-ghs-training"
+          ],
+          "related": [
+            "what-does-the-skull-and-crossbones-pictogram-indicate"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what does the exclamation mark pictogram indicate\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-are-the-two-signal-words-under-ghs",
+          "q": "What are the two signal words under GHS?",
+          "answer": "<p>The two GHS signal words are Danger and Warning. Danger is used for the more severe hazard categories and Warning for the less severe ones. A label shows only one signal word: if any hazard calls for Danger, Warning is not used, under 1910.1200 Appendix C.</p><p>Some low-hazard categories have no signal word at all.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1200(c) and Appendix C",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1200"
+            }
+          ],
+          "courses": [
+            "p:hazard-communication-hazcom-with-the-globally-harmonized-system-ghs-training"
+          ],
+          "related": [
+            "what-is-a-ghs-label"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what are the two signal words under ghs\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-ghs-label",
+          "q": "What must be on a GHS label?",
+          "answer": "<p>A label on a shipped container of hazardous chemical must show the product identifier, signal word, hazard statements, pictograms, precautionary statements, and the name, address and phone number of the manufacturer, importer or responsible party, under 1910.1200(f)(1). The 2024 update also requires a date on packages released for shipment.</p><p>Labels must be legible, in English (other languages may be added) and prominently displayed.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1200(f)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1200"
+            },
+            {
+              "title": "OSHA: Questions and Answers on the 2024 HCS update",
+              "url": "https://www.osha.gov/sites/default/files/HCS_Q-and-As_2026.pdf"
+            }
+          ],
+          "courses": [
+            "p:hazard-communication-hazcom-with-the-globally-harmonized-system-ghs-training"
+          ],
+          "related": [
+            "secondary-container-labeling-requirements",
+            "what-are-the-two-signal-words-under-ghs"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a ghs label\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "secondary-container-labeling-requirements",
+          "q": "What are the secondary container labeling requirements?",
+          "answer": "<p>Workplace containers, including secondary containers you fill from the original, must be labeled with either the full shipped-label information or the product identifier plus words, pictures or symbols that give general information about the hazards, under 1910.1200(f)(6). Workers must be trained to understand whatever system you use.</p><p>A portable container doesn't need a label if it is filled from a labeled container and used immediately by the worker who filled it, under (f)(8).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1200(f)(6) to (f)(8)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1200"
+            }
+          ],
+          "courses": [
+            "p:hazard-communication-hazcom-with-the-globally-harmonized-system-ghs-training"
+          ],
+          "related": [
+            "what-is-a-ghs-label"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"secondary container labeling requirements\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Exposure limits",
+      "faqs": [
+        {
+          "id": "what-is-a-pel",
+          "q": "What is a permissible exposure limit (PEL)?",
+          "answer": "<p>A permissible exposure limit, or PEL, is OSHA's legal limit on how much of a substance a worker may be exposed to in air. Most PELs are 8-hour time-weighted averages, and some are ceiling limits that must never be exceeded. They are listed in 29 CFR 1910.1000 Tables Z-1 to Z-3 and in substance-specific standards.</p><p>Construction and shipyard PELs are in 1926.55 and 1915.1000. Many PELs date from 1971; OSHA itself recommends also considering newer limits such as NIOSH RELs.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1000",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1000"
+            },
+            {
+              "title": "OSHA: Permissible exposure limits",
+              "url": "https://www.osha.gov/annotated-pels"
+            }
+          ],
+          "courses": [
+            "p:hazard-communication-hazcom-with-the-globally-harmonized-system-ghs-training",
+            "p:osha-respiratory-protection-safety-training"
+          ],
+          "related": [
+            "what-is-a-stel",
+            "what-is-a-tlv"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a permissible exposure limit\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-stel",
+          "q": "What does STEL mean for chemical exposure?",
+          "answer": "<p>A STEL, or short-term exposure limit, is the highest average concentration a worker may be exposed to over a short period, usually 15 minutes, even if the 8-hour average stays below the limit. OSHA sets STELs for some substances, such as benzene and formaldehyde, in their specific standards.</p><p>A ceiling limit is stricter still: it must not be exceeded at any time. NIOSH and ACGIH also publish short-term limits.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1000",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1000"
+            },
+            {
+              "title": "NIOSH Pocket Guide to Chemical Hazards: Introduction",
+              "url": "https://www.cdc.gov/niosh/npg/pgintrod.html"
+            }
+          ],
+          "courses": [
+            "p:hazard-communication-hazcom-with-the-globally-harmonized-system-ghs-training"
+          ],
+          "related": [
+            "what-is-a-pel",
+            "what-is-idlh"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a stel\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-tlv",
+          "q": "What is a TLV, and is it enforceable?",
+          "answer": "<p>A TLV, or threshold limit value, is an occupational exposure guideline published by ACGIH, a professional association. TLVs are not legal limits under federal OSHA, but they are often lower than OSHA's PELs and are widely used as best practice. OSHA's own enforceable limits are the PELs in 1910.1000.</p><p>OSHA's annotated PEL tables list PELs side by side with Cal/OSHA limits, NIOSH RELs and ACGIH TLVs so employers can compare.</p>",
+          "sources": [
+            {
+              "title": "OSHA: Permissible exposure limits",
+              "url": "https://www.osha.gov/annotated-pels"
+            },
+            {
+              "title": "29 CFR 1910.1000",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1000"
+            }
+          ],
+          "courses": [
+            "p:hazard-communication-hazcom-with-the-globally-harmonized-system-ghs-training"
+          ],
+          "related": [
+            "what-is-a-pel"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a tlv\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-idlh",
+          "q": "What does IDLH mean?",
+          "answer": "<p>IDLH stands for immediately dangerous to life or health: an atmosphere that poses an immediate threat to life, would cause irreversible health effects, or would stop a person from escaping. NIOSH publishes IDLH values for many chemicals, such as 100 ppm for hydrogen sulfide.</p><p>OSHA's respirator rule requires the most protective respirators, a pressure-demand SCBA or supplied-air respirator with escape SCBA, in IDLH atmospheres, plus standby workers outside, under 1910.134(d)(2) and (g)(3).</p>",
+          "sources": [
+            {
+              "title": "NIOSH: IDLH values",
+              "url": "https://www.cdc.gov/niosh/idlh/default.html"
+            },
+            {
+              "title": "29 CFR 1910.134(b), (d)(2) and (g)(3)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.134"
+            }
+          ],
+          "courses": [
+            "p:osha-respiratory-protection-safety-training",
+            "p:osha-hydrogen-sulfide-awareness-training"
+          ],
+          "related": [
+            "what-is-a-pel",
+            "what-h2s-level-is-dangerous"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is idlh\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Respirators and fit testing",
+      "faqs": [
+        {
+          "id": "what-is-a-respirator",
+          "q": "What is a respirator?",
+          "answer": "<p>A respirator is personal protective equipment that protects the wearer from breathing in harmful dusts, fumes, vapors, gases or low-oxygen air. Air-purifying respirators filter the air you breathe, and atmosphere-supplying respirators, such as SCBAs and airline units, give you clean air from a separate source.</p><p>When respirators are required at work, OSHA's Respiratory Protection Standard, 29 CFR 1910.134, sets rules for selection, medical evaluation, fit testing, training and maintenance.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.134(b) and (d)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.134"
+            }
+          ],
+          "courses": [
+            "p:osha-respiratory-protection-safety-training"
+          ],
+          "related": [
+            "what-is-required-before-using-a-respirator",
+            "is-an-n95-a-respirator"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a respirator\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "when-is-a-respirator-required-at-work",
+          "q": "When must a respirator be used at work?",
+          "answer": "<p>OSHA requires respirators when engineering and work practice controls cannot keep exposure to harmful airborne contaminants or low oxygen within safe limits, or while those controls are being put in place, under 1910.134(a)(1). The employer must provide suitable respirators at no cost.</p><p>Specific standards, such as silica, asbestos and lead, also require respirators at set exposure levels. Whenever respirators are required, the employer needs a written respiratory protection program.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.134(a) and (c)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.134"
+            }
+          ],
+          "courses": [
+            "p:osha-respiratory-protection-safety-training"
+          ],
+          "related": [
+            "what-is-required-before-using-a-respirator",
+            "how-do-you-choose-the-right-respirator"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"when must an n95 respirator be used\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-required-before-using-a-respirator",
+          "q": "What is required before using a respirator?",
+          "answer": "<p>Before you use a required respirator at work, your employer must provide a medical evaluation to confirm you can wear it, a fit test with the exact make, model and size you will use if it is tight-fitting, and training on its use, limits and care, under 1910.134(e), (f) and (k).</p><p>All of this must be part of a written respiratory protection program run by a qualified program administrator, under 1910.134(c).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.134(c), (e), (f) and (k)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.134"
+            }
+          ],
+          "courses": [
+            "p:osha-respiratory-protection-safety-training"
+          ],
+          "related": [
+            "what-is-a-fit-test",
+            "how-often-is-respirator-fit-testing-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is required before using a respirator?\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-do-you-choose-the-right-respirator",
+          "q": "How do you choose the right respirator for a job?",
+          "answer": "<p>The employer must select a NIOSH-certified respirator based on the hazards: identify the contaminant and its likely concentration, compare it to the exposure limit, and pick a respirator whose assigned protection factor is high enough, under 1910.134(d). Filters or cartridges must match the contaminant.</p><p>Use the assigned protection factor table in 1910.134(d)(3)(i)(A) and the maximum use concentration. For IDLH atmospheres, only supplied-air respirators with escape provisions are allowed.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.134(d)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.134"
+            }
+          ],
+          "courses": [
+            "p:osha-respiratory-protection-safety-training"
+          ],
+          "related": [
+            "which-respirator-provides-the-greatest-level-of-protection",
+            "when-is-a-respirator-required-at-work"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"when choosing a respirator for your job\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "which-respirator-provides-the-greatest-level-of-protection",
+          "q": "Which respirator provides the greatest level of protection?",
+          "answer": "<p>A full facepiece pressure-demand self-contained breathing apparatus (SCBA) gives the highest protection, with an assigned protection factor of 10,000 in OSHA's table, meaning it cuts exposure by that factor. Among air-purifying respirators, full facepieces (APF 50) protect more than half masks and N95s (APF 10).</p><p>The assigned protection factor shows how much a properly fitted respirator reduces exposure. The table is at 1910.134(d)(3)(i)(A).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.134(d)(3)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.134"
+            }
+          ],
+          "courses": [
+            "p:osha-respiratory-protection-safety-training"
+          ],
+          "related": [
+            "how-do-you-choose-the-right-respirator"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"which respirator facepiece provides the greatest level of protection\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-negative-pressure-respirator",
+          "q": "What is a negative pressure respirator?",
+          "answer": "<p>A negative pressure respirator is one where the air pressure inside the facepiece drops below outside pressure when you breathe in, pulling air through filters or cartridges. N95s and most half-mask and full-face cartridge respirators work this way. It does not bring fresh air through a hose; supplied-air respirators do that.</p><p>OSHA defines negative and positive pressure respirators in 1910.134(b). Positive pressure units, such as PAPRs and pressure-demand SCBAs, keep pressure inside the facepiece above outside pressure.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.134(b)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.134"
+            }
+          ],
+          "courses": [
+            "p:osha-respiratory-protection-safety-training"
+          ],
+          "related": [
+            "what-is-a-respirator"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"a negative pressure respirator brings fresh air to you through a hose. true false\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-fit-test",
+          "q": "What is a respirator fit test?",
+          "answer": "<p>A respirator fit test checks whether a specific make, model and size of tight-fitting respirator seals properly to your face. OSHA requires a fit test before you first use a tight-fitting respirator and at least every 12 months after that, using the protocols in Appendix A to 1910.134.</p><p>A fit test is different from a user seal check, which you do yourself each time you put the respirator on.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.134(f) and Appendix A",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.134"
+            }
+          ],
+          "courses": [
+            "p:osha-respiratory-protection-safety-training"
+          ],
+          "related": [
+            "what-is-a-quantitative-fit-test",
+            "how-often-is-respirator-fit-testing-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a fit test\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-a-quantitative-fit-test",
+          "q": "What is a quantitative fit test?",
+          "answer": "<p>A quantitative fit test uses an instrument to measure how much air leaks into the respirator and gives a numeric fit factor. A qualitative test is pass or fail and relies on whether you can taste or smell a test agent, such as saccharin or Bitrex. Both follow OSHA protocols in Appendix A to 1910.134.</p><p>Qualitative tests may be used only for respirators that need a fit factor of 100 or less, such as half masks. Full facepieces used above 10 times the PEL need a quantitative test.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.134(f)(6) and Appendix A",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.134"
+            }
+          ],
+          "courses": [
+            "p:osha-respiratory-protection-safety-training"
+          ],
+          "related": [
+            "what-is-a-fit-test"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is a quantitative fit test\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-often-is-respirator-fit-testing-required",
+          "q": "How often is respirator fit testing required?",
+          "answer": "<p>OSHA requires a fit test before a worker first uses a tight-fitting respirator, at least once every 12 months, and whenever a different respirator is used or a change in the worker's physical condition, such as major weight change or dental work, could affect the fit, under 1910.134(f)(2) and (f)(3).</p><p>Retest within the 12 months if the worker says the fit is unacceptable.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.134(f)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.134"
+            }
+          ],
+          "courses": [
+            "p:osha-respiratory-protection-safety-training"
+          ],
+          "related": [
+            "what-is-a-fit-test",
+            "who-can-perform-respirator-fit-testing"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"how often is respirator fit testing required\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "who-can-perform-respirator-fit-testing",
+          "q": "Who can perform respirator fit testing?",
+          "answer": "<p>OSHA does not require a license or certification for fit testers. The person must be able to prepare test solutions if used, calibrate equipment, perform the tests properly, recognize invalid tests and keep the equipment clean and working, under Appendix A to 1910.134.</p><p>Many employers train in-house staff; others use occupational health clinics or safety consultants. Keep fit test records until the next test, under 1910.134(m)(2).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.134Appendix A and (m)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.134"
+            }
+          ],
+          "courses": [
+            "p:osha-respiratory-protection-safety-training"
+          ],
+          "related": [
+            "how-often-is-respirator-fit-testing-required"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"who can perform respirator fit testing\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "can-you-wear-a-respirator-with-a-beard",
+          "q": "Can you wear a respirator with a beard?",
+          "answer": "<p>Not a tight-fitting one. OSHA prohibits tight-fitting respirators on workers with facial hair that comes between the sealing surface and the face or interferes with the valve, under 1910.134(g)(1)(i)(A). Even stubble can be enough to break the seal and let contaminated air in.</p><p>Workers with beards can use loose-fitting respirators, such as PAPRs with hoods or helmets, where they give enough protection.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.134(g)(1)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.134"
+            }
+          ],
+          "courses": [
+            "p:osha-respiratory-protection-safety-training"
+          ],
+          "related": [
+            "what-is-a-fit-test"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"can you wear a respirator with a beard\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-an-n95-a-respirator",
+          "q": "Is an N95 a respirator?",
+          "answer": "<p>Yes. An N95 is a filtering facepiece respirator certified by NIOSH to filter at least 95 percent of airborne particles. It is tight-fitting, so when it is required at work, OSHA's rule calls for a medical evaluation, fit testing and training. It does not protect against gases or vapors.</p><p>OSHA's definition of a filtering facepiece is in 1910.134(b), and voluntary use is covered by Appendix D.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.134(b)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.134"
+            },
+            {
+              "title": "NIOSH: Approved particulate filtering facepiece respirators",
+              "url": "https://www.cdc.gov/niosh/npptl/topics/respirators/disp_part/default.html"
+            }
+          ],
+          "courses": [
+            "p:osha-respiratory-protection-safety-training"
+          ],
+          "related": [
+            "is-kn95-the-same-as-n95",
+            "what-is-voluntary-respirator-use"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"is an n95 a respirator\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-kn95-the-same-as-n95",
+          "q": "Is a KN95 the same as an N95?",
+          "answer": "<p>No. N95 respirators are certified by NIOSH in the United States. KN95 is a Chinese standard, and KN95 masks are not NIOSH-approved, so they do not meet OSHA's requirement for NIOSH-certified respirators when respirators are required at work, under 1910.134(d)(1)(ii).</p><p>Counterfeit N95s exist, so check the NIOSH approval number on the mask against NIOSH's list of approved respirators.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.134(d)(1)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.134"
+            },
+            {
+              "title": "NIOSH: Approved particulate filtering facepiece respirators",
+              "url": "https://www.cdc.gov/niosh/npptl/topics/respirators/disp_part/default.html"
+            }
+          ],
+          "courses": [
+            "p:osha-respiratory-protection-safety-training"
+          ],
+          "related": [
+            "is-an-n95-a-respirator"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"is kn95 the same as n95\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-voluntary-respirator-use",
+          "q": "What is voluntary respirator use?",
+          "answer": "<p>Voluntary use is when a worker chooses to wear a respirator even though no OSHA standard or the employer requires it. The employer must give the worker the advisory information in Appendix D to 1910.134. For a filtering facepiece like an N95 used voluntarily, that is all that is needed.</p><p>For other voluntarily used respirators, such as elastomeric half masks, the employer must also provide a medical evaluation and make sure the respirator is cleaned and stored properly, under 1910.134(c)(2).</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.134(c)(2) and Appendix D",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.134"
+            }
+          ],
+          "courses": [
+            "p:osha-respiratory-protection-safety-training"
+          ],
+          "related": [
+            "is-an-n95-a-respirator"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is voluntary respirator use\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-an-n95-protect-against-asbestos",
+          "q": "Does an N95 protect against asbestos?",
+          "answer": "<p>No, not for asbestos work under OSHA rules. OSHA's asbestos standards require respirators with HEPA filters, which in current NIOSH terms means P100 or N100 filters, not N95. Filtering facepieces are not allowed for asbestos fibers, under 1910.1001(g) and 1926.1101(h).</p><p>Asbestos work also requires training, exposure monitoring and other controls. Do not disturb suspected asbestos without proper procedures.</p>",
+          "sources": [
+            {
+              "title": "29 CFR 1910.1001(g)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.1001"
+            },
+            {
+              "title": "29 CFR 1926.1101(h)",
+              "url": "https://www.ecfr.gov/current/title-29/section-1926.1101"
+            }
+          ],
+          "courses": [
+            "p:osha-asbestos-awareness-training",
+            "p:osha-respiratory-protection-safety-training"
+          ],
+          "related": [
+            "is-an-n95-a-respirator"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"does n95 protect against asbestos\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "does-an-n95-protect-against-mold",
+          "q": "Is an N95 enough for mold cleanup?",
+          "answer": "<p>For small mold cleanups, EPA recommends at least an N95 respirator to limit breathing in mold spores. Larger or heavily contaminated areas may call for a half-face or full-face respirator with HEPA filters, along with gloves and goggles. OSHA has no mold-specific standard, but its respirator rule applies when respirators are required.</p><p>Fix the moisture problem and follow EPA's mold cleanup guidance for the size of the area.</p>",
+          "sources": [
+            {
+              "title": "EPA: Mold cleanup in your home",
+              "url": "https://www.epa.gov/mold/mold-cleanup-your-home"
+            },
+            {
+              "title": "29 CFR 1910.134",
+              "url": "https://www.ecfr.gov/current/title-29/section-1910.134"
+            }
+          ],
+          "courses": [
+            "p:osha-respiratory-protection-safety-training"
+          ],
+          "related": [
+            "is-an-n95-a-respirator"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"does n95 protect against mold\"",
+          "added": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "heading": "Hydrogen sulfide (H2S)",
+      "faqs": [
+        {
+          "id": "what-is-h2s-gas",
+          "q": "What is H2S gas?",
+          "answer": "<p>H2S is hydrogen sulfide, a colorless, toxic and flammable gas that smells like rotten eggs at low levels. It forms when organic matter breaks down without oxygen, so it is found in sewers, manure pits, wastewater plants, oil and gas wells, refineries, pulp mills and tanneries.</p><p>OSHA treats it as a serious inhalation hazard. Its PELs are a 20 ppm ceiling in general industry and 10 ppm as an 8-hour average in construction.</p>",
+          "sources": [
+            {
+              "title": "OSHA: Hydrogen sulfide",
+              "url": "https://www.osha.gov/hydrogen-sulfide"
+            },
+            {
+              "title": "OSHA: Hydrogen sulfide hazards",
+              "url": "https://www.osha.gov/hydrogen-sulfide/hazards"
+            }
+          ],
+          "courses": [
+            "p:osha-hydrogen-sulfide-awareness-training",
+            "p:comprehensive-hydrogen-sulfide-h2s-safety-training-for-the-oil-gas-industry"
+          ],
+          "related": [
+            "what-does-h2s-smell-like",
+            "what-h2s-level-is-dangerous"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is h2s gas\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-is-an-h2s-leak",
+          "q": "What is an H2S leak?",
+          "answer": "<p>An H2S leak is an unplanned release of hydrogen sulfide gas, for example from a well, pipeline, tank or sewer. Because H2S is toxic, flammable and heavier than air, a leak can quickly create deadly concentrations in low areas. Workers in oil and gas often carry personal monitors that alarm at set levels.</p><p>If an alarm sounds, move upwind and to higher ground, away from the release, and do not attempt rescue without a supplied-air respirator and training.</p>",
+          "sources": [
+            {
+              "title": "OSHA: Hydrogen sulfide",
+              "url": "https://www.osha.gov/hydrogen-sulfide"
+            },
+            {
+              "title": "OSHA: Hydrogen sulfide hazards",
+              "url": "https://www.osha.gov/hydrogen-sulfide/hazards"
+            }
+          ],
+          "courses": [
+            "p:comprehensive-hydrogen-sulfide-h2s-safety-training-for-the-oil-gas-industry",
+            "p:osha-hydrogen-sulfide-awareness-training"
+          ],
+          "related": [
+            "is-h2s-heavier-than-air",
+            "what-is-h2s-gas"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what is h2s leak\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-does-h2s-smell-like",
+          "q": "What does H2S smell like?",
+          "answer": "<p>Hydrogen sulfide smells like rotten eggs at very low levels, from about 0.01 to 1.5 ppm, and becomes more offensive at 3 to 5 ppm. Above about 30 ppm it can smell sickeningly sweet. At about 100 ppm, it deadens your sense of smell within minutes, so you can't rely on odor to warn you.</p><p>That is why gas monitors, not your nose, must be used to detect H2S.</p>",
+          "sources": [
+            {
+              "title": "OSHA: Hydrogen sulfide hazards",
+              "url": "https://www.osha.gov/hydrogen-sulfide/hazards"
+            }
+          ],
+          "courses": [
+            "p:osha-hydrogen-sulfide-awareness-training"
+          ],
+          "related": [
+            "what-h2s-level-is-dangerous",
+            "what-is-h2s-gas"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what does h2s smell like\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "what-h2s-level-is-dangerous",
+          "q": "What H2S level is dangerous?",
+          "answer": "<p>Hydrogen sulfide is harmful well below lethal levels. OSHA notes eye and airway irritation at 2 to 5 ppm, fatigue and dizziness at 20 ppm, and loss of smell at about 100 ppm, which NIOSH lists as immediately dangerous to life or health. At 500 to 700 ppm, collapse can occur within 5 minutes.</p><p>Above 700 ppm, breathing stops quickly and death can follow within minutes. OSHA's general industry ceiling limit is 20 ppm.</p>",
+          "sources": [
+            {
+              "title": "OSHA: Hydrogen sulfide hazards",
+              "url": "https://www.osha.gov/hydrogen-sulfide/hazards"
+            },
+            {
+              "title": "NIOSH: IDLH values",
+              "url": "https://www.cdc.gov/niosh/idlh/default.html"
+            }
+          ],
+          "courses": [
+            "p:osha-hydrogen-sulfide-awareness-training",
+            "p:comprehensive-hydrogen-sulfide-h2s-safety-training-for-the-oil-gas-industry"
+          ],
+          "related": [
+            "what-does-h2s-smell-like",
+            "how-does-h2s-affect-the-body"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"is hydrogen sulfide dangerous\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "how-does-h2s-affect-the-body",
+          "q": "How does H2S affect the body?",
+          "answer": "<p>Hydrogen sulfide irritates the eyes, nose, throat and lungs at low levels, and at higher levels it affects the nervous system, causing headache, dizziness, loss of smell, unconsciousness and stopped breathing. It blocks the body's ability to use oxygen in cells. Prolonged exposure can cause fluid in the lungs.</p><p>Survivors of high exposures can have lasting effects. Anyone exposed should get fresh air and medical attention right away.</p>",
+          "sources": [
+            {
+              "title": "OSHA: Hydrogen sulfide hazards",
+              "url": "https://www.osha.gov/hydrogen-sulfide/hazards"
+            }
+          ],
+          "courses": [
+            "p:osha-hydrogen-sulfide-awareness-training",
+            "p:comprehensive-hydrogen-sulfide-h2s-safety-training-for-the-oil-gas-industry"
+          ],
+          "related": [
+            "what-h2s-level-is-dangerous"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"what does h2s do to the body\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-h2s-flammable",
+          "q": "Is H2S flammable?",
+          "answer": "<p>Yes. Hydrogen sulfide is highly flammable and explosive in air at concentrations between 4.3 and 45 percent, far above levels that are toxic. When it burns, it produces other toxic gases such as sulfur dioxide. Keep ignition sources away from H2S releases.</p><p>Gas monitors usually read both H2S in ppm and combustible gases as a percent of the lower explosive limit.</p>",
+          "sources": [
+            {
+              "title": "OSHA: Hydrogen sulfide hazards",
+              "url": "https://www.osha.gov/hydrogen-sulfide/hazards"
+            }
+          ],
+          "courses": [
+            "p:comprehensive-hydrogen-sulfide-h2s-safety-training-for-the-oil-gas-industry"
+          ],
+          "related": [
+            "is-h2s-heavier-than-air"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"is h2s flammable\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "is-h2s-heavier-than-air",
+          "q": "Is H2S heavier than air?",
+          "answer": "<p>Yes. Hydrogen sulfide is heavier than air, so it can collect in low-lying and enclosed areas such as pits, trenches, manholes, tanks and basements, and travel along the ground. That is one reason it is so dangerous in confined spaces and why workers should move to higher ground during a release.</p><p>Test the atmosphere at different levels before entering any space where H2S could be present.</p>",
+          "sources": [
+            {
+              "title": "OSHA: Hydrogen sulfide",
+              "url": "https://www.osha.gov/hydrogen-sulfide"
+            }
+          ],
+          "courses": [
+            "p:osha-hydrogen-sulfide-awareness-training",
+            "p:comprehensive-hydrogen-sulfide-h2s-safety-training-for-the-oil-gas-industry"
+          ],
+          "related": [
+            "is-h2s-flammable",
+            "what-is-an-h2s-leak"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"is h2s heavier than air\"",
+          "added": "2026-12-12"
+        },
+        {
+          "id": "where-does-h2s-come-from",
+          "q": "Where does H2S come from?",
+          "answer": "<p>Hydrogen sulfide is produced naturally when bacteria break down organic matter without oxygen, and it occurs in crude oil, natural gas, volcanic gases and hot springs. At work, it is found in sewers and wastewater treatment, manure handling, oil and gas drilling and refining, pulp and paper mills, tanneries and food processing.</p><p>Any space where organic waste sits and decays can build up H2S.</p>",
+          "sources": [
+            {
+              "title": "OSHA: Hydrogen sulfide",
+              "url": "https://www.osha.gov/hydrogen-sulfide"
+            }
+          ],
+          "courses": [
+            "p:osha-hydrogen-sulfide-awareness-training",
+            "p:comprehensive-hydrogen-sulfide-h2s-safety-training-for-the-oil-gas-industry"
+          ],
+          "related": [
+            "what-is-h2s-gas"
+          ],
+          "evidence": "ahrefs-keywords-explorer-us: \"where does h2s come from\"",
+          "added": "2026-12-12"
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12-12"
+}
