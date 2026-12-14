@@ -3680,7 +3680,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "ba2d773454d812f80b7ffdd9c86ca76806127640ace5ca4cd34ca977193a5610"
+    },
+    "424": {
+      "id": 424,
+      "name": "Dry Ice Shipping by Air and Ground Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "0710a4808f30a0be31b474816202b7d5b945a5086818be58069b86b66c956e9f"
+    },
+    "425": {
+      "id": 425,
+      "name": "IATA Dangerous Goods Regulations (DGR) Initial Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "32b2287bf04016e666b1294e2ccccc7e97f69d2c6de1f80fe31b43d1a1be955a"
+    },
+    "426": {
+      "id": 426,
+      "name": "IATA Dangerous Goods Regulations (DGR) Recurrent Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "0141253e6c69c146a579138b6f08ec9dfa389b37c357c42d7e29ec3a74b7bf9e"
+    },
+    "428": {
+      "id": 428,
+      "name": "IMDG Code Dangerous Goods by Vessel Recurrent Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "b8e79744805a9c1de4e5c67b5e812a868b830239b92dc5dbe5c3a7457382d85c"
+    },
+    "429": {
+      "id": 429,
+      "name": "Infectious Substances Shipping - Category A and Category B Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "900c3651f0135c44dd09702aab9dc78fe243a47a2d8739b1fa11d019ec5305f1"
+    },
+    "430": {
+      "id": 430,
+      "name": "Lithium Batteries Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "bd22277d43abaa53ad7939510d304663dd290f54a4c83b1b8d9e2e20be01dbc3"
+    },
+    "431": {
+      "id": 431,
+      "name": "Lithium Battery Shipping by Air under IATA DGR Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "281a2d07eb1f4004b49d03666b84f52a0325f75c30acd5866a390468bed38f7b"
+    },
+    "432": {
+      "id": 432,
+      "name": "Lithium Battery Shipping by Ground Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "d9a2e1799fa4f953c5e04085920372dbe8408b30d16a44d0941a352bf2095db0"
+    },
+    "433": {
+      "id": 433,
+      "name": "Lithium Battery Shipping by Vessel under IMDG Code Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "dc2ff3b41aa7f61a7e901760875e608f9fd05becad14548e7c132d27e37a6869"
+    },
+    "434": {
+      "id": 434,
+      "name": "Shipping Lithium Batteries: Excepted Cells and Batteries (U.S. DOT, ICAO/IATA, IMO/IMDG)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "ae3fb489e60a97730577d1afa70a1e96a0b3a73b39131313cd1a9282ed329265"
     }
   },
-  "reviewed": 460
+  "reviewed": 470
 }
