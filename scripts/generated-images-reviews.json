@@ -3520,7 +3520,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "949e1689c577893c6919bfaf14724648a0f50f1d768ed2785e84b78f9c60bba2"
+    },
+    "404": {
+      "id": 404,
+      "name": "DOT Hazmat Function Specific Training: Class 1: Explosives",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "454f82e90927b80a9ebbc312a03c0ef7ef804b75770510df3c79c0cfe963bd08"
+    },
+    "405": {
+      "id": 405,
+      "name": "DOT Hazmat Function Specific Training: Class 2: Gases (Flammable, Non-Flammable, Toxic)",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "c84c131ac29d1d769e735f2713718fa3188edfb6b969362d1945242324fb1f7a"
+    },
+    "406": {
+      "id": 406,
+      "name": "DOT Hazmat Function Specific Training: Class 3: Flammable Liquids",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "18fe27217b2520a2df56e7e69990b4040b82f136fdb45e0dee3118246f639c74"
+    },
+    "407": {
+      "id": 407,
+      "name": "DOT Hazmat Function Specific Training: Class 4: Flammable Solids/Spontaneously Combustible/Dangerous When Wet",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "7918adc4b67459ebb7f5a91fa39801105e99cd7963e0633a3d36b3a2b8bd6764"
+    },
+    "408": {
+      "id": 408,
+      "name": "DOT Hazmat Function Specific Training: Class 5: Oxidizers & Organic Peroxides",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "baab75f53a7e35e939d279b96fbd825a4167b234edb8dbade43177d11f7b070b"
+    },
+    "409": {
+      "id": 409,
+      "name": "DOT Hazmat Function Specific Training: Class 6: Toxic & Infectious Substances",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "e73693161853f2b34a4ddd162f0a2fc1d5cc9a348964950232f7b8b91f6178e6"
+    },
+    "410": {
+      "id": 410,
+      "name": "DOT Hazmat Function Specific Training: Class 7: Radioactive Materials",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "8e10381fde3ae5b706d8a9ffa366cc3787c756091fdf483043876dde4cba4d4f"
+    },
+    "411": {
+      "id": 411,
+      "name": "DOT Hazmat Function Specific Training: Class 9: Miscellaneous Dangerous Goods",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "52417cdef23446105268ae6907a1090c16088ed1bb30ace3372e91db8e27152e"
+    },
+    "412": {
+      "id": 412,
+      "name": "DOT Hazmat Function Specific Training: Labeling",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "243fbf22240b16f248573243db690e70b527676f7e02186cb9eade8fc07696a2"
+    },
+    "413": {
+      "id": 413,
+      "name": "DOT Hazmat Function Specific Training: Markings",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "02674a25771827dc762ced84aa8b0d7e5318c9458e4b4d7b49a4eac8157b3ab2"
     }
   },
-  "reviewed": 440
+  "reviewed": 450
 }
