@@ -3920,7 +3920,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "5b37b321ac1f2c6e5ede28116a3b614e70b1787f47b1aed2b6b669eb5a685d02"
+    },
+    "457": {
+      "id": 457,
+      "name": "Tier Infrastructure Fundamentals",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "8aad99196ba696691e5d24143540dcf9b1b0126f4c0be7f64ad295beeb319db9"
+    },
+    "458": {
+      "id": 458,
+      "name": "Data Center Arc Flash Safety Training (NFPA 70E 2027)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "81e792a29fc64dfdfd321203818a6b5d9a3b4872e6ab4eb8e66f3156387844dc"
+    },
+    "459": {
+      "id": 459,
+      "name": "Data Center Cooling System and Refrigerant Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "caf5aed03911d06629cb54b860ad7663d9cdc3ac25b222130a76a6d03f7b112a"
+    },
+    "460": {
+      "id": 460,
+      "name": "Data Center Electrical Safety Training (NFPA 70E 2027)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "cc6da3cca014b3478396e821f44b09577eb5e0eca1707618af415d592593201c"
+    },
+    "461": {
+      "id": 461,
+      "name": "Data Center Emergency Power Off (EPO) Procedures Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "3ffbf9030d8212b131fa7ceb96a1fad10cd37b0630179ec6a9c20703c2e394a3"
+    },
+    "462": {
+      "id": 462,
+      "name": "Data Center Fire Suppression System Safety Training (Clean Agent Systems)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "1e31b287a2e9cb28fb14a0ece9bc63b8c504f8544b62d3700f761f9d3a3a7e3d"
+    },
+    "463": {
+      "id": 463,
+      "name": "Data Center Physical Security and Access Control Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "801a39ba0069ed7b8291cd5ad490151a24fd315daafa6e21d9b78e217ffea119"
+    },
+    "464": {
+      "id": 464,
+      "name": "Data Center Raised Floor and Confined Space Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "7bdcce48f9e0c24cfd0ce399cb709064e577cfb9bb636a1258d76d5fac6bd181"
+    },
+    "465": {
+      "id": 465,
+      "name": "Data Center UPS and Battery System Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "19778a1731cd55001feb78fca813f1477a7ea5c2ea11f65df6d4b32852713429"
+    },
+    "466": {
+      "id": 466,
+      "name": "Server Room Ergonomics and Manual Handling Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "9bc726381b022eef72b6fb8ff4ad650a372b34df75b2082c7aabfaad4d24bb92"
     }
   },
-  "reviewed": 490
+  "reviewed": 500
 }
