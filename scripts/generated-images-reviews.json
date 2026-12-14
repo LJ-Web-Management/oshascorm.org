@@ -3760,7 +3760,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "ae3fb489e60a97730577d1afa70a1e96a0b3a73b39131313cd1a9282ed329265"
+    },
+    "435": {
+      "id": 435,
+      "name": "Shipping Lithium Batteries: Fully Regulated and Excepted Cells and Batteries Training (U.S. DOT, ICAO/IATA, IMO/IMDG)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "fa24c51a133d84277061cefdccd847b951e735ece41d9bab32908de07ec46ada"
+    },
+    "436": {
+      "id": 436,
+      "name": "Shipping Lithium Batteries: Fully Regulated Cells and Batteries (U.S. DOT, ICAO/IATA, IMO/IMDG)",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "4c0fa9c273b80e8ebbd1fb922cc39d82f14f320143061d0f97f224abf1810ff3"
+    },
+    "437": {
+      "id": 437,
+      "name": "Access Control & Physical Security",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "5b756a5660ce6fa039dbdae889fdeeb0335e27233e3a5de14c3c6fc55d2d7c4f"
+    },
+    "438": {
+      "id": 438,
+      "name": "Capacity Planning & Forecasting",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "efafcd1201cc6ae5dc5409d8cff247dd5b1b592daec281dbc09a4a9601939ae0"
+    },
+    "439": {
+      "id": 439,
+      "name": "DCIM Platform Fundamentals",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "b5c52fa424c5a158efa6c7486b0a59ef8e086192f93fb519a260191944e6c70c"
+    },
+    "440": {
+      "id": 440,
+      "name": "Electrical Safety & Best Practices",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "d67ded89fb3d208822a4c8a1727d911d68ee8066f66f808d29dba2cae812b910"
+    },
+    "441": {
+      "id": 441,
+      "name": "Energy Efficiency & PUE Optimization",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "4542be87a003171b63d97b7f9aa50bb6a3f244e4fd37276e3d8ebc639dfbd065"
+    },
+    "442": {
+      "id": 442,
+      "name": "Facility Environmental Compliance",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "ef97fb609dc32d96cebf3b19eaee34baf34682195cf853c547a1574d4497715d"
+    },
+    "443": {
+      "id": 443,
+      "name": "Fiber Optics & Network Cabling",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "e6db29583ea668083d1e2f764c6cc963ab01ede6f2d8802b6e224b4e0f8b8fa2"
+    },
+    "444": {
+      "id": 444,
+      "name": "Generator Operations And Maintenance",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "6f6599ef34f0dc48714843e498b6fbd7d7edac35a4246e76178222d7539fb5b6"
     }
   },
-  "reviewed": 470
+  "reviewed": 480
 }
