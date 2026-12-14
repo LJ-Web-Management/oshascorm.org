@@ -3440,7 +3440,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "3cdcbb7d32fd30d3eab5395437a4e364e333c51f6ff8153a9dc305d29669aa55"
+    },
+    "393": {
+      "id": 393,
+      "name": "Overhead Crane Operator Certification Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "6b2e7fcab7d07e170253e5d2066e3152be4bac760f48e5f684daa45c4c8ba8b9"
+    },
+    "394": {
+      "id": 394,
+      "name": "Rigger Level I Certification Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "8f407c1df8681024d20c501f5938f94485109b974581d807b129c8d0c29811b4"
+    },
+    "395": {
+      "id": 395,
+      "name": "Rigger Level II Certification Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "85e1e36a66cf20410bd02d79468d2aa21bc714094f12195350a788b67942e176"
+    },
+    "396": {
+      "id": 396,
+      "name": "Signal Person Certification Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "f00a3fb3e1c1d3bd679407775665b2f1cd616b3af397e3bf22cec78876954dd7"
+    },
+    "397": {
+      "id": 397,
+      "name": "Telehandler (Telescopic Forklift) Operator Certification Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "b7fffa8ba3b3f57015fe9d28f68eeb35336bd5fb93290c328741bf6bb5e87f6f"
+    },
+    "398": {
+      "id": 398,
+      "name": "Tower Crane Operator Certification Training (NCCCO-Aligned)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "14ee42283a0dd3a2228175ca06888e439edab5a9b394818056688441e2ef70ff"
+    },
+    "399": {
+      "id": 399,
+      "name": "Damaged, Defective and Recalled Lithium Battery Shipping Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "672a02e9a7da7fa2190f9e05903f5f290b39d270ccaebab4ef9ae302783ccbcd"
+    },
+    "400": {
+      "id": 400,
+      "name": "DOT Hazmat Carrier Requirements: Air/IATA",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "5cb4f36ab51d4256b88c1ff7687db4d8e0b21fd8af0be764f5eab4d836d3b6a0"
+    },
+    "401": {
+      "id": 401,
+      "name": "DOT Hazmat Carrier Requirements: Highway",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "8a62b63b58df2e7340d97648ed25e848caadd2bc269ee3010c6bee62c7aeb8e7"
+    },
+    "402": {
+      "id": 402,
+      "name": "DOT Hazmat Carrier Requirements: Rail",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "949e1689c577893c6919bfaf14724648a0f50f1d768ed2785e84b78f9c60bba2"
     }
   },
-  "reviewed": 430
+  "reviewed": 440
 }
