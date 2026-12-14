@@ -3360,7 +3360,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "0e285df31637f07a800c5e4444c562d8654dbe44e17e164bb13484a9c29ea725"
+    },
+    "382": {
+      "id": 382,
+      "name": "OSHA Lockout Tagout (LOTO) for Manufacturing",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "55e9228d2ba35b9c775f2c77d4f9547979178f23b18b28a4b64ac7ff29cebf53"
+    },
+    "383": {
+      "id": 383,
+      "name": "OSHA Lockout Tagout Safety Training (NFPA 70E 2027)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "a51f62c4312686ddd5881d5ca350f38156b8263cd33dfa9020ae7e8cb833252c"
+    },
+    "384": {
+      "id": 384,
+      "name": "OSHA Slips, Trips, and Falls Prevention Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "9cce0a5e261cd71cd59a7039860d685370fa2480f5dbc99fc82201ed0f86ef08"
+    },
+    "385": {
+      "id": 385,
+      "name": "OSHA Warehouse Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "9e2281fae1919285c18c4e119c30de78752d8ae28cc4d6c8a18faf929abcdcbf"
+    },
+    "387": {
+      "id": 387,
+      "name": "OSHA Workplace Violence Prevention Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "baf184eda58995581623e0b1c3c363a6443ff4fa09df9de26d3e198a81325d78"
+    },
+    "388": {
+      "id": 388,
+      "name": "OSHA Workzone Traffic Control Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "dd34ce0d4993008f03013fd2d5be1d97b40b17c1d15d6d2b63741e9a07e97f05"
+    },
+    "389": {
+      "id": 389,
+      "name": "OSHA-ANSI Lockout/Tagout (LOTO) Certificate Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "8da818492b4fe6f0772f12a7e97a3788235e653080907d964b6cade08482a9d5"
+    },
+    "390": {
+      "id": 390,
+      "name": "Correctional Facility Fire and Life Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "e51aa9207b0b78c6b61eb60c6b50711e301141f30f8e78a1953ce3659cf45e37"
+    },
+    "391": {
+      "id": 391,
+      "name": "Digger Derrick Operator Certification Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "97d8af559bbb029a795c69bf0e92f912aaa3280cde2a49aed11f5ff4ac9b962b"
+    },
+    "392": {
+      "id": 392,
+      "name": "Mobile Crane Operator Certification Training (NCCCO-Aligned)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "3cdcbb7d32fd30d3eab5395437a4e364e333c51f6ff8153a9dc305d29669aa55"
     }
   },
-  "reviewed": 420
+  "reviewed": 430
 }
