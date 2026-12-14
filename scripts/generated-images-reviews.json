@@ -3200,7 +3200,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "ea7793edef243d22f6a8eac916a4edb51daf7fba9a74b58c6d2b44c59c068ccc"
+    },
+    "361": {
+      "id": 361,
+      "name": "Hazard Communication (HazCom) with the Globally Harmonized System (GHS) Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "4ede9e66d56d7a6f44bdb5341a686f7b0836f543fcb0a497d3abcfac3b450b43"
+    },
+    "362": {
+      "id": 362,
+      "name": "HazCom Micro-Module: Chemical Inventory Management",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "6092594654a379dc5050546450d0207625adaf8b7c898882266abc0eb55dd137"
+    },
+    "363": {
+      "id": 363,
+      "name": "HazCom Micro-Module: Reading Safety Data Sheets (SDS)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "abd41812837e587242861622125a00e025df62b2ac218cb5ae250e1f81a18f20"
+    },
+    "364": {
+      "id": 364,
+      "name": "LOTO Micro-Module: Group Lockout Procedures",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "73ad00da2e1d37d43af983d8e05f1ddf8d6ba80fa4486581495770f2c268349c"
+    },
+    "365": {
+      "id": 365,
+      "name": "LOTO Micro-Module: Writing Machine-Specific Energy Control Procedures",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "1cb2bb500cdcb7c40c206e72e7fb51ec1419a53909d106cfd8e23e9d51466101"
+    },
+    "366": {
+      "id": 366,
+      "name": "National Flagger and Traffic Control for Construction Sites Certification Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "50290a26fa451611c84cb0a736dbe017c7a87df93d2354703d3d5f715f14e03b"
+    },
+    "367": {
+      "id": 367,
+      "name": "OSHA 300 Recordkeeping and Reporting Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "20a02cf61ff456ed16f2a26a6f0e41fed2d476ec4bca28323ccfacbb421d5b80"
+    },
+    "368": {
+      "id": 368,
+      "name": "OSHA Concrete and Masonry Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "439e0f50678ccf275a87b06ab2d75ec6beeeaad6d5f33295c00d85eabee3eaac"
+    },
+    "369": {
+      "id": 369,
+      "name": "OSHA Emergency Action Plans Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "baf61ca6f5f8ff77fb37499a2a4b6dd45e2c38af0619073d5c15a05aa72c7504"
+    },
+    "370": {
+      "id": 370,
+      "name": "OSHA Fire Safety for Workplace Safety for Healthcare Facilities",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "fdac57042c11e63dc09df52a019996961bb976bbc2c0671e9fe5296f62aff7fe"
     }
   },
-  "reviewed": 400
+  "reviewed": 410
 }
