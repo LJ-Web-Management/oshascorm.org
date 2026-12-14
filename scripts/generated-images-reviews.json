@@ -4000,7 +4000,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "9bc726381b022eef72b6fb8ff4ad650a372b34df75b2082c7aabfaad4d24bb92"
+    },
+    "468": {
+      "id": 468,
+      "name": "Cargo Securement Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "bae7a2267e7180536cc29e470edae4e7e003024d34f553824c75762b7f1fbd6f"
+    },
+    "470": {
+      "id": 470,
+      "name": "Distracted and Fatigued Driving Prevention Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "14439a8bcc3e93d239604930fe7c456cf915e8375d0f268c9b21bd5828fe9a63"
+    },
+    "472": {
+      "id": 472,
+      "name": "DOT Hours of Service (HOS) Compliance Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "97d67687b59a9336583f8722ea7a0fb8afdaf081048f94f37e7085d41407fd14"
+    },
+    "474": {
+      "id": 474,
+      "name": "DOT Physical Qualification and Medical Certification Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "22bee8b50384eb690c783708657e0c85d1a56917042386eb275bcb819d662bbb"
+    },
+    "476": {
+      "id": 476,
+      "name": "Electronic Logging Device (ELD) Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "1aaa0dcfad3bc2b7b941402f2d3e3f6bad95f1cea940c79b5819c79558817a16"
+    },
+    "477": {
+      "id": 477,
+      "name": "Fleet Safety Management and MVR Monitoring Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "4ecc0bffc5ab836da74416988ee475ed0572c6a67460b75d4b72c38ff28929e1"
+    },
+    "478": {
+      "id": 478,
+      "name": "FMCSA Drug and Alcohol Clearinghouse Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "eda6306c737f6ae7d61cd774ee39501aca3cad5acf1a71a151d843b2cfd3a542"
+    },
+    "479": {
+      "id": 479,
+      "name": "Motorcoach and Passenger Carrier Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "cf144fda5805de625b9b88d699b3b8e4476363c8c290f43b7bf739d05139f313"
+    },
+    "481": {
+      "id": 481,
+      "name": "Winter and Adverse Weather Driving Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "391cdf1459e6478b3108ac08f51e588bc4bcf5e2e04aace262d8f19157fc1134"
+    },
+    "487": {
+      "id": 487,
+      "name": "EM 385-1-1 Train the Trainer Certification",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "96b0d842404998b34eca5fbf7fdea71b2e9bdd371327701972d24a81b743ccdf"
     }
   },
-  "reviewed": 500
+  "reviewed": 510
 }
