@@ -3600,7 +3600,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "02674a25771827dc762ced84aa8b0d7e5318c9458e4b4d7b49a4eac8157b3ab2"
+    },
+    "414": {
+      "id": 414,
+      "name": "DOT Hazmat Function Specific Training: Packaging",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "ef6afd87d6a7ddb6c62f015e5524a6360f818b33155a63e5a24b26c12b520ad2"
+    },
+    "415": {
+      "id": 415,
+      "name": "DOT Hazmat Function Specific Training: Placarding",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "017bc0a40a7bceccde351a9faa5ae4d306ad9ac9fdb05defb4884adc6bc44b60"
+    },
+    "416": {
+      "id": 416,
+      "name": "DOT Hazmat Function Specific Training: Security Awareness",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "69ae95c2d03123ccd23f7d03b7c6280b30f2054282d6b366fef3febe4ed313b2"
+    },
+    "417": {
+      "id": 417,
+      "name": "DOT Hazmat Function Specific Training: Shipping Papers",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "3ddecbfdfc1bdbc942f880427b633d2880678ee991d7dd6a2740038266429940"
+    },
+    "418": {
+      "id": 418,
+      "name": "DOT Hazmat Function Specific Training: The Hazmat Table",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "2aa6e3bef7129ace2dfd06d4a11d50dd1a484e5ba3e51c721823090cf8111e77"
+    },
+    "419": {
+      "id": 419,
+      "name": "DOT HAZMAT Ground Shipper Certification Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "af663ce4138651e56a1874bb8f23e66b916d8f6f814766878b366539e5593eb7"
+    },
+    "420": {
+      "id": 420,
+      "name": "DOT Hazmat In-Depth Security Plan Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "89943551783ec90737b7ed15cf2a812767ca561394f6becf5fd87865eebaf93e"
+    },
+    "421": {
+      "id": 421,
+      "name": "DOT Hazmat Transportation 10-Hour Advanced General Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "b7cfcdadad183f507c5c20739d11421eebe227e5195b1beff97cc12d281270c0"
+    },
+    "422": {
+      "id": 422,
+      "name": "DOT HAZMAT Transportation Supervisor Training for Highway",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "a9bb21a10dd6207123a3c10b8d28b5ea19375b0e6aa49e6494e29e34fa78f8d9"
+    },
+    "423": {
+      "id": 423,
+      "name": "DOT Hazmat Transportation: General Awareness with Function-Specific Training in Packaging & Labeling",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "ba2d773454d812f80b7ffdd9c86ca76806127640ace5ca4cd34ca977193a5610"
     }
   },
-  "reviewed": 450
+  "reviewed": 460
 }
