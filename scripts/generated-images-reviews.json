@@ -4160,7 +4160,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "24186b93d5fa878de35095a6a3ecc3d2a1bedafc0153a1cde2146e6d8fe5e5b6"
+    },
+    "498": {
+      "id": 498,
+      "name": "Severe Weather Preparedness - Tornado, Hurricane and Earthquake Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "5f3c3c5866a18ab66351ef99dc4c4fb0b2d61e865fad6a3d7fabe92c42ee1ff0"
+    },
+    "499": {
+      "id": 499,
+      "name": "Tabletop Exercise Design and Facilitation Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "1bd4c7424a612c8bcdece36da52b1c6968e34f15108ff90ca9e6e16574811065"
+    },
+    "500": {
+      "id": 500,
+      "name": "Clean Air Act Compliance Awareness Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "9d46a43f2bc9aaf45ae00b0b1ad012a6c0f959acff920b13e3fb87ff0012e0a8"
+    },
+    "501": {
+      "id": 501,
+      "name": "Clean Water Act Compliance Awareness Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "3bf41d088f6281d99d141af134a8381ba1211548411fc8823c0bcbc822d20de1"
+    },
+    "502": {
+      "id": 502,
+      "name": "Environmental Compliance Auditing Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "37c34b6a3e429561ab2ddebf90b1cee4f636f3ed5189a04746bc84fdce5bded0"
+    },
+    "503": {
+      "id": 503,
+      "name": "EPA Clean Air Act General Duty / Chemical Accident Prevention Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "819da53d68580844879fc8a39d092755f663d983a48a7ed287db60e2839ae90a"
+    },
+    "504": {
+      "id": 504,
+      "name": "EPA NPDES Stormwater Pollution Prevention Plan (SWPPP) Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "74b6bf6bf0782233a653e1497a0117e375378a64ec557d1afaeb2542051097ff"
+    },
+    "505": {
+      "id": 505,
+      "name": "EPA Pesticide Worker Protection Standard (WPS) Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "c5cd27bf68cbf7229a54c5afb764b0144512ed2eab59a64c9259413daaf2bc21"
+    },
+    "506": {
+      "id": 506,
+      "name": "EPA RCRA/DOT Combined Hazardous Materials Compliance Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "7c69da58baf4ecaf9c9e514609923420a87bb75742b602b3b85013c2df2b99ea"
+    },
+    "508": {
+      "id": 508,
+      "name": "EPA Spill Prevention, Control, and Countermeasure (SPCC) Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "e1fca48678f9816e409775c1d4542e0b7bc7bcc9f3b2cc9a8fd6687d8b2d84d6"
     }
   },
-  "reviewed": 520
+  "reviewed": 530
 }
