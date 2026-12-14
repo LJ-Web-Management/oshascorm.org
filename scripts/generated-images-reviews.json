@@ -4080,7 +4080,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "96b0d842404998b34eca5fbf7fdea71b2e9bdd371327701972d24a81b743ccdf"
+    },
+    "488": {
+      "id": 488,
+      "name": "Electrical Test Equipment and Meter Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "6e2302cfaa0a81b6ebbd3c8db7cde943f68d4bb7ea2d295e4c31ccc886c16b6f"
+    },
+    "489": {
+      "id": 489,
+      "name": "NFPA 70E Qualified Electrical Worker Certification Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "b74cbbbcc1f5d3b8d9812324ff6b9f0f8db41d89b5e80ac33a71bd8dc7398202"
+    },
+    "490": {
+      "id": 490,
+      "name": "OSHA Electrical Safety-Related Work Practices Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "b83781fa1ec7ba8d8abce6c9e19dc9688ad74a45defb50600aec5cf9b52f8238"
+    },
+    "491": {
+      "id": 491,
+      "name": "Advanced Incident Command System (ICS-400) Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "96364ab633d95558b1edd395359405ac1faba3d7f36e34ea127e28159c1b92ad"
+    },
+    "492": {
+      "id": 492,
+      "name": "After-Action Reports and Improvement Planning Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "5bd69eca18bb2afd63bca6a68c48561d97ecd42df778180cc64bd499aa552b15"
+    },
+    "493": {
+      "id": 493,
+      "name": "Business Continuity and Disaster Recovery Planning Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "39a91fdc32752e334834d6a4565269be31978ad63455b74a3b15fcc4783e3255"
+    },
+    "494": {
+      "id": 494,
+      "name": "Emergency Operations Center Management Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "804a11ac63fdc1a4fd453738a2428435560b278ca1b6aac4accad8ed71709967"
+    },
+    "495": {
+      "id": 495,
+      "name": "Functional and Full-Scale Exercise Development Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "29c5b019f7738b73fc30aed80dd501bbeecffecb314717288d0b318c67a1c737"
+    },
+    "496": {
+      "id": 496,
+      "name": "National Incident Management System IS-700 Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "c73201621cc287fa10a78cfef8678aa0e08a58b187f22415d222277ef3aa50e9"
+    },
+    "497": {
+      "id": 497,
+      "name": "National Response Framework IS-800 Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "24186b93d5fa878de35095a6a3ecc3d2a1bedafc0153a1cde2146e6d8fe5e5b6"
     }
   },
-  "reviewed": 510
+  "reviewed": 520
 }
