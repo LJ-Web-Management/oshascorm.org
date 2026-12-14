@@ -3840,7 +3840,87 @@
       "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
       "location": "repository",
       "sha256": "6f6599ef34f0dc48714843e498b6fbd7d7edac35a4246e76178222d7539fb5b6"
+    },
+    "446": {
+      "id": 446,
+      "name": "Incident Response & Troubleshooting",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "20dbc58042fb7699046a4ac0d4d5801003f029cfc78ff009bac44096b95b1e17"
+    },
+    "448": {
+      "id": 448,
+      "name": "Preventive Maintenance Planning",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "4c0dcddf49f225981912108aafa03b990327e65c345ea06ced80f8b01fb80590"
+    },
+    "449": {
+      "id": 449,
+      "name": "Cooling Systems Design & Optimization",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "b0c23ecc7dfe76e1615d4d0c925536ec785d5fc0cd54fb7509d4affb4f73d12f"
+    },
+    "450": {
+      "id": 450,
+      "name": "Data Center Design Fundamentals",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "234934ff96522ca826ee5ef9fbb4e3b307c24c93f0ce5a4569065e0f35dba5a8"
+    },
+    "451": {
+      "id": 451,
+      "name": "Data Center Operations Management",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "de554a69332202cf7405c939c81afbc9c8907fb2e2033278021514d155aef908"
+    },
+    "452": {
+      "id": 452,
+      "name": "Disaster Recovery & Business Continuity",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "3dcf3a06662500222f36061561bde55f50d2701d65734c447304af59dad14dcb"
+    },
+    "453": {
+      "id": 453,
+      "name": "Infrastructure Commissioning and Startup Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "03bbde9d43948fbf3ab47df66f01f7ba3c090bd10eea71315b53ac8fe8241584"
+    },
+    "454": {
+      "id": 454,
+      "name": "Monitoring, Automation & BMS Systems",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "bb6f9584a7f15acda390de9b25534d3719a89dd9cd5cb1e79ee8062b5fdeec9a"
+    },
+    "455": {
+      "id": 455,
+      "name": "Power Systems and Electrical Fundamentals Training (1 of 14)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "9731a613b12b722f7080a316bb0c4cb4d631d580bef34aae22f7c13ec5d862b6"
+    },
+    "456": {
+      "id": 456,
+      "name": "Security and Compliance Training for Data Centers",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "5b37b321ac1f2c6e5ede28116a3b614e70b1787f47b1aed2b6b669eb5a685d02"
     }
   },
-  "reviewed": 480
+  "reviewed": 490
 }
