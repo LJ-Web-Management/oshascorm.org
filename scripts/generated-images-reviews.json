@@ -3280,7 +3280,87 @@
       "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
       "location": "repository",
       "sha256": "fdac57042c11e63dc09df52a019996961bb976bbc2c0671e9fe5296f62aff7fe"
+    },
+    "371": {
+      "id": 371,
+      "name": "OSHA Fire Safety for Workplace Safety for Manufacturing",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "af956265c52e1fb17a8c0c57a8dfc252e73ceb5dd5eb555e98bbac92888e3d6d"
+    },
+    "372": {
+      "id": 372,
+      "name": "OSHA Fire Safety for Workplace Safety for Warehousing",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "0648c38dc12e7c117f6fc9dd37f0a5739bed42c2d1dffbf54d518c250994f5a2"
+    },
+    "374": {
+      "id": 374,
+      "name": "OSHA Incident Investigation for Healthcare Risk Management",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "82c8acc010a60594204b95a57d9239b2ec69f44ad89ecd2c10c9a671b274af0f"
+    },
+    "375": {
+      "id": 375,
+      "name": "OSHA Incident Investigation for Manufacturing Safety Teams",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "ab52da24caef663700e169c8ab4449eb54875af1ff87f52d51cd736cbf065369"
+    },
+    "376": {
+      "id": 376,
+      "name": "OSHA Incident Investigation Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "8631971d5b401ffbbee3b23ba48477f6da3f28c29dba12d5d78a8b1ba0b6b228"
+    },
+    "377": {
+      "id": 377,
+      "name": "OSHA Incipient Firefighting Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "6f99f2c7f96fc30fd9c7a597070658ee46418272844a5b981d1e2dca47194bd3"
+    },
+    "378": {
+      "id": 378,
+      "name": "OSHA Job Hazard Analysis for Construction Supervisors",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "dc4b4815a6b458c46c8a5a3403289a66c2af359b3056739f50f1f83bd82117d9"
+    },
+    "379": {
+      "id": 379,
+      "name": "OSHA Job Hazard Analysis for Healthcare Facilities Management",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "537f5f2b62a9ef6dca1940eab5b5296d9cf6d7fa785cfb8473e4552b7fd956a7"
+    },
+    "380": {
+      "id": 380,
+      "name": "OSHA Job Hazard Analysis for Mining",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "3af9c39815141e187f3080b98e06139b7c0105fb41d42ca1a032ddec477ca84f"
+    },
+    "381": {
+      "id": 381,
+      "name": "OSHA Job Hazard Analysis Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "0e285df31637f07a800c5e4444c562d8654dbe44e17e164bb13484a9c29ea725"
     }
   },
-  "reviewed": 410
+  "reviewed": 420
 }
