@@ -4880,7 +4880,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "5e6ca44333859b871006ddd7513bc24cffa46c658830feee0407fae491813e52"
+    },
+    "597": {
+      "id": 597,
+      "name": "Aggregate and Quarry Operations Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "9ad2afd0a7338cd3d1ee1dd263ad41cb9794d8e39ac361d7602e124fe8e53bbd"
+    },
+    "598": {
+      "id": 598,
+      "name": "Blasting and Explosives Safety in Mining Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "c5f895dbb864238ab22e00cb929f3b8e701fea9325d19fe4b38f79b081a02591"
+    },
+    "599": {
+      "id": 599,
+      "name": "Coal Dust and Black Lung (Pneumoconiosis) Prevention Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "b2f79d6852d358eac3db9dbd4d229da5e475f72e26d48f4f6f5e4ee2e67afcde"
+    },
+    "600": {
+      "id": 600,
+      "name": "Highwall and Pit Safety Training (Surface Mining)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "c720ebb0b980486afc9533704ebfb1d7d1b1c37fbde48de321f55a1a166c4811"
+    },
+    "601": {
+      "id": 601,
+      "name": "Mine Electrical Qualified Person Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "ee550e4f6036320753bea7b3c275d56af7234cea436b421d3cc486210700996f"
+    },
+    "602": {
+      "id": 602,
+      "name": "Mine Emergency Response and Evacuation Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "a1699badebf15b86c982b28dfd1b24942c7e2503640099f4af740e80a472ea60"
+    },
+    "603": {
+      "id": 603,
+      "name": "Mine Haulage and Heavy Equipment Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "40d9e7e53e81d92e2c2b688bae9661a3f60d43bdff46530b37932027e8dc7c76"
+    },
+    "604": {
+      "id": 604,
+      "name": "Mine Rescue Team Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "41106faababd2aab9d91adc8a95e2569c5be944c60969ea7a77cfae05ca75ba9"
+    },
+    "605": {
+      "id": 605,
+      "name": "Mine Roof and Ground Control Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "01b3f56308164f347cc55992e4da0038a3d1c571b9bf633b95dd47fd4509fa65"
+    },
+    "606": {
+      "id": 606,
+      "name": "Mine Ventilation and Methane Gas Monitoring Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "864026d748f781183a430e91e17a666d0997534e4fc9eb8188fe7fa9f268c6ac"
     }
   },
-  "reviewed": 610
+  "reviewed": 620
 }
