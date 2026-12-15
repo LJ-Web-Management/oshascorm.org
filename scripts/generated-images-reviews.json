@@ -4240,7 +4240,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "e1fca48678f9816e409775c1d4542e0b7bc7bcc9f3b2cc9a8fd6687d8b2d84d6"
+    },
+    "509": {
+      "id": 509,
+      "name": "EPA Underground Storage Tank (UST) Operator Training (Class A/B)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "686152306d0bee48f9aeaf59133d2efe6af00ee4a6f7034107bd118544637376"
+    },
+    "510": {
+      "id": 510,
+      "name": "EPA Underground Storage Tank (UST) Operator Training (Class C)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "5ff801c14c7dae5c4255953d24c1d0183dad0bc3a7b4b6f65fca43b9c6eaf6d5"
+    },
+    "511": {
+      "id": 511,
+      "name": "EPCRA Sections 302 and 304 Emergency Release Reporting Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "1569d7675c6a31a37615a8b20157e4fcf6fbddf7e9df71b7d464f7d1d223a60d"
+    },
+    "512": {
+      "id": 512,
+      "name": "EPCRA Sections 311 and 312 Tier II Reporting Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "40d0888d70033b3c9681c237e55ef1504a7cca64ac3e5670ff27bbc68c0d1ccb"
+    },
+    "513": {
+      "id": 513,
+      "name": "Hazardous Waste Contingency Plan and Emergency Coordinator Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "25e70e8a64c4ef26843ecbf11e4e1e0c9c60cb90830942095f2176ae6a85b962"
+    },
+    "514": {
+      "id": 514,
+      "name": "Hazardous Waste Land Disposal Restrictions Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "2de319c3f718751106665a6cb45650c7c6534d348aaf8646db393ce2a563e4bd"
+    },
+    "515": {
+      "id": 515,
+      "name": "Hazardous Waste Satellite Accumulation Area Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "76b36516a212a23f9d237a70c7f24a7a627509073fe1692f55b93bc035092109"
+    },
+    "516": {
+      "id": 516,
+      "name": "OSHA Spill Prevention and Response Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "6e5a95f2a08fa0e230a76dabf0de57fd7ef059292031b143d3fcaed09d0a5ae5"
+    },
+    "517": {
+      "id": 517,
+      "name": "Qualified SWPPP Practitioner (QSP) Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "81adf020228342afd107dbaea192975f46b474835978c1d470afc3d25ad1196e"
+    },
+    "518": {
+      "id": 518,
+      "name": "Qualified SWPPP Preparer Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "de8d413742677b7bd71d09ae1080e72af18ad73190c5e41f0775a93f6af16e70"
     }
   },
-  "reviewed": 530
+  "reviewed": 540
 }
