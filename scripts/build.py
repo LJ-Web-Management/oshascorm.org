@@ -68,10 +68,10 @@ SOCIAL = [
     ("Facebook", "https://www.facebook.com/HazwoperOsha"),
     ("Instagram", "https://www.instagram.com/hazwoper_osha_training/"),
 ]
-# Typeform forms the Shopify theme opened (ljweb.typeform.com): the quote / "Tailor for my
-# team" form, also embedded on the contact page, and the bundle / one-time purchase form.
+# Typeform forms (ljweb.typeform.com): the quote / "Tailor for my team" popup the Shopify theme
+# opened, and the live embeds on the contact page and the bundle order page (/pages/bundles).
 TF_QUOTE = "LH12ugbu"
-TF_BUNDLE = "iE0yB15i"
+TF_BUNDLE_LIVE = "01M9XYFN417GXYFG7W2QP057ZW"  # "Bundle Form - New Site": contact details, courses, notes
 CLARITY_ID = "zrqr4lih92"  # Microsoft Clarity project
 TYPEFORM_JS = "https://embed.typeform.com/next/embed.js"
 TF_CONTACT_LIVE = "01M9MGTWGTCH805JS0CP8V3S2A"  # contact page form (Typeform live embed)
@@ -374,7 +374,7 @@ def social_links(size):
 
 # ------------------------------------------------------------------ layout
 NAV = [("home", "/", "Home"), ("catalog", "/collections", "Catalog"), ("library", "/collections/all", "Safety Courses Library"),
-       ("resources", "/blogs/resources", "Resources"), ("contact", "/pages/contact", "Contact Us"), ("faq", "/pages/faq", "FAQs")]
+       ("bundles", "/pages/bundles", "Bundles"), ("resources", "/blogs/resources", "Resources"), ("contact", "/pages/contact", "Contact Us"), ("faq", "/pages/faq", "FAQs")]
 NAV_BY_PATH = {href: key for key, href, _ in NAV}
 LOGO = "https://oshascorm.org/cdn/shop/files/LOGO_copy.jpg?v=1717086070"
 
@@ -429,7 +429,7 @@ def footer():
       <li><a href="https://www.iacet.org/affiliates/accredited-providers-list/accredited-provider-overview/?providerID=131618" target="_blank" rel="noopener"><img src="%(iacet)s" alt="IACET Accredited Provider" height="52" loading="lazy"></a></li>
     </ul>
   </div>
-  <div class="footer-col"><h2>Catalog</h2><ul>%(catalog)s<li><a href="/collections">All collections</a></li></ul></div>
+  <div class="footer-col"><h2>Catalog</h2><ul>%(catalog)s<li><a href="/collections">All collections</a></li><li><a href="/pages/bundles">Course bundles</a></li></ul></div>
   <div class="footer-col"><h2>Learn</h2><ul><li><a href="/pages/regulation-guides">Regulation guides</a></li><li><a href="/blogs/resources">Resource guides</a></li><li><a href="/collections/all">Safety Courses Library</a></li><li><a href="/pages/courses-directory">Courses directory</a></li><li><a href="/pages/faq">FAQs</a></li></ul></div>
   <div class="footer-col"><h2>Company</h2><ul><li><a href="/pages/about">About us</a></li><li><a href="/pages/contact">Contact us</a></li><li><a href="/pages/return-policy">Return policy</a></li><li><a href="/pages/terms-of-service">Terms of service</a></li></ul>
     <ul class="payment-icons" aria-label="Payment methods">%(payments)s</ul></div>
@@ -736,6 +736,7 @@ def buy_box(key, title, tiers, duration, langs, lms_link=None, dec=True):
     <p class="small">Add your logo and branding, company policies or site-specific procedures. We&rsquo;ll reply with a quote.</p>
   </div>
   %(less)s
+  <p class="bundle-link">Need several courses? <a href="/pages/bundles">Order them as a bundle</a></p>
   <p class="sample">To ensure compatibility, feel free to <a href="%(sample)s" target="_blank" rel="noopener">download our free sample SCORM 1.2 package</a> and test it within your own LMS.</p>
 </div>""" % {
         "dur": ('<div class="duration">Course Duration: %s %s</div>' % (icon("clock", 20), hours_dec(duration) if dec else hours_label(duration))) if duration is not None else "",
@@ -1158,7 +1159,7 @@ def build_home():
 <section class="section section--grey"><div class="page-width">
   <div class="section-head"><p class="eyebrow">Course series</p><h2>Industrial training and compliance series</h2></div>
   <ul class="series-grid">%(series)s</ul>
-  <div class="section-cta"><a class="button button--wide" href="/collections">View all collections</a></div>
+  <div class="section-cta"><a class="button button--wide" href="/collections">View all collections</a><a class="button button--ghost button--wide" href="/pages/bundles">Order a course bundle</a></div>
 </div></section>
 <section class="multicolumn"><div class="page-width">
   <div class="section-head"><p class="eyebrow">Why OSHASCORM.ORG</p><h2>Built for safety. Designed for scalability.</h2></div>
@@ -1480,6 +1481,40 @@ def build_simple_pages():
         page("/policies/%s" % key, pol["title"], plain(pol["html"], 160), body)
 
 
+BUNDLE_SERIES = ["hazwoper-training-29-cfr-1910-120", "osha-10-30-hour-outreach-training", "hazmat-training-dot-iata-imdg-transportation",
+                 "nfpa-70e-electrical-arc-flash-safety", "confined-space-trainings", "competent-person-training", "osha-safety-training-in-spanish"]
+
+
+def build_bundles():
+    """/pages/bundles: order several courses at once through the bundle Typeform (live embed)."""
+    crumbs = [("Course bundles", None)]
+    steps = "".join('<li><span>%d</span><div><h3>%s</h3><p>%s</p></div></li>' % (i + 1, t, d) for i, (t, d) in enumerate((
+        ("Choose your courses", "Any mix from the catalog, in English or Spanish. List them in the form, with how many learners each needs."),
+        ("Pick how you buy them", "A 12-month subscription with updates included, or a one-time purchase with unlimited use. Mix both if you like."),
+        ("Get your bundle price", "Our team replies within 24 hours with one price for the whole bundle. Pay by card or purchase order."),
+        ("Load them into your LMS", "Each course arrives as a SCORM 1.2 or 2004 package within 24 hours of payment, ready to upload."),
+    )))
+    series = "".join('<li><a href="/collections/%s">%s<span aria-hidden="true">&rarr;</span></a></li>' % (h, esc(COLL_BY_HANDLE[h]["title"]))
+                     for h in BUNDLE_SERIES if h in COLL_BY_HANDLE and COLL_BY_HANDLE[h] in COLLECTIONS)
+    body = """<div class="contact-hero"><div class="page-width">%(crumbs)s<h1>Order a course bundle</h1>
+<p class="lead">Need several safety courses for your LMS? Tell us which ones, and our team will reply within 24 hours with a price for the whole bundle and how to pay. Every course is delivered as a SCORM package.</p></div></div>
+<div class="page-width contact-layout bundle-layout">
+  <div class="contact-info">
+    <div class="contact-help"><h2>How a bundle order works</h2><ol class="bundle-steps">%(steps)s</ol></div>
+    <div class="bundle-series"><h2>Popular series to bundle</h2><ul>%(series)s</ul>
+      <p class="small">Only need one or two courses? <a href="/collections/all">Add them to your cart</a> and check out by card or purchase order.</p></div>
+  </div>
+  <section class="contact-form-card" aria-labelledby="bundleFormTitle">
+    <h2 id="bundleFormTitle">Tell us what you need</h2>
+    <p>List the courses and the number of learners, or say you want a one-time purchase. Include your LMS and SCORM version if you know them.</p>
+    <div class="contact-tf" data-tf-live="%(tf)s"></div>
+  </section>
+</div>""" % {"crumbs": breadcrumbs(crumbs), "steps": steps, "series": series, "tf": TF_BUNDLE_LIVE}
+    page("/pages/bundles", "Order a Course Bundle",
+         "Order several OSHA, DOT and EPA safety courses as one bundle of SCORM 1.2 or 2004 packages. Tell us the courses you need and we reply within 24 hours with your price.",
+         body, typeform=True, jsonld=[breadcrumb_ld(crumbs)])
+
+
 def build_blog():
     arts = sorted(ARTICLES, key=lambda a: (a.get("date") or "", a["title"]), reverse=True)
     cards = {category: [] for category in ARTICLE_CATEGORIES}
@@ -1563,6 +1598,7 @@ def build_cart_checkout_search():
       <p class="small">Subscriptions are licensed per learner, per year, with a minimum of 10 seats; a one-time purchase is the SCORM file with unlimited use and no renewal. Your SCORM package (ZIP) is emailed within 24 hours of your order.</p>
       <a class="button btn-block" href="/checkout">Check out</a>
       <a class="btn btn-outline btn-block" href="/collections/all">Continue shopping</a>
+      <p class="small">Ordering several courses? <a href="/pages/bundles">Ask for a bundle price</a>.</p>
     </aside>
   </div>
 </div>
@@ -1768,6 +1804,7 @@ def main():
     build_directory()
     build_hubs()
     build_simple_pages()
+    build_bundles()
     build_faqs()
     build_blog()
     build_cart_checkout_search()

@@ -16,6 +16,7 @@
 // Options: --item <product handle> (repeatable as --items a,b)  --seats <tier, default lowest>
 //          --email <address>  --first <name> --last <name>  --scorm "SCORM 1.2"|"SCORM 2004 (4th Edition)"
 //          --api <base url> (default from assets/config.js)  --send
+//          --once            a one-time purchase (unlimited use, priced as the 100-seat tier) instead of a subscription
 //          --po <PO number>  build the purchase-order request checkout sends instead (payment_method 'cod' +
 //                            po_number, no Stripe), as hazwoper-osha.com's own "Pay by Purchase Order" does
 
@@ -47,7 +48,7 @@ const lines = handles.map((h) => {
   const p = byHandle[h];
   if (!p) { console.error('Unknown product handle "' + h + '" (library courses have no LMS id and cannot use card checkout).'); process.exit(1); }
   if (!p.lms_id) { console.error('"' + h + '" has no LMS course id in catalog.json' + (p.lms_note ? ': ' + p.lms_note : '.')); process.exit(1); }
-  const seats = args.seats ? Number(args.seats) : p.variants[0].seats;
+  const seats = args.seats ? Number(args.seats) : (args.once ? 100 : p.variants[0].seats); // build.py ONCE_SEATS
   // The site prices LMS courses from the course page's bulk table (build.py product_tiers).
   const row = p.lms_price && p.lms_price.bulk.find((b) => b[0] <= seats && seats <= b[1]);
   if (!row) { console.error(h + ': no LMS bulk price for ' + seats + ' seats (run scripts/import/scrape_lms_prices.py).'); process.exit(1); }
@@ -61,6 +62,14 @@ const last = args.last || 'API Test';
 const scorm = typeof args.scorm === 'string' ? args.scorm : 'SCORM 1.2';
 const expected = Math.round(lines.reduce((s, l) => s + l.total, 0) * 100) / 100;
 const po = typeof args.po === 'string' ? args.po.trim() : '';
+const once = !!args.once;
+// The same notes checkout.js (scormNote) sends, in order_notes and customer_notes.
+const notes = (po ? 'PURCHASE ORDER ' + po + ' (invoice, NET 30)\n' : '') +
+  ['SCORM PACKAGE ORDER (' + scorm + '): deliver every course below as a SCORM package (ZIP) for the buyer\'s LMS (API test), not as online course seats.']
+    .concat(lines.map((l) => once
+      ? 'ONE-TIME PURCHASE, SCORM package (unlimited use, no seat limit; priced as ' + l.seats + ' seats): ' + l.p.title
+      : 'SUBSCRIPTION, SCORM package (12 months, updates included): ' + l.p.title + ' x' + l.seats)).join('\n') +
+  '\nAPI test - please ignore';
 if (args.po !== undefined && !/^[a-zA-Z0-9\s]{5,}$/.test(po)) { console.error('--po needs at least 5 letters, digits or spaces (the rule checkout uses).'); process.exit(1); }
 
 const userPayload = { first_name: first, last_name: last, email: args.email, user_name: first + ' ' + last, user_role_id: 2, phone: '' };
@@ -74,7 +83,8 @@ const orderPayload = (customerId) => ({
   delivery_format: 'scorm',
   scorm_version: scorm,
   lms_platform: 'API test',
-  order_notes: (po ? 'PURCHASE ORDER ' + po + ' (invoice, NET 30)\n' : '') + 'API test - please ignore',
+  order_notes: notes,
+  customer_notes: notes,
   currency: 'usd',
   expected_total: expected,
   billing_first_name: first, billing_last_name: last, billing_name: first + ' ' + last,
@@ -84,7 +94,8 @@ const orderPayload = (customerId) => ({
   courses: lines.map((l) => ({
     course_id: l.p.lms_id, quantity: l.seats, seat_tier: l.seats, unit_price: l.unit, line_total: l.total,
     sku: l.p.sku, delivery_format: 'scorm', scorm_version: scorm,
-    users: [{ first_name: first, last_name: last, email: args.email, user_name: '' }]
+    purchase_type: once ? 'one_time' : 'subscription', license_term: once ? 'perpetual' : '12_months', seat_limit: once ? 'unlimited' : l.seats,
+    users: []
   }))
 });
 

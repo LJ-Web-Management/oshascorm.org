@@ -95,8 +95,21 @@ request. A live PO order has not been placed yet.
 Each course's buy box has a Subscription / One-time purchase switch. Both go through the same
 cart and card checkout at the same LMS price (`add_order` charges the LMS price whatever the plan).
 The cart stores the plan per course; `add_order` gets `purchase_type` (`subscription` or
-`one_time`) and `license_term` (`12_months` or `perpetual`) per course, and `order_notes` starts with
-one line per course naming its purchase type, so the team sees it even if the API drops the fields.
+`one_time`) and `license_term` (`12_months` or `perpetual`) per course.
+
+**Both purchase types are SCORM package orders.** Every `add_order` carries `order_type: "scorm"` and
+`delivery_format: "scorm"` for the order and for each course, whatever the plan. The notes start with
+`SCORM PACKAGE ORDER (<version>): deliver every course below as a SCORM package (ZIP) ... not as online
+course seats`, then one line per course naming its purchase type and "SCORM package". They go in both
+`order_notes` and `customer_notes` (the notes field hazwoper-osha.com's own checkout sends), so the
+team sees them even if the API drops the custom fields. Each course's `users` is `[]`: nobody is
+enrolled in the online course (hazwoper-osha.com's checkout sends `[]` when the buyer takes no seat).
+hazwoper-osha.com has no separate SCORM product in its API; its own SCORM page sells by quote.
+`test_lms_order.js --once` builds a one-time purchase request.
+
+**Bundles**: `/pages/bundles` (nav "Bundles", footer, every buy box, cart and home page link to it)
+embeds the "Bundle Form - New Site" Typeform (`TF_BUNDLE_LIVE` in `build.py`): contact details,
+the courses wanted and notes. The team replies within 24 hours with a bundle price.
 
 `checkoutMode` in `scripts/assets/config.js` picks the mode:
 

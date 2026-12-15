@@ -51,7 +51,7 @@ document.addEventListener('DOMContentLoaded', function () {
   var order = null;
   var payMethod = function () { var r = form.querySelector('input[name=payMethod]:checked'); return r ? r.value : 'card'; };
   var PO_RE = /^[a-zA-Z0-9\s]{5,}$/; // hazwoper-osha.com checkout's PO number rule
-  var planLabel = function (r) { return r.plan === 'once' ? 'One-time purchase' : 'Subscription (12 months, updates included)'; };
+  var planLabel = function (r) { return r.plan === 'once' ? 'One-time purchase, SCORM package, unlimited use' : 'Subscription, SCORM package, 12 months with updates'; };
   var summarize = function () {
     var rows = Cart.detailed();
     var total = 0, regular = 0;
@@ -73,7 +73,7 @@ document.addEventListener('DOMContentLoaded', function () {
           '<span class="co-thumb"><img src="' + B + (r.item.i || '/images/placeholder.svg') + '" alt="" width="72" height="48" loading="lazy">' + (r.plan === 'once' ? '' : '<span class="co-qty" aria-hidden="true">' + r.tier.seats + '</span>') + '</span>' +
           '<div class="co-info"><strong>' + esc(r.item.t) + '</strong>' +
           '<span class="co-badge' + (r.plan === 'once' ? ' co-badge--once' : '') + '">' + (r.plan === 'once' ? 'One-time purchase' : 'Subscription · 12 months') + '</span>' +
-          '<span class="co-meta">' + (r.plan === 'once' ? 'Unlimited use, no seat limit' : r.tier.seats + ' seats × ' + money(r.tier.perSeat) + ' / seat / year') + '</span></div>' +
+          '<span class="co-meta">SCORM package · ' + (r.plan === 'once' ? 'unlimited use, no seat limit' : r.tier.seats + ' seats × ' + money(r.tier.perSeat) + ' / seat / year') + '</span></div>' +
           '<span class="co-price">' + (r.plan !== 'once' && r.tier.regular > r.tier.total ? '<s>' + money(r.tier.regular) + '</s>' : '') + money(r.tier.total) + '</span></div>';
       }).join('');
     }
@@ -155,6 +155,7 @@ document.addEventListener('DOMContentLoaded', function () {
       lines.push('   https://oshascorm.org' + r.item.u);
     });
     lines.push('', 'Total: ' + money(order.total) + ' USD', '',
+      'Delivery: SCORM package (ZIP) for every course, not online seats',
       'SCORM version: ' + b.scormVersion, 'LMS: ' + (b.lms || '-'), '',
       'Name: ' + b.first + ' ' + b.last, 'Company: ' + b.company, 'Email: ' + b.email, 'Phone: ' + b.phone);
     if (b.po) lines.push('', 'Payment: purchase order ' + b.po + ' (NET 30 invoice)');
@@ -201,9 +202,15 @@ document.addEventListener('DOMContentLoaded', function () {
     try { return JSON.stringify(data); } catch (e) { return 'The order could not be created.'; }
   };
 
-  // Purchase type for each course, first in order_notes so the team sees it whatever the API keeps.
-  var purchaseNote = function () {
-    return order.rows.map(function (r) { return r.plan === 'once' ? 'ONE-TIME PURCHASE (unlimited use, no seat limit; priced as ' + r.tier.seats + ' seats): ' + r.item.t : 'SUBSCRIPTION (12 months): ' + r.item.t + ' x' + r.tier.seats; }).join('\n');
+  // The order's notes: a SCORM delivery line, then one line per course with its purchase type, so the
+  // team sees that every course (one-time or subscription) is a SCORM package, whatever fields the API keeps.
+  var scormNote = function (b) {
+    return ['SCORM PACKAGE ORDER (' + b.scormVersion + '): deliver every course below as a SCORM package (ZIP) for the buyer\'s LMS' +
+      (b.lms ? ' (' + b.lms + ')' : '') + ', not as online course seats.'].concat(order.rows.map(function (r) {
+      return r.plan === 'once'
+        ? 'ONE-TIME PURCHASE, SCORM package (unlimited use, no seat limit; priced as ' + r.tier.seats + ' seats): ' + r.item.t
+        : 'SUBSCRIPTION, SCORM package (12 months, updates included): ' + r.item.t + ' x' + r.tier.seats;
+    })).join('\n');
   };
 
   var apiBase = function () { return (cfg.apiBaseUrl || 'https://hazwoper-osha.com/api').replace(/\/$/, ''); };
@@ -233,7 +240,7 @@ document.addEventListener('DOMContentLoaded', function () {
   // 3. SCORM order. method: 'stripe' (card, with the Stripe payment method id) or 'cod' (purchase order).
   var addOrder = async function (b, user, method, paymentMethodId) {
     var name = b.first + ' ' + b.last;
-    var poLine = method === 'cod' ? 'PURCHASE ORDER ' + b.po + ' (invoice, NET 30)\n' : '';
+    var notes = (method === 'cod' ? 'PURCHASE ORDER ' + b.po + ' (invoice, NET 30)\n' : '') + scormNote(b) + (b.notes ? '\n' + b.notes : '');
     var payload = {
       customer_id: user.customerId,
       payment_method: method,
@@ -243,7 +250,8 @@ document.addEventListener('DOMContentLoaded', function () {
       delivery_format: 'scorm',
       scorm_version: b.scormVersion,
       lms_platform: b.lms,
-      order_notes: poLine + purchaseNote() + (b.notes ? '\n' + b.notes : ''),
+      order_notes: notes,
+      customer_notes: notes, // the notes field hazwoper-osha.com's own checkout sends
       currency: 'usd',
       expected_total: order.total,
       billing_first_name: b.first, billing_last_name: b.last, billing_name: name,
@@ -265,7 +273,9 @@ document.addEventListener('DOMContentLoaded', function () {
           purchase_type: r.plan === 'once' ? 'one_time' : 'subscription',
           license_term: r.plan === 'once' ? 'perpetual' : '12_months',
           seat_limit: r.plan === 'once' ? 'unlimited' : r.tier.seats,
-          users: [{ first_name: b.first, last_name: b.last, email: b.email, user_name: '' }]
+          // No learners: a SCORM package is loaded into the buyer's own LMS, so nobody is enrolled in the
+          // online course (hazwoper-osha.com's checkout also sends [] when the buyer takes no seat).
+          users: []
         };
       })
     };
