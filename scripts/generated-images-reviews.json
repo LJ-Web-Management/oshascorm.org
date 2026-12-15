@@ -4800,7 +4800,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "eac8caa98cc06fc1718ba8f1ae67fff0479be29d6d8ad70c5291443ed2167579"
+    },
+    "587": {
+      "id": 587,
+      "name": "Laboratory Chemical Hygiene Plan Training (Lab Standard)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "af3bb2889053783c224b91f4aa030cc011a79db3f7b9d03657f69e506fe3fde4"
+    },
+    "588": {
+      "id": 588,
+      "name": "Laboratory Chemical Waste Management Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "08b344ee086698e15bacce1fe79be3c62d8561c58fd4ed098e3ad0318bc97b93"
+    },
+    "589": {
+      "id": 589,
+      "name": "Mobile Elevating Work Platform Supervisor and Familiarization Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "a0a42cc82aaab1cfbbda2ff36a8b8daf70619849ad6810ed3f9b1e21aa9a36e3"
+    },
+    "590": {
+      "id": 590,
+      "name": "OSHA Crane and Derrick Safety Training for Construction",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "7f8589814658ca9c262b1f006ae097fcfadb12747c0e46918a15e903151b1d56"
+    },
+    "591": {
+      "id": 591,
+      "name": "OSHA Hand and Power Tools Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "1c3769d5fd323e2a4cc17d1f764e26a07c2e003b2375b7633ed5325b174e8368"
+    },
+    "592": {
+      "id": 592,
+      "name": "OSHA Machine Guarding Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "60712b96f5f1eab74840d87915da4a09d65d4391db6b226736689656d6ae3861"
+    },
+    "593": {
+      "id": 593,
+      "name": "OSHA Motorized Mobile Platforms Safety Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "dcb9ae429a8dfcce3155163b88e6819ce759e5c0cb7f107a00efbd51191893e3"
+    },
+    "594": {
+      "id": 594,
+      "name": "OSHA Overhead and Gantry Crane Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "4121d1b201ac9e676b843aac0e22fb8dc067530b420aed24708b9d87ca6aba0f"
+    },
+    "595": {
+      "id": 595,
+      "name": "OSHA Powered Mobile Equipment Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "4620a4fd9d2a7974e961a9335e4c88b142ac0454e8de6719ec36ef4e6749d1bc"
+    },
+    "596": {
+      "id": 596,
+      "name": "Rigging Safety Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "5e6ca44333859b871006ddd7513bc24cffa46c658830feee0407fae491813e52"
     }
   },
-  "reviewed": 600
+  "reviewed": 610
 }
