@@ -4480,7 +4480,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "81d5709c8618b5c6108e3cfce8f81402aaf2a92b52aeabf1f865ea6b4b845ea2"
+    },
+    "547": {
+      "id": 547,
+      "name": "8 Hour HAZWOPER and Incident Command Refresher Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "3273fe7ad5db6b9be74a3f400f1c00a0a2936a56a1e36b12513d89f27abb07fe"
+    },
+    "548": {
+      "id": 548,
+      "name": "Cal/OSHA 24-Hour HAZWOPER Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "90581693b179d6d88afa3a18e0c65de7421264d85c750df4a95def4c9629e5b2"
+    },
+    "549": {
+      "id": 549,
+      "name": "Cal/OSHA 40-Hour HAZWOPER Training (2026)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "5f9ec3d51e3bf48e85a6e0d8f5f325bb45f206c7a66ca8a06a951d2633a78b51"
+    },
+    "550": {
+      "id": 550,
+      "name": "Cal/OSHA 8-Hour HAZWOPER Refresher Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "30249b5ec6ef74a74141b9f30cefcfbba100dd5818eef10a60bf3e1bc9b34e59"
+    },
+    "551": {
+      "id": 551,
+      "name": "Hazardous Waste Manifest Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "249369335a14d99fd94ca6ff00ffc9673cb107de3610be885af546541c6c32c0"
+    },
+    "552": {
+      "id": 552,
+      "name": "OSHA 24 Hour HAZWOPER Training - 29 CFR 1910.120 (e)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "6d8a088f835a2f26d0f77ee3739cfcb12ee818d880877fa711d5eb1e03e3b9b9"
+    },
+    "553": {
+      "id": 553,
+      "name": "OSHA 4-Hour HAZWOPER First Responder Awareness Level Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "9539c3caf75d41182596b160ff157e0dc445c13dc955f95929b17a1e7729260c"
+    },
+    "554": {
+      "id": 554,
+      "name": "OSHA 40 Hour HAZWOPER Training - 29 CFR 1910.120 (e)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "1a60fa37c5889ecc9bf03fe4ec5e5a2d11e9acfe4f3326e74c7e28a17ca49ba6"
+    },
+    "555": {
+      "id": 555,
+      "name": "OSHA 40 Hour HAZWOPER Training - 29 CFR 1910.120 (e)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "1ed7bc8fcb415d2d9065c42af3196760222fcc316ce906fc3b0e64b103984645"
+    },
+    "556": {
+      "id": 556,
+      "name": "OSHA 8 Hour HAZWOPER (q) Incident Command Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "6d6f5e066e5048363dccd0fb65254e37fefb52af7e6d8a712af073a1da61d797"
     }
   },
-  "reviewed": 560
+  "reviewed": 570
 }
