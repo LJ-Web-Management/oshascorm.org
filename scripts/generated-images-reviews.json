@@ -5600,7 +5600,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "2fc3e40d97e36f8eb0b8905f36d96af1f0e8574ac722d0314aeed286e610cb90"
+    },
+    "693": {
+      "id": 693,
+      "name": "Wind Turbine Technician Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "d08fcb62194b0814c60c25daeea5f284c992818d067028268332aa8a13d53646"
+    },
+    "694": {
+      "id": 694,
+      "name": "OSHA Eye and Face Protection for Construction Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "26ad1d0a1b39c35d544ab9c50e8618033a2ea3d9922fbba7429274daf5bf4ba7"
+    },
+    "695": {
+      "id": 695,
+      "name": "OSHA Noise Exposure and Hearing Conservation Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "73490ea442f1ad0a0c7d075fdc1ec404cefb74cb585235de11361b2d3e749551"
+    },
+    "696": {
+      "id": 696,
+      "name": "OSHA Personal Protective Equipment (PPE) Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "689529513f6ec8a8fe81107b8646011e6d6e92310bf1da78e93cc6d60fdd6cf9"
+    },
+    "697": {
+      "id": 697,
+      "name": "OSHA Respiratory Protection Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "9425b89d00d494da1d442bda970671dea1b86e9afa1bd2eb392c126e358690fd"
+    },
+    "698": {
+      "id": 698,
+      "name": "OSHA SCBA Awareness and Safe Use Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "9b4457c5e072590de7dd3bf856f60f814eedac14f3427fba96320b3ae4fa88e2"
+    },
+    "699": {
+      "id": 699,
+      "name": "Autonomous Mobile Robot (AMR) & AGV Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "738f6a828eed520a02693d2557babb4259b16f076851ff61e593f592d91d9308"
+    },
+    "700": {
+      "id": 700,
+      "name": "Collaborative Robot (Cobot) Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "b06dba526e8ad97597d18bf558054827358bc46d878db0063b640e4df97d8657"
+    },
+    "701": {
+      "id": 701,
+      "name": "Industrial Robot Lockout/Tagout and Cell Entry Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "ef00cb19d8c8a1e841e6429a0370a3fe1d9d67dec539b20d660d80f5d6b519f8"
+    },
+    "702": {
+      "id": 702,
+      "name": "Industrial Robot Safety Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "414dd7a1eee49bdfddec981f40f949ba707b72f9e15c1bc72f175976f7de76b8"
     }
   },
-  "reviewed": 700
+  "reviewed": 710
 }
