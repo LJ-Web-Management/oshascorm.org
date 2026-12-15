@@ -6240,7 +6240,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "2fc4c4c40a252392434e95eddecd5b752f99b067a79d6e8e542ac65bf6997e94"
+    },
+    "773": {
+      "id": 773,
+      "name": "UPS Systems Fundamentals Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "6337b6c9c6af4b6298ccf906c8a418cabc84989cedcff04647ecc99e001c24d1"
+    },
+    "774": {
+      "id": 774,
+      "name": "Air Distribution and Ductwork Design",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "e613f3d44bce3709c0d73ef02cb0426600ecfdf075522bb32709967106973fca"
+    },
+    "775": {
+      "id": 775,
+      "name": "Building Automation Systems (BAS) Fundamentals",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "e4b3bd1df93fbd40b34753c639d4cc6e65b36a9cdf8a31b50055f2fd6fad1267"
+    },
+    "776": {
+      "id": 776,
+      "name": "Commercial HVAC Systems",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "d4a76d5acb7ca024f2d5fd3051df15a231128884f9546e95a829b7ed22fbd17f"
+    },
+    "777": {
+      "id": 777,
+      "name": "Ductwork Testing and Air Balancing",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "eaccbd4f0fedbb5f10f78cab6e3f2be8ed7ba3f98de479a8d8619c704fb98c03"
+    },
+    "778": {
+      "id": 778,
+      "name": "Heat Pump Systems",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "b5fdfc64082619c9a668d1bd1166cf67e489d85607fd9785ccf65172f61465ce"
+    },
+    "779": {
+      "id": 779,
+      "name": "HVAC Controls - Electronic/DDC Systems",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "a7d4a21b22ca880abaf90dc7d0571ebf5e80c9360a34e9791718559953c50fc8"
+    },
+    "780": {
+      "id": 780,
+      "name": "HVAC Controls - Pneumatic Systems",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "519eaf964e2a6c1f662aef9eaf7838ad940a0df00f42c9a3c808542d622bc979"
+    },
+    "781": {
+      "id": 781,
+      "name": "HVAC Electrical Fundamentals",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "8fc20ef57733bf900079a02712e5fae2a75c355e2a16cb1fd36dea34285a185e"
+    },
+    "782": {
+      "id": 782,
+      "name": "HVAC Fundamentals",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "635c03716f68706526b111793f6ab21575f72b2c5d67940ff9eed2a77ac5027f"
     }
   },
-  "reviewed": 780
+  "reviewed": 790
 }
