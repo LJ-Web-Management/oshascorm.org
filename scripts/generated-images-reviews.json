@@ -5040,7 +5040,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "8379c7a2b2392e933de2555ff0739d126653d25254f6f98db22dd3175ab7f876"
+    },
+    "620": {
+      "id": 620,
+      "name": "Automotive Manufacturing Assembly Line Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "142a876307f38f863a4b3cf598a377ca0a6fcf82d6ff71b034b6f5c8494264d0"
+    },
+    "621": {
+      "id": 621,
+      "name": "CNC Machine Operator Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "eb5c330bc51b42dec5b4d88ea84a78f49e54878119c8a04f76129e06cc1d3141"
+    },
+    "622": {
+      "id": 622,
+      "name": "Foundry Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "70a9c8e977d23df5eed19342d4d5cc01077e9b40fbac62c6ed6a40f60fb8134c"
+    },
+    "623": {
+      "id": 623,
+      "name": "General Manufacturing Plant Safety Orientation Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "cf40a228e713214862c0bc85506f34fd9654f126277f37d6f98a3a30da00c8af"
+    },
+    "624": {
+      "id": 624,
+      "name": "Industrial Ventilation and Local Exhaust System Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "0b2172d9eff2e2948b33dc07890054b007962227b61f264c874b64a1a9bc8cd7"
+    },
+    "625": {
+      "id": 625,
+      "name": "Injection Molding Machine Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "1e31af3374db5e3b60bb3f789af6bb617452bd08d7f899620b64d6988142046f"
+    },
+    "626": {
+      "id": 626,
+      "name": "Manufacturing Emergency Response Team (ERT) Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "09ece6ca007dd7bc89860a08adc275f290e6b2d17690402301ff20fd5241ec33"
+    },
+    "627": {
+      "id": 627,
+      "name": "Metalworking Fluids Exposure Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "83ff50cc882a909f6b98d53d0d3b89e01c68f21340a8675d3e23836d49a98133"
+    },
+    "628": {
+      "id": 628,
+      "name": "Plant-Wide Lockout/Tagout Program Management Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "f798ca137304c89b3c7b86950b07a5a4409d1b004173e776c993a721a3479d08"
+    },
+    "629": {
+      "id": 629,
+      "name": "Plastics and Rubber Manufacturing Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "4760a304f36ad5be75c16604ec0d04da39cb74e74a569a568739b85c8135e1e9"
     }
   },
-  "reviewed": 630
+  "reviewed": 640
 }
