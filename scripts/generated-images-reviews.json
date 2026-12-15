@@ -5120,7 +5120,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "4760a304f36ad5be75c16604ec0d04da39cb74e74a569a568739b85c8135e1e9"
+    },
+    "630": {
+      "id": 630,
+      "name": "Press Brake and Stamping Press Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "b6fe2015de764fc304feadbbd1b703bff6632270fb94b022c08955493ab566bf"
+    },
+    "631": {
+      "id": 631,
+      "name": "Printing and Packaging Equipment Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "fdcf3c37a79503cc5771e61271f679b7f529ab2213cdac66d94778b181bede3a"
+    },
+    "632": {
+      "id": 632,
+      "name": "Textile Manufacturing Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "ff87ac5a84ca0738ca05d5eba7dc80da9dcc19b035e09714d03c815237a5ee16"
+    },
+    "633": {
+      "id": 633,
+      "name": "Commercial Diving Operations Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "b45685ae3978cc9475826c502174e6418e2b2c233e2b4e7042420426b6082a5f"
+    },
+    "634": {
+      "id": 634,
+      "name": "Gas Free Engineering and Hot Work Certification for Shipyards",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "83a7cc3d4e6a42b28e063ed00535336718f12ab20bebf9095ed17c1f833af892"
+    },
+    "635": {
+      "id": 635,
+      "name": "Longshoring Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "75d2d89b1421240d3b1a1d9245b846e7ebb4b65628bf6b872168b10a170a1dcb"
+    },
+    "636": {
+      "id": 636,
+      "name": "Marine Terminal Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "26ef06628e40e7399c1d999156ef27747988b4483b39184a5ee5b124e841bf82"
+    },
+    "637": {
+      "id": 637,
+      "name": "Ship's Machinery and Piping Systems Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "c897e247a52775d9ce4410e4d36bea715a454f91bcb665bff638650e6ca66342"
+    },
+    "638": {
+      "id": 638,
+      "name": "Shipyard Electrical Machinery Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "111e5aabdbbdda0c3b7202ae05829e9133e619aa169331758db14465d4b87327"
+    },
+    "639": {
+      "id": 639,
+      "name": "Shipyard Employment Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "dc908b09a7339046aa431ab67ebb1e53b2cc6e307d45b28c6c3eb1a8e2bddb54"
     }
   },
-  "reviewed": 640
+  "reviewed": 650
 }
