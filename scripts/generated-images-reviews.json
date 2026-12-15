@@ -4560,7 +4560,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "6d6f5e066e5048363dccd0fb65254e37fefb52af7e6d8a712af073a1da61d797"
+    },
+    "557": {
+      "id": 557,
+      "name": "OSHA 8 Hour HAZWOPER Annual Refresher - RCRA TSD Operations Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "e7603f603aec5beffc7bd7436ea604e9df55beb6f72dae2862d092241eb1df34"
+    },
+    "558": {
+      "id": 558,
+      "name": "OSHA 8 Hour HAZWOPER Refresher Training - 29 CFR 1910.120 (e)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "94f431ca4996c473fc6f38e1b74eb3692a70ee506603c40e4cf74563d6d88333"
+    },
+    "559": {
+      "id": 559,
+      "name": "OSHA 8 Hour HAZWOPER Supervisor Refresher Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "256d178f4a437f1a3403f68ef0ba92714f8fa2232d6e020fabb4b0f3837dfad8"
+    },
+    "560": {
+      "id": 560,
+      "name": "OSHA 8 Hour HAZWOPER Supervisor Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "ba7f14ece0345e908a17931514191827d34fac33c598e512cce3074e4c5a8c5c"
+    },
+    "561": {
+      "id": 561,
+      "name": "OSHA HAZWOPER and RCRA Hazardous Waste Management Technician Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "33f5712c3d4e298a273fd7aaca3112cb423dce51c70eec51c3695f9c493f4a84"
+    },
+    "562": {
+      "id": 562,
+      "name": "RCRA Hazardous Waste Generator Refresher Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "db45be96ef978d0b9f70dbbba449b2c542e86260859fe077b8b8f68bc0b879d5"
+    },
+    "563": {
+      "id": 563,
+      "name": "RCRA Hazardous Waste Generator Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "4344fb5fce7234858a4bf8c39ea9646ee053698c6b79173ad84ddbdcc14f6d94"
+    },
+    "564": {
+      "id": 564,
+      "name": "RCRA Universal Waste Handler Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "ab074b04f2b0bdb9ff9e89fb101d0373d0b10a2adb770f0053d6c65274d1389a"
+    },
+    "565": {
+      "id": 565,
+      "name": "Active Shooter / Workplace Violence Response Training (Run-Hide-Fight)",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "884b76afd742de8c2becef96695d6ba5014f90ba29a0c162b834c58991f10219"
+    },
+    "566": {
+      "id": 566,
+      "name": "Americans with Disabilities Act (ADA) Compliance Training for Managers",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "061669113a057e9446a6056cd5dbba2cd24b95c8f6ff344f432ea978d6233c88"
     }
   },
-  "reviewed": 570
+  "reviewed": 580
 }
