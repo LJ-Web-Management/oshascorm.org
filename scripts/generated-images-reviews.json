@@ -6080,7 +6080,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "35d666d4ce9ee34b4efbd7fa9439130d170da2ddfad6ff5ff6b878ce49228255"
+    },
+    "753": {
+      "id": 753,
+      "name": "AC/DC Fundamentals",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "187a02f6923c61479b25e82f47cd484ce21352950acea0db64622fb83b3f67d6"
+    },
+    "754": {
+      "id": 754,
+      "name": "Basic Electrical Theory (Ohm's Law & Circuit Fundamentals)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "8e247da346493cad5b1ecc1d82b351f27358b2ad2049da2977bc1d3a9c7aa81a"
+    },
+    "755": {
+      "id": 755,
+      "name": "Batteries and DC Circuits Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "d7f26c337a54123558f70972440772f8197a8566591cc073a1b3340d1e1447a6"
+    },
+    "756": {
+      "id": 756,
+      "name": "Electrical Troubleshooting Techniques",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "43bb5e39b4133a35f859bc0ea65d1c70eb50bacde83ec1079ee8a24bb1d0feb8"
+    },
+    "757": {
+      "id": 757,
+      "name": "Grounding and Bonding Fundamentals",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "5219f0ae63743eca3c375fd81b1740a8f30d6e6fd8e53856d70121e71e2c82e5"
+    },
+    "758": {
+      "id": 758,
+      "name": "Motor Controls Fundamentals",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "1a4439f3b20d057fbc07f96db9615adf64d6413c061c79db20c964a5a3d17d76"
+    },
+    "759": {
+      "id": 759,
+      "name": "Motor Fundamentals (AC/DC Motors)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "bfe886314ffad6f80a7458c5f03c7d938d13f84d3867a7465826ffd4f9a1990a"
+    },
+    "760": {
+      "id": 760,
+      "name": "National Electrical Code (NEC) Fundamentals",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "a6ad1aa0c2387868fa75cdaeb7b80b9d00acfbe3008211fb09629c8137bc596e"
+    },
+    "761": {
+      "id": 761,
+      "name": "NEC Code Update Training (Current Code Cycle)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "d28a8533ee26046ff1e8813215bf28f4a215e9d5d4df8a046b4855cf3faffb89"
+    },
+    "762": {
+      "id": 762,
+      "name": "PLC Programming - Intermediate/Advanced",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "1917c0c462178dca71bb1a733fa6438773aa7f7a8145a614635ae5aec6a44cbd"
     }
   },
-  "reviewed": 760
+  "reviewed": 770
 }
