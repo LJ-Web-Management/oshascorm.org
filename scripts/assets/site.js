@@ -293,6 +293,14 @@ document.addEventListener('DOMContentLoaded', function () {
     Cart.onChange(render);
     render();
   }
+
+  // ---------------------------------------------------------------- home LMS marquee: pause / resume
+  var marquee = $('[data-lms-marquee]'), pauseBtn = $('[data-lms-pause]');
+  if (marquee && pauseBtn) pauseBtn.addEventListener('click', function () {
+    var paused = marquee.classList.toggle('is-paused');
+    pauseBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+    $('span', pauseBtn).textContent = paused ? 'Resume scrolling' : 'Pause scrolling';
+  });
 });
 
 // A link to a question inside a closed <details> (FAQ pages): open it and scroll to it.

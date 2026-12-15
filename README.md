@@ -81,6 +81,17 @@ packages (`scripts/assets/checkout.js`):
    buyer can send the order as a request instead (the email notes the LMS order id and the amount
    the API asked for).
 
+**Purchase orders.** In card mode the Payment step offers *Credit or debit card* or *Purchase
+order*. A PO order is hazwoper-osha.com's own "Pay by Purchase Order" flow: the same
+`add_new_user`, then `add_order` with `payment_method: "cod"` and `po_number` (at least 5
+letters, digits or spaces, the rule hazwoper-osha.com's checkout applies), no Stripe step and no
+amount guard (nothing is charged). `order_notes` starts with `PURCHASE ORDER <number> (invoice,
+NET 30)`. The LMS records a pending order for the team to verify and invoice; the PO terms shown
+at checkout are hazwoper-osha.com's (verified companies, NET 30, possible convenience fee). If the
+API refuses the order, the buyer can send it as a request email with the PO number in it.
+`node scripts/test_lms_order.js ... --po <number>` prints (or, with `--send`, places) the same
+request. A live PO order has not been placed yet.
+
 Each course's buy box has a Subscription / One-time purchase switch. Both go through the same
 cart and card checkout at the same LMS price (`add_order` charges the LMS price whatever the plan).
 The cart stores the plan per course; `add_order` gets `purchase_type` (`subscription` or

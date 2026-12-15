@@ -5,6 +5,7 @@
 //
 //   node scripts/test_lms_order.js --item norm-worker-safety-training --seats 25 --email you+test@example.com
 //   node scripts/test_lms_order.js --item norm-worker-safety-training --seats 25 --email you+test@example.com --send
+//   node scripts/test_lms_order.js --item norm-worker-safety-training --seats 25 --email you+test@example.com --po 4500012345
 //
 // Without --send it only prints the requests (nothing leaves this machine).
 // With --send it calls the LIVE API: it creates a real LMS user and a real pending order.
@@ -15,6 +16,8 @@
 // Options: --item <product handle> (repeatable as --items a,b)  --seats <tier, default lowest>
 //          --email <address>  --first <name> --last <name>  --scorm "SCORM 1.2"|"SCORM 2004 (4th Edition)"
 //          --api <base url> (default from assets/config.js)  --send
+//          --po <PO number>  build the purchase-order request checkout sends instead (payment_method 'cod' +
+//                            po_number, no Stripe), as hazwoper-osha.com's own "Pay by Purchase Order" does
 
 const fs = require('fs');
 const path = require('path');
@@ -57,19 +60,21 @@ const first = args.first || 'OSHASCORM';
 const last = args.last || 'API Test';
 const scorm = typeof args.scorm === 'string' ? args.scorm : 'SCORM 1.2';
 const expected = Math.round(lines.reduce((s, l) => s + l.total, 0) * 100) / 100;
+const po = typeof args.po === 'string' ? args.po.trim() : '';
+if (args.po !== undefined && !/^[a-zA-Z0-9\s]{5,}$/.test(po)) { console.error('--po needs at least 5 letters, digits or spaces (the rule checkout uses).'); process.exit(1); }
 
 const userPayload = { first_name: first, last_name: last, email: args.email, user_name: first + ' ' + last, user_role_id: 2, phone: '' };
 const orderPayload = (customerId) => ({
   customer_id: customerId,
-  payment_method: 'stripe',
-  payment_method_id: '',
+  payment_method: po ? 'cod' : 'stripe',
+  ...(po ? { po_number: po } : { payment_method_id: '' }),
   order_type: cfg.orderType,
   order_status: 'pending',
   order_from: cfg.orderFrom,
   delivery_format: 'scorm',
   scorm_version: scorm,
   lms_platform: 'API test',
-  order_notes: 'API test - please ignore',
+  order_notes: (po ? 'PURCHASE ORDER ' + po + ' (invoice, NET 30)\n' : '') + 'API test - please ignore',
   currency: 'usd',
   expected_total: expected,
   billing_first_name: first, billing_last_name: last, billing_name: first + ' ' + last,

@@ -1051,11 +1051,48 @@ HOME_FACTS = [
     ('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>', "SCORM ZIP delivered within 24 hours"),
     ('<path d="M4 19.5V5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-1.5z"/><path d="M8 7h6M8 11h6"/>', "White-label branding available"),
 ]
-HOME_LMS = [("Moodle", "how-to-upload-scorm-to-moodle"), ("TalentLMS", "how-to-upload-scorm-to-talentlms"),
-            ("Blackboard", "how-to-upload-scorm-to-blackboard"), ("Canvas", "how-to-upload-scorm-to-canvas"),
-            ("Docebo", "how-to-upload-scorm-to-docebo"), ("Absorb", "how-to-upload-scorm-to-absorb"),
-            ("Brightspace", "how-to-upload-scorm-to-brightspace"), ("LearnUpon", "how-to-upload-scorm-to-learnupon")]
+# Home page "Designed to work with your LMS" marquee: platforms that import SCORM 1.2 and/or 2004
+# packages. Dealt round-robin into three scrolling rows, so the best-known names go first.
+HOME_LMS = [
+    "Moodle", "Canvas LMS", "Blackboard Learn", "D2L Brightspace", "TalentLMS", "Docebo", "Absorb LMS", "LearnUpon",
+    "Cornerstone OnDemand", "SAP SuccessFactors Learning", "Workday Learning", "iSpring Learn", "SAP Litmos", "360Learning",
+    "Totara Learn", "Schoology", "Adobe Learning Manager", "Oracle Learning", "Saba Cloud", "Skillsoft Percipio",
+    "SumTotal Learn", "Moodle Workplace", "Open edX", "Sakai", "Bridge LMS", "Paradiso LMS", "Skilljar", "Thought Industries",
+    "Schoox", "WorkRamp", "Continu", "CYPHER Learning", "LearnWorlds", "eFront", "SkyPrep", "Tovuti LMS", "Kallidus Learn",
+    "Learning Pool", "Fuse Universal", "eloomi", "Valamis", "CrossKnowledge", "LMS365", "ELMO Learning",
+    "PeopleFluent Learning", "Meridian LMS", "ExpertusONE", "Gyrus Aim", "Inquisiq", "Asentia", "Accord LMS", "ProProfs LMS",
+    "Coggno", "DigitalChalk", "Knowledge Anywhere", "Digitec Knowledge Direct", "BizLibrary", "Vector LMS", "NEOGOV Learn",
+    "TOPYX", "Torch LMS", "UpsideLMS", "Eurekos", "ePath Learning", "Mentingo", "Learnster", "Learn Amp", "Thrive LXP",
+    "HowNow", "Growth Engineering", "Netex learningCloud", "Edvance360", "Zoho Learn", "Brainier", "Wisetail",
+    "Administrate", "Lambda Suite", "Learnbook", "Mindtickle", "Rippling Learning", "Trakstar Learn", "Rise Up",
+    "JoomlaLMS", "Opigno", "OpenOlat", "ILIAS", "itslearning", "Chamilo", "Claroline", "Dokeos", "Forma LMS", "ATutor",
+    "MoodleCloud", "Blackboard Open LMS", "CourseMill", "TrainCaster", "Travitor", "FrontCore", "eLeaP", "Accessplanit",
+    "SCORM Cloud", "Oracle Taleo Learn", "HealthStream", "Skillcast", "Seertech", "SmarterU", "ShareKnowledge",
+    "UKG Pro Learning", "Dayforce Learning", "Paylocity Learning", "Infor Learning Management", "PeopleSoft ELM",
+    "Exceed LMS", "Latitude Learning", "Instancy", "imc Learning Suite", "Avendoo", "Auzmor Learn", "Path LMS",
+    "Gainsight Customer Education", "Intellum", "WizIQ",
+]
+# Upload guides in the resource library, linked under the marquee.
+HOME_LMS_GUIDES = [("Moodle", "how-to-upload-scorm-to-moodle"), ("Canvas", "how-to-upload-scorm-to-canvas"),
+                   ("Blackboard", "how-to-upload-scorm-to-blackboard"), ("Brightspace", "how-to-upload-scorm-to-brightspace"),
+                   ("Docebo", "how-to-upload-scorm-to-docebo"), ("Absorb", "how-to-upload-scorm-to-absorb"),
+                   ("TalentLMS", "how-to-upload-scorm-to-talentlms"), ("LearnUpon", "how-to-upload-scorm-to-learnupon")]
 HOME_COLUMN_LINKS = [("/pages/contact", "White-label options"), ("/collections/all", "Explore trainings"), ("#lms", "See compatible LMSs")]
+
+
+def lms_marquee():
+    """Three rows of LMS name chips that scroll sideways forever (site.css .lms-row). Each row holds its
+    names twice, the copy hidden from screen readers, so sliding by half its width loops without a seam.
+    The duration comes from an estimate of the row's width, so every row moves at a steady reading speed."""
+    rows = []
+    for i, speed in enumerate((40, 34, 46)):  # px per second; the middle row runs the other way
+        names = HOME_LMS[i::3]
+        width = sum(len(n) * 8.8 + 74 for n in names)
+        chips = "".join('<li>%s</li>' % esc(n) for n in names)
+        copy = "".join('<li aria-hidden="true">%s</li>' % esc(n) for n in names)
+        rows.append('<div class="lms-row%s" style="--lms-dur:%ds"><ul class="lms-track">%s%s</ul></div>' % (
+            " lms-row--rev" if i == 1 else "", round(width / speed), chips, copy))
+    return "".join(rows)
 
 
 def build_home():
@@ -1075,8 +1112,8 @@ def build_home():
         esc(q), H("https://oshascorm.org/cdn/shop/files/" + f), esc(n), esc(n), esc(r)) for n, r, f, q in HOME_REVIEWS)
     logos = "".join('<li><img src="%s" alt="%s" width="100" height="100" loading="lazy"></li>' % (
         H("https://oshascorm.org/cdn/shop/files/" + f), esc(a)) for f, a in HOME_LOGOS)
-    lms = "".join(('<li><a href="/blogs/resources/%s">%s</a></li>' % (h, esc(n))) if h in article_handles else '<li><span>%s</span></li>' % esc(n)
-                  for n, h in HOME_LMS)
+    lms = lms_marquee()
+    lms_guides = " &middot; ".join('<a href="/blogs/resources/%s">%s</a>' % (h, esc(n)) for n, h in HOME_LMS_GUIDES if h in article_handles)
     body = """<section class="hero">
   <div class="hero-bg"><img src="%(hero_bg)s" alt="Construction site with a tower crane and an American flag" width="1400" height="625" fetchpriority="high"></div>
   <div class="page-width hero-inner">
@@ -1127,12 +1164,25 @@ def build_home():
   <div class="section-head"><p class="eyebrow">Why OSHASCORM.ORG</p><h2>Built for safety. Designed for scalability.</h2></div>
   <ul class="mc-grid">%(features)s</ul>
 </div></section>
-<section class="section section--grey lms-section" id="lms"><div class="page-width">
-  <span class="pill">LMS compatibility</span>
-  <h2 class="section-title">Works in the LMS you already use</h2>
-  <ul class="lms-chips"><li><span class="std">SCORM 1.2</span></li><li><span class="std">SCORM 2004</span></li>%(lms)s</ul>
-  <p class="lms-note">Step-by-step upload guides for each platform are in our <a href="/blogs/resources">Resources</a> library.</p>
-</div></section>
+<section class="section section--grey lms-section" id="lms" aria-labelledby="lms-title">
+  <div class="page-width">
+    <span class="pill"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/><path d="M3 17.5l9 5 9-5" opacity=".55"/></svg>LMS compatibility</span>
+    <h2 class="section-title" id="lms-title">Designed to work with your LMS</h2>
+    <p class="lms-lead">If your LMS supports SCORM 1.2 or SCORM 2004, our training packages are built to work with it. A few examples of SCORM-compatible platforms:</p>
+  </div>
+  <div class="lms-marquee" role="region" aria-label="Examples of SCORM-compatible LMS platforms" data-lms-marquee>%(lms)s</div>
+  <div class="page-width">
+    <button type="button" class="lms-pause" data-lms-pause aria-pressed="false"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><rect class="lms-pause-bars" x="6" y="5" width="4" height="14" rx="1"/><rect class="lms-pause-bars" x="14" y="5" width="4" height="14" rx="1"/><path class="lms-play-tri" d="M7 5l12 7-12 7z"/></svg><span>Pause scrolling</span></button>
+    <ul class="lms-checks">
+      <li>%(tick)s<span>SCORM 1.2 and SCORM 2004 packages</span></li>
+      <li>%(tick)s<span>Free installation help</span></li>
+      <li>%(tick)s<span><a href="%(sample)s" target="_blank" rel="noopener">Sample package</a> to test before you buy</span></li>
+    </ul>
+    <a class="button lms-cta" href="/collections/all">Explore SCORM packages</a>
+    <p class="lms-note">Step-by-step upload guides: %(lms_guides)s, and <a href="/blogs/resources">more in Resources</a>.</p>
+    <p class="lms-legal">Platform names are trademarks of their respective owners and are shown only to indicate SCORM compatibility. Their use does not imply endorsement.</p>
+  </div>
+</section>
 <section class="section"><div class="page-width">
   <div class="section-head"><p class="eyebrow">Customer reviews</p><h2>What safety leaders say</h2><p>These reviews were written about Industrial Certified Training, LLC, the parent company of %(brand)s.</p></div>
   %(reviews)s
@@ -1152,7 +1202,8 @@ def build_home():
   </div>
 </section>""" % {
         "hero_bg": H(HOME_HERO_BG), "poster": H(HERO), "video": INTRO_VIDEO, "play": icon("play", 30), "facts": facts,
-        "columns": columns, "steps": steps, "features": features, "series": series, "lms": lms,
+        "columns": columns, "steps": steps, "features": features, "series": series, "lms": lms, "lms_guides": lms_guides,
+        "sample": SAMPLE_SCORM_URL, "tick": '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L19 7"/></svg>',
         "best": carousel(best, "", "Best selling safety courses"), "reviews": carousel(reviews, "three", "Customer reviews"),
         "band_bg": H(HOME_BAND_BG), "logos": logos, "brand": BRAND, "guides": guide_cards(), "faq": faq_items(CAT.get("home_faq", [])),
     }
@@ -1542,7 +1593,7 @@ def build_cart_checkout_search():
         <label class="co-option"><input type="radio" name="scormVersion" value="Not sure"><span><strong>Not sure</strong><small>We&rsquo;ll help you choose</small></span></label>
       </fieldset>
       <label><span>Your LMS <span class="optional">(optional)</span></span><input id="lmsPlatform" placeholder="e.g. Moodle, TalentLMS, Cornerstone, Docebo"></label>
-      <label><span>Notes for our team <span class="optional">(optional)</span></span><textarea id="orderNotes" rows="3" placeholder="Purchase order number, white-label request, delivery contact, etc."></textarea></label>
+      <label><span>Notes for our team <span class="optional">(optional)</span></span><textarea id="orderNotes" rows="3" placeholder="White-label request, delivery contact, etc."></textarea></label>
     </section>
     <section class="co-section co-card" id="billingSection" hidden><h2><span class="co-step" aria-hidden="true">3</span>Billing address</h2>
       <label>Address<input id="address1" autocomplete="address-line1"></label>
@@ -1551,9 +1602,26 @@ def build_cart_checkout_search():
       <label>Country<select id="country" autocomplete="country"><option value="US">United States</option><option value="CA">Canada</option><option value="MX">Mexico</option><option value="GB">United Kingdom</option><option value="AU">Australia</option><option value="OTHER">Other</option></select></label>
     </section>
     <section class="co-section co-card" id="paymentSection" hidden><h2><span class="co-step" aria-hidden="true">4</span>Payment</h2>
-      <ul class="co-cards" aria-label="Accepted cards">%(cards)s</ul>
-      <div id="card-element" class="card-element"></div>
-      <p class="co-secure small">%(lock)s<span>Card details go straight to Stripe over an encrypted connection and never touch this site.</span></p>
+      <fieldset class="co-options co-options--two"><legend>Payment method</legend>
+        <label class="co-option"><input type="radio" name="payMethod" value="card" checked><span><strong>Credit or debit card</strong><small>Pay now, securely with Stripe</small></span></label>
+        <label class="co-option"><input type="radio" name="payMethod" value="po"><span><strong>Purchase order</strong><small>Invoice on NET 30 terms</small></span></label>
+      </fieldset>
+      <div class="co-pay-panel" id="cardPanel">
+        <ul class="co-cards" aria-label="Accepted cards">%(cards)s</ul>
+        <div id="card-element" class="card-element"></div>
+        <p class="co-secure small">%(lock)s<span>Card details go straight to Stripe over an encrypted connection and never touch this site.</span></p>
+      </div>
+      <div class="co-pay-panel" id="poPanel" hidden>
+        <label>PO number<input id="poNumber" autocomplete="off" pattern="[A-Za-z0-9 ]{5,}" title="At least 5 letters or numbers (spaces allowed, no dashes or symbols)" placeholder="e.g. 4500012345"></label>
+        <div class="co-po-terms">
+          <p><strong>Purchase order terms</strong></p>
+          <ul>
+            <li>Available to verified companies only. <a href="/pages/contact">Contact us</a> if you&rsquo;re unsure about eligibility.</li>
+            <li>Invoices are due within 30 days (NET 30) and may include a convenience fee, which is added to the invoice if applicable.</li>
+            <li>A valid PO number (at least 5 letters or numbers) is required. If you don&rsquo;t have one yet, <a href="/pages/contact">contact us</a>.</li>
+          </ul>
+        </div>
+      </div>
     </section>
     <div class="alert" id="checkoutError" role="alert" hidden></div>
     <button type="submit" class="button btn-block btn-lg co-submit" id="submitBtn">%(lock)s<span class="btn-text">Send order request</span><span class="btn-spinner" hidden>Working&hellip;</span></button>
