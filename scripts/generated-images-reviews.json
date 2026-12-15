@@ -4720,7 +4720,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "8beeded6c6b7892482362d8b2d50d1cf7c883be268404d2ec48842ce5cace6bc"
+    },
+    "577": {
+      "id": 577,
+      "name": "OSHA Bloodborne Pathogens Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "e826f4034e80258dd79d90a85d24960e369f02f98f9feeff585e005089774e43"
+    },
+    "578": {
+      "id": 578,
+      "name": "Autoclave and Sterilizer Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "88db87787a825db7f04fa0e1a40c9a41944bb64ef7ee6b2fe542943c4375536c"
+    },
+    "579": {
+      "id": 579,
+      "name": "Ethylene Oxide Sterilization Safety Training for Healthcare",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "e749a9d38b21cc2cf7244f28a5d9e96f05614c75a48e1442809c0fd7255abb39"
+    },
+    "580": {
+      "id": 580,
+      "name": "Hazardous Drug Handling Training (USP <800>)",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "a3ce17214d77bbaae84e42917cf8d282c3c91fba3a983d7573d19328cd1ba6fb"
+    },
+    "581": {
+      "id": 581,
+      "name": "Medical & Biohazardous Waste Management Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "e7ced7dbaa535a3335338e5729b4526c88ae3c22d750feb338bda3efc9d5b5a2"
+    },
+    "582": {
+      "id": 582,
+      "name": "Needlestick Safety and Sharps Injury Prevention Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "fa9ab8c29e9ff3e574689f13431c51ea9e72093bfe1db5ef95f72b86b7ac161f"
+    },
+    "583": {
+      "id": 583,
+      "name": "Safe Patient Handling and Mobility Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "cdba62e4b363ad65d5935fd01e671d2a1ae2fe14d0adc93cb26d2f52bdf489e4"
+    },
+    "584": {
+      "id": 584,
+      "name": "Tuberculosis (TB) Exposure Control Plan Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "bc590688da33e95d6ad869bc9931ab8625e7ed1a5dbe21d343240293b0bdf23e"
+    },
+    "585": {
+      "id": 585,
+      "name": "Waste Anesthetic Gas Exposure Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "8045cbdeeb06761608e01c17d2bdea3de2074426b4faf0595403d9b93cb19506"
+    },
+    "586": {
+      "id": 586,
+      "name": "Biological Safety Cabinet and Fume Hood Use Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "eac8caa98cc06fc1718ba8f1ae67fff0479be29d6d8ad70c5291443ed2167579"
     }
   },
-  "reviewed": 590
+  "reviewed": 600
 }
