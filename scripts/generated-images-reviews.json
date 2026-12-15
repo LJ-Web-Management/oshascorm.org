@@ -6000,7 +6000,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "ac2abd06ff8f22f4bcf6aec38bc76fa3b33f3f1e09267339755109b86b1ccecc"
+    },
+    "743": {
+      "id": 743,
+      "name": "Low-Pressure Boiler Operations",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "ad05d6b8e9537fcb5190c84b4ac6dba238d4a1fb621d3674eed14e850eb17b75"
+    },
+    "744": {
+      "id": 744,
+      "name": "Steam Systems Fundamentals",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "7f959ab223a26830596949c592e85ad84096086a27dbb14fc3982a2e89fd41f5"
+    },
+    "745": {
+      "id": 745,
+      "name": "Steam Trap Selection and Maintenance",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "dc13b6a1fdb4830afccf4d3a6b53419f336599c3d47756ababb30c78fbf83414"
+    },
+    "746": {
+      "id": 746,
+      "name": "Absorption Chiller Operations",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "51d336d1c39945648eae44bdf035166af28c51922ea64d0e829b111568fa1e7f"
+    },
+    "747": {
+      "id": 747,
+      "name": "Central Plant Operations Fundamentals",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "02033bf2ca8471c06b57dd1c836e7be4374d432ab14aeaad4acff88fb2e1790e"
+    },
+    "748": {
+      "id": 748,
+      "name": "Centrifugal Chiller Operations",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "1c2509c883e64f9042957f149cadc9d8b890054755f5ceeadf4ff07df3012b02"
+    },
+    "749": {
+      "id": 749,
+      "name": "Chilled Water System Design Fundamentals",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "8ef5a6e3ee271b80ba785b205def17f19ef35dc650dce3407edeac1f7aefa4e3"
+    },
+    "750": {
+      "id": 750,
+      "name": "Chiller Fundamentals",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "348b8c764d741d9ddf3dd309c951f7ee038bac1830a416d72345b658efb9223e"
+    },
+    "751": {
+      "id": 751,
+      "name": "Cooling Tower Operations and Maintenance",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "426f2fb2212817f2f0edb343293881c1e795b31016219ef7e812e90056f385dc"
+    },
+    "752": {
+      "id": 752,
+      "name": "AC Control Equipment (Starters, Pushbuttons, Limit Switches)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "35d666d4ce9ee34b4efbd7fa9439130d170da2ddfad6ff5ff6b878ce49228255"
     }
   },
-  "reviewed": 750
+  "reviewed": 760
 }
