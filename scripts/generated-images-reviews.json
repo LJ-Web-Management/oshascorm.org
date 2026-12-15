@@ -5920,7 +5920,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "74dfad6a3343985210d9a5b000f2da91e77dc7d77ae8d23c08d73216bc337bdd"
+    },
+    "733": {
+      "id": 733,
+      "name": "Geometric Dimensioning and Tolerancing (GD&T) Fundamentals",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "e950572f81b9315095e5b32280cfb7d6abc5963f600dc06fd3275152e563c483"
+    },
+    "734": {
+      "id": 734,
+      "name": "Mechanical Print Reading",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "fccf0eb28ad946f69ab9cab55a85e6617aecad039fb62c2703de5185e78ac399"
+    },
+    "735": {
+      "id": 735,
+      "name": "Piping and Instrumentation Diagram (P&ID) Reading",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "a6d6fe9709c4f45f34555885ec959fce13dfa0e5ab9086aac682b5b0b5971bee"
+    },
+    "736": {
+      "id": 736,
+      "name": "Reading Blueprints (Industrial Plant Drawings)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "2bba8e68b1323134bafae51a22fdfd395b19939da670bd772ea99caa8ece88ba"
+    },
+    "737": {
+      "id": 737,
+      "name": "Reading Schematics and Symbols",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "a52f077b9fff749851d7b37645ebca109c19dfb354bb89d5435e8799d45a183b"
+    },
+    "738": {
+      "id": 738,
+      "name": "Boiler Controls and Safety Devices",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "6a583e07bb8f52814ac96f4fedade2627ce8b39ee4e24a0b3500014f62265264"
+    },
+    "739": {
+      "id": 739,
+      "name": "Boiler Fundamentals",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "1ca08b4335f7750274383c5ca7d7eb167b0a4cdca00280721b8e1b498ea49475"
+    },
+    "740": {
+      "id": 740,
+      "name": "Boiler Water Treatment Fundamentals",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "32c655915f898edd5eb1981c6c4a2a858a47d9f83cc3ec4c2d4af154476774c8"
+    },
+    "741": {
+      "id": 741,
+      "name": "Combustion Fundamentals",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "2a2c1cdac1955a3986194412567ea4f3f9f642f7a40dfc0695733df4a1864f96"
+    },
+    "742": {
+      "id": 742,
+      "name": "High-Pressure Boiler Operations",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "ac2abd06ff8f22f4bcf6aec38bc76fa3b33f3f1e09267339755109b86b1ccecc"
     }
   },
-  "reviewed": 740
+  "reviewed": 750
 }
