@@ -5280,7 +5280,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "23d72d2a0d6c0ac6c1b8bf017913ddce7df22d5c199abb7e78a60083db11a51d"
+    },
+    "650": {
+      "id": 650,
+      "name": "Helicopter Underwater Egress Training (HUET) Awareness",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "c9f2737f221a03a9c428762f14577c387c8534c7943c3028202810188679f2c2"
+    },
+    "651": {
+      "id": 651,
+      "name": "Hydraulic Fracturing (Frac) Site Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "040d73fb2ce4d67df95b572e4feb20ff21fc92da01c5abb75fedb4cc9ca7a314"
+    },
+    "652": {
+      "id": 652,
+      "name": "Marine Vessel Bunkering and Fuel Transfer Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "d660d64dcbfef8164a08b1782bd91c7b2835d9b9e9a501b3dd8c9f8337b856fa"
+    },
+    "653": {
+      "id": 653,
+      "name": "Oil & Gas Confined Space Entry Training (Tanks & Vessels)",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "a7902bc9b663212bbd960bba85bf1767932103fd0c557337ed0b99a388a6fd97"
+    },
+    "655": {
+      "id": 655,
+      "name": "Oilfield Journey Management and Driving Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "a905c4f183a88487f50a52c9f537aefea19645d93bf95008abf6c10b5e5699b4"
+    },
+    "657": {
+      "id": 657,
+      "name": "DOT Cylinder Filling Training (Small Cylinder Propane Filling)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "44b48162335efc0b801ff5821a3fbc491020502331dc7bdf6a75b44e2bef2f66"
+    },
+    "658": {
+      "id": 658,
+      "name": "DOT Propane Cylinder Requalification and Visual Inspection Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "d863d693d60000f142da364171041b09bc4b13c5b2561804af40fb2f2ad9c064"
+    },
+    "659": {
+      "id": 659,
+      "name": "Propane Bobtail and Delivery Driver Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "00bc2078a4a93aa4d972c96d4aba179ef7813cf8d6b24e5c7fbc115cb4bf0319"
+    },
+    "660": {
+      "id": 660,
+      "name": "Propane Bulk Plant Operations Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "5b6a112de77770ea46903446513c263fd9010c532198bfe621a662d0796c3d5d"
+    },
+    "661": {
+      "id": 661,
+      "name": "Propane Emergency Response and Leak Mitigation Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "405ac11e83cf28881d3f8220e704a06dc0b910626ba3cd6ac2d2c7e693ab95ed"
     }
   },
-  "reviewed": 660
+  "reviewed": 670
 }
