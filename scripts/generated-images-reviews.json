@@ -4960,7 +4960,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "864026d748f781183a430e91e17a666d0997534e4fc9eb8188fe7fa9f268c6ac"
+    },
+    "607": {
+      "id": 607,
+      "name": "MSHA Part 46 8-Hour Refresher Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "da13d5d25284f7ab953f23fed3a33a16eaac4a1e9ddfe5c7043496adf6375c15"
+    },
+    "608": {
+      "id": 608,
+      "name": "MSHA Part 46 New Miner General Safety and Health Training (Part 2)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "d738612754207ea7233161eb7fe6509340a9771d276451e42c5e497fb9f5ca8a"
+    },
+    "609": {
+      "id": 609,
+      "name": "MSHA Part 46 New Miner Site Entry Training (Part 1)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "92462536af26b55490f18763517649b583852bac2e32e315b67cf0c0c740abd6"
+    },
+    "610": {
+      "id": 610,
+      "name": "MSHA Part 48 New Miner Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "1501d558d4e85421c850f543b34f9ed34f1e8d4b409d53e780e47b18bce04546"
+    },
+    "612": {
+      "id": 612,
+      "name": "MSHA Part 48 Subpart B - Surface Miner Training (Coal & Surface M/NM)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "9ea1718e224da9b9ba7cdd62af6eab74d0ace5d0fcbfde30fa618a4563253890"
+    },
+    "613": {
+      "id": 613,
+      "name": "MSHA Respirable Crystalline Silica Compliance Training (2024 Silica Rule)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "6a3efd58823a44cc0223fa0152018c05fd3d0491af016fa88b85e36281694b65"
+    },
+    "614": {
+      "id": 614,
+      "name": "MSHA Task Training for Newly Assigned Tasks",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "6d6df0af457cd695e15b9e9523d95771eb880052f92aeae20ad4e6fb8c239bc6"
+    },
+    "615": {
+      "id": 615,
+      "name": "Safety Program for Surface Mobile Equipment Training (2024 MSHA Rule)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "10cb707314ea8ee29d4bd10688f62976784ca8213b9cd7b2b37e604625ebe4f1"
+    },
+    "616": {
+      "id": 616,
+      "name": "Surface Coal Mine Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "0a80e938cba1ef9c83f9b2c028aeef8c1b11181cd6881c0e235f8993ecf94d23"
+    },
+    "617": {
+      "id": 617,
+      "name": "Surface Metal/Nonmetal Mine Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "8379c7a2b2392e933de2555ff0739d126653d25254f6f98db22dd3175ab7f876"
     }
   },
-  "reviewed": 620
+  "reviewed": 630
 }
