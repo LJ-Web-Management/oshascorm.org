@@ -5760,7 +5760,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "b1f95440006d7e3955131ca1ce9b7dc7ab6a92db0af441381dc6bb736c9267cf"
+    },
+    "713": {
+      "id": 713,
+      "name": "Safety Leadership for Supervisors Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "3ec2c7e917f420bdcce76a54c3c1e6bf32d4a329ca907a1f55ae4739a47b9759"
+    },
+    "714": {
+      "id": 714,
+      "name": "Safety Observation and Coaching Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "0ea4380c172a9bca7bcd08657d4e124f30b8c5fed6c133f9d09fa445e3ecb692"
+    },
+    "715": {
+      "id": 715,
+      "name": "Serious Injury and Fatality Prevention Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "af0dc718814ec5c861aeb78a3f57f3090ccaea33354fb4eb0c5f36744733390a"
+    },
+    "716": {
+      "id": 716,
+      "name": "Stop Work Authority Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "98884df40aa55c8c16620cf278d24f27361ab0c0db4303c0d5f1d91812f153df"
+    },
+    "717": {
+      "id": 717,
+      "name": "Fall Prevention Training for Senior Care Facilities",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "7f9b0a37b9e52e5250b4c1b28a6108f60b7253aeed1d235c7efbe82ba05df2b0"
+    },
+    "718": {
+      "id": 718,
+      "name": "Nutrition and Food Service Training for Long-Term Care Facilities",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "8a38b7658816c5054c309f6c3151483540caca2bbb8d92d6e7c160b33c44244d"
+    },
+    "719": {
+      "id": 719,
+      "name": "Safe Resident Handling and Mobility Training (Long-Term Care)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "9fcf0ea742e806d309b564b5bf22ecfb5a47e1d778cce3ff06f0949f824e59ee"
+    },
+    "720": {
+      "id": 720,
+      "name": "AI Skills for Tomorrow's Workforce",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "cf3768d1af9e9f683f42dc9af6fa49da79b5cddd8f80004d5145e083d5e68d16"
+    },
+    "721": {
+      "id": 721,
+      "name": "Aircraft Fueling Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "33405b7fb3be39e4fc361ec8f46ba75561033129655b50a4dfabe2c3923c07c6"
+    },
+    "722": {
+      "id": 722,
+      "name": "Airport Ground Support Equipment (GSE) Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "085b29edf59b5231eb7f14f7b56aed30580b6617da227c83bfa2892cee7f2b97"
     }
   },
-  "reviewed": 720
+  "reviewed": 730
 }
