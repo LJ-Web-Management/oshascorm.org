@@ -5360,7 +5360,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "405ac11e83cf28881d3f8220e704a06dc0b910626ba3cd6ac2d2c7e693ab95ed"
+    },
+    "662": {
+      "id": 662,
+      "name": "Propane System Leak Detection and Odorization Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "378a8151b07aaa0100f6e52b7c284e3203e5ae916d3b5b886f9e0863120835c1"
+    },
+    "663": {
+      "id": 663,
+      "name": "Industrial Radiography (NDT) Radiation Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "eeff01b647186387c7eb797f0b725259534d5edebb0560df0d92b58284999286"
+    },
+    "664": {
+      "id": 664,
+      "name": "Medical & Dental Radiography Safety Training (Ionizing Radiation for Healthcare)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "16185d1f0dbe15a0aa1c5788919d335041ac13c2fdb3cbce8d432d8263c18e27"
+    },
+    "665": {
+      "id": 665,
+      "name": "Non-Ionizing Radiation & Laser Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "2b8c64e1971fc03ae12522c358a13c13b1cc151ac67290c81ec25cd61d4dfde2"
+    },
+    "666": {
+      "id": 666,
+      "name": "NORM (Naturally Occurring Radioactive Material) Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "deb604ce1ca016293e1577b6ca78af1ee004a54db17f1fb1a982793d3f63ef06"
+    },
+    "667": {
+      "id": 667,
+      "name": "NORM Survey and Radiation Monitoring Technician Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "a04412585aa466124ca7dff34bbf4186a2651a8e5dbc9eac9c33fd6aaf5287a6"
+    },
+    "668": {
+      "id": 668,
+      "name": "NORM Worker Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "6d4165908c6ad5e1e68f6cd79c89cbf140c568cd87686f013b5994b8472ffb95"
+    },
+    "669": {
+      "id": 669,
+      "name": "Oilfield Pipe Scale and Equipment Decontamination Safety Training (NORM-Contaminated Equipment)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "c83b7aadfff244b1622def39eda5b912645fce1fc624f5f1875c329647b7f103"
+    },
+    "670": {
+      "id": 670,
+      "name": "OSHA Ionizing Radiation Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "43b57df60f90cb0093a5974ba0ecd16bf0774b83ab5b28aae77fe73cb90e9e11"
+    },
+    "671": {
+      "id": 671,
+      "name": "Portable Nuclear Density Gauge Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "9d4052e70bbe7e5eab656fb0c0aa50c88fa17483b9742bbbe317bc5c0a208ab1"
     }
   },
-  "reviewed": 670
+  "reviewed": 680
 }
