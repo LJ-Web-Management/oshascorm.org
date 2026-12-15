@@ -5680,7 +5680,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "414dd7a1eee49bdfddec981f40f949ba707b72f9e15c1bc72f175976f7de76b8"
+    },
+    "703": {
+      "id": 703,
+      "name": "Robot Safety and Risk Assessment Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "944c2b808f7736491266334d78327b5410a74c5aa86f8a1c9d3ebd8c2a0ad92f"
+    },
+    "704": {
+      "id": 704,
+      "name": "Robotic Welding Cell Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "b429f9cb92a4867c51190092c9829867825596b83be5f0a5b6e8ba6aead79d22"
+    },
+    "705": {
+      "id": 705,
+      "name": "Warehouse Automation & Robotics Pedestrian Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "facbc1a68039464b55677f17dfac740228eb4ef3f96286c8e269723fe56bb933"
+    },
+    "706": {
+      "id": 706,
+      "name": "Contractor and Subcontractor Safety Management Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "a6e814a1336f8bf7f12a3939191c680bdcdec019b689ec06cc4ea58c271deb70"
+    },
+    "707": {
+      "id": 707,
+      "name": "Leading Indicators and Safety Performance Metrics Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "149fd4f4bbf3f54efd9488f0256d5ea8b24fc8d2c34f40923f795758a28a39a7"
+    },
+    "708": {
+      "id": 708,
+      "name": "Near-Miss Reporting and Investigation Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "12b5f27f35d73d5773efc29a140788c2a607ad90c23af1450685669ff5b6d33b"
+    },
+    "709": {
+      "id": 709,
+      "name": "OSHA Inspection Preparation and Response Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "7545c57135178382972bf3c52720daf5f77df26f756528d53df87e4c074e2ea2"
+    },
+    "710": {
+      "id": 710,
+      "name": "Return-to-Work Program Management Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "619b79efd01a7e77d96c4c29e3a76db8cfca95b13781f546eb38f6795630df02"
+    },
+    "711": {
+      "id": 711,
+      "name": "Root Cause Analysis for Workplace Incidents Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "22419166a966c9c8364ab65278b2a0550c26452172b90f10b28707e0e798940a"
+    },
+    "712": {
+      "id": 712,
+      "name": "Safety Committee Member Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "b1f95440006d7e3955131ca1ce9b7dc7ab6a92db0af441381dc6bb736c9267cf"
     }
   },
-  "reviewed": 710
+  "reviewed": 720
 }
