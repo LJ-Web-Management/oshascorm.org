@@ -5440,7 +5440,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "9d4052e70bbe7e5eab656fb0c0aa50c88fa17483b9742bbbe317bc5c0a208ab1"
+    },
+    "672": {
+      "id": 672,
+      "name": "Radioactive Materials Handling & Emergency Response Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "4d1b945d6925ff6b78d36ce80d7db711a68bad06265ffb2ad7f847a50268486f"
+    },
+    "673": {
+      "id": 673,
+      "name": "Radon Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "3368b13379879f634228fc4b664109586a1a11cdb3b733793ecdc77e6bd77184"
+    },
+    "674": {
+      "id": 674,
+      "name": "TENORM (Technologically Enhanced NORM) Handling and Waste Management Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "d70a0245923e4483893a01b414015a815984b8b1f63f5f2d069a48267d4f235f"
+    },
+    "675": {
+      "id": 675,
+      "name": "UV Radiation Exposure Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "81f73a22b0488c6c9605f7c830360f9f055b72420898f1e43022cae93267139a"
+    },
+    "676": {
+      "id": 676,
+      "name": "Battery Energy Storage System (BESS) Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "fc8d69d724a5c539801a43c867ed10655cc5efffc717379f3754ea54e7f1593f"
+    },
+    "677": {
+      "id": 677,
+      "name": "Electric Power Generation, Transmission, and Distribution Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "130c0109c927ad5661a42c27c0d68859984ef947005c160b3c28c039be54c30e"
+    },
+    "678": {
+      "id": 678,
+      "name": "Electrical Substation Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "18fb1f6a47f3742611393567f50b8958a6d5ead476b4a2685cfa4b512eb836d7"
+    },
+    "679": {
+      "id": 679,
+      "name": "Electrical Switching and Energization Procedures Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "c15eb3875cb7c2b344befde13ceaf896b9941d6d178886745d173d47151ce3df"
+    },
+    "680": {
+      "id": 680,
+      "name": "EV Charging Station Installation Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "95ef7b74782e19ee37cbbaf513b6ff83271c9bd02eec81d5ef2cde04e0d1c4f8"
+    },
+    "681": {
+      "id": 681,
+      "name": "Line-Clearance Tree Trimming Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "61ce2c8ac39d937d65bc7197d64fa734f73fabe1313d5c37a6cb6386d696fd99"
     }
   },
-  "reviewed": 680
+  "reviewed": 690
 }
