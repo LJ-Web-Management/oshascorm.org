@@ -17,6 +17,10 @@
 //     4. Before confirming, retrieve the PaymentIntent and require its amount to equal the total
 //        shown here. A different amount stops checkout without charging (the LMS still has the
 //        pending order) and offers to send the order as a request instead.
+//   The buyer can pick "Purchase order" instead of a card. That is hazwoper-osha.com's own PO flow
+//   (its checkout's "Pay by Purchase Order"): the same /add_new_user, then /add_order with
+//   payment_method 'cod' and po_number (5+ letters, digits or spaces, as that checkout requires),
+//   and no Stripe step. The LMS records a pending order and the team invoices it on NET 30 terms.
 //   Carts with a course that has no LMS id (the course library, five products) use 'request'.
 document.addEventListener('DOMContentLoaded', function () {
   var form = document.getElementById('checkoutForm');
@@ -45,6 +49,8 @@ document.addEventListener('DOMContentLoaded', function () {
 
   // ---------------------------------------------------------------- order summary
   var order = null;
+  var payMethod = function () { var r = form.querySelector('input[name=payMethod]:checked'); return r ? r.value : 'card'; };
+  var PO_RE = /^[a-zA-Z0-9\s]{5,}$/; // hazwoper-osha.com checkout's PO number rule
   var planLabel = function (r) { return r.plan === 'once' ? 'One-time purchase' : 'Subscription (12 months, updates included)'; };
   var summarize = function () {
     var rows = Cart.detailed();
@@ -80,17 +86,26 @@ document.addEventListener('DOMContentLoaded', function () {
   };
 
   // ---------------------------------------------------------------- mode
+  // mode 'api': card or purchase order through hazwoper-osha.com's API; 'request': emailed order.
   var setMode = function () {
     var wantCard = cfg.checkoutMode === 'card' && !!cfg.stripePublishableKey;
-    mode = wantCard && order.allMapped ? 'card' : 'request';
+    mode = wantCard && order.allMapped ? 'api' : 'request';
+    var po = mode === 'api' && payMethod() === 'po';
     var note = $('modeNote'), submitNote = $('submitNote'), label = submitBtn.querySelector('.btn-text');
-    $('billingSection').hidden = mode !== 'card';
-    $('paymentSection').hidden = mode !== 'card';
-    ['address1', 'city', 'state', 'zip'].forEach(function (id) { $(id).required = mode === 'card'; });
-    if (mode === 'card') {
-      note.textContent = 'Pay by card. Your SCORM package download link is emailed within 24 hours.';
+    $('billingSection').hidden = mode !== 'api';
+    $('paymentSection').hidden = mode !== 'api';
+    $('cardPanel').hidden = po;
+    $('poPanel').hidden = !po;
+    $('poNumber').required = po;
+    ['address1', 'city', 'state', 'zip'].forEach(function (id) { $(id).required = mode === 'api'; });
+    if (po) {
+      note.textContent = 'Pay by purchase order: we invoice your company on NET 30 terms.';
+      label.textContent = 'Place order with PO';
+      submitNote.textContent = 'Nothing is charged now. The invoice goes to the email address above.';
+    } else if (mode === 'api') {
+      note.textContent = 'Pay by card or purchase order. Card orders get the SCORM package download link by email within 24 hours.';
       label.textContent = 'Pay ' + money(order.total);
-      submitNote.textContent = 'For purchase-order billing, call ' + (cfg.phone || '') + ' or email ' + cfg.orderEmail + '.';
+      submitNote.textContent = 'Prefer to be invoiced? Choose Purchase order under Payment.';
       mountCard();
     } else {
       note.textContent = wantCard && order.rows.length
@@ -125,7 +140,9 @@ document.addEventListener('DOMContentLoaded', function () {
       first: val('firstName'), last: val('lastName'), email: val('email'), phone: val('phone'), company: val('company'),
       scormVersion: v ? v.value : 'SCORM 1.2', lms: val('lmsPlatform'), notes: val('orderNotes'),
       address1: val('address1'), address2: val('address2'), city: val('city'), state: val('state'), zip: val('zip'),
-      country: $('country') ? $('country').value : 'US'
+      country: $('country') ? $('country').value : 'US',
+      payMethod: mode === 'api' ? payMethod() : 'request',
+      po: mode === 'api' && payMethod() === 'po' ? val('poNumber') : ''
     };
   };
 
@@ -140,6 +157,7 @@ document.addEventListener('DOMContentLoaded', function () {
     lines.push('', 'Total: ' + money(order.total) + ' USD', '',
       'SCORM version: ' + b.scormVersion, 'LMS: ' + (b.lms || '-'), '',
       'Name: ' + b.first + ' ' + b.last, 'Company: ' + b.company, 'Email: ' + b.email, 'Phone: ' + b.phone);
+    if (b.po) lines.push('', 'Payment: purchase order ' + b.po + ' (NET 30 invoice)');
     if (b.notes) lines.push('', 'Notes: ' + b.notes);
     if (extra) lines.push('', extra);
     return lines.join('\n');
@@ -188,25 +206,16 @@ document.addEventListener('DOMContentLoaded', function () {
     return order.rows.map(function (r) { return r.plan === 'once' ? 'ONE-TIME PURCHASE (unlimited use, no seat limit; priced as ' + r.tier.seats + ' seats): ' + r.item.t : 'SUBSCRIPTION (12 months): ' + r.item.t + ' x' + r.tier.seats; }).join('\n');
   };
 
-  var payByCard = async function (b) {
-    var api = (cfg.apiBaseUrl || 'https://hazwoper-osha.com/api').replace(/\/$/, '');
-    var name = b.first + ' ' + b.last;
+  var apiBase = function () { return (cfg.apiBaseUrl || 'https://hazwoper-osha.com/api').replace(/\/$/, ''); };
 
-    // 1. Stripe payment method
-    var pm = await stripe.createPaymentMethod({
-      type: 'card', card: card,
-      billing_details: { name: name, email: b.email, phone: b.phone,
-        address: { line1: b.address1, line2: b.address2, city: b.city, state: b.state, postal_code: b.zip, country: b.country === 'OTHER' ? undefined : b.country } }
-    });
-    if (pm.error) throw new Error(pm.error.message || 'Your card could not be used.');
-
-    // 2. LMS user (JWT for add_order: `token` for a new email, `checkout_token` for an existing one)
-    // Same as datacentertraining.us: a failed call leaves no token, and checkout stops before add_order.
+  // 2. LMS user (JWT for add_order: `token` for a new email, `checkout_token` for an existing one)
+  // Same as datacentertraining.us: a failed call leaves no token, and checkout stops before add_order.
+  var lmsUser = async function (b) {
     var token = '', customerId = 0;
     try {
-      var userRes = await fetch(api + '/add_new_user', {
+      var userRes = await fetch(apiBase() + '/add_new_user', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ first_name: b.first, last_name: b.last, email: b.email, user_name: name, user_role_id: 2, phone: b.phone })
+        body: JSON.stringify({ first_name: b.first, last_name: b.last, email: b.email, user_name: b.first + ' ' + b.last, user_role_id: 2, phone: b.phone })
       });
       var u = userRes.ok ? await userRes.json() : null;
       if (u) {
@@ -218,19 +227,23 @@ document.addEventListener('DOMContentLoaded', function () {
       console.warn('add_new_user API call notice:', userErr);
     }
     if (!token) throw new Error('Unable to initialize checkout session. Please try again.');
+    return { token: token, customerId: customerId };
+  };
 
-    // 3. SCORM order
+  // 3. SCORM order. method: 'stripe' (card, with the Stripe payment method id) or 'cod' (purchase order).
+  var addOrder = async function (b, user, method, paymentMethodId) {
+    var name = b.first + ' ' + b.last;
+    var poLine = method === 'cod' ? 'PURCHASE ORDER ' + b.po + ' (invoice, NET 30)\n' : '';
     var payload = {
-      customer_id: customerId,
-      payment_method: 'stripe',
-      payment_method_id: pm.paymentMethod.id,
+      customer_id: user.customerId,
+      payment_method: method,
       order_type: cfg.orderType || 'scorm',
       order_status: 'pending',
       order_from: cfg.orderFrom || 'oshascorm.org',
       delivery_format: 'scorm',
       scorm_version: b.scormVersion,
       lms_platform: b.lms,
-      order_notes: purchaseNote() + (b.notes ? '\n' + b.notes : ''),
+      order_notes: poLine + purchaseNote() + (b.notes ? '\n' + b.notes : ''),
       currency: 'usd',
       expected_total: order.total,
       billing_first_name: b.first, billing_last_name: b.last, billing_name: name,
@@ -256,12 +269,32 @@ document.addEventListener('DOMContentLoaded', function () {
         };
       })
     };
-    var orderRes = await fetch(api + '/add_order', {
-      method: 'POST', headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + token }, body: JSON.stringify(payload)
+    if (method === 'cod') payload.po_number = b.po; else payload.payment_method_id = paymentMethodId;
+    var orderRes = await fetch(apiBase() + '/add_order', {
+      method: 'POST', headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + user.token }, body: JSON.stringify(payload)
     });
     var data = null;
     try { data = await orderRes.json(); } catch (e) {}
     if (!orderRes.ok || !data || data.success === false || data.error) throw new Error(apiError(data));
+    return data;
+  };
+
+  // Purchase order: LMS user, then a 'cod' order with the PO number. Nothing goes to Stripe.
+  var payByPO = async function (b) {
+    var data = await addOrder(b, await lmsUser(b), 'cod');
+    return data.order_id || data.id || '';
+  };
+
+  var payByCard = async function (b) {
+    // 1. Stripe payment method
+    var pm = await stripe.createPaymentMethod({
+      type: 'card', card: card,
+      billing_details: { name: b.first + ' ' + b.last, email: b.email, phone: b.phone,
+        address: { line1: b.address1, line2: b.address2, city: b.city, state: b.state, postal_code: b.zip, country: b.country === 'OTHER' ? undefined : b.country } }
+    });
+    if (pm.error) throw new Error(pm.error.message || 'Your card could not be used.');
+
+    var data = await addOrder(b, await lmsUser(b), 'stripe', pm.paymentMethod.id);
     var orderId = data.order_id || data.id || '';
 
     // 4. Amount guard, then confirm
@@ -293,7 +326,26 @@ document.addEventListener('DOMContentLoaded', function () {
     if (!form.reportValidity()) return;
     var b = buyer();
 
-    if (mode !== 'card') { sendRequest(b); return; }
+    if (mode !== 'api') { sendRequest(b); return; }
+
+    if (b.payMethod === 'po') {
+      if (!PO_RE.test(b.po)) { showError('Enter your PO number: at least 5 letters or numbers (spaces are fine; no dashes or symbols).'); $('poNumber').focus(); return; }
+      setBusy(true);
+      try {
+        var poOrderId = await payByPO(b);
+        Cart.clear();
+        showDone('<h2>Thank you, ' + esc(b.first) + '!</h2>' +
+          '<p>Order ' + (poOrderId ? '<strong>#' + esc(poOrderId) + '</strong> ' : '') + 'is placed on purchase order <strong>' + esc(b.po) + '</strong>. Nothing has been charged.</p>' +
+          '<p>We verify purchase orders, then email the invoice (NET 30) and your ' + esc(b.scormVersion) + ' package download link to <strong>' + esc(b.email) + '</strong>.</p>' +
+          '<p>Questions? Call ' + esc(cfg.phone || '') + ' or email <a href="mailto:' + cfg.orderEmail + '">' + cfg.orderEmail + '</a>.</p>');
+      } catch (err) {
+        setBusy(false);
+        var why = (err && err.message) || 'The order could not be placed.';
+        showError(esc(why) + ' <button type="button" class="link-btn" id="asRequest">Send this order as a request instead</button>');
+        $('asRequest').addEventListener('click', function () { sendRequest(b, 'Online purchase-order checkout did not complete: ' + why); });
+      }
+      return;
+    }
 
     if (!stripe || !card) { showError('The card form is still loading. Try again in a moment.'); return; }
     setBusy(true);
@@ -318,6 +370,9 @@ document.addEventListener('DOMContentLoaded', function () {
     }
   });
 
+  form.addEventListener('change', function (e) {
+    if (e.target.name === 'payMethod') { clearError(); setMode(); }
+  });
   Cart.onChange(render);
   render();
 });
