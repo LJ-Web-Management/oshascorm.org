@@ -5520,7 +5520,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "61ce2c8ac39d937d65bc7197d64fa734f73fabe1313d5c37a6cb6386d696fd99"
+    },
+    "682": {
+      "id": 682,
+      "name": "Lithium-Ion Battery Thermal Runaway and Emergency Response Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "79f034d96387c7ac059e83362c48b98527e06715f43ede13615f5b81801634e7"
+    },
+    "684": {
+      "id": 684,
+      "name": "OSHA 1910.269 Qualified Utility Worker Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "62e660aad43a4c40bf577e097d85a96b599c1cf060171b3d4e17d1cfdea51412"
+    },
+    "685": {
+      "id": 685,
+      "name": "Overhead and Underground Line Worker Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "db1cb0816f57a47dad5fd81d6d03bd3dd5187f0637edfde2bab4bce91d7a1fd6"
+    },
+    "686": {
+      "id": 686,
+      "name": "Protective Grounding for Utility Line Work Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "949f4b8c79bb4e5c4c44fb52f917c3e863809e5526f12f2c9080dbea79d5b6ea"
+    },
+    "687": {
+      "id": 687,
+      "name": "Solar Photovoltaic (PV) Installation Electrical Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "8367426fbdf927b4bc9717ac342416b3c976c183e3ffb58cb6f7ffe3c4a00188"
+    },
+    "688": {
+      "id": 688,
+      "name": "Solar PV Rooftop Fall Protection Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "17b8b488629a3e32c027743b14d0cdcba796e8e1b73d486e94c15eaad78caa74"
+    },
+    "689": {
+      "id": 689,
+      "name": "Substation Entry Safety for Non-Electrical Workers Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "a068de69b6aba173a8f5f5ffdf40bc5774776f87bc0d0916d89e6e57ec5d42da"
+    },
+    "690": {
+      "id": 690,
+      "name": "Utility Manhole and Vault Confined Space Entry Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "26534a85a01f07566566dc1c37796673c961448acc3c19ebaf9e3997ef9bc877"
+    },
+    "691": {
+      "id": 691,
+      "name": "Wind Turbine Confined Space (Nacelle/Tower) Entry Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "c1c3dad8fc0e698c9a8571923d4c822cb2a6581fa64bf192344eba478ceb3280"
+    },
+    "692": {
+      "id": 692,
+      "name": "Wind Turbine Rescue and Self-Rescue Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "2fc3e40d97e36f8eb0b8905f36d96af1f0e8574ac722d0314aeed286e610cb90"
     }
   },
-  "reviewed": 690
+  "reviewed": 700
 }
