@@ -4320,7 +4320,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "de8d413742677b7bd71d09ae1080e72af18ad73190c5e41f0775a93f6af16e70"
+    },
+    "519": {
+      "id": 519,
+      "name": "RCRA e-Manifest Advanced Compliance Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "acd287070edc23410862cb58afa7eeb9072aafc505f152444c0d4dadd93449c4"
+    },
+    "520": {
+      "id": 520,
+      "name": "Toxic Release Inventory (TRI) Reporting Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "549341b0174eb3d06c3bba98bbc966da67f9909bc24cece5f56fdce8a40e1c8b"
+    },
+    "521": {
+      "id": 521,
+      "name": "Used Oil Management Compliance Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "8cb5b0a8bda098ad6c7dc746f373e383662a6382e996e8938177ec6ce7e7cc10"
+    },
+    "522": {
+      "id": 522,
+      "name": "Wastewater Discharge and Pretreatment Compliance Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "77c5ec4cfcbd058f4c8055d987f5d45e326bab01620021a39b3e24997b68ce91"
+    },
+    "523": {
+      "id": 523,
+      "name": "OSHA Cold Stress Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "1c8877ccbf6df02c075924d00eb28093307007a17693d09a60d5551e8b38c5f6"
+    },
+    "524": {
+      "id": 524,
+      "name": "Radiofrequency (RF) Safety and Hazard Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "d72f5ba617c5832b30bcf9b6dde499957a31001fe6bb77726144e2a6375f3632"
+    },
+    "525": {
+      "id": 525,
+      "name": "Wildfire Smoke Safety Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "2db645fb544a690c8913d941d99622257e2aca54d8949ea6275d73b5e2d88461"
+    },
+    "526": {
+      "id": 526,
+      "name": "Workplace Exposure Monitoring and Sampling Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "c7b94bd51bb6df7e962df84c88a3ad951aa9332944f08902e4254bf2293da629"
+    },
+    "527": {
+      "id": 527,
+      "name": "OSHA Excavation, Trenching, and Shoring Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "417405098e78f9c1be64f166948e78032ca7bf9231f25a849c5c79ce7e52f911"
+    },
+    "528": {
+      "id": 528,
+      "name": "OSHA Fall Protection Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "5516502d5820d4358abd71fa8fd64f8dffa9ba35147af86a283a30b4f9c5692c"
     }
   },
-  "reviewed": 540
+  "reviewed": 550
 }
