@@ -4640,7 +4640,87 @@
       "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
       "location": "repository",
       "sha256": "061669113a057e9446a6056cd5dbba2cd24b95c8f6ff344f432ea978d6233c88"
+    },
+    "567": {
+      "id": 567,
+      "name": "Cal/OSHA Workplace Harassment Prevention Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "c656a8051a6c58104b2e61c2d68777efd786e253388e36335fb0741903a9c099"
+    },
+    "568": {
+      "id": 568,
+      "name": "Diversity, Equity, and Inclusion (DEI) in the Workplace Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "8fa35e8336374ecfe3d342880f70a2a3a31e1b3bf2c8212baa618c7458448f0f"
+    },
+    "569": {
+      "id": 569,
+      "name": "New Hire Safety & Compliance Onboarding Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "f68622177e9f96c29af2c629ddd3ffd1a6a30fa20f294bd4123dd566461ce1a5"
+    },
+    "570": {
+      "id": 570,
+      "name": "Preventing Retaliation in the Workplace Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "6532ee4fb239a36335f6a6a340e9142395d940384a80606f37dc9c858b526b40"
+    },
+    "571": {
+      "id": 571,
+      "name": "Sexual Harassment Prevention Training for Employees",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "9ff3ed2d580acc9be6d4ad59f1c82fd286ab3964489b627f647c80edf81f7f23"
+    },
+    "572": {
+      "id": 572,
+      "name": "Unconscious Bias Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "62ffa57d14efbde1e454dfcce4b0905d73462264317049074d6bbb178ce15940"
+    },
+    "573": {
+      "id": 573,
+      "name": "Workplace Anti-Discrimination Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "1a65195482163db94473a99941b1650bd13f39650955c0269661adb9e879e694"
+    },
+    "574": {
+      "id": 574,
+      "name": "First Aid, CPR, and AED Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "7ab0a9fbe923f4164e711d7a2ffa5d48bb27c3cffa83f4db4fa811f5e56773c1"
+    },
+    "575": {
+      "id": 575,
+      "name": "HIPAA General Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "aa7848732a5f6dd52ed1a3d5da6d5d7c616329d38f58b747c4542da914afd8d5"
+    },
+    "576": {
+      "id": 576,
+      "name": "HIPAA Security Rule Training for IT and Administrative Staff",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "8beeded6c6b7892482362d8b2d50d1cf7c883be268404d2ec48842ce5cace6bc"
     }
   },
-  "reviewed": 580
+  "reviewed": 590
 }
