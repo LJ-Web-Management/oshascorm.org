@@ -6480,7 +6480,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "b5f17c266d62d409e53b223f123928e0e9505e4328640ec7f15826a68b032790"
+    },
+    "810": {
+      "id": 810,
+      "name": "Pipefitting Fundamentals",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "b35b3fbb9c9abb774aa506de12d2dc7dfd08fa832108aae7654dfeccee8cf6e2"
+    },
+    "811": {
+      "id": 811,
+      "name": "Plumbing Fundamentals",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "6032bba9eb035511770dc41644774d284c48366baaea2b10f1cbcc6c24ea976f"
+    },
+    "812": {
+      "id": 812,
+      "name": "RF Exposure Awareness for Tower & Antenna Work",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "4406d210a8a2824eaaac806e535eaca2d23f98723b57491c4c8f203dc89edf8c"
+    },
+    "813": {
+      "id": 813,
+      "name": "Telecommunications Tower Climbing Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "738ce8eb98dfb2d110c2991a3519756ae9d87770da0423a5718c0db7c6a78725"
+    },
+    "814": {
+      "id": 814,
+      "name": "Telecommunications Tower Rescue Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "f1f1a0f005433901ffdb90d6f706d8d459571b9be40f22024057a596708e8153"
+    },
+    "815": {
+      "id": 815,
+      "name": "CAL/OSHA Incident Investigation: Train-the-Trainer Mastery",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "e754c2fe1e93a2a3e13377882ee4afbf4073e0eeccc2b92a6ef66227e5c80b2c"
+    },
+    "816": {
+      "id": 816,
+      "name": "Confined Space Train-the-Trainer Certification",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "ea8aae96de9f6ae3f5342bfe45fffba3b5551f1d5916c88b69afe36b108186c2"
+    },
+    "817": {
+      "id": 817,
+      "name": "Fall Protection Train-the-Trainer Certification",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "4b70b4519f37461f0b051a367c7ea46fcc907df9b4699f16ad6035fd6d2b52bb"
+    },
+    "818": {
+      "id": 818,
+      "name": "General Industry Outreach Trainer Course (OSHA 501)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "36a9485544853daa54c3a9a2e0e1fda5e32d98340db2b41a6447c8f326a07cd8"
+    },
+    "819": {
+      "id": 819,
+      "name": "HAZWOPER Train-the-Trainer Certification",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "bf52ea920aea3e9e1ceda3f8e98e07eecb786a3b08b1802a6d14ba9efce12ae3"
     }
   },
-  "reviewed": 810
+  "reviewed": 820
 }
