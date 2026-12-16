@@ -6560,7 +6560,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "bf52ea920aea3e9e1ceda3f8e98e07eecb786a3b08b1802a6d14ba9efce12ae3"
+    },
+    "820": {
+      "id": 820,
+      "name": "OSHA 10-Hour Outreach Trainer Course (OSHA 500)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "019f63663cb5d3c7c1930038267c4ee49d22d1eb523a257e0bdca09da8f643df"
+    },
+    "821": {
+      "id": 821,
+      "name": "OSHA 30-Hour Outreach Trainer Course (OSHA 502 Update)",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "7f0d903ff417a4dcf8b6cbcb16554c6ca18f30e766f41c657af5112faca0c91c"
+    },
+    "822": {
+      "id": 822,
+      "name": "Automated Storage & Retrieval System (AS/RS) Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "dbf882d407ea891eb576e6c1d9fbc6326c3d6f74c03feff91e00012c2f0cdf98"
+    },
+    "823": {
+      "id": 823,
+      "name": "Conveyor System Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "275b725b7a3252221dfdfe7b80d9217bf5c4cc7294266812a172104419fb262c"
+    },
+    "824": {
+      "id": 824,
+      "name": "Loading Dock Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "0651e0965d7bfe2c462dff854a1a0cd68e4e3b217ace4cb53de9689ca7f5a5b6"
+    },
+    "825": {
+      "id": 825,
+      "name": "Racking and Shelving Inspection Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "76ec86ba00a3f4b2ecb6f7334fc55a8b96a696396bf3d349afb5e5d1a7ef345a"
+    },
+    "826": {
+      "id": 826,
+      "name": "Vertical Reciprocating Conveyor (VRC) Safety Training",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "2562458f3dece985d88125173602733e7f8c34732680ffcfab32425ca8bf347c"
+    },
+    "827": {
+      "id": 827,
+      "name": "Warehouse Pedestrian and Powered Equipment Traffic Safety Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "2b4704195db865b282a40e4979e16bcb286dcd9ce41082e9d0612ed2531946ea"
+    },
+    "829": {
+      "id": 829,
+      "name": "Naloxone and Opioid Overdose Response in the Workplace Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "4da0fcbe4b6fd9b16f59c2d58562ed38c9b122e4045011eec2d2c86d0e610061"
+    },
+    "830": {
+      "id": 830,
+      "name": "Reproductive and Pregnancy-Related Workplace Hazard Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "abd77a56d329578bd7c054c3e36c53336035bc3dc4305451cb2d54dd51c0fb65"
     }
   },
-  "reviewed": 820
+  "reviewed": 830
 }
