@@ -8,6 +8,7 @@ Inputs (all in scripts/):
                       landing sections), the course library, pages, FAQ groups, policies,
                       blog articles, home FAQ. Scraped from Shopify once; edit it directly.
   images.json         Shopify image URL -> /images/<file> (written by fetch_images.py)
+  generated-images.json  generated asset metadata and completion checkpoints
   payment_icons.json  card-brand SVGs for the footer
   content/articles/   original resource guides, one JSON file per article
   content/*.csv       downloadable planning templates
@@ -110,6 +111,35 @@ def load_articles():
 
 
 ARTICLES = load_articles()
+GENERATED_ASSETS = {}
+GENERATED_PAGE_IMAGES = {}
+GENERATED_DIMENSIONS = {}
+generated_manifest = Path(HERE, "generated-images.json")
+if generated_manifest.exists():
+    manifest = json.loads(generated_manifest.read_text(encoding="utf-8"))
+    progress_file = Path(HERE, manifest.get("progress_file", "generated-images-progress.json"))
+    progress = json.loads(progress_file.read_text(encoding="utf-8"))["images"] if progress_file.exists() else {}
+    for entry in manifest["images"]:
+        state = progress.get(str(entry["id"]), entry)
+        if state.get("status") != "generated" or state.get("review") != "checked":
+            continue
+        asset = Path(ROOT, entry["file"])
+        if not asset.is_file():
+            raise ValueError("Generated image is missing: %s" % entry["file"])
+        local = "/" + asset.relative_to(SITE).as_posix()
+        GENERATED_ASSETS[entry["name"]] = local
+        GENERATED_DIMENSIONS[local] = (entry["width"], entry["height"])
+        IMAGES[local] = local
+        for route in re.findall(r"`(/(?:products/|pages/|collections/|blogs/resources/)[^`]+|/cart|/checkout)`", entry["metadata"]):
+            GENERATED_PAGE_IMAGES[route] = local
+    for items, prefix, field in ((CAT["products"], "/products/", "images"),
+                                 (CAT["library"], "/pages/courses/", "image"),
+                                 (CAT["collections"], "/collections/", "image"),
+                                 (ARTICLES, "/blogs/resources/", "image")):
+        for item in items:
+            local = GENERATED_PAGE_IMAGES.get(prefix + item["handle"])
+            if local:
+                item[field] = [local] + item.get(field, [])[1:] if field == "images" else local
 ARTICLE_BY_HANDLE = {a["handle"]: a for a in ARTICLES}
 ARTICLE_CATEGORIES = ["LMS upload guides", "Creating SCORM content", "SCORM troubleshooting",
                       "Tracking and administration", "Planning safety training", "Safety and SCORM basics"]
@@ -122,6 +152,15 @@ def slug(text):
 def img(url):
     """Local copy of a Shopify image, or None (never the Shopify CDN)."""
     return IMAGES.get(url) if url else None
+
+
+def generated_media(key, alt, css="generated-header"):
+    source = GENERATED_PAGE_IMAGES.get(key) or GENERATED_ASSETS.get(key)
+    if not source:
+        return ""
+    width, height = GENERATED_DIMENSIONS[source]
+    return '<img class="%s" src="%s" alt="%s" width="%d" height="%d" loading="lazy">' % (
+        css, source, esc(alt, quote=True), width, height)
 
 
 def money(n):
@@ -449,6 +488,7 @@ def out_file(path):
 
 def page(path, title, description, body, scripts=("site.js",), jsonld=None, image=None, noindex=False, in_sitemap=True, typeform=False, og_type="website"):
     """Write docs/<path>.html (path '' = home, or a .html filename)."""
+    image = image or GENERATED_PAGE_IMAGES.get("/" + path.strip("/")) or GENERATED_ASSETS.get("Default social share image")
     canonical = SITE_URL + ("/" + path.strip("/") if path.strip("/") else "/")
     if path.endswith(".html"):
         canonical = SITE_URL + "/" + path
@@ -540,7 +580,7 @@ def plain(h, n=300):
 
 
 # ------------------------------------------------------------------ shared pieces
-PLACEHOLDER = "/images/placeholder.svg"
+PLACEHOLDER = GENERATED_ASSETS.get("Image placeholder", "/images/placeholder.svg")
 
 
 def carousel(items_html, cls="", label="Slides"):
@@ -874,7 +914,7 @@ def landing_html(c):
     out, has_h1 = [], False
     for s in c.get("landing", []):
         if s["type"] == "image_banner":
-            bg = img(s["images"][0]) if s["images"] else None
+            bg = GENERATED_PAGE_IMAGES.get("/collections/" + c["handle"]) or (img(s["images"][0]) if s["images"] else None)
             btns = "".join('<a class="button" href="#collection-products-grid">%s</a>' % esc(t) for t, _ in s["buttons"])
             out.append('<section class="image-banner">%s<div class="page-width"><div class="box"><h1>%s</h1>%s%s</div></div></section>' % (
                 '<div class="bg"><img src="%s" alt="%s training" width="1400" height="560" fetchpriority="high"></div>' % (bg, esc(c.get("title", ""))) if bg else "",
@@ -933,6 +973,9 @@ def build_collection(c, products, title, path, default_sort, with_disciplines=Fa
              "price": price_filter(products), "sort": sort_select(default_sort), "grid": grid}
     desc = plain(c.get("description_html") or "", 160) or plain(" ".join(s.get("html", "") for s in c.get("landing", [])), 160) or \
         "%s – SCORM safety training packages for your LMS." % title
+    if not has_h1:
+        heading_image = generated_media(path, title)
+        listing = listing.replace(heading, heading + heading_image, 1)
     page(path, title, desc, landing + listing, jsonld=[breadcrumb_ld([(title, None)])])
 
 
@@ -953,8 +996,8 @@ def build_collections_index():
 def build_directory():
     cards = "".join('<li class="dir-card"><a href="/pages/courses/%s"><h2>%s</h2><p class="dir-price">Prices From $%s Per Seat</p>%s</a></li>' % (
         x["handle"], esc(x["title"]), money(price_from(x["_tiers"])), duration_html(x["duration_hours"], dec=False, strong=True)) for x in LIBRARY)
-    body = """<div class="page-width dir-wide directory-page"><h1>Courses Library</h1>
-<ul class="dir-grid" data-grid data-per-page="50">%s</ul><nav class="pagination-wrap" aria-label="Pagination" data-pagination></nav></div>""" % cards
+    body = """<div class="page-width dir-wide directory-page"><h1>Courses Library</h1>%s
+<ul class="dir-grid" data-grid data-per-page="50">%s</ul><nav class="pagination-wrap" aria-label="Pagination" data-pagination></nav></div>""" % (generated_media("/pages/courses-directory", "Safety training course planning"), cards)
     page("/pages/courses-directory", "Courses Directory", "Directory of %d SCORM safety and compliance training courses, with per-seat pricing." % len(LIBRARY), body)
 
 
@@ -1022,7 +1065,7 @@ def build_home():
         H(u), esc(t), esc(t), h) for u, t, h in HOME_FEATURES)
     steps = "".join('<li class="step"><span class="step-n">%d</span><h3>%s</h3><p>%s</p></li>' % (i + 1, esc(t), esc(d)) for i, (t, d) in enumerate(HOME_STEPS))
     series = "".join('<li class="series-card"><a href="/collections/%s"><img src="%s" alt="%s course series" width="700" height="467" loading="lazy"><div class="overlay"><h3>%s%s</h3></div></a></li>' % (
-        h, H(u), esc(COLL_BY_HANDLE[h]["title"]), esc(COLL_BY_HANDLE[h]["title"]), icon("arrow", 30)) for h, u in HOME_SERIES)
+        h, GENERATED_PAGE_IMAGES.get("/collections/" + h) or H(u), esc(COLL_BY_HANDLE[h]["title"]), esc(COLL_BY_HANDLE[h]["title"]), icon("arrow", 30)) for h, u in HOME_SERIES)
     best = "".join(product_card(PROD_BY_HANDLE[h]) for h in BEST_SELLING[:8])
     reviews = "".join('<li class="review"><p class="review-text">%s</p><div class="review-who"><img src="%s" alt="Photo of %s" width="52" height="52" loading="lazy"><div><h3>%s</h3><span>%s</span></div></div></li>' % (
         esc(q), H("https://oshascorm.org/cdn/shop/files/" + f), esc(n), esc(n), esc(r)) for n, r, f, q in HOME_REVIEWS)
@@ -1064,6 +1107,7 @@ def build_home():
 </div></section>
 <section class="steps-section"><div class="page-width">
   <div class="section-head center center"><p class="eyebrow">How SCORM delivery works</p><h2>LMS-ready training in 5 steps</h2></div>
+  %(steps_image)s
   <ol class="steps">%(steps)s</ol>
 </div></section>
 <section class="section"><div class="page-width">
@@ -1083,9 +1127,13 @@ def build_home():
 <section class="section section--grey lms-section" id="lms"><div class="page-width">
   <span class="pill">LMS compatibility</span>
   <h2 class="section-title">Works in the LMS you already use</h2>
+  %(lms_image)s
   <ul class="lms-chips"><li><span class="std">SCORM 1.2</span></li><li><span class="std">SCORM 2004</span></li>%(lms)s</ul>
   <p class="lms-note">Step-by-step upload guides for each platform are in our <a href="/blogs/resources">Resources</a> library.</p>
 </div></section>
+<section class="image-with-text"><div class="page-width"><div class="iwt">
+  %(custom_image)s<div class="iwt-text"><h2>Training under your own brand</h2><p>Explore white-label options for your team and LMS.</p><a class="button" href="/pages/contact">Discuss your training needs</a></div>
+</div></div></section>
 <section class="section"><div class="page-width">
   <div class="section-head"><p class="eyebrow">Customer reviews</p><h2>What safety leaders say</h2><p>These reviews were written about Industrial Certified Training, LLC, the parent company of %(brand)s.</p></div>
   %(reviews)s
@@ -1104,10 +1152,13 @@ def build_home():
     <div class="actions"><a class="button button--light" href="/collections">Enroll now</a><a class="button button--outline-light" href="/pages/contact">Get a seat quote</a></div>
   </div>
 </section>""" % {
-        "hero_bg": H(HOME_HERO_BG), "poster": H(HERO), "video": INTRO_VIDEO, "play": icon("play", 30), "facts": facts,
+        "hero_bg": GENERATED_ASSETS.get("Hero background", H(HOME_HERO_BG)), "poster": GENERATED_ASSETS.get("Hero feature image", H(HERO)), "video": INTRO_VIDEO, "play": icon("play", 30), "facts": facts,
         "columns": columns, "steps": steps, "features": features, "series": series, "lms": lms,
+        "steps_image": generated_media("How it works", "Planning SCORM delivery and learner assignments", "generated-section-image"),
+        "lms_image": generated_media("LMS compatibility", "Reviewing training in a learning management system", "generated-section-image"),
+        "custom_image": generated_media("Customization / white-label", "Planning branded workplace training", "generated-section-image"),
         "best": carousel(best, "", "Best selling safety courses"), "reviews": carousel(reviews, "three", "Customer reviews"),
-        "band_bg": H(HOME_BAND_BG), "logos": logos, "brand": BRAND, "guides": guide_cards(), "faq": faq_items(CAT.get("home_faq", [])),
+        "band_bg": GENERATED_ASSETS.get("Band background", H(HOME_BAND_BG)), "logos": logos, "brand": BRAND, "guides": guide_cards(), "faq": faq_items(CAT.get("home_faq", [])),
     }
     org = {"@context": "https://schema.org", "@type": "Organization", "@id": SITE_URL + "/#organization", "name": BRAND, "url": SITE_URL + "/",
            "logo": SITE_URL + H(LOGO), "email": EMAIL, "telephone": PHONE,
@@ -1117,7 +1168,7 @@ def build_home():
     site = {"@context": "https://schema.org", "@type": "WebSite", "name": BRAND, "url": SITE_URL + "/",
             "potentialAction": {"@type": "SearchAction", "target": SITE_URL + "/search?q={search_term_string}", "query-input": "required name=search_term_string"}}
     page("", "Safety Training SCORM Packages", "OSHA, DOT, EPA and HAZWOPER safety training as SCORM 1.2 and SCORM 2004 packages for your LMS. Seat-based licensing, delivered within 24 hours.",
-         body, jsonld=[org, site, faq_ld(CAT.get("home_faq", [])), item_list_ld([PROD_BY_HANDLE[h] for h in BEST_SELLING[:8]])], image=H(HERO))
+         body, jsonld=[org, site, faq_ld(CAT.get("home_faq", [])), item_list_ld([PROD_BY_HANDLE[h] for h in BEST_SELLING[:8]])], image=GENERATED_ASSETS.get("Hero feature image", H(HERO)))
 
 
 # ------------------------------------------------------------------ regulation hubs
@@ -1151,6 +1202,7 @@ def build_hubs():
         body = """<div class="hub">
 <header class="hub-hero"><div class="page-width">%(crumbs)s
   <p class="eyebrow">%(cite)s</p><h1>%(title)s</h1><p class="lead">%(lead)s</p>
+  %(header_image)s
   <p class="hub-meta">By the %(brand)s training team &middot; Last updated <time datetime="%(updated)s">%(nice)s</time></p>
   <ul class="hub-summary">%(summary)s</ul>
 </div></header>
@@ -1172,6 +1224,7 @@ def build_hubs():
 </section>
 </div>""" % {"crumbs": breadcrumbs(crumbs), "cite": esc(hub["cite"]), "title": esc(hub["title"]), "lead": esc(hub["lead"]), "brand": BRAND,
              "updated": hub["updated"], "nice": nice, "summary": summary, "toc": toc, "sections": sections, "sources": sources,
+             "header_image": generated_media(url, hub["title"]),
              "short": esc(hub["short"]), "cards": "".join(product_card(p) for p in prods), "more": more, "faqs": faqs}
         article = {"@context": "https://schema.org", "@type": "Article", "headline": hub["title"], "description": hub["description"],
                    "url": SITE_URL + url, "datePublished": hub["updated"], "dateModified": hub["updated"],
@@ -1193,12 +1246,12 @@ def build_simple_pages():
     pages = CAT["pages"]
     for handle in ("about", "return-policy", "terms-of-service"):
         pg = pages[handle]
-        body = '<div class="page-width page-body"><h1 class="page-title">%s</h1><div class="rte">%s</div></div>' % (esc(pg["title"]), fix_links(pg["html"]))
+        body = '<div class="page-width page-body"><h1 class="page-title">%s</h1>%s<div class="rte">%s</div></div>' % (esc(pg["title"]), generated_media("/pages/" + handle, pg["title"]), fix_links(pg["html"]))
         page("/pages/%s" % handle, pg["title"], plain(pg["html"], 160), body)
     pg = pages["contact"]
-    body = """<div class="page-width page-body"><h1 class="page-title">Contact US</h1><div class="rte">%s</div>
+    body = """<div class="page-width page-body"><h1 class="page-title">Contact US</h1>%s<div class="rte">%s</div>%s
 <div class="contact-form" style="max-width:none"><div data-tf-widget="%s" data-tf-opacity="100" data-tf-iframe-props="title=Industrial Certified Training, LLC" data-tf-transitive-search-params data-tf-medium="snippet" data-tf-hidden="utm_source=OSHASCORM" style="width:100%%;height:600px;"></div></div></div>""" % (
-        fix_links(pg["html"]), TF_QUOTE)
+        generated_media("/pages/contact", "Discussing safety training needs"), fix_links(pg["html"]), generated_media("Customization / white-label", "Planning branded training for a team", "generated-section-image"), TF_QUOTE)
     page("/pages/contact", "Contact Us", "Contact OSHASCORM.org about SCORM safety training packages, quotes, white-label licensing and LMS support. Call %s or email %s." % (PHONE, EMAIL),
          body, typeform=True)
     groups = CAT.get("faq_groups") or []
@@ -1206,7 +1259,7 @@ def build_simple_pages():
     all_items = [it for g in groups for it in g["items"]]
     ld = faq_ld(all_items)
     page("/pages/faq", "Frequently Asked Questions (FAQ)", "Answers about SCORM packages from OSHASCORM.org: licensing per seat, delivery, LMS setup, SCORM versions and compliance.",
-         '<div class="page-width faq-page"><h1>FAQs</h1>%s</div>' % faq_body, jsonld=[ld] if all_items else None)
+         '<div class="page-width faq-page"><h1>FAQs</h1>%s%s</div>' % (generated_media("/pages/faq", "Support for workplace training questions"), faq_body), jsonld=[ld] if all_items else None)
     for key, pol in CAT["policies"].items():
         body = '<div class="page-width page-body" style="max-width:830px"><h1 class="page-title">%s</h1><div class="rte">%s</div></div>' % (esc(pol["title"]), fix_links(pol["html"]))
         page("/policies/%s" % key, pol["title"], plain(pol["html"], 160), body)
@@ -1299,6 +1352,7 @@ def build_cart_checkout_search():
   </div>
 </div>
 </div>""" % LOGIN_URL
+    body = body.replace('<aside class="cart-summary" data-cart-summary>', '<aside class="cart-summary" data-cart-summary>' + generated_media("/cart", "Preparing a SCORM training order", "generated-side-image"))
     page("/cart", "Your Shopping Cart", "Your SCORM course cart.", body, scripts=("catalog.js", "site.js"), noindex=True)
 
     body = """<div class="page-width checkout-page">
@@ -1345,6 +1399,7 @@ def build_cart_checkout_search():
 </form>
 <section class="done" id="doneView" hidden tabindex="-1"></section>
 </div>"""
+    body = body.replace('<aside class="checkout-summary">', '<aside class="checkout-summary">' + generated_media("/checkout", "Preparing a SCORM training order", "generated-side-image"))
     page("/checkout", "Checkout", "Complete your SCORM package order.", body, scripts=("catalog.js", "site.js", "checkout.js"), noindex=True)
 
     body = """<div class="page-width search-page"><h1>Search results</h1>

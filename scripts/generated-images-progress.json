@@ -6677,10 +6677,11 @@
   },
   "generation_paused": false,
   "review_audit": {
-    "status": "current",
+    "status": "complete",
     "reviewed": 834,
     "repository_images": 834,
     "local_drafts": 0,
     "regenerated": 160
-  }
+  },
+  "generation_complete": true
 }

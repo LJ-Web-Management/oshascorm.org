@@ -13,6 +13,17 @@ python3 scripts/build.py          # regenerate every page in docs/ (about 1 seco
 python3 scripts/fetch_images.py   # only after adding images that are still on Shopify's CDN
 ```
 
+Generated image assets live in `docs/images/courses/`, `products/`, `collections/`,
+`articles/`, `hubs/`, `home/` and `pages/`. `scripts/generated-images.json` records
+the intended uses, filenames and output dimensions for all 834 reviewed images.
+`scripts/generated-images-progress.json` records completed image IDs, hashes and
+visual review status. Image generation is checkpointed in commits after each ten
+assets. The site build reads these files to apply completed course, product,
+collection and article images, home sections, page and hub headers, cart and
+checkout images, social images and the fallback. Completed prompt text has been
+removed; no prompts remain in the generation queue. Per-image review outcomes are
+recorded in `scripts/generated-images-reviews.json`.
+
 Edit `scripts/` (catalog, assets, build), never `docs/` by hand: the build rewrites it. Commit
 the rebuilt `docs/` with the change; Pages serves exactly what is committed.
 
