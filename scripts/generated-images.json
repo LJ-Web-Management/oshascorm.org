@@ -8309,7 +8309,6 @@
       "name": "Shift-Work and Fatigue Risk Management Training",
       "priority": false,
       "metadata": "- File: `courses/shift-work-and-fatigue-risk-management-training.webp`; page `/pages/courses/shift-work-and-fatigue-risk-management-training`; current: `/images/osha-course-unique-d3f72662-98fb-4415-816b-3dda5a463168.webp`",
-      "prompt": "Image for the online course \"Shift-Work and Fatigue Risk Management Training\": a supportive one-on-one conversation between a supervisor and an employee in a quiet break room. Make the specific topic (Shift-Work and Fatigue Risk Management) unmistakable through the equipment, materials and setting shown. Wide establishing shot, soft morning light. Horizontal 3:2 composition (1400x940), subject slightly off-center with clean space on one side. Photorealistic editorial photograph, natural light, shot on a full-frame camera with a 35mm lens, shallow depth of field, true-to-life colors. Adults of varied ages, genders and backgrounds wearing PPE that is correct for the task and fits properly. No text, captions, logos, brand names or readable signage; no watermarks; hands and faces anatomically correct.",
       "file": "docs/images/courses/shift-work-and-fatigue-risk-management-training.webp",
       "width": 1400,
       "height": 940
@@ -8320,7 +8319,6 @@
       "name": "Stress, Burnout and Fatigue Management Training",
       "priority": false,
       "metadata": "- File: `courses/stress-burnout-and-fatigue-management-training.webp`; page `/pages/courses/stress-burnout-and-fatigue-management-training`; current: `/images/osha-course-unique-396094a5-d88c-4b1b-8944-82cd9bf8e7ab.webp`",
-      "prompt": "Image for the online course \"Stress, Burnout and Fatigue Management Training\": a supportive one-on-one conversation between a supervisor and an employee in a quiet break room. Make the specific topic (Stress, Burnout and Fatigue Management) unmistakable through the equipment, materials and setting shown. Low-angle shot looking slightly up, even overcast light. Horizontal 3:2 composition (1400x940), subject slightly off-center with clean space on one side. Photorealistic editorial photograph, natural light, shot on a full-frame camera with a 35mm lens, shallow depth of field, true-to-life colors. Adults of varied ages, genders and backgrounds wearing PPE that is correct for the task and fits properly. No text, captions, logos, brand names or readable signage; no watermarks; hands and faces anatomically correct.",
       "file": "docs/images/courses/stress-burnout-and-fatigue-management-training.webp",
       "width": 1400,
       "height": 940
@@ -8331,7 +8329,6 @@
       "name": "Suicide Prevention and Response for the Workplace Training",
       "priority": false,
       "metadata": "- File: `courses/suicide-prevention-and-response-for-the-workplace-training.webp`; page `/pages/courses/suicide-prevention-and-response-for-the-workplace-training`; current: `/images/osha-course-unique-2676cb0e-2a7b-4521-b9c4-02a8030b7764.webp`",
-      "prompt": "Image for the online course \"Suicide Prevention and Response for the Workplace Training\": a supportive one-on-one conversation between a supervisor and an employee in a quiet break room. Make the specific topic (Suicide Prevention and Response for the Workplace) unmistakable through the equipment, materials and setting shown. Wide establishing shot, even overcast light. Horizontal 3:2 composition (1400x940), subject slightly off-center with clean space on one side. Photorealistic editorial photograph, natural light, shot on a full-frame camera with a 35mm lens, shallow depth of field, true-to-life colors. Adults of varied ages, genders and backgrounds wearing PPE that is correct for the task and fits properly. No text, captions, logos, brand names or readable signage; no watermarks; hands and faces anatomically correct.",
       "file": "docs/images/courses/suicide-prevention-and-response-for-the-workplace-training.webp",
       "width": 1400,
       "height": 940
@@ -8342,7 +8339,6 @@
       "name": "Workplace Mental Health Awareness Training",
       "priority": false,
       "metadata": "- File: `courses/workplace-mental-health-awareness-training.webp`; page `/pages/courses/workplace-mental-health-awareness-training`; current: `/images/osha-course-unique-09c0ee48-8d33-48ec-a59c-e0c1a2b6947d.webp`",
-      "prompt": "Image for the online course \"Workplace Mental Health Awareness Training\": a supportive one-on-one conversation between a supervisor and an employee in a quiet break room. Make the specific topic (Workplace Mental Health) unmistakable through the equipment, materials and setting shown. Eye-level medium shot, soft morning light. Horizontal 3:2 composition (1400x940), subject slightly off-center with clean space on one side. Photorealistic editorial photograph, natural light, shot on a full-frame camera with a 35mm lens, shallow depth of field, true-to-life colors. Adults of varied ages, genders and backgrounds wearing PPE that is correct for the task and fits properly. No text, captions, logos, brand names or readable signage; no watermarks; hands and faces anatomically correct.",
       "file": "docs/images/courses/workplace-mental-health-awareness-training.webp",
       "width": 1400,
       "height": 940
@@ -8358,8 +8354,8 @@
     "respirators": "Wearers of tight-fitting facepieces are clean-shaven wherever the facepiece seals; facial hair does not cross the face seal.",
     "payment_cards": "Payment cards are blank without names, numbers, logos or branding."
   },
-  "prompt_count": 4,
-  "removed_prompt_count": 830,
+  "prompt_count": 0,
+  "removed_prompt_count": 834,
   "removed_prompt_ids": [
     125,
     136,
@@ -9190,6 +9186,10 @@
     826,
     827,
     829,
-    830
+    830,
+    831,
+    832,
+    833,
+    834
   ]
 }

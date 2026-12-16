@@ -6640,7 +6640,39 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "abd77a56d329578bd7c054c3e36c53336035bc3dc4305451cb2d54dd51c0fb65"
+    },
+    "831": {
+      "id": 831,
+      "name": "Shift-Work and Fatigue Risk Management Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "40a454e5251f3d4b8e23ffb62bc6119e24d22294f9b9617560faec6f5e35b876"
+    },
+    "832": {
+      "id": 832,
+      "name": "Stress, Burnout and Fatigue Management Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "3c365b37101770379220448a584f4f262ff321e082a80ef549eb5bfd3087a5b0"
+    },
+    "833": {
+      "id": 833,
+      "name": "Suicide Prevention and Response for the Workplace Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "cfeaffed6f195f39679397bbbb1ec67fdb117588111120e5c3c7c0cd6b821ec2"
+    },
+    "834": {
+      "id": 834,
+      "name": "Workplace Mental Health Awareness Training",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "80c32aa61b96e905bc2ca0fe8a69adf1a0a42c31654028feea490100af6c1137"
     }
   },
-  "reviewed": 830
+  "reviewed": 834
 }
