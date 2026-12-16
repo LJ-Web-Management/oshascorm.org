@@ -6320,7 +6320,87 @@
       "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
       "location": "repository",
       "sha256": "635c03716f68706526b111793f6ab21575f72b2c5d67940ff9eed2a77ac5027f"
+    },
+    "784": {
+      "id": 784,
+      "name": "Psychrometrics Fundamentals",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "d52eea5e8ea047b5d97a823b30701ebe218370d23e341cf657706f69e13184e6"
+    },
+    "785": {
+      "id": 785,
+      "name": "Refrigeration Cycle Fundamentals",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "3b7cad1af912089c5baa2c73c8ee71a4326cf48eb24e9f15a24423411bf433d4"
+    },
+    "787": {
+      "id": 787,
+      "name": "Variable Refrigerant Flow (VRF) Systems Fundamentals",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "1333717522dc85c377d5c1507fd3670f15a87d0721cb234ea09bb7122857aa29"
+    },
+    "788": {
+      "id": 788,
+      "name": "Calibration Fundamentals",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "ef84f2ae4cc1e6603f21ad7e9be91090a5e0d9c6de3ec8f7e393f192d9854b44"
+    },
+    "789": {
+      "id": 789,
+      "name": "Control Valves Fundamentals",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "072146f9adda6138c6afaa1a80205fdf87a1290b9afb5c47aafc0456811b432a"
+    },
+    "790": {
+      "id": 790,
+      "name": "Flow Measurement Fundamentals",
+      "outcome": "regenerated_and_rechecked",
+      "note": "Corrected the flagged visual issue with built-in image_gen, then rechecked anatomy, equipment/PPE, branding and composition.",
+      "location": "repository",
+      "sha256": "c11deb7d033b114cac80d9d1b26faaac8fbdee4ee692cc884f7a454069092735"
+    },
+    "791": {
+      "id": 791,
+      "name": "Instrumentation Fundamentals",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "477d59d247b522404e7ecd4270483cd0f0085377c3acf66f8f9828a74fb69b99"
+    },
+    "792": {
+      "id": 792,
+      "name": "Level Measurement Fundamentals",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "9cad850e67bba172b4f7b52bdeb46f6a6791b3a55e327c10dadad7ee3ba1210f"
+    },
+    "793": {
+      "id": 793,
+      "name": "Pressure Measurement Fundamentals",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "4fd47c4d2b99df0a9a21bab419a8173c4a4e41c8f36a2cae0d3a2ef22704c6d1"
+    },
+    "794": {
+      "id": 794,
+      "name": "Process Control Fundamentals",
+      "outcome": "passed",
+      "note": "Reviewed photographic realism, anatomy, task equipment and PPE, text/branding and foreground; no visible issue identified.",
+      "location": "repository",
+      "sha256": "994cac9b7f47b806bc339c5c00d54e33f54185c8b0d7c896f3dd522da61631fe"
     }
   },
-  "reviewed": 790
+  "reviewed": 800
 }
