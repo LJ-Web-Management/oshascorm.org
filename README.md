@@ -54,7 +54,8 @@ copied into `docs/images` and `docs/fonts` (Poppins for headings, Assistant for 
 `/blog` is separate from the guide library at `/blogs/resources`. To publish, push a `.docx`, a
 `.txt`, or a `.zip` (one document plus one featured image) to `blog/uploads/` on `main`. The first
 line of the document is the title. `.github/workflows/blog-publish.yml` then converts it, rebuilds
-`docs/`, commits both and starts the Pages build.
+`docs/`, commits both and starts the Pages build. The zip is deleted after converting; a `.docx` or
+`.txt` moves to `blog/uploads/processed/`.
 
 By hand: `cd blog && npm ci && node scripts/convert.js && cd .. && python3 scripts/build.py`.
 
