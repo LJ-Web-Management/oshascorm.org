@@ -50,7 +50,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 24.0
   },
   "40-hour-em-385-1-1-training": {
    "slug": "40-hour-em-385-1-1-training",
@@ -92,7 +93,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 40.0
   },
   "8-hour-hazwoper-incident-command-training": {
    "slug": "8-hour-hazwoper-incident-command-training",
@@ -134,7 +136,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 8.0
   },
   "8-hour-hazwoper-tsd-operations-p": {
    "slug": "8-hour-hazwoper-tsd-operations-p",
@@ -186,7 +189,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 8.0
   },
   "aerial-scissor-lift-training": {
    "slug": "aerial-scissor-lift-training",
@@ -270,7 +274,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "ammonia-refrigeration-basics-and-safety-awareness-training": {
    "slug": "ammonia-refrigeration-basics-and-safety-awareness-training",
@@ -312,7 +317,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "arc-flash-safety-training-nfpa-70e": {
    "slug": "arc-flash-safety-training-nfpa-70e",
@@ -364,7 +370,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "asbestos-awareness-training": {
    "slug": "asbestos-awareness-training",
@@ -416,7 +423,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 3.0
   },
   "authorized-gas-tester-training": {
    "slug": "authorized-gas-tester-training",
@@ -468,7 +476,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 8.0
   },
   "back-safety-and-injury-prevention-training": {
    "slug": "back-safety-and-injury-prevention-training",
@@ -510,7 +519,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "basic-incident-command-system-for-initial-response-ics-200-training": {
    "slug": "basic-incident-command-system-for-initial-response-ics-200-training",
@@ -562,7 +572,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 4.0
   },
   "bloodborne-pathogens-training": {
    "slug": "bloodborne-pathogens-training",
@@ -604,7 +615,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "cal-osha-24-hour-hazwoper-training": {
    "slug": "cal-osha-24-hour-hazwoper-training",
@@ -646,7 +658,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 24.0
   },
   "cal-osha-8-hour-hazwoper-refresher-training": {
    "slug": "cal-osha-8-hour-hazwoper-refresher-training",
@@ -698,7 +711,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 8.0
   },
   "cal-osha-heat-illness-prevention-training-for-construction": {
    "slug": "cal-osha-heat-illness-prevention-training-for-construction",
@@ -740,7 +754,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "cal-osha-heat-illness-prevention-training-general-industry": {
    "slug": "cal-osha-heat-illness-prevention-training-general-industry",
@@ -792,7 +807,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "cal-osha-incident-investigation-train-the-trainer-mastery": {
    "slug": "cal-osha-incident-investigation-train-the-trainer-mastery",
@@ -844,7 +860,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 8.0
   },
   "cal-osha-spill-prevention-and-response-safety-training": {
    "slug": "cal-osha-spill-prevention-and-response-safety-training",
@@ -896,7 +913,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "cal-osha-workplace-violence-prevention-plan-training": {
    "slug": "cal-osha-workplace-violence-prevention-plan-training",
@@ -948,7 +966,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "cal-wildfire-smoke-safety-and-emergency-training": {
    "slug": "cal-wildfire-smoke-safety-and-emergency-training",
@@ -990,7 +1009,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "cal40-new": {
    "slug": "cal40-new",
@@ -1042,7 +1062,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 40.0
   },
   "california-rcra-and-dtsc-hazardous-waste-training": {
    "slug": "california-rcra-and-dtsc-hazardous-waste-training",
@@ -1146,7 +1167,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "calosha-chemical-handling-safety-training": {
    "slug": "calosha-chemical-handling-safety-training",
@@ -1198,7 +1220,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "calosha-compressed-gas-cylinder-safety-training": {
    "slug": "calosha-compressed-gas-cylinder-safety-training",
@@ -1250,7 +1273,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "calosha-fire-safety-emergency-evacuation-training": {
    "slug": "calosha-fire-safety-emergency-evacuation-training",
@@ -1302,7 +1326,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "calosha-hazard-communication-hazcom-with-ghs-training": {
    "slug": "calosha-hazard-communication-hazcom-with-ghs-training",
@@ -1354,7 +1379,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "calosha-personal-protective-equipment-ppe-training": {
    "slug": "calosha-personal-protective-equipment-ppe-training",
@@ -1406,7 +1432,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "calosha-supervisor-safety-responsibilities-training": {
    "slug": "calosha-supervisor-safety-responsibilities-training",
@@ -1458,7 +1485,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "cdl-eldt-class-b-to-class-a-upgrade-new": {
    "slug": "cdl-eldt-class-b-to-class-a-upgrade-new",
@@ -1510,7 +1538,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 12.0
   },
   "cdl-entry-level-driver-training-eldt-class-a": {
    "slug": "cdl-entry-level-driver-training-eldt-class-a",
@@ -1562,7 +1591,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 15.0
   },
   "cdl-entry-level-driver-training-eldt-class-b-new": {
    "slug": "cdl-entry-level-driver-training-eldt-class-b-new",
@@ -1614,7 +1644,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 13.0
   },
   "cdl-entry-level-driver-training-eldt-hazmat-and-tank-vehicle-x-endorsement": {
    "slug": "cdl-entry-level-driver-training-eldt-hazmat-and-tank-vehicle-x-endorsement",
@@ -1656,7 +1687,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 5.0
   },
   "cdl-entry-level-driver-training-eldt-hazmat-h-endorsement": {
    "slug": "cdl-entry-level-driver-training-eldt-hazmat-h-endorsement",
@@ -1698,7 +1730,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 5.0
   },
   "cdl-entry-level-driver-training-eldt-passenger-p-endorsement": {
    "slug": "cdl-entry-level-driver-training-eldt-passenger-p-endorsement",
@@ -1750,7 +1783,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 6.0
   },
   "cdl-entry-level-driver-training-eldt-school-bus-s-endorsement": {
    "slug": "cdl-entry-level-driver-training-eldt-school-bus-s-endorsement",
@@ -1802,7 +1836,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 5.0
   },
   "cdl-entry-level-driver-training-eldt-tanker-n-endorsement": {
    "slug": "cdl-entry-level-driver-training-eldt-tanker-n-endorsement",
@@ -1844,7 +1879,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "competent-person-for-excavation-trenching-and-shoring": {
    "slug": "competent-person-for-excavation-trenching-and-shoring",
@@ -1886,7 +1922,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 8.0
   },
   "comprehensive-h2s-training": {
    "slug": "comprehensive-h2s-training",
@@ -1938,7 +1975,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 4.0
   },
   "confined-space-awareness-training-for-construction-industry": {
    "slug": "confined-space-awareness-training-for-construction-industry",
@@ -1980,7 +2018,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 3.0
   },
   "design-and-operation-of-ammonia-evaporators-condensers-and-controls-training": {
    "slug": "design-and-operation-of-ammonia-evaporators-condensers-and-controls-training",
@@ -2022,7 +2061,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "dot-hazmat-carrier-requirements-air-iata": {
    "slug": "dot-hazmat-carrier-requirements-air-iata",
@@ -2074,7 +2114,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 3.0
   },
   "dot-hazmat-carrier-requirements-highway": {
    "slug": "dot-hazmat-carrier-requirements-highway",
@@ -2126,7 +2167,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 3.0
   },
   "dot-hazmat-carrier-requirements-rail": {
    "slug": "dot-hazmat-carrier-requirements-rail",
@@ -2178,7 +2220,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 3.0
   },
   "dot-hazmat-carrier-requirements-vessel": {
    "slug": "dot-hazmat-carrier-requirements-vessel",
@@ -2230,7 +2273,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 3.0
   },
   "dot-hazmat-function-specific-training-labeling": {
    "slug": "dot-hazmat-function-specific-training-labeling",
@@ -2282,7 +2326,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "dot-hazmat-function-specific-training-markings": {
    "slug": "dot-hazmat-function-specific-training-markings",
@@ -2334,7 +2379,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "dot-hazmat-function-specific-training-packaging": {
    "slug": "dot-hazmat-function-specific-training-packaging",
@@ -2386,7 +2432,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "dot-hazmat-function-specific-training-placarding": {
    "slug": "dot-hazmat-function-specific-training-placarding",
@@ -2438,7 +2485,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "dot-hazmat-function-specific-training-security-awareness": {
    "slug": "dot-hazmat-function-specific-training-security-awareness",
@@ -2490,7 +2538,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "dot-hazmat-function-specific-training-shipping-papers": {
    "slug": "dot-hazmat-function-specific-training-shipping-papers",
@@ -2542,7 +2591,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "dot-hazmat-function-specific-training-the-hazmat-table": {
    "slug": "dot-hazmat-function-specific-training-the-hazmat-table",
@@ -2594,7 +2644,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "dot-hazmat-ground-shipper-certification-training": {
    "slug": "dot-hazmat-ground-shipper-certification-training",
@@ -2646,7 +2697,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 8.0
   },
   "dot-hazmat-transportation-advanced-general-awareness-training": {
    "slug": "dot-hazmat-transportation-advanced-general-awareness-training",
@@ -2698,7 +2750,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 10.0
   },
   "dot-hazmat-transportation-general-awareness-training": {
    "slug": "dot-hazmat-transportation-general-awareness-training",
@@ -2740,7 +2793,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 4.0
   },
   "dot-hazmat-transportation-general-awareness-with-function-specific-training-in-packaging-and-labeling": {
    "slug": "dot-hazmat-transportation-general-awareness-with-function-specific-training-in-packaging-and-labeling",
@@ -2782,7 +2836,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 5.0
   },
   "dot-hazmat-transportation-supervisor-training-for-highway": {
    "slug": "dot-hazmat-transportation-supervisor-training-for-highway",
@@ -2824,7 +2879,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 7.0
   },
   "dot-reasonable-suspicion-drug-and-alcohol-testing-for-managers-and-supervisors-training": {
    "slug": "dot-reasonable-suspicion-drug-and-alcohol-testing-for-managers-and-supervisors-training",
@@ -2918,7 +2974,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "dust-disturbance-and-mitigation-awareness-training": {
    "slug": "dust-disturbance-and-mitigation-awareness-training",
@@ -2960,7 +3017,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "electrical-safety-training-nfpa-70e": {
    "slug": "electrical-safety-training-nfpa-70e",
@@ -3012,7 +3070,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 3.0
   },
   "em-385-1-1-16-hour-training-for-workers": {
    "slug": "em-385-1-1-16-hour-training-for-workers",
@@ -3054,7 +3113,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 16.0
   },
   "em-385-1-1-24-hour-training": {
    "slug": "em-385-1-1-24-hour-training",
@@ -3096,7 +3156,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 24.0
   },
   "em-385-1-1-8-hour-refresher-training-for-site-safety-and-health-officers-sshos": {
    "slug": "em-385-1-1-8-hour-refresher-training-for-site-safety-and-health-officers-sshos",
@@ -3138,7 +3199,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 8.0
   },
   "em-385-1-1-8-hour-refresher-training-for-workers": {
    "slug": "em-385-1-1-8-hour-refresher-training-for-workers",
@@ -3180,7 +3242,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 8.0
   },
   "epa-spill-prevention-control-and-countermeasure-spcc-training": {
    "slug": "epa-spill-prevention-control-and-countermeasure-spcc-training",
@@ -3232,7 +3295,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "ergonomics-safety-training": {
    "slug": "ergonomics-safety-training",
@@ -3274,7 +3338,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "essentials-of-ammonia-positive-displacement-compressors-training": {
    "slug": "essentials-of-ammonia-positive-displacement-compressors-training",
@@ -3316,7 +3381,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "fire-safety-training": {
    "slug": "fire-safety-training",
@@ -3368,7 +3434,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "first-aid-cpr-and-aed-safety-awareness-training": {
    "slug": "first-aid-cpr-and-aed-safety-awareness-training",
@@ -3410,7 +3477,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 3.0
   },
   "forklift-safety-training": {
    "slug": "forklift-safety-training",
@@ -3452,7 +3520,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 4.0
   },
   "general-safety-and-health-training-for-construction": {
    "slug": "general-safety-and-health-training-for-construction",
@@ -3494,7 +3563,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "hazardous-waste-manifest-training": {
    "slug": "hazardous-waste-manifest-training",
@@ -3536,7 +3606,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "hipaa-general-awareness-training-new": {
    "slug": "hipaa-general-awareness-training-new",
@@ -3630,7 +3701,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 3.0
   },
   "introduction-to-the-incident-command-system-ics-100-training": {
    "slug": "introduction-to-the-incident-command-system-ics-100-training",
@@ -3682,7 +3754,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "lead-awareness-training-for-construction-industry": {
    "slug": "lead-awareness-training-for-construction-industry",
@@ -3724,7 +3797,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 3.0
   },
   "lithium-batteries-awareness-training": {
    "slug": "lithium-batteries-awareness-training",
@@ -3766,7 +3840,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "mold-awareness-prevention-and-remediation-training-for-property-management-teams": {
    "slug": "mold-awareness-prevention-and-remediation-training-for-property-management-teams",
@@ -3808,7 +3883,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 4.0
   },
   "mold-inspector-certification-for-prevention-remediation-and-removal-training": {
    "slug": "mold-inspector-certification-for-prevention-remediation-and-removal-training",
@@ -3850,7 +3926,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 6.0
   },
   "mold-prevention-and-remediation-awareness-training": {
    "slug": "mold-prevention-and-remediation-awareness-training",
@@ -3892,7 +3969,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "motor-vehicles-and-mechanized-equipment-training-for-construction": {
    "slug": "motor-vehicles-and-mechanized-equipment-training-for-construction",
@@ -3934,7 +4012,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "msha-part-46-8-hour-refresher-training": {
    "slug": "msha-part-46-8-hour-refresher-training",
@@ -3986,7 +4065,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 8.0
   },
   "msha-part-46-new-miner-general-safety-and-health-training": {
    "slug": "msha-part-46-new-miner-general-safety-and-health-training",
@@ -4028,7 +4108,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 4.0
   },
   "msha-part-46-new-miner-site-entry-training-part-1": {
    "slug": "msha-part-46-new-miner-site-entry-training-part-1",
@@ -4070,7 +4151,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 4.0
   },
   "national-flagger-and-traffic-control-for-construction-sites-certification-training": {
    "slug": "national-flagger-and-traffic-control-for-construction-sites-certification-training",
@@ -4122,7 +4204,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 4.0
   },
   "norm-worker-safety-training": {
    "slug": "norm-worker-safety-training",
@@ -4174,7 +4257,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 8.0
   },
   "osha-10-hour-construction-industry-outreach-training": {
    "slug": "osha-10-hour-construction-industry-outreach-training",
@@ -4211,7 +4295,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 10.0
   },
   "osha-10-hour-general-industry-outreach-training": {
    "slug": "osha-10-hour-general-industry-outreach-training",
@@ -4253,7 +4338,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 10.0
   },
   "osha-10-hour-outreach-training-for-construction-industry": {
    "slug": "osha-10-hour-outreach-training-for-construction-industry",
@@ -4347,7 +4433,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 24.0
   },
   "osha-30-hour-construction-industry-outreach-training": {
    "slug": "osha-30-hour-construction-industry-outreach-training",
@@ -4389,7 +4476,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 30.0
   },
   "osha-30-hour-outreach-training-for-construction-industry-spanish": {
    "slug": "osha-30-hour-outreach-training-for-construction-industry-spanish",
@@ -4525,7 +4613,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "osha-4-hour-hazwoper-first-responder-awareness-level-training": {
    "slug": "osha-4-hour-hazwoper-first-responder-awareness-level-training",
@@ -4577,7 +4666,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 4.0
   },
   "osha-40-hour-hazwoper-online": {
    "slug": "osha-40-hour-hazwoper-online",
@@ -4624,7 +4714,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 40.0
   },
   "osha-8-hour-hazwoper-and-safe-ammonia-handling-refresher-training": {
    "slug": "osha-8-hour-hazwoper-and-safe-ammonia-handling-refresher-training",
@@ -4666,7 +4757,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 8.0
   },
   "osha-8-hour-hazwoper-refresher-online": {
    "slug": "osha-8-hour-hazwoper-refresher-online",
@@ -4708,7 +4800,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 8.0
   },
   "osha-8-hour-hazwoper-supervisor-online-training": {
    "slug": "osha-8-hour-hazwoper-supervisor-online-training",
@@ -4760,7 +4853,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 8.0
   },
   "osha-8-hour-hazwoper-supervisor-training-refresher": {
    "slug": "osha-8-hour-hazwoper-supervisor-training-refresher",
@@ -4812,7 +4906,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 8.0
   },
   "osha-air-monitoring-and-gas-detection-training": {
    "slug": "osha-air-monitoring-and-gas-detection-training",
@@ -4864,7 +4959,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 3.0
   },
   "osha-ansi-lockout-tagout-loto-certificate-training": {
    "slug": "osha-ansi-lockout-tagout-loto-certificate-training",
@@ -4916,7 +5012,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 3.0
   },
   "osha-benzene-awareness-training": {
    "slug": "osha-benzene-awareness-training",
@@ -4968,7 +5065,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "osha-cadmium-awareness-training": {
    "slug": "osha-cadmium-awareness-training",
@@ -5010,7 +5108,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "osha-cold-stress-awareness-training": {
    "slug": "osha-cold-stress-awareness-training",
@@ -5052,7 +5151,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "osha-competent-person-for-basic-rigging-and-inspection-training": {
    "slug": "osha-competent-person-for-basic-rigging-and-inspection-training",
@@ -5094,7 +5194,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 6.0
   },
   "osha-competent-person-for-confined-spaces-training": {
    "slug": "osha-competent-person-for-confined-spaces-training",
@@ -5136,7 +5237,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 6.0
   },
   "osha-competent-person-for-fall-protection-training-new": {
    "slug": "osha-competent-person-for-fall-protection-training-new",
@@ -5178,7 +5280,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 8.0
   },
   "osha-competent-person-for-silica-training-new": {
    "slug": "osha-competent-person-for-silica-training-new",
@@ -5220,7 +5323,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 8.0
   },
   "osha-competent-person-for-swing-stage-suspended-scaffold-training": {
    "slug": "osha-competent-person-for-swing-stage-suspended-scaffold-training",
@@ -5262,7 +5366,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 6.0
   },
   "osha-compressed-gas-cylinder-safety-training": {
    "slug": "osha-compressed-gas-cylinder-safety-training",
@@ -5304,7 +5409,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "osha-concrete-and-masonry-awareness-training": {
    "slug": "osha-concrete-and-masonry-awareness-training",
@@ -5346,7 +5452,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "osha-confined-space-supervisor-training": {
    "slug": "osha-confined-space-supervisor-training",
@@ -5388,7 +5495,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 5.0
   },
   "osha-driving-safety-training": {
    "slug": "osha-driving-safety-training",
@@ -5440,7 +5548,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "osha-electrical-and-arc-flash-safety-training": {
    "slug": "osha-electrical-and-arc-flash-safety-training",
@@ -5544,7 +5653,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "osha-excavation-trenching-and-shoring-safety-training": {
    "slug": "osha-excavation-trenching-and-shoring-safety-training",
@@ -5596,7 +5706,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 3.0
   },
   "osha-eye-and-face-protection-for-construction-training": {
    "slug": "osha-eye-and-face-protection-for-construction-training",
@@ -5648,7 +5759,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "osha-fall-protection-safety-training": {
    "slug": "osha-fall-protection-safety-training",
@@ -5690,7 +5802,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 3.0
   },
   "osha-flammable-and-combustible-liquids-awareness-training": {
    "slug": "osha-flammable-and-combustible-liquids-awareness-training",
@@ -5732,7 +5845,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "osha-focus-four-struck-by-hazards-prevention-for-construction-training": {
    "slug": "osha-focus-four-struck-by-hazards-prevention-for-construction-training",
@@ -5784,7 +5898,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "osha-full-body-harness-training": {
    "slug": "osha-full-body-harness-training",
@@ -5836,12 +5951,13 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "osha-ground-fault-protection-gfci-safety-training-nfpa-70e-2024": {
    "slug": "osha-ground-fault-protection-gfci-safety-training-nfpa-70e-2024",
-   "id": 528,
-   "name": "OSHA Ground Fault Protection/GFCI Safety Training (NFPA 70E 2024)",
+   "id": 1205,
+   "name": "OSHA Ground Fault Protection/GFCI Safety Training (NFPA 70E 2027)",
    "sku": "OGFP-STN",
    "price": {
     "base": 59.99,
@@ -5887,8 +6003,9 @@
       53.99
      ]
     ],
-    "checked": "2026-12-05"
-   }
+    "checked": "2026-12-23"
+   },
+   "hours": 1.0
   },
   "osha-hand-and-power-tools-safety-training-new": {
    "slug": "osha-hand-and-power-tools-safety-training-new",
@@ -5930,7 +6047,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "osha-hazard-communication-with-ghs": {
    "slug": "osha-hazard-communication-with-ghs",
@@ -5972,7 +6090,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "osha-hazwoper-and-rcra-hazardous-waste-management-technician-safety-training": {
    "slug": "osha-hazwoper-and-rcra-hazardous-waste-management-technician-safety-training",
@@ -6024,7 +6143,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 40.0
   },
   "osha-hexavalent-chromium-awareness-training": {
    "slug": "osha-hexavalent-chromium-awareness-training",
@@ -6066,7 +6186,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "osha-hexavalent-chromium-safety-and-remediation-training": {
    "slug": "osha-hexavalent-chromium-safety-and-remediation-training",
@@ -6118,7 +6239,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 6.0
   },
   "osha-hot-work-safety-for-construction-training": {
    "slug": "osha-hot-work-safety-for-construction-training",
@@ -6170,7 +6292,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "osha-hot-work-safety-for-general-industry-training": {
    "slug": "osha-hot-work-safety-for-general-industry-training",
@@ -6222,7 +6345,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "osha-hydrogen-sulfide-h2s-awareness-training-2-year": {
    "slug": "osha-hydrogen-sulfide-h2s-awareness-training-2-year",
@@ -6274,7 +6398,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 3.0
   },
   "osha-incident-investigation-training-new": {
    "slug": "osha-incident-investigation-training-new",
@@ -6378,7 +6503,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "osha-job-hazard-analysis-training": {
    "slug": "osha-job-hazard-analysis-training",
@@ -6430,7 +6556,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "osha-ladder-and-stairway-safety-training": {
    "slug": "osha-ladder-and-stairway-safety-training",
@@ -6472,7 +6599,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "osha-lockout-tagout-loto-training": {
    "slug": "osha-lockout-tagout-loto-training",
@@ -6524,7 +6652,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "osha-machine-guarding-safety-training-new": {
    "slug": "osha-machine-guarding-safety-training-new",
@@ -6576,7 +6705,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "osha-motorized-mobile-platforms-safety-awareness-training": {
    "slug": "osha-motorized-mobile-platforms-safety-awareness-training",
@@ -6618,7 +6748,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "osha-noise-exposure-and-hearing-conservation-training": {
    "slug": "osha-noise-exposure-and-hearing-conservation-training",
@@ -6670,7 +6801,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "osha-pallet-jack-safety-training": {
    "slug": "osha-pallet-jack-safety-training",
@@ -6712,7 +6844,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "osha-permit-required-confined-space-entry-training": {
    "slug": "osha-permit-required-confined-space-entry-training",
@@ -6754,7 +6887,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 3.0
   },
   "osha-personal-protective-equipment-training": {
    "slug": "osha-personal-protective-equipment-training",
@@ -6806,7 +6940,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "osha-personal-protective-equipment-training-new": {
    "slug": "osha-personal-protective-equipment-training-new",
@@ -6910,7 +7045,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 6.0
   },
   "osha-process-safety-management-training": {
    "slug": "osha-process-safety-management-training",
@@ -6962,7 +7098,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "osha-qualified-person-for-scaffolding-safety-training": {
    "slug": "osha-qualified-person-for-scaffolding-safety-training",
@@ -7014,7 +7151,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 3.0
   },
   "osha-respiratory-protection-safety-training": {
    "slug": "osha-respiratory-protection-safety-training",
@@ -7066,7 +7204,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "osha-scaffolding-erection-and-inspection-training-for-competent-person": {
    "slug": "osha-scaffolding-erection-and-inspection-training-for-competent-person",
@@ -7108,7 +7247,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 5.0
   },
   "osha-scba-awareness-and-safe-use-training": {
    "slug": "osha-scba-awareness-and-safe-use-training",
@@ -7150,7 +7290,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "osha-silica-awareness-online-training": {
    "slug": "osha-silica-awareness-online-training",
@@ -7202,7 +7343,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "osha-slips-trips-and-falls-prevention-training": {
    "slug": "osha-slips-trips-and-falls-prevention-training",
@@ -7254,7 +7396,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "osha-spill-prevention-and-response-safety-training": {
    "slug": "osha-spill-prevention-and-response-safety-training",
@@ -7306,7 +7449,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "osha-steel-erection-safety-training": {
    "slug": "osha-steel-erection-safety-training",
@@ -7358,7 +7502,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "osha-toxic-and-hazardous-substances-safety-training": {
    "slug": "osha-toxic-and-hazardous-substances-safety-training",
@@ -7400,7 +7545,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 5.0
   },
   "osha-warehouse-safety-training": {
    "slug": "osha-warehouse-safety-training",
@@ -7452,7 +7598,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 14.0
   },
   "osha-workplace-violence-prevention-training": {
    "slug": "osha-workplace-violence-prevention-training",
@@ -7504,7 +7651,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "osha-workzone-traffic-control-awareness-training": {
    "slug": "osha-workzone-traffic-control-awareness-training",
@@ -7546,7 +7694,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "pandemic-awareness-preparedness-and-response-training": {
    "slug": "pandemic-awareness-preparedness-and-response-training",
@@ -7588,7 +7737,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "purging-and-piping-strategies-for-ammonia-refrigeration-systems-training": {
    "slug": "purging-and-piping-strategies-for-ammonia-refrigeration-systems-training",
@@ -7630,7 +7780,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "qualified-swppp-practitioner-qsp-training": {
    "slug": "qualified-swppp-practitioner-qsp-training",
@@ -7672,7 +7823,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 7.0
   },
   "qualified-swppp-preparer-training": {
    "slug": "qualified-swppp-preparer-training",
@@ -7724,7 +7876,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 7.0
   },
   "radiofrequency-rf-safety-and-hazard-awareness-training": {
    "slug": "radiofrequency-rf-safety-and-hazard-awareness-training",
@@ -7766,7 +7919,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "rcra-hazardous-waste-generator-refresher-training": {
    "slug": "rcra-hazardous-waste-generator-refresher-training",
@@ -7808,7 +7962,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 4.0
   },
   "rcra-hazwoper-waste-generator": {
    "slug": "rcra-hazwoper-waste-generator",
@@ -7860,7 +8015,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 4.0
   },
   "rigging-safety-awareness-training": {
    "slug": "rigging-safety-awareness-training",
@@ -7902,7 +8058,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "scaffolding-safety-training": {
    "slug": "scaffolding-safety-training",
@@ -7944,7 +8101,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "shipping-lithium-batteries-excepted-cells-and-batteries": {
    "slug": "shipping-lithium-batteries-excepted-cells-and-batteries",
@@ -7986,7 +8144,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 4.0
   },
   "shipping-lithium-batteries-fully-regulated-and-excepted-cells-and-batteries": {
    "slug": "shipping-lithium-batteries-fully-regulated-and-excepted-cells-and-batteries",
@@ -8028,7 +8187,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 7.0
   },
   "shipping-lithium-batteries-fully-regulated-cells-and-batteries": {
    "slug": "shipping-lithium-batteries-fully-regulated-cells-and-batteries",
@@ -8070,7 +8230,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 4.0
   },
   "stop-work-authority-training": {
    "slug": "stop-work-authority-training",
@@ -8122,7 +8283,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 2.0
   },
   "welding-cutting-and-brazing-for-construction": {
    "slug": "welding-cutting-and-brazing-for-construction",
@@ -8174,7 +8336,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "wildfire-smoke-safety-awareness-training": {
    "slug": "wildfire-smoke-safety-awareness-training",
@@ -8216,7 +8379,8 @@
      ]
     ],
     "checked": "2026-12-05"
-   }
+   },
+   "hours": 1.0
   },
   "8-hour-hazwoper-and-incident-command-refresher-training": {
    "slug": "8-hour-hazwoper-and-incident-command-refresher-training",
@@ -8258,7 +8422,8 @@
      ]
     ],
     "checked": "2026-12-12"
-   }
+   },
+   "hours": null
   },
   "absorption-chiller-operations": {
    "slug": "absorption-chiller-operations",
@@ -8276,7 +8441,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 6.0
   },
   "ac-control-equipment-starters-pushbuttons-limit-switches": {
    "slug": "ac-control-equipment-starters-pushbuttons-limit-switches",
@@ -8294,7 +8460,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "access-control--physical-security": {
    "slug": "access-control--physical-security",
@@ -8312,7 +8479,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "acdc-fundamentals": {
    "slug": "acdc-fundamentals",
@@ -8330,7 +8498,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "active-shooter--workplace-violence-response-training-run-hide-fight": {
    "slug": "active-shooter--workplace-violence-response-training-run-hide-fight",
@@ -8348,7 +8517,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "advanced-incident-command-system-ics-400-training": {
    "slug": "advanced-incident-command-system-ics-400-training",
@@ -8366,7 +8536,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 16.0
   },
   "aerospace-chemical-processing-safety-training-chromateanodizing": {
    "slug": "aerospace-chemical-processing-safety-training-chromateanodizing",
@@ -8384,7 +8555,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "aerospace-cleanroom-safety-and-contamination-control-training": {
    "slug": "aerospace-cleanroom-safety-and-contamination-control-training",
@@ -8402,7 +8574,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "aerospace-fall-protection-for-aircraft-assembly-training": {
    "slug": "aerospace-fall-protection-for-aircraft-assembly-training",
@@ -8420,7 +8593,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "aerospace-manufacturing-safety-orientation-training": {
    "slug": "aerospace-manufacturing-safety-orientation-training",
@@ -8438,7 +8612,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "after-action-reports-and-improvement-planning-training": {
    "slug": "after-action-reports-and-improvement-planning-training",
@@ -8456,7 +8631,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "aggregate-and-quarry-operations-safety-training": {
    "slug": "aggregate-and-quarry-operations-safety-training",
@@ -8474,7 +8650,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "agricultural-equipment-guarding-safety-training": {
    "slug": "agricultural-equipment-guarding-safety-training",
@@ -8492,7 +8669,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "ai-bias-fairness--ethics-awareness-training": {
    "slug": "ai-bias-fairness--ethics-awareness-training",
@@ -8510,7 +8688,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "ai-fundamentals-for-the-workplace": {
    "slug": "ai-fundamentals-for-the-workplace",
@@ -8528,7 +8707,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "ai-governance--risk-management-for-compliance-teams": {
    "slug": "ai-governance--risk-management-for-compliance-teams",
@@ -8546,7 +8726,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "ai-in-communication--coordination---workplace-task-training": {
    "slug": "ai-in-communication--coordination---workplace-task-training",
@@ -8564,7 +8745,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "ai-in-customer--client-interaction---workplace-task-training": {
    "slug": "ai-in-customer--client-interaction---workplace-task-training",
@@ -8582,7 +8764,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "ai-in-documentation--reporting---workplace-task-training": {
    "slug": "ai-in-documentation--reporting---workplace-task-training",
@@ -8600,7 +8783,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "ai-in-management--leadership-productivity---workplace-task-training": {
    "slug": "ai-in-management--leadership-productivity---workplace-task-training",
@@ -8618,7 +8802,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "ai-in-operations--workflow-support---workplace-task-training": {
    "slug": "ai-in-operations--workflow-support---workplace-task-training",
@@ -8636,7 +8821,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "ai-in-sales--business-development---workplace-task-training": {
    "slug": "ai-in-sales--business-development---workplace-task-training",
@@ -8654,7 +8840,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "ai-skills-for-tomorrows-workforce": {
    "slug": "ai-skills-for-tomorrows-workforce",
@@ -8672,7 +8859,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "air-distribution-and-ductwork-design": {
    "slug": "air-distribution-and-ductwork-design",
@@ -8690,7 +8878,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "aircraft-assembly-line-safety-training": {
    "slug": "aircraft-assembly-line-safety-training",
@@ -8708,7 +8897,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "aircraft-electrical-systems-manufacturing-safety-training": {
    "slug": "aircraft-electrical-systems-manufacturing-safety-training",
@@ -8726,7 +8916,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "aircraft-fueling-safety-training": {
    "slug": "aircraft-fueling-safety-training",
@@ -8744,7 +8935,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "aircraft-painting-and-coatings-safety-training-isocyanates": {
    "slug": "aircraft-painting-and-coatings-safety-training-isocyanates",
@@ -8762,7 +8954,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "airport-ground-support-equipment-gse-safety-training": {
    "slug": "airport-ground-support-equipment-gse-safety-training",
@@ -8780,7 +8973,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "americans-with-disabilities-act-ada-compliance-training-for-managers": {
    "slug": "americans-with-disabilities-act-ada-compliance-training-for-managers",
@@ -8798,7 +8992,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "anhydrous-ammonia-handling-in-agriculture-training": {
    "slug": "anhydrous-ammonia-handling-in-agriculture-training",
@@ -8816,7 +9011,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "architectural-drawing-interpretation": {
    "slug": "architectural-drawing-interpretation",
@@ -8834,7 +9030,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "as-built-drawing-documentation": {
    "slug": "as-built-drawing-documentation",
@@ -8852,7 +9049,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "autoclave-and-sterilizer-safety-training": {
    "slug": "autoclave-and-sterilizer-safety-training",
@@ -8870,7 +9068,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "autoclave-safety-for-composite-curing-training": {
    "slug": "autoclave-safety-for-composite-curing-training",
@@ -8888,7 +9087,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "automated-storage--retrieval-system-asrs-safety-training": {
    "slug": "automated-storage--retrieval-system-asrs-safety-training",
@@ -8906,7 +9106,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "automotive-manufacturing-assembly-line-safety-training": {
    "slug": "automotive-manufacturing-assembly-line-safety-training",
@@ -8924,7 +9125,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "autonomous-mobile-robot-amr--agv-safety-training": {
    "slug": "autonomous-mobile-robot-amr--agv-safety-training",
@@ -8942,7 +9144,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "backflow-prevention-fundamentals": {
    "slug": "backflow-prevention-fundamentals",
@@ -8960,7 +9163,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "backing-and-maneuvering-safety-training-spotter-procedures": {
    "slug": "backing-and-maneuvering-safety-training-spotter-procedures",
@@ -8978,7 +9182,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "basic-electrical-theory-ohms-law--circuit-fundamentals": {
    "slug": "basic-electrical-theory-ohms-law--circuit-fundamentals",
@@ -8996,7 +9201,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "basic-orientation-plus-bop--safelandusa-style-site-safety-orientation": {
    "slug": "basic-orientation-plus-bop--safelandusa-style-site-safety-orientation",
@@ -9014,7 +9220,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "batteries-and-dc-circuits": {
    "slug": "batteries-and-dc-circuits",
@@ -9032,7 +9239,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "battery-energy-storage-system-bess-safety-training": {
    "slug": "battery-energy-storage-system-bess-safety-training",
@@ -9050,7 +9258,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "bearings-and-lubrication-fundamentals": {
    "slug": "bearings-and-lubrication-fundamentals",
@@ -9068,7 +9277,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "belts-pulleys-and-chain-drives": {
    "slug": "belts-pulleys-and-chain-drives",
@@ -9086,7 +9296,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "biological-safety-cabinet-and-fume-hood-use-training": {
    "slug": "biological-safety-cabinet-and-fume-hood-use-training",
@@ -9104,7 +9315,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "blasting-and-explosives-safety-in-mining-training": {
    "slug": "blasting-and-explosives-safety-in-mining-training",
@@ -9122,7 +9334,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "blasting-and-use-of-explosives-in-construction-training": {
    "slug": "blasting-and-use-of-explosives-in-construction-training",
@@ -9140,7 +9353,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "boiler-controls-and-safety-devices": {
    "slug": "boiler-controls-and-safety-devices",
@@ -9158,7 +9372,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "boiler-fundamentals": {
    "slug": "boiler-fundamentals",
@@ -9176,7 +9391,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 6.0
   },
   "boiler-water-treatment-fundamentals": {
    "slug": "boiler-water-treatment-fundamentals",
@@ -9194,7 +9410,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "building-automation-systems-bas-fundamentals": {
    "slug": "building-automation-systems-bas-fundamentals",
@@ -9212,7 +9429,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 6.0
   },
   "building-envelope-fundamentals": {
    "slug": "building-envelope-fundamentals",
@@ -9230,7 +9448,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "building-maintenance-fundamentals": {
    "slug": "building-maintenance-fundamentals",
@@ -9248,7 +9467,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "business-continuity-and-disaster-recovery-planning-training": {
    "slug": "business-continuity-and-disaster-recovery-planning-training",
@@ -9266,7 +9486,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "cal-osha-8-hour-asbestos-abatement-and-inspection-training": {
    "slug": "cal-osha-8-hour-asbestos-abatement-and-inspection-training",
@@ -9308,7 +9529,8 @@
      ]
     ],
     "checked": "2026-12-12"
-   }
+   },
+   "hours": 8.0
   },
   "calibration-fundamentals": {
    "slug": "calibration-fundamentals",
@@ -9326,7 +9548,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "calosha-cleanroom-safety-training": {
    "slug": "calosha-cleanroom-safety-training",
@@ -9344,7 +9567,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "calosha-data-privacy--cybersecurity-training": {
    "slug": "calosha-data-privacy--cybersecurity-training",
@@ -9362,7 +9586,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "calosha-general-industry-safety-training": {
    "slug": "calosha-general-industry-safety-training",
@@ -9380,7 +9605,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 10.0
   },
   "calosha-incident-investigation-train-the-trainer-mastery": {
    "slug": "calosha-incident-investigation-train-the-trainer-mastery",
@@ -9416,7 +9642,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "calosha-incident-reporting-procedures-training": {
    "slug": "calosha-incident-reporting-procedures-training",
@@ -9434,7 +9661,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "calosha-industrial-ergonomics-training": {
    "slug": "calosha-industrial-ergonomics-training",
@@ -9452,7 +9680,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "calosha-injury-and-illness-prevention-program-iipp-training": {
    "slug": "calosha-injury-and-illness-prevention-program-iipp-training",
@@ -9470,7 +9699,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "calosha-lockouttagout-loto-safety-training": {
    "slug": "calosha-lockouttagout-loto-safety-training",
@@ -9488,7 +9718,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "calosha-machine-guarding-safety": {
    "slug": "calosha-machine-guarding-safety",
@@ -9506,7 +9737,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "calosha-material-handling-safety": {
    "slug": "calosha-material-handling-safety",
@@ -9524,7 +9756,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "calosha-office-ergonomics-training": {
    "slug": "calosha-office-ergonomics-training",
@@ -9542,7 +9775,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "calosha-rcra-hazardous-waste-training": {
    "slug": "calosha-rcra-hazardous-waste-training",
@@ -9560,7 +9794,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "calosha-respiratory-protection-safety-training": {
    "slug": "calosha-respiratory-protection-safety-training",
@@ -9578,7 +9813,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "calosha-safety-leadership-training": {
    "slug": "calosha-safety-leadership-training",
@@ -9596,7 +9832,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "calosha-warehouse-safety-training": {
    "slug": "calosha-warehouse-safety-training",
@@ -9614,7 +9851,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 14.0
   },
   "calosha-workplace-harassment-prevention-training": {
    "slug": "calosha-workplace-harassment-prevention-training",
@@ -9632,7 +9870,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "capacity-planning--forecasting": {
    "slug": "capacity-planning--forecasting",
@@ -9650,7 +9889,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "cargo-securement-training": {
    "slug": "cargo-securement-training",
@@ -9668,7 +9908,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "central-plant-operations-fundamentals": {
    "slug": "central-plant-operations-fundamentals",
@@ -9686,7 +9927,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 6.0
   },
   "centrifugal-chiller-operations": {
    "slug": "centrifugal-chiller-operations",
@@ -9704,7 +9946,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 6.0
   },
   "chilled-water-system-design-fundamentals": {
    "slug": "chilled-water-system-design-fundamentals",
@@ -9722,7 +9965,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "chiller-fundamentals": {
    "slug": "chiller-fundamentals",
@@ -9740,7 +9984,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "clean-air-act-compliance-awareness-training": {
    "slug": "clean-air-act-compliance-awareness-training",
@@ -9758,7 +10003,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "clean-water-act-compliance-awareness-training": {
    "slug": "clean-water-act-compliance-awareness-training",
@@ -9776,7 +10022,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "cnc-machine-operator-safety-training": {
    "slug": "cnc-machine-operator-safety-training",
@@ -9794,7 +10041,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "coal-dust-and-black-lung-pneumoconiosis-prevention-training": {
    "slug": "coal-dust-and-black-lung-pneumoconiosis-prevention-training",
@@ -9812,7 +10060,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "cold-chain-management-and-temperature-control-training": {
    "slug": "cold-chain-management-and-temperature-control-training",
@@ -9830,7 +10079,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "cold-storage-and-refrigerated-facility-safety-training": {
    "slug": "cold-storage-and-refrigerated-facility-safety-training",
@@ -9848,7 +10098,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "collaborative-robot-cobot-safety-training": {
    "slug": "collaborative-robot-cobot-safety-training",
@@ -9866,7 +10117,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "combustion-fundamentals": {
    "slug": "combustion-fundamentals",
@@ -9884,7 +10136,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "commercial-diving-operations-safety-training": {
    "slug": "commercial-diving-operations-safety-training",
@@ -9902,7 +10155,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "commercial-hvac-systems": {
    "slug": "commercial-hvac-systems",
@@ -9920,7 +10174,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "company-vehicle-non-cdl-driver-safety-training": {
    "slug": "company-vehicle-non-cdl-driver-safety-training",
@@ -9938,7 +10193,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "composite-materials-manufacturing-safety-training": {
    "slug": "composite-materials-manufacturing-safety-training",
@@ -9956,7 +10212,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "compressed-air-systems-fundamentals": {
    "slug": "compressed-air-systems-fundamentals",
@@ -9974,7 +10231,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "concrete-formwork-and-shoring-systems-safety-training": {
    "slug": "concrete-formwork-and-shoring-systems-safety-training",
@@ -9992,7 +10250,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "confined-space-entry-aboard-naval-vessels-training": {
    "slug": "confined-space-entry-aboard-naval-vessels-training",
@@ -10010,7 +10269,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "confined-space-entry-for-aircraft-fuel-tanks-training": {
    "slug": "confined-space-entry-for-aircraft-fuel-tanks-training",
@@ -10028,7 +10288,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "confined-space-hazards-for-construction-training": {
    "slug": "confined-space-hazards-for-construction-training",
@@ -10046,7 +10307,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "confined-space-rescue-team-training": {
    "slug": "confined-space-rescue-team-training",
@@ -10064,7 +10326,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "confined-space-train-the-trainer-certification": {
    "slug": "confined-space-train-the-trainer-certification",
@@ -10082,7 +10345,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "construction-hoists-elevators-and-conveyors-safety-training": {
    "slug": "construction-hoists-elevators-and-conveyors-safety-training",
@@ -10100,7 +10364,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "construction-housekeeping-and-site-access-safety-training": {
    "slug": "construction-housekeeping-and-site-access-safety-training",
@@ -10118,7 +10383,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "construction-materials-handling-storage-use-and-disposal-training": {
    "slug": "construction-materials-handling-storage-use-and-disposal-training",
@@ -10136,7 +10402,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "construction-safety-manager-and-superintendent-certification-training": {
    "slug": "construction-safety-manager-and-superintendent-certification-training",
@@ -10154,7 +10421,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 24.0
   },
   "contractor-and-subcontractor-safety-management-training": {
    "slug": "contractor-and-subcontractor-safety-management-training",
@@ -10172,7 +10440,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "control-valves-fundamentals": {
    "slug": "control-valves-fundamentals",
@@ -10190,7 +10459,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "conveyor-system-safety-training": {
    "slug": "conveyor-system-safety-training",
@@ -10208,7 +10478,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "cooling-systems-design--optimization": {
    "slug": "cooling-systems-design--optimization",
@@ -10226,7 +10497,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "cooling-tower-operations-and-maintenance": {
    "slug": "cooling-tower-operations-and-maintenance",
@@ -10244,7 +10516,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "correctional-facility-fire-and-life-safety-training": {
    "slug": "correctional-facility-fire-and-life-safety-training",
@@ -10262,7 +10535,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "cosmetic-gmp-basic-training-course": {
    "slug": "cosmetic-gmp-basic-training-course",
@@ -10298,7 +10572,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "curtain-wall-and-building-envelope-installation-safety-training": {
    "slug": "curtain-wall-and-building-envelope-installation-safety-training",
@@ -10316,7 +10591,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "damaged-defective-and-recalled-lithium-battery-shipping-training": {
    "slug": "damaged-defective-and-recalled-lithium-battery-shipping-training",
@@ -10334,7 +10610,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "data-center-arc-flash-safety-training": {
    "slug": "data-center-arc-flash-safety-training",
@@ -10352,7 +10629,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "data-center-cooling-system-and-refrigerant-safety-training": {
    "slug": "data-center-cooling-system-and-refrigerant-safety-training",
@@ -10370,7 +10648,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "data-center-design-fundamentals": {
    "slug": "data-center-design-fundamentals",
@@ -10388,7 +10667,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "data-center-electrical-safety-training": {
    "slug": "data-center-electrical-safety-training",
@@ -10406,7 +10686,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "data-center-emergency-power-off-epo-procedures-training": {
    "slug": "data-center-emergency-power-off-epo-procedures-training",
@@ -10424,7 +10705,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "data-center-fire-suppression-system-safety-training-clean-agent-systems": {
    "slug": "data-center-fire-suppression-system-safety-training-clean-agent-systems",
@@ -10442,12 +10724,13 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "data-center-operations-management": {
    "slug": "data-center-operations-management",
    "id": 843,
-   "name": "Data Center Operations Management",
+   "name": "Data Center Operations Management Training",
    "sku": "DCO-M",
    "price": {
     "base": 325.99,
@@ -10458,9 +10741,10 @@
       325.99
      ]
     ],
-    "checked": "2026-12-12",
+    "checked": "2026-12-23",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "data-center-physical-security-and-access-control-training": {
    "slug": "data-center-physical-security-and-access-control-training",
@@ -10478,7 +10762,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "data-center-raised-floor-and-confined-space-awareness-training": {
    "slug": "data-center-raised-floor-and-confined-space-awareness-training",
@@ -10496,7 +10781,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "data-center-ups-and-battery-system-safety-training": {
    "slug": "data-center-ups-and-battery-system-safety-training",
@@ -10514,7 +10800,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "dcim-platform-fundamentals": {
    "slug": "dcim-platform-fundamentals",
@@ -10532,7 +10819,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "demolition-safety-training": {
    "slug": "demolition-safety-training",
@@ -10550,7 +10838,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "digger-derrick-operator-certification-training": {
    "slug": "digger-derrick-operator-certification-training",
@@ -10568,7 +10857,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "disaster-recovery--business-continuity": {
    "slug": "disaster-recovery--business-continuity",
@@ -10604,7 +10894,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "diversity-equity-and-inclusion-dei-in-the-workplace-training": {
    "slug": "diversity-equity-and-inclusion-dei-in-the-workplace-training",
@@ -10622,7 +10913,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "dot-cylinder-filling-training-small-cylinder-propane-filling": {
    "slug": "dot-cylinder-filling-training-small-cylinder-propane-filling",
@@ -10640,7 +10932,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "dot-driver-qualification-file-management-training": {
    "slug": "dot-driver-qualification-file-management-training",
@@ -10658,7 +10951,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "dot-drug--alcohol-program-manager--der-training": {
    "slug": "dot-drug--alcohol-program-manager--der-training",
@@ -10676,7 +10970,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "dot-hazmat-function-specific-training-class-1-explosives": {
    "slug": "dot-hazmat-function-specific-training-class-1-explosives",
@@ -10694,7 +10989,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "dot-hazmat-function-specific-training-class-2-gases-flammable-non-flammable-toxic": {
    "slug": "dot-hazmat-function-specific-training-class-2-gases-flammable-non-flammable-toxic",
@@ -10712,7 +11008,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "dot-hazmat-function-specific-training-class-3-flammable-liquids": {
    "slug": "dot-hazmat-function-specific-training-class-3-flammable-liquids",
@@ -10730,7 +11027,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "dot-hazmat-function-specific-training-class-4-flammable-solidsspontaneously-combustibledangerous-when-wet": {
    "slug": "dot-hazmat-function-specific-training-class-4-flammable-solidsspontaneously-combustibledangerous-when-wet",
@@ -10748,7 +11046,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "dot-hazmat-function-specific-training-class-5-oxidizers--organic-peroxides": {
    "slug": "dot-hazmat-function-specific-training-class-5-oxidizers--organic-peroxides",
@@ -10766,7 +11065,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "dot-hazmat-function-specific-training-class-6-toxic--infectious-substances": {
    "slug": "dot-hazmat-function-specific-training-class-6-toxic--infectious-substances",
@@ -10784,7 +11084,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "dot-hazmat-function-specific-training-class-7-radioactive-materials": {
    "slug": "dot-hazmat-function-specific-training-class-7-radioactive-materials",
@@ -10802,7 +11103,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "dot-hazmat-function-specific-training-class-9-miscellaneous-dangerous-goods": {
    "slug": "dot-hazmat-function-specific-training-class-9-miscellaneous-dangerous-goods",
@@ -10820,7 +11122,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "dot-hazmat-in-depth-security-plan-training": {
    "slug": "dot-hazmat-in-depth-security-plan-training",
@@ -10838,7 +11141,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "dot-hours-of-service-hos-compliance-training": {
    "slug": "dot-hours-of-service-hos-compliance-training",
@@ -10856,7 +11160,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "dot-new-entrant-safety-audit-preparation-training": {
    "slug": "dot-new-entrant-safety-audit-preparation-training",
@@ -10874,7 +11179,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "dot-physical-qualification-and-medical-certification-training": {
    "slug": "dot-physical-qualification-and-medical-certification-training",
@@ -10892,7 +11198,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "dot-pre-trip-and-post-trip-vehicle-inspection-training": {
    "slug": "dot-pre-trip-and-post-trip-vehicle-inspection-training",
@@ -10910,7 +11217,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "dot-propane-cylinder-requalification-and-visual-inspection-training": {
    "slug": "dot-propane-cylinder-requalification-and-visual-inspection-training",
@@ -10928,7 +11236,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "dry-ice-shipping-by-air-and-ground-training": {
    "slug": "dry-ice-shipping-by-air-and-ground-training",
@@ -10946,7 +11255,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "ductwork-testing-and-air-balancing": {
    "slug": "ductwork-testing-and-air-balancing",
@@ -10964,7 +11274,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "electric-power-generation-transmission-and-distribution-safety-training": {
    "slug": "electric-power-generation-transmission-and-distribution-safety-training",
@@ -10982,7 +11293,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "electric-power-transmission-and-distribution-line-construction-safety-training": {
    "slug": "electric-power-transmission-and-distribution-line-construction-safety-training",
@@ -11000,7 +11312,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "electrical-safety--best-practices": {
    "slug": "electrical-safety--best-practices",
@@ -11018,7 +11331,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "electrical-substation-safety-training": {
    "slug": "electrical-substation-safety-training",
@@ -11036,7 +11350,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "electrical-switching-and-energization-procedures-training": {
    "slug": "electrical-switching-and-energization-procedures-training",
@@ -11054,7 +11369,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "electrical-test-equipment-and-meter-safety-training": {
    "slug": "electrical-test-equipment-and-meter-safety-training",
@@ -11072,7 +11388,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "electrical-troubleshooting-techniques": {
    "slug": "electrical-troubleshooting-techniques",
@@ -11090,7 +11407,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "electronic-logging-device-eld-training": {
    "slug": "electronic-logging-device-eld-training",
@@ -11108,7 +11426,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "em-385-1-1-train-the-trainer-certification": {
    "slug": "em-385-1-1-train-the-trainer-certification",
@@ -11126,7 +11445,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 24.0
   },
   "emergency-action-plan-micro-module-accounting-for-personnel-after-evacuation": {
    "slug": "emergency-action-plan-micro-module-accounting-for-personnel-after-evacuation",
@@ -11144,7 +11464,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": null
   },
   "emergency-action-plan-micro-module-shelter-in-place-procedures": {
    "slug": "emergency-action-plan-micro-module-shelter-in-place-procedures",
@@ -11162,7 +11483,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": null
   },
   "emergency-operations-center-management-training": {
    "slug": "emergency-operations-center-management-training",
@@ -11180,7 +11502,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "emergencystandby-power-systems-fundamentals": {
    "slug": "emergencystandby-power-systems-fundamentals",
@@ -11198,7 +11521,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "energy-efficiency--pue-optimization": {
    "slug": "energy-efficiency--pue-optimization",
@@ -11216,7 +11540,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "environmental-compliance-auditing-training": {
    "slug": "environmental-compliance-auditing-training",
@@ -11234,7 +11559,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "epa-clean-air-act-general-duty--chemical-accident-prevention-training": {
    "slug": "epa-clean-air-act-general-duty--chemical-accident-prevention-training",
@@ -11252,7 +11578,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "epa-lead-renovation-repair-and-painting-rrp-certification-training": {
    "slug": "epa-lead-renovation-repair-and-painting-rrp-certification-training",
@@ -11270,7 +11597,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "epa-npdes-stormwater-pollution-prevention-plan-swppp-awareness-training": {
    "slug": "epa-npdes-stormwater-pollution-prevention-plan-swppp-awareness-training",
@@ -11288,7 +11616,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "epa-pesticide-worker-protection-standard-wps-training": {
    "slug": "epa-pesticide-worker-protection-standard-wps-training",
@@ -11306,7 +11635,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "epa-rcradot-combined-hazardous-materials-compliance-training": {
    "slug": "epa-rcradot-combined-hazardous-materials-compliance-training",
@@ -11324,7 +11654,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "epa-refrigerant-section-608-technician-certification-training": {
    "slug": "epa-refrigerant-section-608-technician-certification-training",
@@ -11342,7 +11673,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "epa-risk-management-program-rmp-awareness-training": {
    "slug": "epa-risk-management-program-rmp-awareness-training",
@@ -11360,7 +11692,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "epa-toxic-substances-control-act-tsca-chemical-management-training": {
    "slug": "epa-toxic-substances-control-act-tsca-chemical-management-training",
@@ -11378,7 +11711,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "epa-underground-storage-tank-ust-operator-training-class-ab": {
    "slug": "epa-underground-storage-tank-ust-operator-training-class-ab",
@@ -11396,7 +11730,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "epa-underground-storage-tank-ust-operator-training-class-c": {
    "slug": "epa-underground-storage-tank-ust-operator-training-class-c",
@@ -11414,7 +11749,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "epcra-sections-302-and-304-emergency-release-reporting-training": {
    "slug": "epcra-sections-302-and-304-emergency-release-reporting-training",
@@ -11432,7 +11768,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "epcra-sections-311-and-312-tier-ii-reporting-training": {
    "slug": "epcra-sections-311-and-312-tier-ii-reporting-training",
@@ -11450,7 +11787,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "ethylene-oxide-sterilization-safety-training-for-healthcare": {
    "slug": "ethylene-oxide-sterilization-safety-training-for-healthcare",
@@ -11468,7 +11806,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "ev-charging-station-installation-safety-training": {
    "slug": "ev-charging-station-installation-safety-training",
@@ -11486,7 +11825,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "faa-repair-station-safety-training": {
    "slug": "faa-repair-station-safety-training",
@@ -11504,7 +11844,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "facility-environmental-compliance": {
    "slug": "facility-environmental-compliance",
@@ -11522,7 +11863,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "facility-management-fundamentals": {
    "slug": "facility-management-fundamentals",
@@ -11540,7 +11882,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "fall-prevention-training-for-senior-care-facilities": {
    "slug": "fall-prevention-training-for-senior-care-facilities",
@@ -11558,7 +11901,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "fall-protection-train-the-trainer-certification": {
    "slug": "fall-protection-train-the-trainer-certification",
@@ -11576,7 +11920,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "fiber-optics--network-cabling": {
    "slug": "fiber-optics--network-cabling",
@@ -11594,7 +11939,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "fleet-safety-management-and-mvr-monitoring-training": {
    "slug": "fleet-safety-management-and-mvr-monitoring-training",
@@ -11612,7 +11958,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "flow-measurement-fundamentals": {
    "slug": "flow-measurement-fundamentals",
@@ -11630,7 +11977,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "fmcsa-drug-and-alcohol-clearinghouse-training": {
    "slug": "fmcsa-drug-and-alcohol-clearinghouse-training",
@@ -11648,7 +11996,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "food-allergen-awareness-and-cross-contact-prevention-training": {
    "slug": "food-allergen-awareness-and-cross-contact-prevention-training",
@@ -11666,7 +12015,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "food-defense-and-intentional-adulteration-awareness-training": {
    "slug": "food-defense-and-intentional-adulteration-awareness-training",
@@ -11684,7 +12034,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "food-safety-fundamentals-training": {
    "slug": "food-safety-fundamentals-training",
@@ -11702,7 +12053,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "food-safety-manager-exam-preparation-training": {
    "slug": "food-safety-manager-exam-preparation-training",
@@ -11720,7 +12072,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "foundry-safety-training": {
    "slug": "foundry-safety-training",
@@ -11738,7 +12091,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "fsma-preventive-controls-awareness-training": {
    "slug": "fsma-preventive-controls-awareness-training",
@@ -11756,7 +12110,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "functional-and-full-scale-exercise-development-training": {
    "slug": "functional-and-full-scale-exercise-development-training",
@@ -11774,7 +12129,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 16.0
   },
   "gas-free-engineering-and-hot-work-certification-for-shipyards": {
    "slug": "gas-free-engineering-and-hot-work-certification-for-shipyards",
@@ -11792,7 +12148,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "gearboxes-and-couplings-fundamentals": {
    "slug": "gearboxes-and-couplings-fundamentals",
@@ -11810,7 +12167,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "general-industry-outreach-trainer-course-osha-501": {
    "slug": "general-industry-outreach-trainer-course-osha-501",
@@ -11828,7 +12186,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 40.0
   },
   "general-manufacturing-plant-safety-orientation-training": {
    "slug": "general-manufacturing-plant-safety-orientation-training",
@@ -11846,7 +12205,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "generative-ai-acceptable-use-policy-training": {
    "slug": "generative-ai-acceptable-use-policy-training",
@@ -11864,7 +12224,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "generator-fundamentals-training": {
    "slug": "generator-fundamentals-training",
@@ -11882,25 +12243,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
-  },
-  "generator-operations--maintenance": {
-   "slug": "generator-operations--maintenance",
-   "id": 835,
-   "name": "Generator Operations And Maintenance",
-   "sku": "GOM",
-   "price": {
-    "base": 149.99,
-    "bulk": [
-     [
-      1,
-      1000,
-      149.99
-     ]
-    ],
-    "checked": "2026-12-12",
-    "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "geometric-dimensioning-and-tolerancing-gdt-fundamentals": {
    "slug": "geometric-dimensioning-and-tolerancing-gdt-fundamentals",
@@ -11918,7 +12262,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "government-contractor-safety-program-management-training": {
    "slug": "government-contractor-safety-program-management-training",
@@ -11936,7 +12281,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "grain-bin-entry-and-engulfment-prevention-training": {
    "slug": "grain-bin-entry-and-engulfment-prevention-training",
@@ -11954,7 +12300,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "grain-handling-facility-safety-training": {
    "slug": "grain-handling-facility-safety-training",
@@ -11972,7 +12319,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "greenhouse-and-nursery-worker-safety-training": {
    "slug": "greenhouse-and-nursery-worker-safety-training",
@@ -11990,7 +12338,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "grounding-and-bonding-fundamentals": {
    "slug": "grounding-and-bonding-fundamentals",
@@ -12008,7 +12357,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "haccp-hazard-analysis-critical-control-point-awareness-training": {
    "slug": "haccp-hazard-analysis-critical-control-point-awareness-training",
@@ -12026,7 +12376,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "hand-signal-and-equipment-spotter-safety-training": {
    "slug": "hand-signal-and-equipment-spotter-safety-training",
@@ -12044,7 +12395,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "hazard-communication-hazcom-with-the-globally-harmonized-system-ghs-for-automotive-repair": {
    "slug": "hazard-communication-hazcom-with-the-globally-harmonized-system-ghs-for-automotive-repair",
@@ -12062,7 +12414,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "hazardous-drug-handling-training-usp-800": {
    "slug": "hazardous-drug-handling-training-usp-800",
@@ -12080,7 +12433,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "hazardous-liquid-pipeline-operator-qualification-training": {
    "slug": "hazardous-liquid-pipeline-operator-qualification-training",
@@ -12098,7 +12452,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "hazardous-materials-management-for-military-installations-training": {
    "slug": "hazardous-materials-management-for-military-installations-training",
@@ -12116,7 +12471,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "hazardous-waste-contingency-plan-and-emergency-coordinator-training": {
    "slug": "hazardous-waste-contingency-plan-and-emergency-coordinator-training",
@@ -12134,7 +12490,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "hazardous-waste-land-disposal-restrictions-training": {
    "slug": "hazardous-waste-land-disposal-restrictions-training",
@@ -12152,7 +12509,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "hazardous-waste-satellite-accumulation-area-training": {
    "slug": "hazardous-waste-satellite-accumulation-area-training",
@@ -12170,7 +12528,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "hazcom-micro-module-chemical-inventory-management": {
    "slug": "hazcom-micro-module-chemical-inventory-management",
@@ -12188,7 +12547,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": null
   },
   "hazcom-micro-module-reading-safety-data-sheets-sds": {
    "slug": "hazcom-micro-module-reading-safety-data-sheets-sds",
@@ -12206,7 +12566,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": null
   },
   "hazwoper-train-the-trainer-certification": {
    "slug": "hazwoper-train-the-trainer-certification",
@@ -12224,7 +12585,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 24.0
   },
   "heat-pump-systems": {
    "slug": "heat-pump-systems",
@@ -12242,7 +12604,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "helicopter-underwater-egress-training-huet-awareness": {
    "slug": "helicopter-underwater-egress-training-huet-awareness",
@@ -12260,7 +12623,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "high-pressure-boiler-operations": {
    "slug": "high-pressure-boiler-operations",
@@ -12278,7 +12642,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "highwall-and-pit-safety-training-surface-mining": {
    "slug": "highwall-and-pit-safety-training-surface-mining",
@@ -12296,7 +12661,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "hipaa-general-awareness-training": {
    "slug": "hipaa-general-awareness-training",
@@ -12338,7 +12704,8 @@
      ]
     ],
     "checked": "2026-12-12"
-   }
+   },
+   "hours": 2.0
   },
   "hipaa-security-rule-training-for-it-and-administrative-staff": {
    "slug": "hipaa-security-rule-training-for-it-and-administrative-staff",
@@ -12356,7 +12723,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "hvac-controls---electronicddc-systems": {
    "slug": "hvac-controls---electronicddc-systems",
@@ -12374,7 +12742,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "hvac-controls---pneumatic-systems": {
    "slug": "hvac-controls---pneumatic-systems",
@@ -12392,7 +12761,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "hvac-electrical-fundamentals": {
    "slug": "hvac-electrical-fundamentals",
@@ -12410,7 +12780,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "hvac-fundamentals": {
    "slug": "hvac-fundamentals",
@@ -12428,7 +12799,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 6.0
   },
   "hvac-systems-troubleshooting-essentials": {
    "slug": "hvac-systems-troubleshooting-essentials",
@@ -12446,7 +12818,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "hydraulic-fracturing-frac-site-safety-training": {
    "slug": "hydraulic-fracturing-frac-site-safety-training",
@@ -12464,7 +12837,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "iata-dangerous-goods-regulations-dgr-initial-training": {
    "slug": "iata-dangerous-goods-regulations-dgr-initial-training",
@@ -12482,7 +12856,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 24.0
   },
   "iata-dangerous-goods-regulations-dgr-recurrent-training": {
    "slug": "iata-dangerous-goods-regulations-dgr-recurrent-training",
@@ -12500,7 +12875,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "imdg-code-dangerous-goods-by-vessel-initial-training": {
    "slug": "imdg-code-dangerous-goods-by-vessel-initial-training",
@@ -12518,7 +12894,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "imdg-code-dangerous-goods-by-vessel-recurrent-training": {
    "slug": "imdg-code-dangerous-goods-by-vessel-recurrent-training",
@@ -12536,7 +12913,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "incident-response--troubleshooting": {
    "slug": "incident-response--troubleshooting",
@@ -12554,7 +12932,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "indoor-air-quality-and-mold-response-for-facility-managers-training": {
    "slug": "indoor-air-quality-and-mold-response-for-facility-managers-training",
@@ -12572,7 +12951,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "indoor-air-quality-fundamentals": {
    "slug": "indoor-air-quality-fundamentals",
@@ -12590,7 +12970,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "industrial-radiography-ndt-radiation-safety-training": {
    "slug": "industrial-radiography-ndt-radiation-safety-training",
@@ -12608,7 +12989,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "industrial-robot-lockouttagout-and-cell-entry-training": {
    "slug": "industrial-robot-lockouttagout-and-cell-entry-training",
@@ -12626,7 +13008,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "industrial-robot-safety-awareness-training": {
    "slug": "industrial-robot-safety-awareness-training",
@@ -12644,7 +13027,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "industrial-ventilation-and-local-exhaust-system-safety-training": {
    "slug": "industrial-ventilation-and-local-exhaust-system-safety-training",
@@ -12652,17 +13036,18 @@
    "name": "Industrial Ventilation and Local Exhaust System Safety Training",
    "sku": "IVL-ESS-T",
    "price": {
-    "base": 49.99,
+    "base": 59.99,
     "bulk": [
      [
       1,
       1000,
-      49.99
+      59.99
      ]
     ],
-    "checked": "2026-12-12",
+    "checked": "2026-12-23",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "infectious-substances-shipping---category-a-and-category-b-training": {
    "slug": "infectious-substances-shipping---category-a-and-category-b-training",
@@ -12680,7 +13065,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "infrastructure-commissioning--startup": {
    "slug": "infrastructure-commissioning--startup",
@@ -12698,7 +13084,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "injection-molding-machine-safety-training": {
    "slug": "injection-molding-machine-safety-training",
@@ -12716,7 +13103,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "instrumentation-fundamentals": {
    "slug": "instrumentation-fundamentals",
@@ -12734,7 +13122,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "knife-and-cutting-tool-safety-in-food-processing-training": {
    "slug": "knife-and-cutting-tool-safety-in-food-processing-training",
@@ -12752,7 +13141,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "laboratory-chemical-hygiene-plan-training-lab-standard": {
    "slug": "laboratory-chemical-hygiene-plan-training-lab-standard",
@@ -12770,7 +13160,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "laboratory-chemical-waste-management-training": {
    "slug": "laboratory-chemical-waste-management-training",
@@ -12788,7 +13179,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "leading-indicators-and-safety-performance-metrics-training": {
    "slug": "leading-indicators-and-safety-performance-metrics-training",
@@ -12806,7 +13198,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "level-measurement-fundamentals": {
    "slug": "level-measurement-fundamentals",
@@ -12824,7 +13217,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "line-clearance-tree-trimming-safety-training": {
    "slug": "line-clearance-tree-trimming-safety-training",
@@ -12842,7 +13236,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "lithium-battery-shipping-by-air-under-iata-dgr-training": {
    "slug": "lithium-battery-shipping-by-air-under-iata-dgr-training",
@@ -12860,7 +13255,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "lithium-battery-shipping-by-ground-training": {
    "slug": "lithium-battery-shipping-by-ground-training",
@@ -12878,7 +13274,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "lithium-battery-shipping-by-vessel-under-imdg-code-training": {
    "slug": "lithium-battery-shipping-by-vessel-under-imdg-code-training",
@@ -12896,7 +13293,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 6.0
   },
   "lithium-ion-battery-thermal-runaway-and-emergency-response-training": {
    "slug": "lithium-ion-battery-thermal-runaway-and-emergency-response-training",
@@ -12914,7 +13312,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "livestock-handling-safety-training": {
    "slug": "livestock-handling-safety-training",
@@ -12932,7 +13331,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "loading-dock-safety-training": {
    "slug": "loading-dock-safety-training",
@@ -12950,7 +13350,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "logging-operations-safety-training": {
    "slug": "logging-operations-safety-training",
@@ -12968,7 +13369,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "longshoring-safety-training": {
    "slug": "longshoring-safety-training",
@@ -12986,7 +13388,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "loto-micro-module-group-lockout-procedures": {
    "slug": "loto-micro-module-group-lockout-procedures",
@@ -13004,7 +13407,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": null
   },
   "loto-micro-module-writing-machine-specific-energy-control-procedures": {
    "slug": "loto-micro-module-writing-machine-specific-energy-control-procedures",
@@ -13022,7 +13426,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": null
   },
   "low-pressure-boiler-operations": {
    "slug": "low-pressure-boiler-operations",
@@ -13040,7 +13445,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 6.0
   },
   "manufacturing-emergency-response-team-ert-training": {
    "slug": "manufacturing-emergency-response-team-ert-training",
@@ -13058,7 +13464,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "marine-terminal-safety-training": {
    "slug": "marine-terminal-safety-training",
@@ -13076,7 +13483,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "marine-vessel-bunkering-and-fuel-transfer-safety-training": {
    "slug": "marine-vessel-bunkering-and-fuel-transfer-safety-training",
@@ -13094,7 +13502,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "mechanical-print-reading": {
    "slug": "mechanical-print-reading",
@@ -13112,7 +13521,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "mechanical-systems--equipment-maintenance": {
    "slug": "mechanical-systems--equipment-maintenance",
@@ -13130,7 +13540,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "medical--biohazardous-waste-management-training": {
    "slug": "medical--biohazardous-waste-management-training",
@@ -13148,7 +13559,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "medical--dental-radiography-safety-training-ionizing-radiation-for-healthcare": {
    "slug": "medical--dental-radiography-safety-training-ionizing-radiation-for-healthcare",
@@ -13166,7 +13578,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "metalworking-fluids-exposure-safety-training": {
    "slug": "metalworking-fluids-exposure-safety-training",
@@ -13184,7 +13597,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "mine-electrical-qualified-person-training": {
    "slug": "mine-electrical-qualified-person-training",
@@ -13202,7 +13616,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "mine-emergency-response-and-evacuation-training": {
    "slug": "mine-emergency-response-and-evacuation-training",
@@ -13220,7 +13635,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "mine-haulage-and-heavy-equipment-safety-training": {
    "slug": "mine-haulage-and-heavy-equipment-safety-training",
@@ -13238,7 +13654,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "mine-rescue-team-training": {
    "slug": "mine-rescue-team-training",
@@ -13256,7 +13673,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 24.0
   },
   "mine-roof-and-ground-control-training": {
    "slug": "mine-roof-and-ground-control-training",
@@ -13274,7 +13692,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "mine-ventilation-and-methane-gas-monitoring-training": {
    "slug": "mine-ventilation-and-methane-gas-monitoring-training",
@@ -13292,7 +13711,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "mobile-crane-operator-certification-training-nccco-aligned": {
    "slug": "mobile-crane-operator-certification-training-nccco-aligned",
@@ -13310,7 +13730,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 24.0
   },
   "mobile-elevating-work-platform-supervisor-and-familiarization-training": {
    "slug": "mobile-elevating-work-platform-supervisor-and-familiarization-training",
@@ -13328,7 +13749,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "modular-and-prefabricated-construction-safety-training": {
    "slug": "modular-and-prefabricated-construction-safety-training",
@@ -13346,7 +13768,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "monitoring-automation--bms-systems": {
    "slug": "monitoring-automation--bms-systems",
@@ -13364,7 +13787,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "motor-controls-fundamentals": {
    "slug": "motor-controls-fundamentals",
@@ -13382,7 +13806,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "motor-fundamentals-acdc-motors": {
    "slug": "motor-fundamentals-acdc-motors",
@@ -13400,7 +13825,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "motorcoach-and-passenger-carrier-safety-training": {
    "slug": "motorcoach-and-passenger-carrier-safety-training",
@@ -13418,7 +13844,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "msha-part-48-new-miner-training": {
    "slug": "msha-part-48-new-miner-training",
@@ -13436,7 +13863,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 24.0
   },
   "msha-part-48-subpart-a---underground-new-miner-training-coal--metalnonmetal": {
    "slug": "msha-part-48-subpart-a---underground-new-miner-training-coal--metalnonmetal",
@@ -13454,7 +13882,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 24.0
   },
   "msha-part-48-subpart-b---surface-miner-training-coal--surface-mnm": {
    "slug": "msha-part-48-subpart-b---surface-miner-training-coal--surface-mnm",
@@ -13472,7 +13901,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 24.0
   },
   "msha-respirable-crystalline-silica-compliance-training-2024-silica-rule": {
    "slug": "msha-respirable-crystalline-silica-compliance-training-2024-silica-rule",
@@ -13490,7 +13920,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "msha-task-training-for-newly-assigned-tasks": {
    "slug": "msha-task-training-for-newly-assigned-tasks",
@@ -13508,7 +13939,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "multi-employer-worksite-safety-coordination-training": {
    "slug": "multi-employer-worksite-safety-coordination-training",
@@ -13526,7 +13958,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "naloxone-and-opioid-overdose-response-in-the-workplace-training": {
    "slug": "naloxone-and-opioid-overdose-response-in-the-workplace-training",
@@ -13544,7 +13977,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "national-electrical-code-nec-fundamentals": {
    "slug": "national-electrical-code-nec-fundamentals",
@@ -13562,7 +13996,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 6.0
   },
   "national-incident-management-system-is-700-training": {
    "slug": "national-incident-management-system-is-700-training",
@@ -13580,7 +14015,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "national-response-framework-is-800-training": {
    "slug": "national-response-framework-is-800-training",
@@ -13598,7 +14034,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "natural-gas-pipeline-operator-qualification-awareness-training": {
    "slug": "natural-gas-pipeline-operator-qualification-awareness-training",
@@ -13616,7 +14053,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "near-miss-reporting-and-investigation-training": {
    "slug": "near-miss-reporting-and-investigation-training",
@@ -13634,7 +14072,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "nec-code-update-training-current-code-cycle": {
    "slug": "nec-code-update-training-current-code-cycle",
@@ -13652,7 +14091,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "needlestick-safety-and-sharps-injury-prevention-training": {
    "slug": "needlestick-safety-and-sharps-injury-prevention-training",
@@ -13670,7 +14110,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "new-hire-safety--compliance-onboarding-training": {
    "slug": "new-hire-safety--compliance-onboarding-training",
@@ -13688,7 +14129,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "nfpa-70e-qualified-electrical-worker-certification-training": {
    "slug": "nfpa-70e-qualified-electrical-worker-certification-training",
@@ -13706,7 +14148,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "non-destructive-testing-ndt-safety-in-aerospace-manufacturing": {
    "slug": "non-destructive-testing-ndt-safety-in-aerospace-manufacturing",
@@ -13724,7 +14167,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "non-ionizing-radiation--laser-safety-training": {
    "slug": "non-ionizing-radiation--laser-safety-training",
@@ -13742,7 +14186,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "norm-naturally-occurring-radioactive-material-awareness-training": {
    "slug": "norm-naturally-occurring-radioactive-material-awareness-training",
@@ -13760,7 +14205,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "norm-survey-and-radiation-monitoring-technician-training": {
    "slug": "norm-survey-and-radiation-monitoring-technician-training",
@@ -13778,7 +14224,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "nutrition-and-food-service-training-for-long-term-care-facilities": {
    "slug": "nutrition-and-food-service-training-for-long-term-care-facilities",
@@ -13796,7 +14243,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "oil--gas-confined-space-entry-training-tanks--vessels": {
    "slug": "oil--gas-confined-space-entry-training-tanks--vessels",
@@ -13814,7 +14262,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "oil--gas-lease-operator-safety-training": {
    "slug": "oil--gas-lease-operator-safety-training",
@@ -13832,7 +14281,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "oilfield-journey-management-and-driving-safety-training": {
    "slug": "oilfield-journey-management-and-driving-safety-training",
@@ -13850,7 +14300,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "oilfield-pipe-scale-and-equipment-decontamination-safety-training-norm-contaminated-equipment": {
    "slug": "oilfield-pipe-scale-and-equipment-decontamination-safety-training-norm-contaminated-equipment",
@@ -13868,7 +14319,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "orientation-video--bloodborne-pathogens": {
    "slug": "orientation-video--bloodborne-pathogens",
@@ -14066,7 +14518,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 10.0
   },
   "osha-10-hour-outreach-trainer-course-osha-500": {
    "slug": "osha-10-hour-outreach-trainer-course-osha-500",
@@ -14084,7 +14537,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 40.0
   },
   "osha-1910269-qualified-utility-worker-training": {
    "slug": "osha-1910269-qualified-utility-worker-training",
@@ -14102,7 +14556,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 16.0
   },
   "osha-30-hour-outreach-trainer-course-osha-502-update": {
    "slug": "osha-30-hour-outreach-trainer-course-osha-502-update",
@@ -14120,7 +14575,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "osha-40-hour-hazwoper-training-spanish": {
    "slug": "osha-40-hour-hazwoper-training-spanish",
@@ -14167,7 +14623,8 @@
      ]
     ],
     "checked": "2026-12-12"
-   }
+   },
+   "hours": 40.0
   },
   "osha-agricultural-field-sanitation-training": {
    "slug": "osha-agricultural-field-sanitation-training",
@@ -14185,7 +14642,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "osha-amputation-prevention-in-poultry--meat-processing-training": {
    "slug": "osha-amputation-prevention-in-poultry--meat-processing-training",
@@ -14203,7 +14661,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "osha-combustible-dust-safety-training": {
    "slug": "osha-combustible-dust-safety-training",
@@ -14221,7 +14680,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "osha-competent-person-for-concrete-and-masonry-construction-training": {
    "slug": "osha-competent-person-for-concrete-and-masonry-construction-training",
@@ -14239,7 +14699,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "osha-crane-and-derrick-safety-training-for-construction": {
    "slug": "osha-crane-and-derrick-safety-training-for-construction",
@@ -14257,7 +14718,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "osha-electrical-safety-related-work-practices-training": {
    "slug": "osha-electrical-safety-related-work-practices-training",
@@ -14275,7 +14737,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "osha-epa-16-hour-asbestos-operations-and-maintenance-o-m-class-iii-worker-training": {
    "slug": "osha-epa-16-hour-asbestos-operations-and-maintenance-o-m-class-iii-worker-training",
@@ -14311,7 +14774,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "osha-fire-safety-for-workplace-safety-for-manufacturing": {
    "slug": "osha-fire-safety-for-workplace-safety-for-manufacturing",
@@ -14329,7 +14793,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "osha-fire-safety-for-workplace-safety-for-warehousing": {
    "slug": "osha-fire-safety-for-workplace-safety-for-warehousing",
@@ -14347,7 +14812,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "osha-hydrogen-sulfide-h2s-1-hour-refresher-training": {
    "slug": "osha-hydrogen-sulfide-h2s-1-hour-refresher-training",
@@ -14365,7 +14831,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "osha-incident-investigation-for-healthcare-risk-management": {
    "slug": "osha-incident-investigation-for-healthcare-risk-management",
@@ -14383,7 +14850,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "osha-incident-investigation-for-manufacturing-safety-teams": {
    "slug": "osha-incident-investigation-for-manufacturing-safety-teams",
@@ -14401,7 +14869,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "osha-incident-investigation-training": {
    "slug": "osha-incident-investigation-training",
@@ -14453,7 +14922,8 @@
      ]
     ],
     "checked": "2026-12-12"
-   }
+   },
+   "hours": 1.0
   },
   "osha-inspection-preparation-and-response-training": {
    "slug": "osha-inspection-preparation-and-response-training",
@@ -14471,7 +14941,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "osha-ionizing-radiation-safety-training": {
    "slug": "osha-ionizing-radiation-safety-training",
@@ -14489,7 +14960,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "osha-job-hazard-analysis-for-construction-supervisors": {
    "slug": "osha-job-hazard-analysis-for-construction-supervisors",
@@ -14507,7 +14979,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "osha-job-hazard-analysis-for-healthcare-facilities-management": {
    "slug": "osha-job-hazard-analysis-for-healthcare-facilities-management",
@@ -14525,7 +14998,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "osha-job-hazard-analysis-for-mining": {
    "slug": "osha-job-hazard-analysis-for-mining",
@@ -14543,7 +15017,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "osha-ladder-safety-training": {
    "slug": "osha-ladder-safety-training",
@@ -14603,7 +15078,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "osha-overhead-and-gantry-crane-safety-training": {
    "slug": "osha-overhead-and-gantry-crane-safety-training",
@@ -14621,7 +15097,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "osha-whistleblower-and-anti-retaliation-rights-training-section-11c": {
    "slug": "osha-whistleblower-and-anti-retaliation-rights-training-section-11c",
@@ -14639,7 +15116,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "oshaansi-12-dibromo-3-chloropropane-dbcp-exposure-awareness-training": {
    "slug": "oshaansi-12-dibromo-3-chloropropane-dbcp-exposure-awareness-training",
@@ -14657,7 +15135,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "oshaansi-13-butadiene-exposure-awareness-training": {
    "slug": "oshaansi-13-butadiene-exposure-awareness-training",
@@ -14675,7 +15154,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "oshaansi-44-methylenebis2-chloroaniline-mboca-exposure-awareness-training": {
    "slug": "oshaansi-44-methylenebis2-chloroaniline-mboca-exposure-awareness-training",
@@ -14693,7 +15173,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "oshaansi-44-methylenedianiline-mda-exposure-awareness-training": {
    "slug": "oshaansi-44-methylenedianiline-mda-exposure-awareness-training",
@@ -14711,7 +15192,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "oshaansi-acrylonitrile-exposure-awareness-training": {
    "slug": "oshaansi-acrylonitrile-exposure-awareness-training",
@@ -14729,7 +15211,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "oshaansi-arsenic-inorganic-exposure-awareness-training": {
    "slug": "oshaansi-arsenic-inorganic-exposure-awareness-training",
@@ -14747,7 +15230,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "oshaansi-beryllium-exposure-awareness-training": {
    "slug": "oshaansi-beryllium-exposure-awareness-training",
@@ -14765,7 +15249,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "oshaansi-coke-oven-emissions-exposure-awareness-training": {
    "slug": "oshaansi-coke-oven-emissions-exposure-awareness-training",
@@ -14783,7 +15268,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "oshaansi-cotton-dust-exposure-awareness-training": {
    "slug": "oshaansi-cotton-dust-exposure-awareness-training",
@@ -14801,7 +15287,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "oshaansi-diacetyl-flavorings-related-lung-disease-exposure-awareness-training": {
    "slug": "oshaansi-diacetyl-flavorings-related-lung-disease-exposure-awareness-training",
@@ -14819,7 +15306,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "oshaansi-ethylene-glycol-exposure-awareness-training": {
    "slug": "oshaansi-ethylene-glycol-exposure-awareness-training",
@@ -14837,7 +15325,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "oshaansi-ethylene-oxide-exposure-awareness-training": {
    "slug": "oshaansi-ethylene-oxide-exposure-awareness-training",
@@ -14855,7 +15344,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "oshaansi-formaldehyde-exposure-awareness-training": {
    "slug": "oshaansi-formaldehyde-exposure-awareness-training",
@@ -14873,7 +15363,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "oshaansi-hydrogen-cyanide-exposure-awareness-training": {
    "slug": "oshaansi-hydrogen-cyanide-exposure-awareness-training",
@@ -14891,7 +15382,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "oshaansi-isocyanates-mditdi-exposure-awareness-training": {
    "slug": "oshaansi-isocyanates-mditdi-exposure-awareness-training",
@@ -14909,7 +15401,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "oshaansi-manganese-and-manganese-compounds-exposure-awareness-training": {
    "slug": "oshaansi-manganese-and-manganese-compounds-exposure-awareness-training",
@@ -14927,7 +15420,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "oshaansi-methylene-chloride-exposure-awareness-training": {
    "slug": "oshaansi-methylene-chloride-exposure-awareness-training",
@@ -14945,7 +15439,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "oshaansi-nitrogen-dioxide--nitrous-fumes-exposure-awareness-training": {
    "slug": "oshaansi-nitrogen-dioxide--nitrous-fumes-exposure-awareness-training",
@@ -14963,7 +15458,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "oshaansi-perchloroethylene-perc-exposure-awareness-training": {
    "slug": "oshaansi-perchloroethylene-perc-exposure-awareness-training",
@@ -14981,7 +15477,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "oshaansi-styrene-exposure-awareness-training": {
    "slug": "oshaansi-styrene-exposure-awareness-training",
@@ -14999,7 +15496,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "oshaansi-toluene-exposure-awareness-training": {
    "slug": "oshaansi-toluene-exposure-awareness-training",
@@ -15017,7 +15515,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "oshaansi-trichloroethylene-tce-exposure-awareness-training": {
    "slug": "oshaansi-trichloroethylene-tce-exposure-awareness-training",
@@ -15035,7 +15534,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "oshaansi-vinyl-chloride-exposure-awareness-training": {
    "slug": "oshaansi-vinyl-chloride-exposure-awareness-training",
@@ -15053,7 +15553,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "overhead-and-underground-line-worker-safety-training": {
    "slug": "overhead-and-underground-line-worker-safety-training",
@@ -15071,7 +15572,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "overhead-crane-operator-certification-training": {
    "slug": "overhead-crane-operator-certification-training",
@@ -15089,7 +15591,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "passenger-van-15-passenger-safety-training": {
    "slug": "passenger-van-15-passenger-safety-training",
@@ -15107,7 +15610,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "pest-control-awareness-for-food-facilities-training": {
    "slug": "pest-control-awareness-for-food-facilities-training",
@@ -15125,7 +15629,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "pipefitting-fundamentals": {
    "slug": "pipefitting-fundamentals",
@@ -15143,7 +15648,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "piping-and-instrumentation-diagram-pid-reading": {
    "slug": "piping-and-instrumentation-diagram-pid-reading",
@@ -15161,7 +15667,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "piping-systems-fundamentals": {
    "slug": "piping-systems-fundamentals",
@@ -15179,7 +15686,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "plant-wide-lockouttagout-program-management-training": {
    "slug": "plant-wide-lockouttagout-program-management-training",
@@ -15197,7 +15705,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "plastics-and-rubber-manufacturing-safety-training": {
    "slug": "plastics-and-rubber-manufacturing-safety-training",
@@ -15215,7 +15724,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "plc-programming---intermediateadvanced": {
    "slug": "plc-programming---intermediateadvanced",
@@ -15233,7 +15743,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "plumbing-fundamentals": {
    "slug": "plumbing-fundamentals",
@@ -15251,7 +15762,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 6.0
   },
   "portable-nuclear-density-gauge-safety-training": {
    "slug": "portable-nuclear-density-gauge-safety-training",
@@ -15269,7 +15781,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "post-tensioned-and-pre-stressed-concrete-safety-training": {
    "slug": "post-tensioned-and-pre-stressed-concrete-safety-training",
@@ -15287,7 +15800,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "power-distribution-systems-fundamentals": {
    "slug": "power-distribution-systems-fundamentals",
@@ -15305,25 +15819,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
-  },
-  "power-systems--electrical-fundamentals": {
-   "slug": "power-systems--electrical-fundamentals",
-   "id": 847,
-   "name": "Power Systems and Electrical Fundamentals Training (1 of 14)",
-   "sku": "PSE-F",
-   "price": {
-    "base": 303.99,
-    "bulk": [
-     [
-      1,
-      1000,
-      303.99
-     ]
-    ],
-    "checked": "2026-12-12",
-    "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "pre-construction-site-specific-safety-plan-development-training": {
    "slug": "pre-construction-site-specific-safety-plan-development-training",
@@ -15341,7 +15838,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "predictive-maintenance-and-vibration-analysis-fundamentals": {
    "slug": "predictive-maintenance-and-vibration-analysis-fundamentals",
@@ -15359,7 +15857,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 6.0
   },
   "press-brake-and-stamping-press-safety-training": {
    "slug": "press-brake-and-stamping-press-safety-training",
@@ -15377,7 +15876,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "pressure-measurement-fundamentals": {
    "slug": "pressure-measurement-fundamentals",
@@ -15395,7 +15895,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "preventing-retaliation-in-the-workplace-training": {
    "slug": "preventing-retaliation-in-the-workplace-training",
@@ -15413,7 +15914,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "preventive-maintenance-fundamentals": {
    "slug": "preventive-maintenance-fundamentals",
@@ -15431,7 +15933,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "preventive-maintenance-planning": {
    "slug": "preventive-maintenance-planning",
@@ -15449,7 +15952,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "printing-and-packaging-equipment-safety-training": {
    "slug": "printing-and-packaging-equipment-safety-training",
@@ -15467,7 +15971,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "process-control-fundamentals": {
    "slug": "process-control-fundamentals",
@@ -15485,7 +15990,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "process-hazard-analysis-pha-training-for-oil--gas-facilities": {
    "slug": "process-hazard-analysis-pha-training-for-oil--gas-facilities",
@@ -15503,7 +16009,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "programmable-logic-controllers-plc-fundamentals": {
    "slug": "programmable-logic-controllers-plc-fundamentals",
@@ -15521,7 +16028,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 6.0
   },
   "propane-bobtail-and-delivery-driver-training": {
    "slug": "propane-bobtail-and-delivery-driver-training",
@@ -15539,7 +16047,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "propane-bulk-plant-operations-training": {
    "slug": "propane-bulk-plant-operations-training",
@@ -15557,7 +16066,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "propane-emergency-response-and-leak-mitigation-training": {
    "slug": "propane-emergency-response-and-leak-mitigation-training",
@@ -15575,7 +16085,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "propane-system-leak-detection-and-odorization-training": {
    "slug": "propane-system-leak-detection-and-odorization-training",
@@ -15593,7 +16104,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "protective-grounding-for-utility-line-work-training": {
    "slug": "protective-grounding-for-utility-line-work-training",
@@ -15611,7 +16123,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "psychrometrics-fundamentals": {
    "slug": "psychrometrics-fundamentals",
@@ -15629,7 +16142,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "pump-troubleshooting-and-maintenance": {
    "slug": "pump-troubleshooting-and-maintenance",
@@ -15647,7 +16161,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "pumps-fundamentals": {
    "slug": "pumps-fundamentals",
@@ -15665,7 +16180,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "racking-and-shelving-inspection-safety-training": {
    "slug": "racking-and-shelving-inspection-safety-training",
@@ -15683,7 +16199,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "radioactive-materials-handling--emergency-response-training": {
    "slug": "radioactive-materials-handling--emergency-response-training",
@@ -15701,7 +16218,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "radon-awareness-training": {
    "slug": "radon-awareness-training",
@@ -15719,7 +16237,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "railroad-track-worker-safety-awareness-training": {
    "slug": "railroad-track-worker-safety-awareness-training",
@@ -15737,7 +16256,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "rcra-e-manifest-advanced-compliance-training": {
    "slug": "rcra-e-manifest-advanced-compliance-training",
@@ -15755,7 +16275,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "rcra-universal-waste-handler-training": {
    "slug": "rcra-universal-waste-handler-training",
@@ -15773,7 +16294,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "reading-blueprints-industrial-plant-drawings": {
    "slug": "reading-blueprints-industrial-plant-drawings",
@@ -15791,7 +16313,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 6.0
   },
   "reading-schematics-and-symbols": {
    "slug": "reading-schematics-and-symbols",
@@ -15809,7 +16332,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "refrigeration-cycle-fundamentals": {
    "slug": "refrigeration-cycle-fundamentals",
@@ -15827,7 +16351,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "reproductive-and-pregnancy-related-workplace-hazard-awareness-training": {
    "slug": "reproductive-and-pregnancy-related-workplace-hazard-awareness-training",
@@ -15845,7 +16370,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "residential-hvac-systems": {
    "slug": "residential-hvac-systems",
@@ -15863,7 +16389,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 6.0
   },
   "respiratory-fit-test-training": {
    "slug": "respiratory-fit-test-training",
@@ -15899,7 +16426,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "return-to-work-program-management-training": {
    "slug": "return-to-work-program-management-training",
@@ -15917,7 +16445,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "rf-exposure-awareness-for-tower--antenna-work": {
    "slug": "rf-exposure-awareness-for-tower--antenna-work",
@@ -15935,7 +16464,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "rigger-level-i-certification-training": {
    "slug": "rigger-level-i-certification-training",
@@ -15953,7 +16483,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "rigger-level-ii-certification-training": {
    "slug": "rigger-level-ii-certification-training",
@@ -15971,7 +16502,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "rigging-and-hoisting-skills-fundamentals": {
    "slug": "rigging-and-hoisting-skills-fundamentals",
@@ -15989,7 +16521,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "robot-safety-and-risk-assessment-training": {
    "slug": "robot-safety-and-risk-assessment-training",
@@ -16007,7 +16540,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "robotic-welding-cell-safety-training": {
    "slug": "robotic-welding-cell-safety-training",
@@ -16025,7 +16559,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "rollover-protective-structures-and-overhead-protection-for-construction-equipment-training": {
    "slug": "rollover-protective-structures-and-overhead-protection-for-construction-equipment-training",
@@ -16043,7 +16578,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "rollover-protective-structures-rops-and-tractor-safety-training": {
    "slug": "rollover-protective-structures-rops-and-tractor-safety-training",
@@ -16061,12 +16597,13 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "roofing-systems-maintenance-fundamentals": {
    "slug": "roofing-systems-maintenance-fundamentals",
    "id": 1101,
-   "name": "Roofing Systems Maintenance Fundamentals",
+   "name": "Data Center Roofing Systems Maintenance Fundamentals Training",
    "sku": "RSM-F",
    "price": {
     "base": 99.99,
@@ -16077,9 +16614,10 @@
       99.99
      ]
     ],
-    "checked": "2026-12-12",
+    "checked": "2026-12-23",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "root-cause-analysis-for-workplace-incidents-training": {
    "slug": "root-cause-analysis-for-workplace-incidents-training",
@@ -16097,7 +16635,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "safe-patient-handling-and-mobility-training": {
    "slug": "safe-patient-handling-and-mobility-training",
@@ -16115,7 +16654,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "safe-resident-handling-and-mobility-training-long-term-care": {
    "slug": "safe-resident-handling-and-mobility-training-long-term-care",
@@ -16133,7 +16673,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "safety-committee-member-training": {
    "slug": "safety-committee-member-training",
@@ -16151,7 +16692,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "safety-leadership-for-supervisors-training": {
    "slug": "safety-leadership-for-supervisors-training",
@@ -16169,7 +16711,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "safety-observation-and-coaching-training": {
    "slug": "safety-observation-and-coaching-training",
@@ -16187,7 +16730,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "safety-program-for-surface-mobile-equipment-training-2024-msha-rule": {
    "slug": "safety-program-for-surface-mobile-equipment-training-2024-msha-rule",
@@ -16205,7 +16749,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "sanitary-design-and-cleaning-chemical-safety-for-food-facilities-training": {
    "slug": "sanitary-design-and-cleaning-chemical-safety-for-food-facilities-training",
@@ -16223,7 +16768,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "sanitation-controls-and-ssops-training": {
    "slug": "sanitation-controls-and-ssops-training",
@@ -16241,7 +16787,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "scada-systems-fundamentals": {
    "slug": "scada-systems-fundamentals",
@@ -16259,7 +16806,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "security--compliance-for-data-centers": {
    "slug": "security--compliance-for-data-centers",
@@ -16277,7 +16825,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "serious-injury-and-fatality-prevention-training": {
    "slug": "serious-injury-and-fatality-prevention-training",
@@ -16295,7 +16844,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "server-room-ergonomics-and-manual-handling-training": {
    "slug": "server-room-ergonomics-and-manual-handling-training",
@@ -16313,7 +16863,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "severe-weather-preparedness---tornado-hurricane-and-earthquake-training": {
    "slug": "severe-weather-preparedness---tornado-hurricane-and-earthquake-training",
@@ -16331,7 +16882,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "sexual-harassment-prevention-training-for-employees": {
    "slug": "sexual-harassment-prevention-training-for-employees",
@@ -16349,7 +16901,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "shift-work-and-fatigue-risk-management-training": {
    "slug": "shift-work-and-fatigue-risk-management-training",
@@ -16367,7 +16920,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "ships-machinery-and-piping-systems-safety-training": {
    "slug": "ships-machinery-and-piping-systems-safety-training",
@@ -16385,7 +16939,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "shipyard-electrical-machinery-safety-training": {
    "slug": "shipyard-electrical-machinery-safety-training",
@@ -16403,7 +16958,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "shipyard-employment-safety-training": {
    "slug": "shipyard-employment-safety-training",
@@ -16421,7 +16977,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "shipyard-fall-protection-training-scaffolds-ladders--working-surfaces": {
    "slug": "shipyard-fall-protection-training-scaffolds-ladders--working-surfaces",
@@ -16439,7 +16996,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "shipyard-fire-prevention-and-protection-training": {
    "slug": "shipyard-fire-prevention-and-protection-training",
@@ -16457,7 +17015,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "shipyard-rigging-and-materials-handling-safety-training": {
    "slug": "shipyard-rigging-and-materials-handling-safety-training",
@@ -16475,7 +17034,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "shipyard-surface-preparation-and-preservation-coatingsblasting-safety-training": {
    "slug": "shipyard-surface-preparation-and-preservation-coatingsblasting-safety-training",
@@ -16493,7 +17053,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "signal-person-certification-training": {
    "slug": "signal-person-certification-training",
@@ -16511,7 +17072,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "signs-signals-and-barricades-training-for-construction": {
    "slug": "signs-signals-and-barricades-training-for-construction",
@@ -16529,7 +17091,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "silica-exposure-control-plan-development-training": {
    "slug": "silica-exposure-control-plan-development-training",
@@ -16547,7 +17110,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "slow-moving-vehicle-and-farm-equipment-road-safety-training": {
    "slug": "slow-moving-vehicle-and-farm-equipment-road-safety-training",
@@ -16565,7 +17129,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "solar-photovoltaic-pv-installation-electrical-safety-training": {
    "slug": "solar-photovoltaic-pv-installation-electrical-safety-training",
@@ -16583,7 +17148,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "solar-pv-rooftop-fall-protection-training": {
    "slug": "solar-pv-rooftop-fall-protection-training",
@@ -16601,7 +17167,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "stairways-in-construction-safety-training": {
    "slug": "stairways-in-construction-safety-training",
@@ -16619,7 +17186,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "steam-systems-fundamentals": {
    "slug": "steam-systems-fundamentals",
@@ -16637,7 +17205,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "steam-trap-selection-and-maintenance": {
    "slug": "steam-trap-selection-and-maintenance",
@@ -16655,7 +17224,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "stress-burnout-and-fatigue-management-training": {
    "slug": "stress-burnout-and-fatigue-management-training",
@@ -16673,7 +17243,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "substation-entry-safety-for-non-electrical-workers-training": {
    "slug": "substation-entry-safety-for-non-electrical-workers-training",
@@ -16691,7 +17262,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "suicide-prevention-and-response-for-the-workplace-training": {
    "slug": "suicide-prevention-and-response-for-the-workplace-training",
@@ -16709,7 +17281,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "surface-coal-mine-safety-training": {
    "slug": "surface-coal-mine-safety-training",
@@ -16727,7 +17300,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "surface-metalnonmetal-mine-safety-training": {
    "slug": "surface-metalnonmetal-mine-safety-training",
@@ -16745,7 +17319,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "tabletop-exercise-design-and-facilitation-training": {
    "slug": "tabletop-exercise-design-and-facilitation-training",
@@ -16763,7 +17338,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "telecommunications-tower-climbing-safety-training": {
    "slug": "telecommunications-tower-climbing-safety-training",
@@ -16781,7 +17357,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "telecommunications-tower-rescue-training": {
    "slug": "telecommunications-tower-rescue-training",
@@ -16799,7 +17376,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "telehandler-telescopic-forklift-operator-certification-training": {
    "slug": "telehandler-telescopic-forklift-operator-certification-training",
@@ -16817,7 +17395,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "temperature-measurement-fundamentals": {
    "slug": "temperature-measurement-fundamentals",
@@ -16835,7 +17414,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "temporary-power-safety-for-construction-training": {
    "slug": "temporary-power-safety-for-construction-training",
@@ -16853,7 +17433,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "tenorm-technologically-enhanced-norm-handling-and-waste-management-training": {
    "slug": "tenorm-technologically-enhanced-norm-handling-and-waste-management-training",
@@ -16871,7 +17452,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "textile-manufacturing-safety-training": {
    "slug": "textile-manufacturing-safety-training",
@@ -16889,7 +17471,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "tier-infrastructure-fundamentals": {
    "slug": "tier-infrastructure-fundamentals",
@@ -16907,7 +17490,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "titanium-and-exotic-metals-machining-fire-safety-training": {
    "slug": "titanium-and-exotic-metals-machining-fire-safety-training",
@@ -16925,7 +17509,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "tower-crane-erection-and-dismantling-safety-training": {
    "slug": "tower-crane-erection-and-dismantling-safety-training",
@@ -16943,7 +17528,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "tower-crane-operator-certification-training-nccco-aligned": {
    "slug": "tower-crane-operator-certification-training-nccco-aligned",
@@ -16961,7 +17547,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 24.0
   },
   "toxic-release-inventory-tri-reporting-training": {
    "slug": "toxic-release-inventory-tri-reporting-training",
@@ -16979,7 +17566,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "transformers-fundamentals": {
    "slug": "transformers-fundamentals",
@@ -16997,7 +17585,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "trenchless-technology-and-directional-boring-safety-training": {
    "slug": "trenchless-technology-and-directional-boring-safety-training",
@@ -17015,7 +17604,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "tuberculosis-tb-exposure-control-plan-training": {
    "slug": "tuberculosis-tb-exposure-control-plan-training",
@@ -17033,7 +17623,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "unconscious-bias-awareness-training": {
    "slug": "unconscious-bias-awareness-training",
@@ -17051,7 +17642,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "underground-coal-mine-safety-training-roof-control--ventilation": {
    "slug": "underground-coal-mine-safety-training-roof-control--ventilation",
@@ -17069,7 +17661,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "underground-construction-caissons-cofferdams-and-compressed-air-safety-training": {
    "slug": "underground-construction-caissons-cofferdams-and-compressed-air-safety-training",
@@ -17087,7 +17680,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "underground-metalnonmetal-mine-safety-training": {
    "slug": "underground-metalnonmetal-mine-safety-training",
@@ -17105,7 +17699,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "unexploded-ordnance-uxo-awareness-training": {
    "slug": "unexploded-ordnance-uxo-awareness-training",
@@ -17123,7 +17718,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "ups-systems-fundamentals": {
    "slug": "ups-systems-fundamentals",
@@ -17141,7 +17737,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "used-oil-management-compliance-training": {
    "slug": "used-oil-management-compliance-training",
@@ -17159,7 +17756,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "utility-locating-and-ground-disturbance-safety-training-call-811": {
    "slug": "utility-locating-and-ground-disturbance-safety-training-call-811",
@@ -17177,7 +17775,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "utility-manhole-and-vault-confined-space-entry-training": {
    "slug": "utility-manhole-and-vault-confined-space-entry-training",
@@ -17195,7 +17794,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
   },
   "uv-radiation-exposure-safety-training": {
    "slug": "uv-radiation-exposure-safety-training",
@@ -17213,7 +17813,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "valves-fundamentals": {
    "slug": "valves-fundamentals",
@@ -17231,7 +17832,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "variable-frequency-drives-vfd-fundamentals": {
    "slug": "variable-frequency-drives-vfd-fundamentals",
@@ -17249,7 +17851,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "variable-refrigerant-flow-vrf-systems-fundamentals": {
    "slug": "variable-refrigerant-flow-vrf-systems-fundamentals",
@@ -17267,7 +17870,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "vertical-reciprocating-conveyor-vrc-safety-training": {
    "slug": "vertical-reciprocating-conveyor-vrc-safety-training",
@@ -17285,7 +17889,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "warehouse-automation--robotics-pedestrian-safety-training": {
    "slug": "warehouse-automation--robotics-pedestrian-safety-training",
@@ -17303,7 +17908,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "warehouse-pedestrian-and-powered-equipment-traffic-safety-training": {
    "slug": "warehouse-pedestrian-and-powered-equipment-traffic-safety-training",
@@ -17321,7 +17927,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "waste-anesthetic-gas-exposure-safety-training": {
    "slug": "waste-anesthetic-gas-exposure-safety-training",
@@ -17339,7 +17946,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "wastewater-discharge-and-pretreatment-compliance-training": {
    "slug": "wastewater-discharge-and-pretreatment-compliance-training",
@@ -17357,7 +17965,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "welding-processes-fundamentals-skills-based": {
    "slug": "welding-processes-fundamentals-skills-based",
@@ -17375,7 +17984,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 6.0
   },
   "wind-turbine-confined-space-nacelletower-entry-training": {
    "slug": "wind-turbine-confined-space-nacelletower-entry-training",
@@ -17393,7 +18003,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 4.0
   },
   "wind-turbine-rescue-and-self-rescue-training": {
    "slug": "wind-turbine-rescue-and-self-rescue-training",
@@ -17411,7 +18022,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "wind-turbine-technician-safety-training": {
    "slug": "wind-turbine-technician-safety-training",
@@ -17429,7 +18041,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "winter-and-adverse-weather-driving-safety-training": {
    "slug": "winter-and-adverse-weather-driving-safety-training",
@@ -17447,7 +18060,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "workplace-anti-discrimination-training": {
    "slug": "workplace-anti-discrimination-training",
@@ -17465,7 +18079,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 1.0
   },
   "workplace-exposure-monitoring-and-sampling-training": {
    "slug": "workplace-exposure-monitoring-and-sampling-training",
@@ -17483,7 +18098,8 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 8.0
   },
   "workplace-mental-health-awareness-training": {
    "slug": "workplace-mental-health-awareness-training",
@@ -17501,7 +18117,46 @@
     ],
     "checked": "2026-12-12",
     "flat": true
-   }
+   },
+   "hours": 2.0
+  },
+  "generator-operations-and-maintenance": {
+   "slug": "generator-operations-and-maintenance",
+   "id": 835,
+   "name": "Generator Operations And Maintenance Training",
+   "sku": "GOM",
+   "price": {
+    "base": 149.99,
+    "bulk": [
+     [
+      1,
+      1000,
+      149.99
+     ]
+    ],
+    "checked": "2026-12-23",
+    "flat": true
+   },
+   "hours": 4.0
+  },
+  "power-systems-electrical-fundamentals": {
+   "slug": "power-systems-electrical-fundamentals",
+   "id": 847,
+   "name": "Power Systems and Electrical Fundamentals Training",
+   "sku": "PSE-F",
+   "price": {
+    "base": 303.99,
+    "bulk": [
+     [
+      1,
+      1000,
+      303.99
+     ]
+    ],
+    "checked": "2026-12-23",
+    "flat": true
+   },
+   "hours": 8.0
   }
  },
  "unreadable": [

@@ -26,6 +26,7 @@ the rebuilt `docs/` with the change; Pages serves exactly what is committed.
 | Pages | `/pages/about`, `contact`, `faq`, `return-policy`, `terms-of-service` | 5 |
 | Policies | `/policies/privacy-policy`, `refund-policy`, `terms-of-service`, `shipping-policy`, `contact-information` | 5 |
 | Blog | `/blogs/resources`, 56 articles | 57 |
+| (new, not on Shopify) | `/blog`, `/blog/<slug>`, see "Blog" below | |
 | Cart, checkout, search | `/cart`, `/checkout`, `/search` | |
 
 **FAQs**: `/pages/faq` and one page per category at `/pages/faq/<slug>`, from
@@ -48,6 +49,67 @@ URLs, canonicals and the sitemap use Shopify's exact paths (no trailing slash), 
 links and search rankings carry over when the domain moves. Images and the Poppins font are
 copied into `docs/images` and `docs/fonts` (Poppins for headings, Assistant for body text); no page loads anything from Shopify or Google.
 
+## Blog
+
+`/blog` is separate from the guide library at `/blogs/resources`. To publish, push a `.docx`, a
+`.txt`, or a `.zip` (one document plus one featured image) to `blog/uploads/` on `main`. The first
+line of the document is the title. `.github/workflows/blog-publish.yml` then converts it, rebuilds
+`docs/`, commits both and starts the Pages build.
+
+By hand: `cd blog && npm ci && node scripts/convert.js && cd .. && python3 scripts/build.py`.
+
+- `blog/scripts/convert.js` writes one file per post, `scripts/content/blog/<slug>.json`, and its
+  images in `docs/images/blog/`. Edit that JSON (or delete it) and rebuild to change a post.
+- `build_blog()` in `scripts/build.py` draws the pages and adds posts to site search and the
+  sitemap. The blog has `noindex` and stays out of the sitemap until its first post.
+
+### Tables and charts in posts
+
+Type a block like this in the .docx or .txt, each part on its own line. It is the same on all our
+sites:
+
+```
+[bar chart: Median pay by trade]
+Trade | Median pay
+Electrician | $62,350
+Plumber | $61,550
+Highlight: Electrician
+Note: Full-time workers only.
+Source: BLS, May 2025
+[/chart]
+```
+
+| First line | Best for |
+|---|---|
+| `[table: Title]` | Exact values, or text in cells. Close it with `[/table]` |
+| `[bar chart: Title]` | Comparing items, long names |
+| `[column chart: Title]` | A few short categories, such as quarters |
+| `[stacked chart: Title]` | Totals made of parts |
+| `[line chart: Title]` | Change over time |
+| `[donut chart: Title]` | Shares of one whole, 6 parts or fewer |
+
+- The first row holds the column names and the first column the labels. Every other column is a
+  data series (6 at most). Separate cells with `|`; rows pasted from a spreadsheet work too.
+- Chart cells hold one number each: `$62,350`, `9%`, `1.2M`, `40 hours`. Use `N/A` for missing
+  data, and do not mix units in one chart.
+- `Highlight:`, `Note:` and `Source:` are optional.
+- A chart that cannot be drawn (a cell says `5-7 days`) is published as a table, and the
+  workflow log says why.
+- Word tables take the site's look automatically. One can also go between the opening and closing
+  lines in place of typed rows.
+
+**For an automated blog-writing prompt**, add:
+
+> Tables and charts are optional. Use at most two per post, only where they help the reader, and
+> only with real numbers from a source cited in the post. Never estimate or invent a value. Name
+> the source on the `Source:` line.
+
+`scripts/figures.cjs` turns the blocks into plain HTML and SVG when the post is converted, and
+`scripts/assets/figures.css` styles them; only posts with a table or chart load it. Keep
+`figures.cjs` and the shared rules in `figures.css` identical to our other sites: only the theme
+block at the top of `figures.css` is this site's own. To change a published chart, run
+`node scripts/figures.cjs my-chart.txt` and swap the `<figure class="fig">` in the post's JSON.
+
 ## Prices
 
 Every published course is priced exactly as hazwoper-osha.com's `add_order` charges it, so
@@ -58,6 +120,10 @@ list price and that table into each course's `lms_price`; `lms_tiers()` in `buil
 every seat tier per-seat price x seats, with list price x seats as the struck-through regular
 price. A seat tier past the end of a course's table is left out (OSHA 10-Hour Construction:
 150 and 200 seats). Re-run the scraper when LMS prices change, then rebuild.
+
+**Course lengths** come from the same LMS record (`course_hours` in the scraper): a run sets
+`duration_hours` and corrects the old length in the course's own description. Micro-modules and courses
+the LMS lists at 0 hours keep the catalogue's length.
 
 The Shopify prices (`products[].variants[].price`, which capped every course at $12,000 for 200
 seats) and library `base_price` stay in `catalog.json` for reference; nothing uses them.
@@ -95,7 +161,9 @@ a cart and card or PO checkout. **A one-time purchase is by quote**, as on the S
 panel's button opens the same Typeform popup the store's "A One-time Purchase" button did
 (`TF_ONCE`, "Bundle/one time SCORM"). From 12 to 23 Dec 2026 the rebuild sold one-time purchases by card at
 the 100-seat subscription price, a figure that came from no price list; that is removed, and
-one-time lines saved in a browser's cart then are dropped.
+one-time lines saved in a browser's cart then are dropped. Card checkout for one-time purchases is wanted
+back once there is a real price: staging.hazwoper-osha.com was checked on 23 Dec 2026 and has none (its
+"SCORM Package: View Pricing" button opens the Shopify product's yearly seat options).
 
 **Every order is a SCORM package order.** Every `add_order` carries `order_type: "scorm"` and
 `delivery_format: "scorm"` for the order and for each course. The notes start with
@@ -109,11 +177,13 @@ hazwoper-osha.com has no separate SCORM product in its API; its own SCORM page s
 **Bundles**: `/pages/bundles` (nav "Bundles", footer, every buy box, cart and home page link to it)
 lists the 26 ready-made packs in `scripts/content/bundles.json` (name, audience, summary, courses by
 library handle; from the catalogue sheet's "Bundle Contents" tab), grouped by industry, above the
-"Bundle Form - New Site" Typeform (`TF_BUNDLE_LIVE` in `build.py`). No bundle prices are shown: the
-sheet's seat-tier prices are not confirmed for publishing.
+"Bundle Form - New Site" Typeform (`TF_BUNDLE_LIVE` in `build.py`). Each pack's `prices` are the sheet's
+"B2B Bundles & Seat Tiers" prices per seat, paid once, for 1-24, 25-50, 51-100, 101-200, 201-350, 351-500
+and 501-1,000 seats; 1,001+ is by quote. Bundles are ordered through the form, not the cart: the LMS
+charges list price per course, so card checkout would refuse the bundle price.
 
-**Coming soon**: catalogue courses with no LMS course (70 library courses, 1 product) have a page,
-a directory card and a search entry with a "Coming soon" tag and a request form, and no price or
+**Coming soon**: catalogue courses with no LMS course (68 library courses, 1 product) have a page,
+a directory card and a search entry with a "Coming soon" tag and a button that opens the bundle form (`TF_BUNDLE`), and no price or
 cart. Give one an LMS link (below) and it goes on sale at the next build.
 
 `checkoutMode` in `scripts/assets/config.js` picks the mode:

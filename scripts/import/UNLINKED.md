@@ -57,8 +57,6 @@ No LMS page at the same slug and no LMS course with the same name. Give the LMS 
 | DOT Reasonable Suspicion Training for Supervisors (Drug & Alcohol) | `dot-reasonable-suspicion-training-for-supervisors-drug-alcohol` | DOT Hazmat Transportation | $45.99 |
 | Rail Hazmat Function-Specific Training | `rail-hazmat-function-specific-training` | DOT Hazmat Transportation | $99.99 |
 | UPS Operations & Load Testing | `ups-operations-load-testing` | Data Center Facilities & Technical Skills | $99.99 |
-| NFPA 70E Arc Flash Safety Training (2024 Edition) | `nfpa-70e-arc-flash-safety-training-2024-edition` | Electrical Safety (NFPA 70E) | $49.99 |
-| OSHA Electrical Safety Training (NFPA 70E 2024) | `osha-electrical-safety-training-nfpa-70e-2024` | Electrical Safety (NFPA 70E) | $59.99 |
 | FEMA ICS-300 Intermediate ICS Refresher | `fema-ics-300-intermediate-ics-refresher` | Emergency Management / ICS-NIMS | $99.99 |
 | Intermediate Incident Command System (ICS-300) Training | `intermediate-incident-command-system-ics-300-training` | Emergency Management / ICS-NIMS | $349.99 |
 | EPA Lead RRP Certified Renovator Initial Training | `epa-lead-rrp-certified-renovator-initial-training` | Environmental / EPA | $49.99 |

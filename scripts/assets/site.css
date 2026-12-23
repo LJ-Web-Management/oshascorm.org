@@ -718,6 +718,10 @@ button,input,select,textarea{font:inherit;letter-spacing:inherit;color:inherit}
   .hub-layout{grid-template-columns:1fr;gap:24px}
   .hub-toc nav{position:static}
 }
+@media (max-width:1059px){
+  .header-inner{gap:14px}
+  .main-nav a{padding-left:6px;padding-right:6px;font-size:14.5px}
+}
 @media (max-width:989px){
   :root{--gutter:18px}
   .main-nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 10px 20px rgba(0,0,0,.08)}
@@ -845,6 +849,14 @@ button,input,select,textarea{font:inherit;letter-spacing:inherit;color:inherit}
 .bundle-card summary::-webkit-details-marker{display:none}
 .bundle-card details[open] summary svg{transform:rotate(180deg)}
 .bundle-card details ul{margin:0;padding:0 0 14px 18px;display:grid;gap:7px;font-size:14.5px;line-height:1.4}
+.bundle-card .bundle-price{font-size:15px;color:var(--ink)}
+.bundle-price strong{font-family:Poppins,system-ui,sans-serif;font-size:22px}
+.bundle-price span{display:block;font-size:14px;color:var(--muted)}
+.bundle-card details+details{border-top:0;margin-top:-10px}
+.bundle-tiers{width:100%;margin:0 0 14px;border-collapse:collapse;font-size:14.5px}
+.bundle-tiers th,.bundle-tiers td{padding:6px 0;text-align:left;border-bottom:1px solid var(--line)}
+.bundle-tiers th:last-child,.bundle-tiers td:last-child{text-align:right}
+.bundle-tiers tr:last-child td{border-bottom:0}
 .bundle-layout{scroll-margin-top:90px}
 /* courses in the catalogue whose SCORM package is not ready */
 .soon-tag{display:inline-block;padding:2px 9px;border-radius:999px;background:#FFE7B8;color:#6B4500;font-size:12px;font-weight:700;line-height:1.5;white-space:nowrap}

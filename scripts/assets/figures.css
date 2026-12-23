@@ -1,0 +1,126 @@
+/* Tables and charts in blog posts, drawn by scripts/figures.cjs. */
+
+/* ---------- Theme: oshascorm.org fonts and colors ---------- */
+/* --fig-1 to --fig-6 are the series colors, in order: the brand blue first.
+   Each has at least 3:1 contrast on white, and the order was checked so
+   neighbors stay distinct for red-green color-blind readers; keep it. */
+.fig {
+  --fig-1: var(--blue);
+  --fig-2: #c2540a;
+  --fig-3: #0d9276;
+  --fig-4: #8b5cf6;
+  --fig-5: #a8860b;
+  --fig-6: #c2276b;
+  --fig-gray: #c9ced6;
+  --fig-bg: #fff;
+  --fig-pop: #fff;
+  --fig-head: var(--grey);
+  --fig-tint: var(--sky);
+  --fig-line: var(--line);
+  --fig-axis: #a9b0ba;
+  --fig-ink: var(--ink);
+  --fig-body: var(--text);
+  --fig-muted: var(--muted);
+  --fig-link: var(--blue);
+  --fig-font: Assistant, Helvetica, Arial, system-ui, sans-serif;
+  --fig-title: 600 1.1rem/1.4 Poppins, system-ui, sans-serif;
+  --fig-radius: var(--radius);
+  --fig-inset: clamp(16px, 3vw, 24px);
+  --fig-side: 1px;
+}
+
+/* ---------- Shared rules: the same on every site ---------- */
+.fig { margin: 2em 0; padding: 20px var(--fig-inset) 16px; border: solid var(--fig-line); border-width: 1px var(--fig-side); border-radius: var(--fig-radius); background: var(--fig-bg); color: var(--fig-body); font-family: var(--fig-font); font-size: 15px; line-height: 1.5; }
+.fig .fig-title { margin: 0 0 14px; font: var(--fig-title); color: var(--fig-ink); text-align: left; }
+.fig .fig-foot { margin: 14px 0 0; font-size: 13px; line-height: 1.5; color: var(--fig-muted); }
+.fig .fig-foot span { display: block; }
+
+/* Series colors */
+.fig-c1 { --fig-c: var(--fig-1); }
+.fig-c2 { --fig-c: var(--fig-2); }
+.fig-c3 { --fig-c: var(--fig-3); }
+.fig-c4 { --fig-c: var(--fig-4); }
+.fig-c5 { --fig-c: var(--fig-5); }
+.fig-c6 { --fig-c: var(--fig-6); }
+.fig-rest { --fig-c: var(--fig-gray); }
+.fig-swatch, .fig-stroke-key, .fig-bar, .fig-seg { background: var(--fig-c); -webkit-print-color-adjust: exact; print-color-adjust: exact; forced-color-adjust: none; }
+
+/* Tables */
+.fig .fig-scroll { overflow-x: auto; }
+.fig .fig-scroll:focus-visible { outline: 2px solid var(--fig-1); outline-offset: 2px; }
+.fig .fig-table { display: table; width: 100%; margin: 0; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+.fig .fig-table th, .fig .fig-table td { padding: 10px 14px; border: 0; border-bottom: 1px solid var(--fig-line); background: none; color: var(--fig-body); font: inherit; letter-spacing: normal; text-align: left; text-transform: none; vertical-align: top; }
+.fig .fig-table thead th, .fig .fig-table tr:first-child > th[scope="col"] { background: var(--fig-head); color: var(--fig-ink); font-weight: 650; vertical-align: bottom; }
+.fig .fig-table tbody th[scope="row"] { color: var(--fig-ink); font-weight: 600; }
+.fig .fig-table tbody tr:last-child > * { border-bottom: 0; }
+.fig .fig-table .fig-num { text-align: right; font-variant-numeric: tabular-nums; }
+.fig .fig-table .fig-on > * { background: var(--fig-tint); color: var(--fig-ink); font-weight: 650; }
+
+/* The data behind a chart */
+.fig .fig-data { margin: 14px 0 0; font-size: 14px; }
+.fig .fig-data summary { width: fit-content; padding: 4px 0; color: var(--fig-link); font-size: 14px; font-weight: 600; cursor: pointer; }
+.fig .fig-data .fig-scroll { margin-top: 8px; }
+.fig .fig-data .fig-table { font-size: 14px; }
+
+/* Legend */
+.fig .fig-legend { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0 0 14px; padding: 0; list-style: none; }
+.fig .fig-legend li { display: flex; align-items: center; gap: 7px; margin: 0; padding: 0; font-size: 14px; line-height: 1.4; color: var(--fig-body); }
+.fig .fig-swatch { flex: none; width: 11px; height: 11px; border-radius: 3px; }
+.fig .fig-stroke-key { flex: none; width: 16px; height: 3px; border-radius: 2px; }
+
+/* Bars */
+.fig .fig-row { display: grid; grid-template-columns: minmax(90px, 30%) minmax(0, 1fr); align-items: center; gap: 0 14px; padding: 6px 0; }
+.fig .fig-label { font-size: 14px; line-height: 1.35; color: var(--fig-ink); text-align: right; overflow-wrap: anywhere; }
+.fig .fig-track { padding-right: var(--fig-pad); font-size: 14px; }
+.fig .fig-line { position: relative; height: 20px; }
+.fig .fig-line + .fig-line { margin-top: 2px; }
+.fig .fig-bar { position: absolute; top: 0; bottom: 0; min-width: 2px; border-radius: 0 4px 4px 0; }
+.fig .fig-bar.fig-neg { border-radius: 4px 0 0 4px; }
+.fig .fig-value { position: absolute; top: 0; padding-left: 7px; line-height: 20px; white-space: nowrap; color: var(--fig-ink); font-weight: 600; }
+.fig .fig-stack { display: flex; gap: 2px; height: 100%; }
+.fig .fig-seg { position: relative; flex: 0 1 0; min-width: 1px; }
+.fig .fig-seg:last-child { border-radius: 0 4px 4px 0; }
+.fig .fig-seg:hover { filter: brightness(1.1); }
+.fig .fig-seg:hover::after { content: attr(data-tip); position: absolute; z-index: 2; bottom: calc(100% + 6px); left: 0; padding: 5px 10px; border: 1px solid var(--fig-line); border-radius: 8px; background: var(--fig-pop); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12); color: var(--fig-ink); font-size: 13px; font-weight: 600; line-height: 1.4; white-space: nowrap; pointer-events: none; }
+.fig .fig-seg.fig-tip-end:hover::after { left: auto; right: 0; }
+
+/* Columns and lines */
+.fig .fig-svg { display: block; width: 100%; height: auto; overflow: visible; font-family: var(--fig-font); }
+.fig .fig-svg text { fill: var(--fig-body); font-size: 13px; }
+.fig .fig-svg .fig-tick { fill: var(--fig-muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+.fig .fig-svg .fig-cap { fill: var(--fig-ink); font-weight: 600; }
+.fig .fig-grid { stroke: var(--fig-line); stroke-width: 1; }
+.fig .fig-base { stroke: var(--fig-axis); stroke-width: 1; }
+.fig .fig-fill { fill: var(--fig-c); }
+.fig .fig-stroke { fill: none; stroke: var(--fig-c); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.fig .fig-dot { fill: var(--fig-c); stroke: var(--fig-bg); stroke-width: 2; }
+.fig .fig-key { stroke: var(--fig-c); stroke-width: 3; stroke-linecap: round; }
+.fig .fig-cross { stroke: var(--fig-axis); stroke-width: 1; }
+.fig .fig-hit > rect { fill: transparent; }
+.fig .fig-tip { visibility: hidden; pointer-events: none; }
+.fig .fig-hit:hover .fig-tip { visibility: visible; }
+.fig .fig-tip-box { fill: var(--fig-pop); stroke: var(--fig-line); filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.12)); }
+.fig .fig-svg .fig-tip-title { fill: var(--fig-muted); font-size: 12px; }
+.fig .fig-tip-value { fill: var(--fig-ink); font-weight: 650; }
+.fig .fig-narrow { display: none; }
+
+/* Donut */
+.fig .fig-donut { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 20px 36px; }
+.fig .fig-ring { flex: none; width: 200px; height: 200px; }
+.fig .fig-arc { fill: none; stroke: var(--fig-c); stroke-width: 30; }
+.fig .fig-parts { flex: 1 1 260px; margin: 0; padding: 0; list-style: none; }
+.fig .fig-parts li { display: flex; align-items: center; gap: 10px; margin: 0; padding: 8px 0; border-bottom: 1px solid var(--fig-line); font-size: 14px; line-height: 1.4; color: var(--fig-body); }
+.fig .fig-parts li:last-child { border-bottom: 0; }
+.fig .fig-parts span { flex: 1; }
+.fig .fig-parts b { color: var(--fig-ink); font-weight: 650; font-variant-numeric: tabular-nums; }
+.fig .fig-parts small { min-width: 3em; font-size: 13px; color: var(--fig-muted); text-align: right; }
+
+@media (max-width: 560px) {
+  .fig .fig-wide { display: none; }
+  .fig .fig-narrow { display: block; }
+  .fig .fig-table th, .fig .fig-table td { padding: 9px 10px; }
+  .fig .fig-table-wide { min-width: 560px; }
+}
+@media print {
+  .fig { break-inside: avoid; }
+}

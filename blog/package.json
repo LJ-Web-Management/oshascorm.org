@@ -1,0 +1,14 @@
+{
+  "name": "oshascorm-blog-convert",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Word-document-to-blog-post conversion for oshascorm.org/blog.",
+  "scripts": {
+    "convert": "node scripts/convert.js"
+  },
+  "dependencies": {
+    "adm-zip": "^0.6.0",
+    "mammoth": "^1.8.0",
+    "sharp": "^0.33.5"
+  }
+}

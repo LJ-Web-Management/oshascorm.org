@@ -1,0 +1,70 @@
+name: Publish blog uploads
+
+# A .docx, .txt or .zip pushed to blog/uploads/ on main becomes a post at
+# /blog/<slug>: the converter writes the post, build.py redraws docs/, and both
+# are committed. See "Blog" in README.md.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "blog/uploads/*.docx"
+      - "blog/uploads/*.txt"
+      - "blog/uploads/*.zip"
+
+concurrency:
+  group: blog-publish
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write # to ask for a Pages build
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install converter dependencies
+        working-directory: blog
+        run: npm ci --no-audit --no-fund
+
+      - name: Convert, rebuild and push
+        id: publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4 5; do
+            node blog/scripts/convert.js
+            python3 scripts/build.py
+            git add blog/uploads scripts/content/blog docs
+            if git diff --cached --quiet; then
+              echo "Nothing to publish."
+              exit 0
+            fi
+            git commit -q -m "Publish new blog post(s)"
+            if git push -q origin HEAD:main; then
+              echo "pushed=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            # docs/ is generated, so start again from the new main instead of merging it.
+            echo "main moved (attempt $attempt), starting again from it..."
+            sleep $((attempt * 3))
+            git fetch -q origin main
+            git reset -q --hard origin/main
+          done
+          echo "::error::Could not push the new post(s) to main after 5 attempts."
+          exit 1
+
+      # A push made with the workflow token does not start a Pages build by itself.
+      - name: Start the Pages build
+        if: steps.publish.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

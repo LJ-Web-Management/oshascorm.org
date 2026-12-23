@@ -110,7 +110,6 @@ LINKS = {
     "l:epa-underground-storage-tank-ust-operator-training-class-a-b": "epa-underground-storage-tank-ust-operator-training-class-ab",
     "l:fiber-optics-network-cabling": "fiber-optics--network-cabling",
     "l:generator-fundamentals": "generator-fundamentals-training",
-    "l:generator-operations-maintenance": "generator-operations--maintenance",
     "l:geometric-dimensioning-and-tolerancing-gd-t-fundamentals": "geometric-dimensioning-and-tolerancing-gdt-fundamentals",
     "l:hvac-controls-electronic-ddc-systems": "hvac-controls---electronicddc-systems",
     "l:hvac-controls-pneumatic-systems": "hvac-controls---pneumatic-systems",
@@ -168,7 +167,6 @@ LINKS = {
     "l:piping-and-instrumentation-diagram-p-id-reading": "piping-and-instrumentation-diagram-pid-reading",
     "l:plant-wide-lockout-tagout-program-management-training": "plant-wide-lockouttagout-program-management-training",
     "l:plc-programming-intermediate-advanced": "plc-programming---intermediateadvanced",
-    "l:power-systems-electrical-fundamentals": "power-systems--electrical-fundamentals",
     "l:process-hazard-analysis-pha-training-for-oil-gas-facilities": "process-hazard-analysis-pha-training-for-oil--gas-facilities",
     "l:radioactive-materials-handling-emergency-response-training": "radioactive-materials-handling--emergency-response-training",
     "l:responsible-ai-use-for-managers-leadership": "responsible-ai-use-for-managers--leadership",
@@ -217,6 +215,12 @@ LINKS = {
     "l:osha-silica-competent-person-training": "osha-competent-person-for-silica-training-new",
     "l:osha-suspended-scaffold-competent-person-training": "osha-competent-person-for-swing-stage-suspended-scaffold-training",
     "l:osha-workplace-ergonomics-training": "ergonomics-safety-training",
+    # The 2027 editions replace the catalogue's 2024 ones (owner's decision, 23 Dec 2026).
+    "l:nfpa-70e-arc-flash-safety-training-2024-edition": "arc-flash-safety-training-nfpa-70e",
+    "l:osha-electrical-safety-training-nfpa-70e-2024": "electrical-safety-training-nfpa-70e",
+    # LMS pages renamed in Dec 2026 (same course ids).
+    "l:generator-operations-maintenance": "generator-operations-and-maintenance",
+    "l:power-systems-electrical-fundamentals": "power-systems-electrical-fundamentals",
 }
 # An LMS list price below this is a placeholder (several courses show $1.00): not linked, not sold.
 MIN_PRICE = 5.0
@@ -262,6 +266,51 @@ def name_key(s):
     return re.sub(r"[^a-z0-9]", "", html.unescape(s).lower().replace("&", "and"))
 
 
+def course_hours(record):
+    """Course length from the record's "hours", or None. The LMS keeps micro-modules in minutes and leaves
+    some courses at 0, so a value counts only when it agrees with the course's CEUs (0.1 per hour)."""
+    if "micro-module" in (record.get("name") or "").lower().replace(" ", "-"):
+        return None
+    try:
+        hours, ceu = float(record.get("hours") or 0), float(record.get("course_ceu") or 0)
+    except ValueError:
+        return None
+    return hours if hours > 0 and abs(ceu * 10 - hours) < 0.06 else None
+
+
+NUMBER_WORDS = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight", 10: "ten"}
+
+
+def retime(x, hours):
+    """Set a course's length, and correct the old length where its own text states it."""
+    old = x.get("duration_hours")
+    hours = int(hours) if hours == int(hours) else hours
+    if old == hours:
+        return False
+    x["duration_hours"] = hours
+    if not old:
+        return True
+
+    def swap(m):
+        unit = m.group(4)
+        if m.group(3).strip():  # "a 4-hour course" stays singular
+            unit = re.sub("s$", "", unit)
+        else:
+            unit = re.sub("s$", "", unit) + ("" if hours == 1 else "s")
+        article = m.group(1) or ""
+        if article and not m.group(2):
+            article = ("An " if article[0] == "A" else "an ") if hours in (8, 11, 18) else ("A " if article[0] == "A" else "a ")
+        return article + (m.group(2) or "") + "%g" % hours + m.group(3) + unit
+    # Not the yearly refresher a rule asks for ("annual 8-hour refresher").
+    pattern = re.compile(r"\b([Aa]n? )?(core, |suggested )?(?<![\d.])(?<!annual )(?:%s)([\s\-\u2010-\u2015\u00a0]*)(hours?|hrs?)\b(?! (?:annual )?refresher)" % "|".join(filter(None, (re.escape("%g" % old), NUMBER_WORDS.get(old)))))
+    for t in x.get("tabs") or []:
+        t["html"] = pattern.sub(swap, t["html"])
+    for k in ("description_html", "seo_description"):
+        if x.get(k):
+            x[k] = pattern.sub(swap, x[k])
+    return True
+
+
 def read_course(slug, today):
     page = get(LMS + "/online-courses/" + slug)
     if not page:
@@ -276,7 +325,7 @@ def read_course(slug, today):
         price["bulk"] = [[1, 1000, base]]
         price["flat"] = True
     return {"slug": slug, "id": int(c["id"]), "name": html.unescape(c.get("name") or "").strip(), "sku": c.get("sku") or "",
-            "price": price}
+            "price": price, "hours": course_hours(c)}
 
 
 def library_slugs(cat):
@@ -341,6 +390,8 @@ def main():
         if c:
             item.update({"lms_id": c["id"], "lms_name": c["name"], "lms_sku": c["sku"],
                          "lms_url": LMS + "/online-courses/" + c["slug"], "lms_price": c["price"]})
+            if c.get("hours"):
+                retime(item, c["hours"])
 
     report = {"products": [0, []], "library": [0, []]}
     near, placeholder = [], []

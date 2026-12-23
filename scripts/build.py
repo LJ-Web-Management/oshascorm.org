@@ -72,11 +72,12 @@ SOCIAL = [
 # opened, and the live embeds on the contact page and the bundle order page (/pages/bundles).
 TF_QUOTE = "LH12ugbu"
 TF_ONCE = "iE0yB15i"  # "Bundle/one time SCORM" popup, the Shopify theme's "A One-time Purchase" button
+TF_BUNDLE = "SdBt9LkC"  # the same bundle form as a popup: "Request this course" on coming-soon courses
 TF_BUNDLE_LIVE = "01M9XYFN417GXYFG7W2QP057ZW"  # "Bundle Form - New Site": contact details, courses, notes
 CLARITY_ID = "zrqr4lih92"  # Microsoft Clarity project
 TYPEFORM_JS = "https://embed.typeform.com/next/embed.js"
 TF_CONTACT_LIVE = "01M9MGTWGTCH805JS0CP8V3S2A"  # contact page form (Typeform live embed)
-GENERATED = ["assets", "products", "collections", "pages", "policies", "blogs", "downloads", "cart", "checkout", "search"]
+GENERATED = ["assets", "products", "collections", "pages", "policies", "blogs", "blog", "downloads", "cart", "checkout", "search"]
 
 with open(os.path.join(HERE, "catalog.json"), encoding="utf-8") as f:
     CAT = json.load(f)
@@ -111,6 +112,13 @@ def load_articles():
     return articles
 
 
+def load_blog_posts():
+    """Blog posts written by blog/scripts/convert.js, newest first."""
+    posts = [json.loads(f.read_text(encoding="utf-8")) for f in Path(HERE, "content", "blog").glob("*.json")]
+    return sorted(posts, key=lambda p: (p["published"], p["slug"]), reverse=True)
+
+
+BLOG_POSTS = load_blog_posts()
 ARTICLES = load_articles()
 ARTICLE_BY_HANDLE = {a["handle"]: a for a in ARTICLES}
 ARTICLE_CATEGORIES = ["LMS upload guides", "Creating SCORM content", "SCORM troubleshooting",
@@ -377,7 +385,7 @@ def social_links(size):
 
 # ------------------------------------------------------------------ layout
 NAV = [("home", "/", "Home"), ("catalog", "/collections", "Catalog"), ("library", "/collections/all", "Safety Courses Library"),
-       ("bundles", "/pages/bundles", "Bundles"), ("resources", "/blogs/resources", "Resources"), ("contact", "/pages/contact", "Contact Us"), ("faq", "/pages/faq", "FAQs")]
+       ("bundles", "/pages/bundles", "Bundles"), ("resources", "/blogs/resources", "Resources"), ("blog", "/blog", "Blog"), ("contact", "/pages/contact", "Contact Us"), ("faq", "/pages/faq", "FAQs")]
 NAV_BY_PATH = {href: key for key, href, _ in NAV}
 LOGO = "https://oshascorm.org/cdn/shop/files/LOGO_copy.jpg?v=1717086070"
 
@@ -433,7 +441,7 @@ def footer():
     </ul>
   </div>
   <div class="footer-col"><h2>Catalog</h2><ul>%(catalog)s<li><a href="/collections">All collections</a></li><li><a href="/pages/bundles">Course bundles</a></li></ul></div>
-  <div class="footer-col"><h2>Learn</h2><ul><li><a href="/pages/regulation-guides">Regulation guides</a></li><li><a href="/blogs/resources">Resource guides</a></li><li><a href="/collections/all">Safety Courses Library</a></li><li><a href="/pages/courses-directory">Courses directory</a></li><li><a href="/pages/faq">FAQs</a></li></ul></div>
+  <div class="footer-col"><h2>Learn</h2><ul><li><a href="/pages/regulation-guides">Regulation guides</a></li><li><a href="/blogs/resources">Resource guides</a></li><li><a href="/blog">Blog</a></li><li><a href="/collections/all">Safety Courses Library</a></li><li><a href="/pages/courses-directory">Courses directory</a></li><li><a href="/pages/faq">FAQs</a></li></ul></div>
   <div class="footer-col"><h2>Company</h2><ul><li><a href="/pages/about">About us</a></li><li><a href="/pages/contact">Contact us</a></li><li><a href="/pages/return-policy">Return policy</a></li><li><a href="/pages/terms-of-service">Terms of service</a></li></ul>
     <ul class="payment-icons" aria-label="Payment methods">%(payments)s</ul></div>
 </div>
@@ -454,7 +462,7 @@ def footer():
 
 
 SITEMAP = []
-SLASH_RE = re.compile(r'((?:href|action|content)="|"(?:url|item|u)":\s*")((?:https://oshascorm\.org)?/(?:products|collections|pages|policies|blogs|cart|checkout|search)(?:/[^"?#]*?)?)/(?=["?#])')
+SLASH_RE = re.compile(r'((?:href|action|content)="|"(?:url|item|u)":\s*")((?:https://oshascorm\.org)?/(?:products|collections|pages|policies|blogs|blog|cart|checkout|search)(?:/[^"?#]*?)?)/(?=["?#])')
 
 
 def shopify_urls(text):
@@ -462,7 +470,7 @@ def shopify_urls(text):
     return SLASH_RE.sub(lambda m: m.group(1) + m.group(2), text)
 
 
-SELF_LINK_RE = re.compile(r'href="https://(?:www\.)?oshascorm\.org(/(?:products|collections|pages|policies|blogs|cart|checkout|search)[^"]*|/?)"')
+SELF_LINK_RE = re.compile(r'href="https://(?:www\.)?oshascorm\.org(/(?:products|collections|pages|policies|blogs|blog|cart|checkout|search)[^"]*|/?)"')
 ROOT_URL_RE = re.compile(r'((?:href|src|srcset|action|poster)=")/(?!/)')
 
 
@@ -479,8 +487,8 @@ def out_file(path):
     return os.path.join(SITE, path if path.endswith(".html") else path + ".html")
 
 
-def page(path, title, description, body, scripts=("site.js",), jsonld=None, image=None, noindex=False, in_sitemap=True, typeform=False, og_type="website"):
-    """Write docs/<path>.html (path '' = home, or a .html filename)."""
+def page(path, title, description, body, scripts=("site.js",), jsonld=None, image=None, noindex=False, in_sitemap=True, typeform=False, og_type="website", css=()):
+    """Write docs/<path>.html (path '' = home, or a .html filename). css: stylesheets this page needs besides site.css."""
     canonical = SITE_URL + ("/" + path.strip("/") if path.strip("/") else "/")
     if path.endswith(".html"):
         canonical = SITE_URL + "/" + path
@@ -512,7 +520,7 @@ def page(path, title, description, body, scripts=("site.js",), jsonld=None, imag
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="preload" href="/fonts/assistant-latin.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="theme-color" content="#02458b">
-<link rel="stylesheet" href="%(css)s">
+%(css)s
 <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
         c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
@@ -537,7 +545,7 @@ def page(path, title, description, body, scripts=("site.js",), jsonld=None, imag
         "ogtype": esc(og_type),
         "robots": '<meta name="robots" content="noindex">\n' if noindex or PREVIEW else "",
         "ogimg": '<meta property="og:image" content="%s">\n' % og_img if og_img else "",
-        "css": ASSET_URLS["site.css"], "clarity": CLARITY_ID, "ld": ld, "header": header(active), "footer": footer(), "body": body,
+        "css": "\n".join('<link rel="stylesheet" href="%s">' % ASSET_URLS[c] for c in ("site.css",) + tuple(css)), "clarity": CLARITY_ID, "ld": ld, "header": header(active), "footer": footer(), "body": body,
         "config": ASSET_URLS["config.js"], "cart": ASSET_URLS["cart.js"], "js": js,
     }
     out = out_file(path)
@@ -751,7 +759,7 @@ def soon_box(duration, langs, dec=True):
   <button type="button" class="button btn-block" %s>Request this course</button>
   <p class="small">Need training now? <a href="/pages/courses-directory">See the full course directory</a> or <a href="/pages/contact">ask us for an alternative</a>.</p>
 </div>""" % (('<div class="duration">Course Duration: %s %s</div>' % (icon("clock", 20), hours_dec(duration) if dec else hours_label(duration))) if duration is not None else "",
-             langs_html(langs), tf_attrs(TF_QUOTE, "Industrial Certified Training, LLC"))
+             langs_html(langs), tf_attrs(TF_BUNDLE, "Bundle Form - New Site"))
 
 
 def tabs_html(tabs, fallback_html=""):
@@ -1492,6 +1500,10 @@ SOON_HANDLES = {x["handle"] for x in SOON_LIBRARY}
 ALL_LIBRARY = {x["handle"] for x in CAT["library"]}
 
 
+# Seat tiers of the catalogue sheet's "B2B Bundles & Seat Tiers" tab; each pack's "prices" follow this order.
+BUNDLE_TIERS = ("1\u201324", "25\u201350", "51\u2013100", "101\u2013200", "201\u2013350", "351\u2013500", "501\u20131,000")
+
+
 def bundle_card(b):
     rows = []
     for c in b["courses"]:
@@ -1500,12 +1512,16 @@ def bundle_card(b):
         rows.append('<li><a href="/pages/courses/%s">%s</a>%s</li>' % (
             c["library"], esc(c["name"]), ' <span class="soon-tag">Coming soon</span>' if c["library"] in SOON_HANDLES else ""))
     soon = sum(1 for c in b["courses"] if c["library"] in SOON_HANDLES)
+    tiers = b["prices"]
+    price_rows = "".join('<tr><td>%s</td><td>$%s</td></tr>' % (t, money(p)) for t, p in zip(BUNDLE_TIERS, tiers))
     count = "%d courses" % len(rows) + (" &middot; %d coming soon" % soon if soon else "")
     return """<li class="bundle-card" id="%(id)s"><h3>%(name)s</h3><p class="bundle-for">%(aud)s</p><p>%(sum)s</p>
+<p class="bundle-price"><strong>$%(first)s</strong> per seat, paid once <span>as low as $%(last)s at 501+ seats</span></p>
+<details><summary><span>Price by team size</span>%(caret)s</summary><table class="bundle-tiers"><thead><tr><th scope="col">Seats</th><th scope="col">Price per seat</th></tr></thead><tbody>%(price_rows)s<tr><td>1,001+</td><td><a href="#bundle-form">Ask for a quote</a></td></tr></tbody></table></details>
 <details><summary><span>%(count)s</span>%(caret)s</summary><ul>%(rows)s</ul></details>
-<a class="button button--ghost" href="#bundle-form" aria-label="Request a price for the %(name)s">Request a price</a></li>""" % {
+<a class="button button--ghost" href="#bundle-form" aria-label="Order the %(name)s">Order this bundle</a></li>""" % {
         "id": slug(b["name"]), "name": esc(b["name"]), "aud": esc(b["audience"]), "sum": esc(b["summary"]), "count": count,
-        "caret": icon("caret", 12), "rows": "".join(rows)}
+        "caret": icon("caret", 12), "rows": "".join(rows), "price_rows": price_rows, "first": money(tiers[0]), "last": money(tiers[-1])}
 
 
 def build_bundles():
@@ -1517,11 +1533,11 @@ def build_bundles():
         slug(g["group"]), esc(g["group"]), "".join(bundle_card(b) for b in g["bundles"])) for g in BUNDLES)
     steps = "".join('<li><span>%d</span><div><h3>%s</h3><p>%s</p></div></li>' % (i + 1, t, d) for i, (t, d) in enumerate((
         ("Name your bundle", "Enter the bundle name under &ldquo;Which courses are you interested in?&rdquo;, or list any courses to build your own."),
-        ("Add your team size", "Tell us how many learners you have, and whether you want a 12-month subscription or a one-time purchase."),
-        ("Get your price", "Our team replies within 24 hours with one price for the whole bundle."),
+        ("Add your team size", "Tell us how many learners you have, so we can apply the right price per seat."),
+        ("Confirm and receive", "Our team replies within 24 hours to confirm your price and payment, then sends your SCORM packages. Courses marked Coming soon follow when they are ready."),
     )))
     body = """<div class="contact-hero"><div class="page-width">%(crumbs)s<h1>Course bundles</h1>
-<p class="lead">%(total)d ready-made training packs by industry and job role, delivered as SCORM packages for your LMS. Pick one, or build your own from any courses in the catalog.</p>
+<p class="lead">%(total)d ready-made training packs by industry and job role, delivered as SCORM packages for your LMS. Prices are per seat for the whole pack and drop as your team grows. Pick one, or build your own from any courses in the catalog.</p>
 <ul class="bundle-jump" aria-label="Bundle groups">%(jump)s<li><a href="#bundle-form">Build your own</a></li></ul></div></div>
 <div class="page-width bundle-list">%(groups)s</div>
 <div class="page-width contact-layout bundle-layout" id="bundle-form">
@@ -1530,17 +1546,41 @@ def build_bundles():
     <p class="small bundle-note">OSHA 10-Hour and 30-Hour Outreach courses (DOL card) are sold separately. Only need one or two courses? <a href="/collections/all">Add them to your cart</a>.</p>
   </div>
   <section class="contact-form-card" aria-labelledby="bundleFormTitle">
-    <h2 id="bundleFormTitle">Request a bundle price</h2>
+    <h2 id="bundleFormTitle">Order a bundle</h2>
     <p>Include the bundle name, the number of learners, and your LMS if you know it.</p>
     <div class="contact-tf" data-tf-live="%(tf)s"></div>
   </section>
 </div>""" % {"crumbs": breadcrumbs(crumbs), "total": total, "jump": jump, "groups": groups, "steps": steps, "tf": TF_BUNDLE_LIVE}
     page("/pages/bundles", "Safety Training Course Bundles",
-         "%d ready-made OSHA, DOT, EPA and workplace training bundles by industry and role, as SCORM packages for your LMS. See the courses in each and request a price." % total,
+         "%d ready-made OSHA, DOT, EPA and workplace training bundles by industry and role, as SCORM packages for your LMS. See the courses and per-seat price of each." % total,
          body, typeform=True, jsonld=[breadcrumb_ld(crumbs)])
 
 
-def build_blog():
+def with_contents(source, label):
+    """(html with an id on every <h2>, table of contents linking to them)."""
+    headings, used_ids = [], set()
+
+    def section(match):
+        title = match.group(1)
+        stem = slug(plain(title, 200)) or "section"
+        anchor, suffix = stem, 2
+        while anchor in used_ids:
+            anchor = "%s-%d" % (stem, suffix)
+            suffix += 1
+        used_ids.add(anchor)
+        headings.append((plain(title, 200), anchor))
+        return '<h2 id="%s">%s</h2>' % (anchor, title)
+    content = re.sub(r"<h2>(.*?)</h2>", section, fix_links(source), flags=re.S)
+    toc = '<nav class="article-toc" aria-label="%s"><strong>%s</strong><ul>%s</ul></nav>' % (label, label, "".join(
+        '<li><a href="#%s">%s</a></li>' % (anchor, esc(title)) for title, anchor in headings)) if headings else ""
+    return content, toc
+
+
+def nice_date(iso):
+    return datetime.date.fromisoformat(iso[:10]).strftime("%B %d, %Y").replace(" 0", " ")
+
+
+def build_resources():
     arts = sorted(ARTICLES, key=lambda a: (a.get("date") or "", a["title"]), reverse=True)
     cards = {category: [] for category in ARTICLE_CATEGORIES}
     for a in arts:
@@ -1556,21 +1596,7 @@ def build_blog():
         cards.setdefault(category, []).append('<li class="article-card"><a href="/blogs/resources/%s">%s'
                      '<div class="ac-body"><h3>%s</h3><time datetime="%s">%s</time><p>%s</p><span class="article-read">Read guide &rarr;</span></div></a></li>' % (
                          a["handle"], media, esc(a["title"]), date, nice, esc(a.get("seo_description") or plain(a["html"], 160))))
-        # IDs and the table of contents come from the actual section headings.
-        headings, used_ids = [], set()
-        def section(match):
-            title = match.group(1)
-            stem = slug(title) or "section"
-            anchor, suffix = stem, 2
-            while anchor in used_ids:
-                anchor = "%s-%d" % (stem, suffix)
-                suffix += 1
-            used_ids.add(anchor)
-            headings.append((plain(title, 200), anchor))
-            return '<h2 id="%s">%s</h2>' % (anchor, title)
-        content = re.sub(r"<h2>(.*?)</h2>", section, fix_links(a["html"]), flags=re.S)
-        toc = '<nav class="article-toc" aria-label="In this guide"><strong>In this guide</strong><ul>%s</ul></nav>' % "".join(
-            '<li><a href="#%s">%s</a></li>' % (anchor, esc(title)) for title, anchor in headings) if headings else ""
+        content, toc = with_contents(a["html"], "In this guide")
         sources = '<section class="article-sources"><h2>Sources and further reading</h2><ul>%s</ul></section>' % "".join(
             '<li><a href="%s">%s</a></li>' % (esc(s["url"], quote=True), esc(s["title"])) for s in a["sources"]) if a.get("sources") else ""
         related = a.get("related") or ["how-to-upload-scorm-to-lms", "test-scorm-package-checklist", "buy-off-the-shelf-scorm-courses"]
@@ -1720,6 +1746,50 @@ def build_404():
 
 
 # ------------------------------------------------------------------ data assets for cart / checkout / search
+def build_blog():
+    """/blog and /blog/<slug>, from scripts/content/blog/*.json. (/blogs/resources is the guide library.)"""
+    publisher = {"@type": "Organization", "name": BRAND, "url": SITE_URL + "/"}
+    cards = []
+    for i, p in enumerate(BLOG_POSTS):
+        path, date, nice = "/blog/" + p["slug"], p["published"][:10], nice_date(p["published"])
+        image = p.get("image")
+        # The first card is the page's largest paint, so its image is not lazy-loaded.
+        media = '<div class="card-media"><img src="%s" alt="" %swidth="720" height="405"></div>' % (p["card_image"], 'loading="lazy" ' if i else "") if image else ""
+        cards.append('<li class="article-card" data-date="%s" data-title="%s"><a href="%s">%s<div class="ac-body"><h2>%s</h2><time datetime="%s">%s</time><p>%s</p><span class="article-read">Read post &rarr;</span></div></a></li>' % (
+            p["published"], esc(p["title"]), path, media, esc(p["title"]), date, nice, esc(p["description"])))
+        content, toc = with_contents(p["html"], "In this post")
+        words = len(plain(p["html"], 1000000).split())
+        others = [BLOG_POSTS[(i + step) % len(BLOG_POSTS)] for step in (1, -1, 2)]
+        related = {o["slug"]: o["title"] for o in others if o is not p}
+        related_html = '<nav class="article-related" aria-label="More from the blog"><h2>More from the blog</h2><ul>%s</ul></nav>' % "".join(
+            '<li><a href="/blog/%s">%s</a></li>' % (h, esc(t)) for h, t in related.items()) if related else ""
+        body = '<article class="page-width article">%s<p class="article-category"><a href="/blog">Blog</a></p><h1>%s</h1><p class="article-date"><time datetime="%s">%s</time></p><p class="article-byline">By %s &middot; %d min read</p>%s%s<div class="rte">%s</div>%s</article>' % (
+            breadcrumbs([("Blog", "/blog"), (p["title"], None)]), esc(p["title"]), date, nice, esc(BRAND), max(1, (words + 199) // 200),
+            '<img class="article-hero" src="%s" alt="%s" width="%d" height="%d">' % (image, esc(p["title"]), p["image_width"], p["image_height"]) if image else "",
+            toc, content, related_html)
+        url = SITE_URL + path
+        ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"], "description": p["description"],
+              "datePublished": p["published"], "dateModified": p["published"], "url": url, "mainEntityOfPage": {"@type": "WebPage", "@id": url},
+              "inLanguage": "en", "wordCount": words, "author": dict(publisher, url=SITE_URL + "/pages/about"), "publisher": publisher}
+        if image:
+            ld["image"] = SITE_URL + p["share_image"]
+        page(path, p["title"], p["description"], body, image=p.get("share_image"), og_type="article",
+             css=("blog.css", "figures.css") if '<figure class="fig">' in content else ("blog.css",),
+             jsonld=[ld, breadcrumb_ld([("Blog", "/blog"), (p["title"], None)])])
+    if cards:
+        listing = """<div class="blog-controls"><input type="search" id="blogSearch" placeholder="Search posts" aria-label="Search posts">
+<select id="blogSort" aria-label="Sort posts"><option value="date-desc">Date: newest first</option><option value="date-asc">Date: oldest first</option><option value="title-asc">Title: A to Z</option><option value="title-desc">Title: Z to A</option></select></div>
+<ul class="blog-grid" id="blogList">%s</ul><p class="blog-empty" id="blogNone" role="status" hidden>No posts match your search.</p><nav class="blog-pages" id="blogPages" aria-label="Blog pages"></nav>""" % "".join(cards)
+    else:
+        listing = '<p class="blog-empty">The first posts are on their way. Until then, browse our <a href="/blogs/resources">SCORM and safety training guides</a>.</p>'
+    ld = {"@context": "https://schema.org", "@type": "Blog", "name": "OSHASCORM.ORG Blog", "url": SITE_URL + "/blog", "publisher": publisher,
+          "blogPost": [{"@type": "BlogPosting", "headline": p["title"], "url": SITE_URL + "/blog/" + p["slug"], "datePublished": p["published"]} for p in BLOG_POSTS[:20]]}
+    # An empty blog stays out of search engines and the sitemap.
+    page("/blog", "Safety Training and SCORM Blog", "News and practical advice on OSHA safety training, SCORM courses and running compliance training in your LMS, from OSHASCORM.ORG.",
+         '<div class="page-width blog-index"><h1 class="blog-title">Blog</h1><p class="resource-intro">News and practical advice on OSHA safety training, SCORM courses and running compliance training in your LMS.</p>%s</div>' % listing,
+         scripts=("site.js", "blog.js"), css=("blog.css",), noindex=not cards, jsonld=[ld, breadcrumb_ld([("Blog", None)])])
+
+
 def build_data_assets():
     items = {}
     for p in PRODUCTS:
@@ -1736,6 +1806,7 @@ def build_data_assets():
             [("/pages/courses/", x, x["category"]) for x in SOON_LIBRARY] + [("/products/", p, (product_collection(p) or {}).get("title", "")) for p in SOON_PRODUCTS]]
     idx += [[a["title"], "/blogs/resources/%s" % a["handle"], "Guide", a.get("category", "Safety and SCORM basics"), None, 0,
              a.get("seo_description", "") + " " + a.get("target_query", "")] for a in ARTICLES]
+    idx += [[p["title"], "/blog/%s" % p["slug"], "Blog", "Blog post", None, 0, p["description"]] for p in BLOG_POSTS]
     idx += [[f["q"], "/pages/faq/%s#%s" % (cat["slug"], f["id"]), "FAQ", cat["title"], None, 0, plain(f["answer"], 300)]
             for cat in FAQ_CATEGORIES for sec in cat["sections"] for f in sec["faqs"]]
     write_data_asset("search.js", "/* generated by scripts/build.py */\nwindow.OSC_SEARCH=%s;\n%s" % (
@@ -1755,7 +1826,7 @@ document.addEventListener('DOMContentLoaded', function () {
     hits.sort(function (a, b) { return (a[0].toLowerCase().indexOf(words[0]) === -1) - (b[0].toLowerCase().indexOf(words[0]) === -1) || (a[2] === 'Course' ? -1 : 1) - (b[2] === 'Course' ? -1 : 1); });
     count.textContent = hits.length + (hits.length === 1 ? ' result' : ' results') + ' for "' + input.value.trim() + '"';
     list.innerHTML = hits.slice(0, 200).map(function (r) {
-      var detail = (r[2] === 'Guide' || r[2] === 'FAQ') ? ' · ' + r[2] : (r[5] ? ' · ' + r[5] + ' hrs' : '') + (r[2] === 'Soon' ? ' · Coming soon' : ' · from $' + r[4].toFixed(2) + '/seat');
+      var detail = r[2] === 'Blog' ? '' : (r[2] === 'Guide' || r[2] === 'FAQ') ? ' · ' + r[2] : (r[5] ? ' · ' + r[5] + ' hrs' : '') + (r[2] === 'Soon' ? ' · Coming soon' : ' · from $' + r[4].toFixed(2) + '/seat');
       return '<li><a href="' + base + r[1] + '">' + esc(r[0]) + '</a><span class="muted small">' + esc(r[3]) + detail + '</span></li>';
     }).join('');
   };
@@ -1833,6 +1904,7 @@ def main():
     build_simple_pages()
     build_bundles()
     build_faqs()
+    build_resources()
     build_blog()
     build_cart_checkout_search()
     build_404()
