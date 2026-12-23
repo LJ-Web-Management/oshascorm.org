@@ -623,7 +623,7 @@
    {
     "name": "Data Center Infrastructure Professional Pack",
     "audience": "Data centers: managers & engineers",
-    "summary": "Nine advanced courses: design, tiers, power, cooling, commissioning, security, DR.",
+    "summary": "Eight advanced courses: design, tiers, operations, power, cooling, commissioning, security, monitoring.",
     "courses": [
      {
       "name": "Data Center Design Fundamentals",
@@ -648,10 +648,6 @@
      {
       "name": "Cooling Systems Design & Optimization",
       "library": "cooling-systems-design-optimization"
-     },
-     {
-      "name": "Disaster Recovery & Business Continuity",
-      "library": "disaster-recovery-business-continuity"
      },
      {
       "name": "Infrastructure Commissioning & Startup",
@@ -856,7 +852,7 @@
    {
     "name": "MSHA Part 46 New Miner Pack",
     "audience": "Surface mining / Aggregates",
-    "summary": "Complete Part 46 new-miner sequence plus annual refresher.",
+    "summary": "Part 46 new-miner training, Parts 1 and 2 (8 hours), plus the annual refresher.",
     "courses": [
      {
       "name": "MSHA Part 46 New Miner Site Entry Training (Part 1)",

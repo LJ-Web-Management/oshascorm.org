@@ -10860,24 +10860,6 @@
    },
    "hours": 8.0
   },
-  "disaster-recovery--business-continuity": {
-   "slug": "disaster-recovery--business-continuity",
-   "id": 844,
-   "name": "Disaster Recovery & Business Continuity",
-   "sku": "DRB-C",
-   "price": {
-    "base": 307.99,
-    "bulk": [
-     [
-      1,
-      1000,
-      307.99
-     ]
-    ],
-    "checked": "2026-12-12",
-    "flat": true
-   }
-  },
   "distracted-and-fatigued-driving-prevention-training": {
    "slug": "distracted-and-fatigued-driving-prevention-training",
    "id": 867,

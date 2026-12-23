@@ -97,7 +97,6 @@ LINKS = {
     "l:cal-osha-lockout-tagout-loto-training": "calosha-lockouttagout-loto-safety-training",
     "l:capacity-planning-forecasting": "capacity-planning--forecasting",
     "l:cooling-systems-design-optimization": "cooling-systems-design--optimization",
-    "l:disaster-recovery-business-continuity": "disaster-recovery--business-continuity",
     "l:dot-drug-alcohol-program-manager-der-training": "dot-drug--alcohol-program-manager--der-training",
     "l:dot-hazmat-function-specific-training-class-4-flammable-solids-spontaneously-combustible-dangerous-when-wet": "dot-hazmat-function-specific-training-class-4-flammable-solidsspontaneously-combustibledangerous-when-wet",
     "l:dot-hazmat-function-specific-training-class-5-oxidizers-organic-peroxides": "dot-hazmat-function-specific-training-class-5-oxidizers--organic-peroxides",
