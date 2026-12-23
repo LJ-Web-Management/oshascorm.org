@@ -26,6 +26,7 @@ the rebuilt `docs/` with the change; Pages serves exactly what is committed.
 | Pages | `/pages/about`, `contact`, `faq`, `return-policy`, `terms-of-service` | 5 |
 | Policies | `/policies/privacy-policy`, `refund-policy`, `terms-of-service`, `shipping-policy`, `contact-information` | 5 |
 | Blog | `/blogs/resources`, 56 articles | 57 |
+| (new, not on Shopify) | `/blog`, `/blog/<slug>`, see "Blog" below | |
 | Cart, checkout, search | `/cart`, `/checkout`, `/search` | |
 
 **FAQs**: `/pages/faq` and one page per category at `/pages/faq/<slug>`, from
@@ -49,6 +50,67 @@ Shopify URLs return the 404 page.
 URLs, canonicals and the sitemap use Shopify's exact paths (no trailing slash), so existing
 links and search rankings carry over when the domain moves. Images and the Poppins font are
 copied into `docs/images` and `docs/fonts` (Poppins for headings, Assistant for body text); no page loads anything from Shopify or Google.
+
+## Blog
+
+`/blog` is separate from the guide library at `/blogs/resources`. To publish, push a `.docx`, a
+`.txt`, or a `.zip` (one document plus one featured image) to `blog/uploads/` on `main`. The first
+line of the document is the title. `.github/workflows/blog-publish.yml` then converts it, rebuilds
+`docs/`, commits both and starts the Pages build.
+
+By hand: `cd blog && npm ci && node scripts/convert.js && cd .. && python3 scripts/build.py`.
+
+- `blog/scripts/convert.js` writes one file per post, `scripts/content/blog/<slug>.json`, and its
+  images in `docs/images/blog/`. Edit that JSON (or delete it) and rebuild to change a post.
+- `build_blog()` in `scripts/build.py` draws the pages and adds posts to site search and the
+  sitemap. The blog has `noindex` and stays out of the sitemap until its first post.
+
+### Tables and charts in posts
+
+Type a block like this in the .docx or .txt, each part on its own line. It is the same on all our
+sites:
+
+```
+[bar chart: Median pay by trade]
+Trade | Median pay
+Electrician | $62,350
+Plumber | $61,550
+Highlight: Electrician
+Note: Full-time workers only.
+Source: BLS, May 2025
+[/chart]
+```
+
+| First line | Best for |
+|---|---|
+| `[table: Title]` | Exact values, or text in cells. Close it with `[/table]` |
+| `[bar chart: Title]` | Comparing items, long names |
+| `[column chart: Title]` | A few short categories, such as quarters |
+| `[stacked chart: Title]` | Totals made of parts |
+| `[line chart: Title]` | Change over time |
+| `[donut chart: Title]` | Shares of one whole, 6 parts or fewer |
+
+- The first row holds the column names and the first column the labels. Every other column is a
+  data series (6 at most). Separate cells with `|`; rows pasted from a spreadsheet work too.
+- Chart cells hold one number each: `$62,350`, `9%`, `1.2M`, `40 hours`. Use `N/A` for missing
+  data, and do not mix units in one chart.
+- `Highlight:`, `Note:` and `Source:` are optional.
+- A chart that cannot be drawn (a cell says `5-7 days`) is published as a table, and the
+  workflow log says why.
+- Word tables take the site's look automatically. One can also go between the opening and closing
+  lines in place of typed rows.
+
+**For an automated blog-writing prompt**, add:
+
+> Tables and charts are optional. Use at most two per post, only where they help the reader, and
+> only with real numbers from a source cited in the post. Never estimate or invent a value. Name
+> the source on the `Source:` line.
+
+`scripts/figures.cjs` turns the blocks into plain HTML and SVG when the post is converted, and
+`scripts/assets/figures.css` styles them; only posts with a table or chart load it. Keep
+`figures.cjs` and the shared rules in `figures.css` identical to our other sites: only the theme
+block at the top of `figures.css` is this site's own. To change a published chart, run
+`node scripts/figures.cjs my-chart.txt` and swap the `<figure class="fig">` in the post's JSON.
 
 ## Prices
 

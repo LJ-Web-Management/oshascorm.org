@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', function () {
     hits.sort(function (a, b) { return (a[0].toLowerCase().indexOf(words[0]) === -1) - (b[0].toLowerCase().indexOf(words[0]) === -1) || (a[2] === 'Course' ? -1 : 1) - (b[2] === 'Course' ? -1 : 1); });
     count.textContent = hits.length + (hits.length === 1 ? ' result' : ' results') + ' for "' + input.value.trim() + '"';
     list.innerHTML = hits.slice(0, 200).map(function (r) {
-      var detail = (r[2] === 'Guide' || r[2] === 'FAQ') ? ' · ' + r[2] : (r[5] ? ' · ' + r[5] + ' hrs' : '') + ' · from $' + r[4].toFixed(2) + '/seat';
+      var detail = r[2] === 'Blog' ? '' : (r[2] === 'Guide' || r[2] === 'FAQ') ? ' · ' + r[2] : (r[5] ? ' · ' + r[5] + ' hrs' : '') + ' · from $' + r[4].toFixed(2) + '/seat';
       return '<li><a href="' + base + r[1] + '">' + esc(r[0]) + '</a><span class="muted small">' + esc(r[3]) + detail + '</span></li>';
     }).join('');
   };

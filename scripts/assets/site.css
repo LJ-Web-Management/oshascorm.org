@@ -719,6 +719,10 @@ button,input,select,textarea{font:inherit;letter-spacing:inherit;color:inherit}
   .hub-layout{grid-template-columns:1fr;gap:24px}
   .hub-toc nav{position:static}
 }
+@media (max-width:1059px){
+  .header-inner{gap:14px}
+  .main-nav a{padding-left:6px;padding-right:6px;font-size:14.5px}
+}
 @media (max-width:989px){
   :root{--gutter:18px}
   .main-nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 10px 20px rgba(0,0,0,.08)}

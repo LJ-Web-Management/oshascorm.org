@@ -1,0 +1,32 @@
+/* /blog and its posts: what site.css does not already cover. */
+
+/* Search, sort and page numbers */
+.blog-controls{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 24px}
+.blog-controls input,.blog-controls select{min-height:48px;padding:0 15px;border:1px solid #9AA1A8;border-radius:var(--radius);background:#fff;font-size:16px}
+.blog-controls input{flex:1 1 260px;min-width:0}
+.blog-controls select{flex:0 1 auto;max-width:100%}
+.blog-index .blog-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.blog-index .article-card .card-media{aspect-ratio:16/9}
+.blog-index .article-card h2{font-size:18px;line-height:1.5;margin:0 0 10px}
+.blog-index .article-card a:hover h2{color:var(--blue)}
+.blog-empty{margin:0 0 50px;padding:40px 24px;border:1px solid var(--line);border-radius:var(--radius);background:var(--grey);text-align:center}
+.blog-pages{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding-bottom:50px}
+.blog-pages:empty{display:none}
+.blog-pages button{min-width:44px;height:44px;padding:0 10px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;color:var(--ink);font-weight:600;cursor:pointer}
+.blog-pages button:hover:not(:disabled){border-color:var(--accent);color:var(--blue)}
+.blog-pages button[aria-current]{border-color:var(--blue);background:var(--blue);color:#fff}
+.blog-pages button:disabled{opacity:.45;cursor:default}
+.blog-pages span{align-self:center;padding:0 4px}
+
+/* Posts */
+.article-hero{border-radius:var(--radius)}
+.article .rte blockquote{margin:1.4em 0;padding:12px 20px;border-left:4px solid var(--accent);background:var(--grey)}
+.article .rte blockquote p:last-child{margin:0}
+.article .rte .post-divider{margin:2em 0;border:0;border-top:1px solid var(--line)}
+.article .rte .post-spacer{height:28px}
+.article .rte .post-caption{font-size:14px;color:var(--muted)}
+.article .rte .sources-list{padding:0;list-style:none}
+.article .rte .sources-list li{margin:0 0 10px;padding:4px 0 4px 16px;border-left:3px solid var(--accent)}
+
+@media(max-width:989px){.blog-index .blog-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:749px){.blog-index .blog-grid{grid-template-columns:minmax(0,1fr)}.blog-controls select{flex:1 1 100%}}
