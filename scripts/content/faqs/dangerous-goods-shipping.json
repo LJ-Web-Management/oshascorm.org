@@ -215,7 +215,7 @@
         {
           "id": "how-much-do-iata-training-courses-cost",
           "q": "How much do IATA training courses cost?",
-          "answer": "<p>Prices vary by course, format and region. IATA lists current prices and dates for its classroom and virtual DGR courses on its website. Our IATA DGR and lithium battery courses are SCORM packages for your own LMS, sold as a per-seat 12-month subscription or a one-time purchase with no seat limit; the course links below show current starting prices.</p>",
+          "answer": "<p>Prices vary by course, format and region. IATA lists current prices and dates for its classroom and virtual DGR courses on its website. Our IATA DGR and lithium battery courses are SCORM packages for your own LMS, sold as a per-seat 12-month subscription or a one-time purchase with no seat limit, priced by quote; the course links below show current starting subscription prices.</p>",
           "sources": [
             {
               "title": "IATA DGR for Processing DG Consignments, Recurrent",

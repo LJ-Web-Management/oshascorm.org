@@ -20,9 +20,9 @@ the rebuilt `docs/` with the change; Pages serves exactly what is committed.
 
 | Shopify | Here | Count |
 |---|---|---|
-| Products, sold in seat tiers (10–200, some to 500) | `/products/<handle>` | 120 shown of 121 |
+| Products, sold in seat tiers (10–200, some to 500) | `/products/<handle>` | 121 (1 coming soon) |
 | Collections (one empty Shopify collection left out) | `/collections/<handle>`, `/collections/all`, `/collections` | 22 |
-| Course library (metaobject pages) | `/pages/courses/<handle>`, `/pages/courses-directory` | 619 shown of 721 |
+| Course library (metaobject pages) | `/pages/courses/<handle>`, `/pages/courses-directory` | 721 (70 coming soon) |
 | Pages | `/pages/about`, `contact`, `faq`, `return-policy`, `terms-of-service` | 5 |
 | Policies | `/policies/privacy-policy`, `refund-policy`, `terms-of-service`, `shipping-policy`, `contact-information` | 5 |
 | Blog | `/blogs/resources`, 56 articles | 57 |
@@ -41,10 +41,8 @@ notes. Rebuild with `python3 scripts/build.py` and validate with
 `python3 scripts/check_content.py`. The build includes guides in local search and the sitemap,
 and copies the blank training-matrix CSV to `/downloads/safety-training-matrix.csv`.
 
-**Only courses that exist in the hazwoper-osha.com LMS are published.** The others (1 product,
-102 library courses) stay in `catalog.json` with everything they need, but get no page, card,
-listing, search entry or sitemap URL until the LMS has them (see "LMS course ids"). Their
-Shopify URLs return the 404 page.
+Courses with no LMS course (1 product and 70 library courses) are shown as "Coming soon": a page,
+directory card, search entry and sitemap URL, but no price or cart (see "Coming soon" below).
 
 URLs, canonicals and the sitemap use Shopify's exact paths (no trailing slash), so existing
 links and search rankings carry over when the domain moves. Images and the Poppins font are
@@ -92,24 +90,31 @@ API refuses the order, the buyer can send it as a request email with the PO numb
 `node scripts/test_lms_order.js ... --po <number>` prints (or, with `--send`, places) the same
 request. A live PO order has not been placed yet.
 
-Each course's buy box has a Subscription / One-time purchase switch. Both go through the same
-cart and card checkout at the same LMS price (`add_order` charges the LMS price whatever the plan).
-The cart stores the plan per course; `add_order` gets `purchase_type` (`subscription` or
-`one_time`) and `license_term` (`12_months` or `perpetual`) per course.
+Each course's buy box has a Subscription / One-time purchase switch. Only subscriptions have a price,
+a cart and card or PO checkout. **A one-time purchase is by quote**, as on the Shopify store: the
+panel's button opens the same Typeform popup the store's "A One-time Purchase" button did
+(`TF_ONCE`, "Bundle/one time SCORM"). From 12 to 23 Dec 2026 the rebuild sold one-time purchases by card at
+the 100-seat subscription price, a figure that came from no price list; that is removed, and
+one-time lines saved in a browser's cart then are dropped.
 
-**Both purchase types are SCORM package orders.** Every `add_order` carries `order_type: "scorm"` and
-`delivery_format: "scorm"` for the order and for each course, whatever the plan. The notes start with
+**Every order is a SCORM package order.** Every `add_order` carries `order_type: "scorm"` and
+`delivery_format: "scorm"` for the order and for each course. The notes start with
 `SCORM PACKAGE ORDER (<version>): deliver every course below as a SCORM package (ZIP) ... not as online
 course seats`, then one line per course naming its purchase type and "SCORM package". They go in both
 `order_notes` and `customer_notes` (the notes field hazwoper-osha.com's own checkout sends), so the
 team sees them even if the API drops the custom fields. Each course's `users` is `[]`: nobody is
 enrolled in the online course (hazwoper-osha.com's checkout sends `[]` when the buyer takes no seat).
 hazwoper-osha.com has no separate SCORM product in its API; its own SCORM page sells by quote.
-`test_lms_order.js --once` builds a one-time purchase request.
 
 **Bundles**: `/pages/bundles` (nav "Bundles", footer, every buy box, cart and home page link to it)
-embeds the "Bundle Form - New Site" Typeform (`TF_BUNDLE_LIVE` in `build.py`): contact details,
-the courses wanted and notes. The team replies within 24 hours with a bundle price.
+lists the 26 ready-made packs in `scripts/content/bundles.json` (name, audience, summary, courses by
+library handle; from the catalogue sheet's "Bundle Contents" tab), grouped by industry, above the
+"Bundle Form - New Site" Typeform (`TF_BUNDLE_LIVE` in `build.py`). No bundle prices are shown: the
+sheet's seat-tier prices are not confirmed for publishing.
+
+**Coming soon**: catalogue courses with no LMS course (70 library courses, 1 product) have a page,
+a directory card and a search entry with a "Coming soon" tag and a request form, and no price or
+cart. Give one an LMS link (below) and it goes on sale at the next build.
 
 `checkoutMode` in `scripts/assets/config.js` picks the mode:
 
@@ -180,9 +185,9 @@ treated as a placeholder and not linked.
 python3 -I scripts/import/scrape_lms_prices.py --cached --library --retry   # re-read everything that failed, then link
 ```
 
-As of 12 Dec 2026: 120 of 121 products and 619 of 721 library courses are linked (500 of them at a
-flat price). [`scripts/import/UNLINKED.md`](scripts/import/UNLINKED.md) lists the 102 hidden library
-courses: 13 whose LMS price is a $1.00 placeholder and 89 with no LMS course found. The one hidden
+As of 23 Dec 2026: 120 of 121 products and 651 of 721 library courses are linked (most of them at a
+flat price). [`scripts/import/UNLINKED.md`](scripts/import/UNLINKED.md) lists the 70 coming-soon library
+courses: 13 whose LMS price is a $1.00 placeholder and 57 with no LMS course found. The one coming-soon
 product is `osha-competent-person-for-fall-protection-training-refresher` (the LMS has only the
 full course, LMS 353). The Spanish 40-Hour HAZWOPER page in the LMS sells the same course (123) as
 the English one, so both library entries use it.

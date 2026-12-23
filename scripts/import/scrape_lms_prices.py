@@ -21,7 +21,7 @@ charges that price, so the page total must equal it). This script:
    "flat": true (list price per seat at any count, which is what add_order charges).
    and removes them from anything no longer linked. The site shows lms_name as the course title.
 
-build.py publishes only courses with lms_price; the rest stay in catalog.json, hidden, until
+build.py sells only courses with lms_price; the rest are shown as "Coming soon", unpriced, until
 the LMS has them. Near-miss names are printed for review, never linked automatically.
 """
 import datetime
@@ -183,6 +183,40 @@ LINKS = {
     "l:underground-metal-nonmetal-mine-safety-training": "underground-metalnonmetal-mine-safety-training",
     "l:warehouse-automation-robotics-pedestrian-safety-training": "warehouse-automation--robotics-pedestrian-safety-training",
     "l:wind-turbine-confined-space-nacelle-tower-entry-training": "wind-turbine-confined-space-nacelletower-entry-training",
+    # Renamed in the course catalogue: its "Original Title" column (Master Course List, Dec 2026) names
+    # the LMS course exactly, at the same list price.
+    "l:defensive-driving-safety-training": "osha-driving-safety-training",
+    "l:dot-hazmat-general-awareness-training-49-cfr-172-704": "dot-hazmat-transportation-general-awareness-training",
+    "l:eldt-class-a-cdl-theory-training-fmcsa": "cdl-entry-level-driver-training-eldt-class-a",
+    "l:eldt-class-b-cdl-theory-training-fmcsa": "cdl-entry-level-driver-training-eldt-class-b-new",
+    "l:eldt-class-b-to-class-a-upgrade-training-fmcsa": "cdl-eldt-class-b-to-class-a-upgrade-new",
+    "l:eldt-hazmat-h-endorsement-training": "cdl-entry-level-driver-training-eldt-hazmat-h-endorsement",
+    "l:eldt-hazmat-tanker-x-endorsement-training": "cdl-entry-level-driver-training-eldt-hazmat-and-tank-vehicle-x-endorsement",
+    "l:eldt-passenger-p-endorsement-training": "cdl-entry-level-driver-training-eldt-passenger-p-endorsement",
+    "l:eldt-school-bus-s-endorsement-training": "cdl-entry-level-driver-training-eldt-school-bus-s-endorsement",
+    "l:eldt-tanker-n-endorsement-training": "cdl-entry-level-driver-training-eldt-tanker-n-endorsement",
+    "l:fema-ics-100-introduction-to-incident-command-system": "introduction-to-the-incident-command-system-ics-100-training",
+    "l:fema-ics-200-basic-incident-command-system": "basic-incident-command-system-for-initial-response-ics-200-training",
+    "l:osha-24-hour-hazwoper-training-for-tsdf-operations": "24-hour-hazwoper-tsd-operations-p",
+    "l:osha-30-hour-construction-industry-outreach-training-with-dol-card": "osha-30-hour-construction-industry-outreach-training",
+    "l:osha-8-hour-hazwoper-refresher-with-ammonia-safety": "osha-8-hour-hazwoper-and-safe-ammonia-handling-refresher-training",
+    "l:osha-aerial-lift-scissor-lift-certification-training": "aerialscissor-lift-training",
+    "l:osha-back-safety-safe-lifting-training": "back-safety-and-injury-prevention-training",
+    "l:osha-confined-space-competent-person-training": "osha-competent-person-for-confined-spaces-training",
+    "l:osha-confined-space-training": "confined-space-awareness-training-for-construction-industry",
+    "l:osha-excavation-competent-person-training": "competent-person-for-excavation-trenching-and-shoring",
+    "l:osha-fall-protection-competent-person-training": "osha-competent-person-for-fall-protection-training-new",
+    "l:osha-fire-safety-fire-extinguisher-training": "fire-safety-training",
+    "l:osha-forklift-certification-training": "forklift-safety-training",
+    "l:osha-gfci-ground-fault-protection-training": "osha-ground-fault-protection-gfci-safety-training-nfpa-70e-2024",
+    "l:osha-pallet-jack-safety-training-manual-electric": "osha-pallet-jack-safety-training",
+    "l:osha-respirable-crystalline-silica-awareness-training": "osha-silica-awareness-online-training",
+    "l:osha-rigging-competent-person-training": "osha-competent-person-for-basic-rigging-and-inspection-training",
+    "l:osha-scaffold-competent-person-training": "osha-scaffolding-erection-and-inspection-training-for-competent-person",
+    "l:osha-scaffold-qualified-person-training": "osha-qualified-person-for-scaffolding-safety-training",
+    "l:osha-silica-competent-person-training": "osha-competent-person-for-silica-training-new",
+    "l:osha-suspended-scaffold-competent-person-training": "osha-competent-person-for-swing-stage-suspended-scaffold-training",
+    "l:osha-workplace-ergonomics-training": "ergonomics-safety-training",
 }
 # An LMS list price below this is a placeholder (several courses show $1.00): not linked, not sold.
 MIN_PRICE = 5.0

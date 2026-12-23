@@ -1,0 +1,957 @@
+[
+ {
+  "group": "Construction and heights",
+  "bundles": [
+   {
+    "name": "Construction Safety Essentials Pack",
+    "audience": "Construction: field crews & laborers",
+    "summary": "Focus Four + highest-citation OSHA 1926 topics for every worker on site. Pair with OSHA 10 (sold separately).",
+    "courses": [
+     {
+      "name": "OSHA Fall Protection Training",
+      "library": "osha-fall-protection-training"
+     },
+     {
+      "name": "OSHA Scaffold Safety Training",
+      "library": "osha-scaffold-safety-training"
+     },
+     {
+      "name": "OSHA Ladder Safety Training",
+      "library": "osha-ladder-safety-training"
+     },
+     {
+      "name": "OSHA Excavation & Trenching Safety Training",
+      "library": "osha-excavation-trenching-safety-training"
+     },
+     {
+      "name": "OSHA Electrical Safety Training (NFPA 70E 2024)",
+      "library": "osha-electrical-safety-training-nfpa-70e-2024"
+     },
+     {
+      "name": "OSHA Focus Four Struck-By Hazards Prevention for Construction Training",
+      "library": "osha-focus-four-struck-by-hazards-prevention-for-construction-training"
+     },
+     {
+      "name": "OSHA Hand & Power Tool Safety Training",
+      "library": "osha-hand-power-tool-safety-training"
+     },
+     {
+      "name": "OSHA Respirable Crystalline Silica Awareness Training",
+      "library": "osha-respirable-crystalline-silica-awareness-training"
+     },
+     {
+      "name": "OSHA Hazard Communication (HazCom/GHS) Training",
+      "library": "osha-hazard-communication-hazcom-ghs-training"
+     },
+     {
+      "name": "OSHA PPE (Personal Protective Equipment) Training",
+      "library": "osha-ppe-personal-protective-equipment-training"
+     }
+    ]
+   },
+   {
+    "name": "Construction Safety Pro Pack (Competent Person)",
+    "audience": "Construction: foremen, superintendents, competent persons",
+    "summary": "Competent-person designations OSHA 1926 requires on site, plus supervisor-level hazard analysis. Pair with OSHA 30 (sold separately).",
+    "courses": [
+     {
+      "name": "OSHA Fall Protection Competent Person Training",
+      "library": "osha-fall-protection-competent-person-training"
+     },
+     {
+      "name": "OSHA Excavation Competent Person Training",
+      "library": "osha-excavation-competent-person-training"
+     },
+     {
+      "name": "OSHA Scaffold Competent Person Training",
+      "library": "osha-scaffold-competent-person-training"
+     },
+     {
+      "name": "OSHA Silica Competent Person Training",
+      "library": "osha-silica-competent-person-training"
+     },
+     {
+      "name": "OSHA Confined Space Competent Person Training",
+      "library": "osha-confined-space-competent-person-training"
+     },
+     {
+      "name": "OSHA Rigging Competent Person Training",
+      "library": "osha-rigging-competent-person-training"
+     },
+     {
+      "name": "OSHA Job Hazard Analysis for Construction Supervisors",
+      "library": "osha-job-hazard-analysis-for-construction-supervisors"
+     },
+     {
+      "name": "OSHA Work Zone Traffic Control Training",
+      "library": "osha-workzone-traffic-control-awareness-training"
+     }
+    ]
+   },
+   {
+    "name": "Working at Heights Pack",
+    "audience": "Construction / Telecom / Facilities",
+    "summary": "Fall-protection course set for anyone working above 4/6 feet.",
+    "courses": [
+     {
+      "name": "OSHA Fall Protection Training",
+      "library": "osha-fall-protection-training"
+     },
+     {
+      "name": "OSHA Full Body Harness Training",
+      "library": "osha-full-body-harness-training"
+     },
+     {
+      "name": "OSHA Ladder Safety Training",
+      "library": "osha-ladder-safety-training"
+     },
+     {
+      "name": "OSHA Scaffold Safety Training",
+      "library": "osha-scaffold-safety-training"
+     },
+     {
+      "name": "OSHA Aerial Lift & Scissor Lift Certification Training",
+      "library": "osha-aerial-lift-scissor-lift-certification-training"
+     }
+    ]
+   },
+   {
+    "name": "Federal Contractor (EM 385-1-1) Pack",
+    "audience": "USACE / NAVFAC contractors",
+    "summary": "SSHO-ready set for Army Corps and Navy construction contracts. Pair with OSHA 30 (sold separately).",
+    "courses": [
+     {
+      "name": "EM 385-1-1 40-Hour Training",
+      "library": "em-385-1-1-40-hour-training"
+     },
+     {
+      "name": "EM 385-1-1 8-Hour Refresher Training for Site Safety and Health Officers (SSHOs)",
+      "library": "em-385-1-1-8-hour-refresher-training-for-site-safety-and-health-officers-sshos"
+     },
+     {
+      "name": "OSHA Fall Protection Competent Person Training",
+      "library": "osha-fall-protection-competent-person-training"
+     },
+     {
+      "name": "OSHA Excavation Competent Person Training",
+      "library": "osha-excavation-competent-person-training"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Warehouse, manufacturing and transport",
+  "bundles": [
+   {
+    "name": "Warehouse & Distribution Safety Pack",
+    "audience": "Warehousing / Distribution / 3PL / Retail DCs",
+    "summary": "Powered equipment, material handling, dock and HazCom topics for DC associates and leads.",
+    "courses": [
+     {
+      "name": "OSHA Forklift Certification Training",
+      "library": "osha-forklift-certification-training"
+     },
+     {
+      "name": "OSHA Pallet Jack Safety Training (Manual & Electric)",
+      "library": "osha-pallet-jack-safety-training-manual-electric"
+     },
+     {
+      "name": "OSHA Warehouse Safety Training",
+      "library": "osha-warehouse-safety-training"
+     },
+     {
+      "name": "OSHA HazCom/GHS Training for Warehousing & Logistics",
+      "library": "hazard-communication-hazcom-with-the-globally-harmonized-system-ghs-for-warehousing-logistics"
+     },
+     {
+      "name": "OSHA Fire Safety for Workplace Safety for Warehousing",
+      "library": "osha-fire-safety-for-workplace-safety-for-warehousing"
+     },
+     {
+      "name": "OSHA Lockout/Tagout (LOTO) Training",
+      "library": "osha-lockout-tagout-loto-training"
+     },
+     {
+      "name": "OSHA Back Safety & Safe Lifting Training",
+      "library": "osha-back-safety-safe-lifting-training"
+     },
+     {
+      "name": "OSHA Slips, Trips & Falls Prevention Training",
+      "library": "osha-slips-trips-falls-prevention-training"
+     },
+     {
+      "name": "Loading Dock Safety Training",
+      "library": "loading-dock-safety-training"
+     },
+     {
+      "name": "Warehouse Pedestrian and Powered Equipment Traffic Safety Training",
+      "library": "warehouse-pedestrian-and-powered-equipment-traffic-safety-training"
+     }
+    ]
+   },
+   {
+    "name": "Warehouse Powered Equipment Pack",
+    "audience": "Warehousing: equipment operators",
+    "summary": "All seven OSHA forklift classes plus aerial lift and pallet jack, for sites that run a mixed fleet.",
+    "courses": [
+     {
+      "name": "Forklift Operator Safety - Class I: Electric Motor Rider Trucks",
+      "library": "forklift-operator-safety-class-i-electric-motor-rider-trucks"
+     },
+     {
+      "name": "Forklift Operator Safety - Class II: Electric Motor Narrow Aisle Trucks",
+      "library": "forklift-operator-safety-class-ii-electric-motor-narrow-aisle-trucks"
+     },
+     {
+      "name": "Forklift Operator Safety - Class III: Electric Motor Hand/Rider Trucks",
+      "library": "forklift-operator-safety-class-iii-electric-motor-hand-rider-trucks"
+     },
+     {
+      "name": "Forklift Operator Safety - Class IV: Internal Combustion (Cushion Tire)",
+      "library": "forklift-operator-safety-class-iv-internal-combustion-cushion-tire"
+     },
+     {
+      "name": "Forklift Operator Safety - Class V: Internal Combustion (Pneumatic Tire)",
+      "library": "forklift-operator-safety-class-v-internal-combustion-pneumatic-tire"
+     },
+     {
+      "name": "Forklift Operator Safety - Class VI: Electric and IC Engine Tractors",
+      "library": "forklift-operator-safety-class-vi-electric-and-ic-engine-tractors"
+     },
+     {
+      "name": "Forklift Operator Safety - Class VII: Rough Terrain Forklifts",
+      "library": "forklift-operator-safety-class-vii-rough-terrain-forklifts"
+     },
+     {
+      "name": "OSHA Aerial Lift & Scissor Lift Certification Training",
+      "library": "osha-aerial-lift-scissor-lift-certification-training"
+     },
+     {
+      "name": "OSHA Pallet Jack Safety Training (Manual & Electric)",
+      "library": "osha-pallet-jack-safety-training-manual-electric"
+     }
+    ]
+   },
+   {
+    "name": "Manufacturing Floor Safety Pack",
+    "audience": "Manufacturing / Industrial",
+    "summary": "Machine, energy, noise and chemical hazards for production and maintenance.",
+    "courses": [
+     {
+      "name": "OSHA Machine Guarding Training",
+      "library": "osha-machine-guarding-training"
+     },
+     {
+      "name": "OSHA Lockout Tagout (LOTO) for Manufacturing",
+      "library": "osha-lockout-tagout-loto-for-manufacturing"
+     },
+     {
+      "name": "NFPA 70E Arc Flash Safety Training (2024 Edition)",
+      "library": "nfpa-70e-arc-flash-safety-training-2024-edition"
+     },
+     {
+      "name": "OSHA Hearing Conservation Training",
+      "library": "osha-noise-exposure-and-hearing-conservation-training"
+     },
+     {
+      "name": "OSHA Hazard Communication (HazCom/GHS) Training",
+      "library": "osha-hazard-communication-hazcom-ghs-training"
+     },
+     {
+      "name": "OSHA PPE (Personal Protective Equipment) Training",
+      "library": "osha-ppe-personal-protective-equipment-training"
+     },
+     {
+      "name": "OSHA Hand & Power Tool Safety Training",
+      "library": "osha-hand-power-tool-safety-training"
+     },
+     {
+      "name": "OSHA Compressed Gas Cylinder Safety Training",
+      "library": "osha-compressed-gas-cylinder-safety-training"
+     },
+     {
+      "name": "OSHA Fire Safety for Workplace Safety for Manufacturing",
+      "library": "osha-fire-safety-for-workplace-safety-for-manufacturing"
+     },
+     {
+      "name": "OSHA Forklift Certification Training",
+      "library": "osha-forklift-certification-training"
+     }
+    ]
+   },
+   {
+    "name": "DOT Hazmat Employee Certification Pack",
+    "audience": "Shipping / Logistics / Manufacturing",
+    "summary": "General awareness, function-specific and security awareness training for hazmat employees (49 CFR 172.704).",
+    "courses": [
+     {
+      "name": "DOT Hazmat General Awareness Training (49 CFR 172.704)",
+      "library": "dot-hazmat-general-awareness-training-49-cfr-172-704"
+     },
+     {
+      "name": "DOT Hazmat Function Specific Training: Shipping Papers",
+      "library": "dot-hazmat-function-specific-training-shipping-papers"
+     },
+     {
+      "name": "DOT Hazmat Function Specific Training: Markings",
+      "library": "dot-hazmat-function-specific-training-markings"
+     },
+     {
+      "name": "DOT Hazmat Function Specific Training: Labeling",
+      "library": "dot-hazmat-function-specific-training-labeling"
+     },
+     {
+      "name": "DOT Hazmat Function Specific Training: Placarding",
+      "library": "dot-hazmat-function-specific-training-placarding"
+     },
+     {
+      "name": "DOT Hazmat Function Specific Training: Packaging",
+      "library": "dot-hazmat-function-specific-training-packaging"
+     },
+     {
+      "name": "DOT Hazmat Function Specific Training: The Hazmat Table",
+      "library": "dot-hazmat-function-specific-training-the-hazmat-table"
+     },
+     {
+      "name": "DOT Hazmat Function Specific Training: Security Awareness",
+      "library": "dot-hazmat-function-specific-training-security-awareness"
+     }
+    ]
+   },
+   {
+    "name": "ELDT Class A Driver Pack",
+    "audience": "Trucking / Fleet",
+    "summary": "Class A theory plus the two most-requested endorsements.",
+    "courses": [
+     {
+      "name": "ELDT Class A CDL Theory Training (FMCSA)",
+      "library": "eldt-class-a-cdl-theory-training-fmcsa"
+     },
+     {
+      "name": "ELDT Hazmat (H) Endorsement Training",
+      "library": "eldt-hazmat-h-endorsement-training"
+     },
+     {
+      "name": "ELDT Tanker (N) Endorsement Training",
+      "library": "eldt-tanker-n-endorsement-training"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Electrical and data centers",
+  "bundles": [
+   {
+    "name": "Electrical Safety Essentials Pack (NFPA 70E)",
+    "audience": "Electrical / Maintenance / Facilities",
+    "summary": "Arc flash, electrical safe work practices and LOTO for electrical and maintenance staff.",
+    "courses": [
+     {
+      "name": "NFPA 70E Arc Flash Safety Training (2024 Edition)",
+      "library": "nfpa-70e-arc-flash-safety-training-2024-edition"
+     },
+     {
+      "name": "OSHA Electrical Safety Training (NFPA 70E 2024)",
+      "library": "osha-electrical-safety-training-nfpa-70e-2024"
+     },
+     {
+      "name": "OSHA GFCI & Ground-Fault Protection Training",
+      "library": "osha-gfci-ground-fault-protection-training"
+     },
+     {
+      "name": "OSHA Lockout/Tagout (LOTO) Training",
+      "library": "osha-lockout-tagout-loto-training"
+     },
+     {
+      "name": "OSHA PPE (Personal Protective Equipment) Training",
+      "library": "osha-ppe-personal-protective-equipment-training"
+     }
+    ]
+   },
+   {
+    "name": "Electrical Safety Pro Pack (Qualified Worker)",
+    "audience": "Electricians, utility & plant electrical staff",
+    "summary": "Qualified Electrical Worker certification plus test-equipment and LOTO certificate courses.",
+    "courses": [
+     {
+      "name": "NFPA 70E Qualified Electrical Worker Certification Training",
+      "library": "nfpa-70e-qualified-electrical-worker-certification-training"
+     },
+     {
+      "name": "NFPA 70E Arc Flash Safety Training (2024 Edition)",
+      "library": "nfpa-70e-arc-flash-safety-training-2024-edition"
+     },
+     {
+      "name": "Electrical Test Equipment and Meter Safety Training",
+      "library": "electrical-test-equipment-and-meter-safety-training"
+     },
+     {
+      "name": "OSHA-ANSI Lockout/Tagout (LOTO) Certificate Training",
+      "library": "osha-ansi-lockout-tagout-loto-certificate-training"
+     },
+     {
+      "name": "OSHA Electrical Safety-Related Work Practices Training",
+      "library": "osha-electrical-safety-related-work-practices-training"
+     }
+    ]
+   },
+   {
+    "name": "Data Center Facilities Safety Pack",
+    "audience": "Data centers / Critical facilities",
+    "summary": "OSHA/NFPA life-safety and electrical compliance for white-space and gray-space technicians.",
+    "courses": [
+     {
+      "name": "Data Center Arc Flash Safety Training",
+      "library": "data-center-arc-flash-safety-training"
+     },
+     {
+      "name": "Data Center Electrical Safety Training",
+      "library": "data-center-electrical-safety-training"
+     },
+     {
+      "name": "Data Center UPS and Battery System Safety Training",
+      "library": "data-center-ups-and-battery-system-safety-training"
+     },
+     {
+      "name": "Data Center Emergency Power Off (EPO) Procedures Training",
+      "library": "data-center-emergency-power-off-epo-procedures-training"
+     },
+     {
+      "name": "Data Center Fire Suppression System Safety Training (Clean Agent Systems)",
+      "library": "data-center-fire-suppression-system-safety-training-clean-agent-systems"
+     },
+     {
+      "name": "Data Center Cooling System and Refrigerant Safety Training",
+      "library": "data-center-cooling-system-and-refrigerant-safety-training"
+     },
+     {
+      "name": "Data Center Raised Floor and Confined Space Awareness Training",
+      "library": "data-center-raised-floor-and-confined-space-awareness-training"
+     },
+     {
+      "name": "Data Center Physical Security and Access Control Training",
+      "library": "data-center-physical-security-and-access-control-training"
+     },
+     {
+      "name": "Server Room Ergonomics and Manual Handling Training",
+      "library": "server-room-ergonomics-and-manual-handling-training"
+     },
+     {
+      "name": "Lithium-Ion Battery Thermal Runaway and Emergency Response Training",
+      "library": "lithium-ion-battery-thermal-runaway-and-emergency-response-training"
+     }
+    ]
+   },
+   {
+    "name": "Data Center Technician Skills Pack",
+    "audience": "Data centers / Critical facilities",
+    "summary": "Core technical competencies for facilities technicians and operations staff.",
+    "courses": [
+     {
+      "name": "UPS Systems Fundamentals",
+      "library": "ups-systems-fundamentals"
+     },
+     {
+      "name": "UPS Operations & Load Testing",
+      "library": "ups-operations-load-testing"
+     },
+     {
+      "name": "Generator Fundamentals",
+      "library": "generator-fundamentals"
+     },
+     {
+      "name": "Generator Operations & Maintenance",
+      "library": "generator-operations-maintenance"
+     },
+     {
+      "name": "Power Distribution Systems Fundamentals",
+      "library": "power-distribution-systems-fundamentals"
+     },
+     {
+      "name": "Batteries and DC Circuits",
+      "library": "batteries-and-dc-circuits"
+     },
+     {
+      "name": "HVAC Systems Troubleshooting Essentials",
+      "library": "hvac-systems-troubleshooting-essentials"
+     },
+     {
+      "name": "Building Automation Systems (BAS) Fundamentals",
+      "library": "building-automation-systems-bas-fundamentals"
+     },
+     {
+      "name": "DCIM Platform Fundamentals",
+      "library": "dcim-platform-fundamentals"
+     },
+     {
+      "name": "Fiber Optics & Network Cabling",
+      "library": "fiber-optics-network-cabling"
+     },
+     {
+      "name": "Preventive Maintenance Planning",
+      "library": "preventive-maintenance-planning"
+     },
+     {
+      "name": "Incident Response & Troubleshooting",
+      "library": "incident-response-troubleshooting"
+     },
+     {
+      "name": "Electrical Safety & Best Practices",
+      "library": "electrical-safety-best-practices"
+     }
+    ]
+   },
+   {
+    "name": "Data Center Infrastructure Professional Pack",
+    "audience": "Data centers: managers & engineers",
+    "summary": "Nine advanced courses: design, tiers, power, cooling, commissioning, security, DR.",
+    "courses": [
+     {
+      "name": "Data Center Design Fundamentals",
+      "library": "data-center-design-fundamentals"
+     },
+     {
+      "name": "Tier Infrastructure Fundamentals",
+      "library": "tier-infrastructure-fundamentals"
+     },
+     {
+      "name": "Data Center Operations Management",
+      "library": "data-center-operations-management"
+     },
+     {
+      "name": "Security & Compliance for Data Centers",
+      "library": "security-compliance-for-data-centers"
+     },
+     {
+      "name": "Power Systems & Electrical Fundamentals",
+      "library": "power-systems-electrical-fundamentals"
+     },
+     {
+      "name": "Cooling Systems Design & Optimization",
+      "library": "cooling-systems-design-optimization"
+     },
+     {
+      "name": "Disaster Recovery & Business Continuity",
+      "library": "disaster-recovery-business-continuity"
+     },
+     {
+      "name": "Infrastructure Commissioning & Startup",
+      "library": "infrastructure-commissioning-startup"
+     },
+     {
+      "name": "Monitoring, Automation & BMS Systems",
+      "library": "monitoring-automation-bms-systems"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Environmental, energy and mining",
+  "bundles": [
+   {
+    "name": "HAZWOPER Site Worker Pack",
+    "audience": "Environmental remediation / hazardous waste",
+    "summary": "Initial 40-hour certification plus supporting competencies.",
+    "courses": [
+     {
+      "name": "OSHA 40-Hour HAZWOPER Training",
+      "library": "osha-40-hour-hazwoper-training"
+     },
+     {
+      "name": "OSHA Air Monitoring and Gas Detection Training",
+      "library": "osha-air-monitoring-and-gas-detection-training"
+     },
+     {
+      "name": "EPA RCRA Hazardous Waste Generator Training",
+      "library": "epa-rcra-hazardous-waste-generator-training"
+     },
+     {
+      "name": "OSHA Respiratory Protection Training",
+      "library": "osha-respiratory-protection-training"
+     }
+    ]
+   },
+   {
+    "name": "HAZWOPER Annual Compliance Pack",
+    "audience": "Environmental remediation / hazardous waste",
+    "summary": "Annual refresher set for certified HAZWOPER workers.",
+    "courses": [
+     {
+      "name": "OSHA 8-Hour HAZWOPER Refresher Training",
+      "library": "osha-8-hour-hazwoper-refresher-training"
+     },
+     {
+      "name": "EPA RCRA Hazardous Waste Generator Refresher Training",
+      "library": "epa-rcra-hazardous-waste-generator-refresher-training"
+     },
+     {
+      "name": "DOT Hazmat General Awareness Training (49 CFR 172.704)",
+      "library": "dot-hazmat-general-awareness-training-49-cfr-172-704"
+     }
+    ]
+   },
+   {
+    "name": "EPA Environmental Compliance Pack",
+    "audience": "Generators / Facilities / EHS",
+    "summary": "Annual EPA training set for hazardous-waste generating facilities.",
+    "courses": [
+     {
+      "name": "EPA RCRA Hazardous Waste Generator Training",
+      "library": "epa-rcra-hazardous-waste-generator-training"
+     },
+     {
+      "name": "EPA Spill Prevention, Control, and Countermeasure (SPCC) Training",
+      "library": "epa-spill-prevention-control-and-countermeasure-spcc-training"
+     },
+     {
+      "name": "EPA Hazardous Waste Manifest Training",
+      "library": "epa-hazardous-waste-manifest-training"
+     },
+     {
+      "name": "DOT Hazmat General Awareness Training (49 CFR 172.704)",
+      "library": "dot-hazmat-general-awareness-training-49-cfr-172-704"
+     },
+     {
+      "name": "OSHA Spill Prevention and Response Safety Training",
+      "library": "osha-spill-prevention-and-response-safety-training"
+     }
+    ]
+   },
+   {
+    "name": "Confined Space Entry Team Pack",
+    "audience": "Industrial / Utilities / Construction",
+    "summary": "Entrant, attendant and supervisor roles plus atmospheric monitoring.",
+    "courses": [
+     {
+      "name": "OSHA Confined Space Training",
+      "library": "osha-confined-space-training"
+     },
+     {
+      "name": "OSHA Permit-Required Confined Space Entry Training",
+      "library": "osha-permit-required-confined-space-entry-training"
+     },
+     {
+      "name": "OSHA Confined Space Supervisor Training",
+      "library": "osha-confined-space-supervisor-training"
+     },
+     {
+      "name": "OSHA Air Monitoring and Gas Detection Training",
+      "library": "osha-air-monitoring-and-gas-detection-training"
+     }
+    ]
+   },
+   {
+    "name": "Oil & Gas Field Worker Pack",
+    "audience": "Oil & gas / Petrochemical",
+    "summary": "Site-orientation set for upstream and midstream crews.",
+    "courses": [
+     {
+      "name": "H2S (Hydrogen Sulfide) Awareness Training",
+      "library": "h2s-hydrogen-sulfide-awareness-training"
+     },
+     {
+      "name": "NORM (Naturally Occurring Radioactive Material) Awareness Training",
+      "library": "norm-naturally-occurring-radioactive-material-awareness-training"
+     },
+     {
+      "name": "OSHA Confined Space Training",
+      "library": "osha-confined-space-training"
+     },
+     {
+      "name": "OSHA Hot Work Safety for General Industry Training",
+      "library": "osha-hot-work-safety-for-general-industry-training"
+     },
+     {
+      "name": "OSHA Fall Protection Training",
+      "library": "osha-fall-protection-training"
+     },
+     {
+      "name": "Stop-Work Authority Training",
+      "library": "stop-work-authority-training"
+     },
+     {
+      "name": "Defensive Driving Safety Training",
+      "library": "defensive-driving-safety-training"
+     },
+     {
+      "name": "OSHA Hazard Communication (HazCom/GHS) Training",
+      "library": "osha-hazard-communication-hazcom-ghs-training"
+     }
+    ]
+   },
+   {
+    "name": "MSHA Part 46 New Miner Pack",
+    "audience": "Surface mining / Aggregates",
+    "summary": "Complete Part 46 new-miner sequence plus annual refresher.",
+    "courses": [
+     {
+      "name": "MSHA Part 46 New Miner Site Entry Training (Part 1)",
+      "library": "msha-part-46-new-miner-site-entry-training-part-1"
+     },
+     {
+      "name": "MSHA Part 46 New Miner General Safety and Health Training (Part 2)",
+      "library": "msha-part-46-new-miner-general-safety-and-health-training-part-2"
+     },
+     {
+      "name": "MSHA Part 46 8-Hour Refresher Training",
+      "library": "msha-part-46-8-hour-refresher-training"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Every workplace",
+  "bundles": [
+   {
+    "name": "New-Hire Core Safety Pack",
+    "audience": "General industry: all sectors",
+    "summary": "OSHA topics every new employee needs in week one.",
+    "courses": [
+     {
+      "name": "OSHA Hazard Communication (HazCom/GHS) Training",
+      "library": "osha-hazard-communication-hazcom-ghs-training"
+     },
+     {
+      "name": "OSHA PPE (Personal Protective Equipment) Training",
+      "library": "osha-ppe-personal-protective-equipment-training"
+     },
+     {
+      "name": "OSHA Fire Safety & Fire Extinguisher Training",
+      "library": "osha-fire-safety-fire-extinguisher-training"
+     },
+     {
+      "name": "OSHA Emergency Action Plan (EAP) Training",
+      "library": "osha-emergency-action-plan-eap-training"
+     },
+     {
+      "name": "OSHA Slips, Trips & Falls Prevention Training",
+      "library": "osha-slips-trips-falls-prevention-training"
+     },
+     {
+      "name": "OSHA Bloodborne Pathogens Certification Training",
+      "library": "osha-bloodborne-pathogens-certification-training"
+     },
+     {
+      "name": "OSHA Workplace Ergonomics Training",
+      "library": "osha-workplace-ergonomics-training"
+     },
+     {
+      "name": "OSHA Lockout/Tagout (LOTO) Training",
+      "library": "osha-lockout-tagout-loto-training"
+     },
+     {
+      "name": "OSHA Workplace Violence Prevention Training",
+      "library": "osha-workplace-violence-prevention-training"
+     },
+     {
+      "name": "OSHA Back Safety & Safe Lifting Training",
+      "library": "osha-back-safety-safe-lifting-training"
+     }
+    ]
+   },
+   {
+    "name": "Supervisor & Safety Leadership Pack",
+    "audience": "All sectors: front-line supervisors",
+    "summary": "Hazard control, investigation, recordkeeping and people risk.",
+    "courses": [
+     {
+      "name": "Safety Leadership for Supervisors Training",
+      "library": "safety-leadership-for-supervisors-training"
+     },
+     {
+      "name": "OSHA Job Hazard Analysis Training",
+      "library": "osha-job-hazard-analysis-training"
+     },
+     {
+      "name": "OSHA Incident Investigation Training",
+      "library": "osha-incident-investigation-training"
+     },
+     {
+      "name": "OSHA 300 Recordkeeping and Reporting Training",
+      "library": "osha-300-recordkeeping-and-reporting-training"
+     },
+     {
+      "name": "DOT Reasonable Suspicion Training for Supervisors (Drug & Alcohol)",
+      "library": "dot-reasonable-suspicion-training-for-supervisors-drug-alcohol"
+     },
+     {
+      "name": "OSHA Workplace Violence Prevention Training",
+      "library": "osha-workplace-violence-prevention-training"
+     },
+     {
+      "name": "Stop-Work Authority Training",
+      "library": "stop-work-authority-training"
+     }
+    ]
+   },
+   {
+    "name": "Cal/OSHA Employer Compliance Pack",
+    "audience": "California employers: all sectors",
+    "summary": "Core Title 8 training topics for California employers.",
+    "courses": [
+     {
+      "name": "Cal/OSHA Injury and Illness Prevention Program (IIPP) Training",
+      "library": "cal-osha-injury-and-illness-prevention-program-iipp-training"
+     },
+     {
+      "name": "Cal/OSHA Heat Illness Prevention Training (General Industry)",
+      "library": "cal-osha-heat-illness-prevention-training-general-industry"
+     },
+     {
+      "name": "Cal/OSHA Workplace Violence Prevention Training (SB 553)",
+      "library": "cal-osha-workplace-violence-prevention-plan-training-sb-553"
+     },
+     {
+      "name": "Cal/OSHA Hazard Communication (HazCom/GHS) Training",
+      "library": "cal-osha-hazard-communication-hazcom-ghs-training"
+     },
+     {
+      "name": "Cal/OSHA Fire Safety & Emergency Evacuation Training",
+      "library": "cal-osha-fire-safety-emergency-evacuation-training"
+     },
+     {
+      "name": "Cal/OSHA Industrial Ergonomics Training",
+      "library": "cal-osha-industrial-ergonomics-training"
+     },
+     {
+      "name": "Cal/OSHA Wildfire Smoke Safety and Emergency Training",
+      "library": "cal-osha-wildfire-smoke-safety-and-emergency-training"
+     },
+     {
+      "name": "Cal/OSHA Supervisor Safety Responsibilities Training",
+      "library": "cal-osha-supervisor-safety-responsibilities-training"
+     }
+    ]
+   },
+   {
+    "name": "Healthcare Workforce Safety Pack",
+    "audience": "Hospitals / Clinics / Senior living",
+    "summary": "OSHA annual compliance set for clinical and support staff.",
+    "courses": [
+     {
+      "name": "OSHA Bloodborne Pathogens Certification Training",
+      "library": "osha-bloodborne-pathogens-certification-training"
+     },
+     {
+      "name": "OSHA Workplace Violence Prevention for Healthcare & Behavioral Health",
+      "library": "osha-workplace-violence-prevention-for-healthcare-behavioral-health"
+     },
+     {
+      "name": "OSHA Fire Safety for Workplace Safety for Healthcare Facilities",
+      "library": "osha-fire-safety-for-workplace-safety-for-healthcare-facilities"
+     },
+     {
+      "name": "OSHA Incident Investigation for Healthcare Risk Management",
+      "library": "osha-incident-investigation-for-healthcare-risk-management"
+     },
+     {
+      "name": "OSHA PPE (Personal Protective Equipment) Training",
+      "library": "osha-ppe-personal-protective-equipment-training"
+     },
+     {
+      "name": "OSHA Hazard Communication (HazCom/GHS) Training",
+      "library": "osha-hazard-communication-hazcom-ghs-training"
+     },
+     {
+      "name": "Safe Patient Handling and Mobility Training",
+      "library": "safe-patient-handling-and-mobility-training"
+     },
+     {
+      "name": "Needlestick Safety and Sharps Injury Prevention Training",
+      "library": "needlestick-safety-and-sharps-injury-prevention-training"
+     }
+    ]
+   },
+   {
+    "name": "HR & Workplace Conduct Pack",
+    "audience": "All sectors: HR / People teams",
+    "summary": "Harassment, violence, substance and mental-health compliance for employees and managers.",
+    "courses": [
+     {
+      "name": "Sexual Harassment Prevention Training for Employees",
+      "library": "sexual-harassment-prevention-training-for-employees"
+     },
+     {
+      "name": "Sexual Harassment Prevention Training for Managers/Supervisors",
+      "library": "sexual-harassment-prevention-training-for-managers-supervisors"
+     },
+     {
+      "name": "OSHA Workplace Violence Prevention Training",
+      "library": "osha-workplace-violence-prevention-training"
+     },
+     {
+      "name": "Workplace Mental Health Awareness Training",
+      "library": "workplace-mental-health-awareness-training"
+     },
+     {
+      "name": "Drug and Alcohol Abuse Prevention Training for Construction Workers",
+      "library": "drug-and-alcohol-abuse-prevention-training-for-construction-workers"
+     },
+     {
+      "name": "Suicide Prevention and Response for the Workplace Training",
+      "library": "suicide-prevention-and-response-for-the-workplace-training"
+     },
+     {
+      "name": "HIPAA General Awareness Training",
+      "library": "hipaa-general-awareness-training"
+     }
+    ]
+   },
+   {
+    "name": "AI Workplace Skills Pack",
+    "audience": "All sectors: office & operations staff",
+    "summary": "Practical generative-AI skills with data-privacy guardrails.",
+    "courses": [
+     {
+      "name": "AI Bias, Fairness & Ethics Awareness Training",
+      "library": "ai-bias-fairness-ethics-awareness-training"
+     },
+     {
+      "name": "AI Fundamentals for the Workplace",
+      "library": "ai-fundamentals-for-the-workplace"
+     },
+     {
+      "name": "AI Governance & Risk Management for Compliance Teams",
+      "library": "ai-governance-risk-management-for-compliance-teams"
+     },
+     {
+      "name": "AI in Communication & Coordination - Workplace Task Training",
+      "library": "ai-in-communication-coordination-workplace-task-training"
+     },
+     {
+      "name": "AI in Customer & Client Interaction - Workplace Task Training",
+      "library": "ai-in-customer-client-interaction-workplace-task-training"
+     },
+     {
+      "name": "AI in Documentation & Reporting - Workplace Task Training",
+      "library": "ai-in-documentation-reporting-workplace-task-training"
+     },
+     {
+      "name": "AI in Management & Leadership Productivity - Workplace Task Training",
+      "library": "ai-in-management-leadership-productivity-workplace-task-training"
+     },
+     {
+      "name": "AI in Operations & Workflow Support - Workplace Task Training",
+      "library": "ai-in-operations-workflow-support-workplace-task-training"
+     },
+     {
+      "name": "AI in Sales & Business Development - Workplace Task Training",
+      "library": "ai-in-sales-business-development-workplace-task-training"
+     },
+     {
+      "name": "Generative AI Acceptable Use Policy Training",
+      "library": "generative-ai-acceptable-use-policy-training"
+     },
+     {
+      "name": "Responsible AI Use for Managers & Leadership",
+      "library": "responsible-ai-use-for-managers-leadership"
+     }
+    ]
+   }
+  ]
+ }
+]

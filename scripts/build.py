@@ -71,6 +71,7 @@ SOCIAL = [
 # Typeform forms (ljweb.typeform.com): the quote / "Tailor for my team" popup the Shopify theme
 # opened, and the live embeds on the contact page and the bundle order page (/pages/bundles).
 TF_QUOTE = "LH12ugbu"
+TF_ONCE = "iE0yB15i"  # "Bundle/one time SCORM" popup, the Shopify theme's "A One-time Purchase" button
 TF_BUNDLE_LIVE = "01M9XYFN417GXYFG7W2QP057ZW"  # "Bundle Form - New Site": contact details, courses, notes
 CLARITY_ID = "zrqr4lih92"  # Microsoft Clarity project
 TYPEFORM_JS = "https://embed.typeform.com/next/embed.js"
@@ -206,8 +207,8 @@ def price_from(tiers):
 
 # ------------------------------------------------------------------ data
 # Only courses that exist in the hazwoper-osha.com LMS are published, at the LMS price
-# (scripts/import/scrape_lms_prices.py links them). The rest stay in catalog.json, hidden:
-# no page, card, listing, search entry or sitemap URL, until the LMS has them.
+# (scripts/import/scrape_lms_prices.py links them). The rest are shown as "Coming soon"
+# (SOON_PRODUCTS, SOON_LIBRARY below), with no price or cart, until the LMS has them.
 for x in CAT["products"]:
     x["_tiers"] = lms_tiers(x["lms_price"], [v["seats"] for v in x["variants"]]) if x.get("lms_price") else []
 for x in CAT["library"]:
@@ -254,8 +255,10 @@ for x in PRODUCTS + LIBRARY:
         x["seo_description"] = rename(x["seo_description"], is_html=False)
     x["title"] = new
     x.pop("seo_title", None)
-HIDDEN = [("product", p["handle"]) for p in CAT["products"] if not p["_tiers"]] + \
-         [("library", x["handle"]) for x in CAT["library"] if not x["_tiers"]]
+# Courses in the catalogue with no LMS course yet (content not ready): shown as "Coming soon", with
+# a page, directory card and search entry but no price and no cart. They ask for a request instead.
+SOON_PRODUCTS = [p for p in CAT["products"] if not p["_tiers"]]
+SOON_LIBRARY = [x for x in CAT["library"] if not x["_tiers"]]
 PROD_BY_HANDLE = {p["handle"]: p for p in PRODUCTS}
 COLLECTIONS = [c for c in CAT["collections"] if any(h in PROD_BY_HANDLE for h in c["products"])]
 COLL_BY_HANDLE = {c["handle"]: c for c in CAT["collections"]}
@@ -669,25 +672,13 @@ def langs_html(langs):
     return '<div class="langs" role="group" aria-label="Available languages"><span>Available in:</span> %s</div>' % ' <span aria-hidden="true">|</span> '.join(parts)
 
 
-# A one-time purchase is the SCORM file itself, with no seat limit, priced at the 100-seat tier
-# (the cart and add_order carry it as 100 seats so the card charge matches that tier).
-ONCE_SEATS = 100
-
-
-def once_tier(tiers):
-    """The tier a one-time purchase is priced at: 100 seats, else the largest tier below it."""
-    below = [t for t in tiers if t[0] <= ONCE_SEATS]
-    return below[-1] if below else tiers[0]
-
-
 def buy_box(key, title, tiers, duration, langs, lms_link=None, dec=True):
     t0 = tiers[0]
-    once = once_tier(tiers)
     save = cents(t0[2] - t0[1])
     less = ('<p class="less-seats" data-plan-show="sub"><a href="%s" rel="noopener">Click Here</a> <strong>if you require less than %d seats</strong></p>' % (
         lms_link, t0[0])) if lms_link else ""
     return """<div class="facts">%(dur)s%(langs)s</div>
-<div class="picker" data-picker data-key="%(key)s" data-title="%(title)s" data-tiers="%(data)s" data-once-seats="%(once_seats)d">
+<div class="picker" data-picker data-key="%(key)s" data-title="%(title)s" data-tiers="%(data)s">
   <fieldset class="plan-toggle" data-plan-toggle data-plan="sub">
     <legend class="visually-hidden">Purchase type</legend>
     <input type="radio" name="plan-%(key)s" id="plan-sub-%(key)s" value="sub" checked><label for="plan-sub-%(key)s">Subscription <span class="plan-badge">Best value</span></label>
@@ -702,9 +693,9 @@ def buy_box(key, title, tiers, duration, langs, lms_link=None, dec=True):
     </ul>
   </div>
   <div class="plan-panel" data-plan-panel="once" hidden>
-    <p class="plan-once-text">Buy the SCORM file for the current version of this course once and use it as many times as you want: no seat count and no yearly renewal. Pay by card at checkout, the same as a subscription.</p>
+    <p class="plan-once-text">Buy the SCORM file for the current version of this course once, with no yearly renewal. One-time purchases are quoted: tell us what you need and our team will reply with a price.</p>
     <ul class="plan-perks plan-perks--once">
-      <li>%(check)s<span><strong>Unlimited learners:</strong> train as many employees as you need</span></li>
+      <li>%(check)s<span><strong>No seat limit:</strong> train as many employees as you need</span></li>
       <li>%(check)s<span>Keep the current version with no renewal</span></li>
       <li class="no">%(cross)s<span>No content updates when regulations change</span></li>
       <li class="no">%(cross)s<span>New versions are bought separately</span></li>
@@ -724,12 +715,11 @@ def buy_box(key, title, tiers, duration, langs, lms_link=None, dec=True):
       <span class="saved" data-save-row%(save_hide)s>You save <strong data-save>$%(save)s</strong> <em>vs. the list price of <span data-list>$%(list)s</span>/seat</em></span></div>
   </div>
   </div>
-  <div class="subtotal" data-plan-show="once" hidden>
-    <span class="lbl">Price <small>one-time purchase, unlimited use</small></span>
-    <div class="amounts"><span class="total">$%(once_total)s USD</span></div>
-  </div>
+  <button type="button" class="button btn-block once-quote" data-plan-show="once" hidden %(tf_once)s>Request a one-time price</button>
+  <div data-plan-show="sub">
   <button type="button" class="button btn-block add-to-cart" data-add-to-cart>%(cart_icon)s<span>Add to cart</span></button>
   <p class="cart-added" role="status" data-added hidden>%(check)s<span>Added to your cart. <a href="/cart">View cart</a> or <a href="/checkout">check out now</a></span></p>
+  </div>
   <p class="plan-switch" data-plan-show="once" hidden>Want updates included? <button type="button" class="link-btn" data-plan-go="sub">Switch to subscription</button></p>
   <div class="customize">
     <button type="button" class="tf-btn btn-block" %(tf_quote)s>%(edit_icon)s<span>Customize this course for my team</span></button>
@@ -748,9 +738,20 @@ def buy_box(key, title, tiers, duration, langs, lms_link=None, dec=True):
         "edit_icon": '<svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>',
         "seats": t0[0], "list": money(list_per_seat(tiers)), "per": money(per_seat(t0)), "reg": money(t0[2]), "total": money(t0[1]), "save": money(save),
         "bulk_note": ", with bulk pricing from 2 learners" if any(per_seat(t) < t[2] / t[0] for t in tiers) else "",
-        "once_seats": once[0], "once_total": money(once[1]),
+        "tf_once": tf_attrs(TF_ONCE, "Bundle/one time SCORM"),
         "reg_hide": "" if save > 0 else " hidden", "save_hide": "" if save > 0 else " hidden", "less": less, "sample": SAMPLE_SCORM_URL,
     }
+
+
+def soon_box(duration, langs, dec=True):
+    """The buy box of a course whose content is not ready: no price, no cart, a request form."""
+    return """<div class="facts">%s%s</div>
+<div class="soon-box"><span class="soon-tag">Coming soon</span>
+  <p>This course is in our catalog, but its SCORM package isn&rsquo;t ready to buy yet. Tell us you need it and how many people you train, and our team will reply about timing and price.</p>
+  <button type="button" class="button btn-block" %s>Request this course</button>
+  <p class="small">Need training now? <a href="/pages/courses-directory">See the full course directory</a> or <a href="/pages/contact">ask us for an alternative</a>.</p>
+</div>""" % (('<div class="duration">Course Duration: %s %s</div>' % (icon("clock", 20), hours_dec(duration) if dec else hours_label(duration))) if duration is not None else "",
+             langs_html(langs), tf_attrs(TF_QUOTE, "Industrial Certified Training, LLC"))
 
 
 def tabs_html(tabs, fallback_html=""):
@@ -844,9 +845,10 @@ def course_ld(name, url, description, tiers, hours, langs, image=None):
     d = {"@context": "https://schema.org", "@type": "Course", "name": name, "description": description, "url": SITE_URL + url,
          "provider": {"@type": "Organization", "name": BRAND, "url": SITE_URL + "/"},
          "inLanguage": [LANG_CODES[l] for l in (langs or ["English"]) if l in LANG_CODES] or ["en"],
-         "hasCourseInstance": [inst],
-         "offers": [{"@type": "Offer", "category": "Paid", "priceCurrency": "USD", "price": "%.2f" % min(per_seat(t) for t in tiers),
-                     "url": SITE_URL + url}]}
+         "hasCourseInstance": [inst]}
+    if tiers:
+        d["offers"] = [{"@type": "Offer", "category": "Paid", "priceCurrency": "USD", "price": "%.2f" % min(per_seat(t) for t in tiers),
+                     "url": SITE_URL + url}]
     if image:
         d["image"] = SITE_URL + image
     return d
@@ -882,9 +884,9 @@ def build_product(p):
     same = [h for h in (coll["products"] if coll else []) if h != p["handle"]]
     after = course_faq_block("p:" + p["handle"]) + reviews_html(p.get("reviews")) + related_products(p["handle"], same)
     course_page(url, crumbs, p["title"], image, p["key_details"],
-                buy_box("p:" + p["handle"], p["title"], p["_tiers"], p["duration_hours"], p["languages"], p.get("lms_url")),
+                buy_box("p:" + p["handle"], p["title"], p["_tiers"], p["duration_hours"], p["languages"], p.get("lms_url")) if p["_tiers"] else soon_box(p["duration_hours"], p["languages"]),
                 tabs_html(p["tabs"], p["description_html"]), after, p.get("seo_title"), desc,
-                [offer_ld(p["title"], url, p["_tiers"], image, desc, p.get("sku")), course_ld(p["title"], url, desc, p["_tiers"], p["duration_hours"], p["languages"], image),
+                ([offer_ld(p["title"], url, p["_tiers"], image, desc, p.get("sku"))] if p["_tiers"] else []) + [course_ld(p["title"], url, desc, p["_tiers"], p["duration_hours"], p["languages"], image),
                  breadcrumb_ld(crumbs)])
 
 
@@ -894,9 +896,9 @@ def build_library_page(x):
     crumbs = [(x["category"], "/pages/courses-directory"), (x["title"], None)]
     desc = x.get("seo_description") or plain(x["tabs"][0]["html"] if x["tabs"] else "", 160)
     course_page(url, crumbs, x["title"], image, x["key_details"],
-                buy_box("l:" + x["handle"], x["title"], x["_tiers"], x["duration_hours"], x["languages"], dec=False),
+                buy_box("l:" + x["handle"], x["title"], x["_tiers"], x["duration_hours"], x["languages"], dec=False) if x["_tiers"] else soon_box(x["duration_hours"], x["languages"], dec=False),
                 tabs_html(x["tabs"]), course_faq_block("l:" + x["handle"]) + related_products(None), x.get("seo_title"), desc,
-                [offer_ld(x["title"], url, x["_tiers"], image, desc), course_ld(x["title"], url, desc, x["_tiers"], x["duration_hours"], x["languages"], image),
+                ([offer_ld(x["title"], url, x["_tiers"], image, desc)] if x["_tiers"] else []) + [course_ld(x["title"], url, desc, x["_tiers"], x["duration_hours"], x["languages"], image),
                  breadcrumb_ld(crumbs)])
 
 
@@ -999,11 +1001,14 @@ def build_collections_index():
 
 
 def build_directory():
-    cards = "".join('<li class="dir-card"><a href="/pages/courses/%s"><h2>%s</h2><p class="dir-price">Prices From $%s Per Seat</p>%s</a></li>' % (
-        x["handle"], esc(x["title"]), money(price_from(x["_tiers"])), duration_html(x["duration_hours"], dec=False, strong=True)) for x in LIBRARY)
+    everything = [("/pages/courses/", x) for x in CAT["library"]] + [("/products/", p) for p in SOON_PRODUCTS]
+    cards = "".join('<li class="dir-card"><a href="%s%s"><h2>%s</h2>%s%s</a></li>' % (
+        base, x["handle"], esc(x["title"]),
+        '<p class="dir-price">Prices From $%s Per Seat</p>' % money(price_from(x["_tiers"])) if x["_tiers"] else '<p class="dir-price"><span class="soon-tag">Coming soon</span></p>',
+        duration_html(x["duration_hours"], dec=False, strong=True)) for base, x in everything)
     body = """<div class="page-width dir-wide directory-page"><h1>Courses Library</h1>
 <ul class="dir-grid" data-grid data-per-page="50">%s</ul><nav class="pagination-wrap" aria-label="Pagination" data-pagination></nav></div>""" % cards
-    page("/pages/courses-directory", "Courses Directory", "Directory of %d SCORM safety and compliance training courses, with per-seat pricing." % len(LIBRARY), body)
+    page("/pages/courses-directory", "Courses Directory", "Directory of %d SCORM safety and compliance training courses, with per-seat pricing." % len(everything), body)
 
 
 # ------------------------------------------------------------------ home
@@ -1481,37 +1486,57 @@ def build_simple_pages():
         page("/policies/%s" % key, pol["title"], plain(pol["html"], 160), body)
 
 
-BUNDLE_SERIES = ["hazwoper-training-29-cfr-1910-120", "osha-10-30-hour-outreach-training", "hazmat-training-dot-iata-imdg-transportation",
-                 "nfpa-70e-electrical-arc-flash-safety", "confined-space-trainings", "competent-person-training", "osha-safety-training-in-spanish"]
+with open(os.path.join(HERE, "content", "bundles.json"), encoding="utf-8") as f:
+    BUNDLES = json.load(f)
+SOON_HANDLES = {x["handle"] for x in SOON_LIBRARY}
+ALL_LIBRARY = {x["handle"] for x in CAT["library"]}
+
+
+def bundle_card(b):
+    rows = []
+    for c in b["courses"]:
+        if c["library"] not in ALL_LIBRARY:
+            raise ValueError("bundles.json: %s has no library course %r" % (b["name"], c["library"]))
+        rows.append('<li><a href="/pages/courses/%s">%s</a>%s</li>' % (
+            c["library"], esc(c["name"]), ' <span class="soon-tag">Coming soon</span>' if c["library"] in SOON_HANDLES else ""))
+    soon = sum(1 for c in b["courses"] if c["library"] in SOON_HANDLES)
+    count = "%d courses" % len(rows) + (" &middot; %d coming soon" % soon if soon else "")
+    return """<li class="bundle-card" id="%(id)s"><h3>%(name)s</h3><p class="bundle-for">%(aud)s</p><p>%(sum)s</p>
+<details><summary><span>%(count)s</span>%(caret)s</summary><ul>%(rows)s</ul></details>
+<a class="button button--ghost" href="#bundle-form" aria-label="Request a price for the %(name)s">Request a price</a></li>""" % {
+        "id": slug(b["name"]), "name": esc(b["name"]), "aud": esc(b["audience"]), "sum": esc(b["summary"]), "count": count,
+        "caret": icon("caret", 12), "rows": "".join(rows)}
 
 
 def build_bundles():
-    """/pages/bundles: order several courses at once through the bundle Typeform (live embed)."""
+    """/pages/bundles: the ready-made packs in scripts/content/bundles.json, then the bundle Typeform (live embed)."""
     crumbs = [("Course bundles", None)]
+    total = sum(len(g["bundles"]) for g in BUNDLES)
+    jump = "".join('<li><a href="#%s">%s</a></li>' % (slug(g["group"]), esc(g["group"])) for g in BUNDLES)
+    groups = "".join('<section class="bundle-group" id="%s"><h2>%s</h2><ul class="bundle-grid">%s</ul></section>' % (
+        slug(g["group"]), esc(g["group"]), "".join(bundle_card(b) for b in g["bundles"])) for g in BUNDLES)
     steps = "".join('<li><span>%d</span><div><h3>%s</h3><p>%s</p></div></li>' % (i + 1, t, d) for i, (t, d) in enumerate((
-        ("Choose your courses", "Any mix from the catalog, in English or Spanish. List them in the form, with how many learners each needs."),
-        ("Pick how you buy them", "A 12-month subscription with updates included, or a one-time purchase with unlimited use. Mix both if you like."),
-        ("Get your bundle price", "Our team replies within 24 hours with one price for the whole bundle. Pay by card or purchase order."),
-        ("Load them into your LMS", "Each course arrives as a SCORM 1.2 or 2004 package within 24 hours of payment, ready to upload."),
+        ("Name your bundle", "Enter the bundle name under &ldquo;Which courses are you interested in?&rdquo;, or list any courses to build your own."),
+        ("Add your team size", "Tell us how many learners you have, and whether you want a 12-month subscription or a one-time purchase."),
+        ("Get your price", "Our team replies within 24 hours with one price for the whole bundle."),
     )))
-    series = "".join('<li><a href="/collections/%s">%s<span aria-hidden="true">&rarr;</span></a></li>' % (h, esc(COLL_BY_HANDLE[h]["title"]))
-                     for h in BUNDLE_SERIES if h in COLL_BY_HANDLE and COLL_BY_HANDLE[h] in COLLECTIONS)
-    body = """<div class="contact-hero"><div class="page-width">%(crumbs)s<h1>Order a course bundle</h1>
-<p class="lead">Need several safety courses for your LMS? Tell us which ones, and our team will reply within 24 hours with a price for the whole bundle and how to pay. Every course is delivered as a SCORM package.</p></div></div>
-<div class="page-width contact-layout bundle-layout">
+    body = """<div class="contact-hero"><div class="page-width">%(crumbs)s<h1>Course bundles</h1>
+<p class="lead">%(total)d ready-made training packs by industry and job role, delivered as SCORM packages for your LMS. Pick one, or build your own from any courses in the catalog.</p>
+<ul class="bundle-jump" aria-label="Bundle groups">%(jump)s<li><a href="#bundle-form">Build your own</a></li></ul></div></div>
+<div class="page-width bundle-list">%(groups)s</div>
+<div class="page-width contact-layout bundle-layout" id="bundle-form">
   <div class="contact-info">
-    <div class="contact-help"><h2>How a bundle order works</h2><ol class="bundle-steps">%(steps)s</ol></div>
-    <div class="bundle-series"><h2>Popular series to bundle</h2><ul>%(series)s</ul>
-      <p class="small">Only need one or two courses? <a href="/collections/all">Add them to your cart</a> and check out by card or purchase order.</p></div>
+    <div class="contact-help"><h2>How to order</h2><ol class="bundle-steps">%(steps)s</ol></div>
+    <p class="small bundle-note">OSHA 10-Hour and 30-Hour Outreach courses (DOL card) are sold separately. Only need one or two courses? <a href="/collections/all">Add them to your cart</a>.</p>
   </div>
   <section class="contact-form-card" aria-labelledby="bundleFormTitle">
-    <h2 id="bundleFormTitle">Tell us what you need</h2>
-    <p>List the courses and the number of learners, or say you want a one-time purchase. Include your LMS and SCORM version if you know them.</p>
+    <h2 id="bundleFormTitle">Request a bundle price</h2>
+    <p>Include the bundle name, the number of learners, and your LMS if you know it.</p>
     <div class="contact-tf" data-tf-live="%(tf)s"></div>
   </section>
-</div>""" % {"crumbs": breadcrumbs(crumbs), "steps": steps, "series": series, "tf": TF_BUNDLE_LIVE}
-    page("/pages/bundles", "Order a Course Bundle",
-         "Order several OSHA, DOT and EPA safety courses as one bundle of SCORM 1.2 or 2004 packages. Tell us the courses you need and we reply within 24 hours with your price.",
+</div>""" % {"crumbs": breadcrumbs(crumbs), "total": total, "jump": jump, "groups": groups, "steps": steps, "tf": TF_BUNDLE_LIVE}
+    page("/pages/bundles", "Safety Training Course Bundles",
+         "%d ready-made OSHA, DOT, EPA and workplace training bundles by industry and role, as SCORM packages for your LMS. See the courses in each and request a price." % total,
          body, typeform=True, jsonld=[breadcrumb_ld(crumbs)])
 
 
@@ -1595,7 +1620,7 @@ def build_cart_checkout_search():
     <aside class="cart-summary" data-cart-summary>
       <p class="row"><span>Subtotal</span><strong data-cart-subtotal></strong></p>
       <p class="row" data-cart-save-row hidden><span>You save</span><strong data-cart-save></strong></p>
-      <p class="small">Subscriptions are licensed per learner, per year, with a minimum of 10 seats; a one-time purchase is the SCORM file with unlimited use and no renewal. Your SCORM package (ZIP) is emailed within 24 hours of your order.</p>
+      <p class="small">Subscriptions are licensed per learner, per year, with a minimum of 10 seats. Want a one-time purchase instead? <a href="/pages/bundles#bundle-form">Ask us for a price</a>. Your SCORM package (ZIP) is emailed within 24 hours of your order.</p>
       <a class="button btn-block" href="/checkout">Check out</a>
       <a class="btn btn-outline btn-block" href="/collections/all">Continue shopping</a>
       <p class="small">Ordering several courses? <a href="/pages/bundles">Ask for a bundle price</a>.</p>
@@ -1676,7 +1701,7 @@ def build_cart_checkout_search():
       <li>%(tick)s<span>IACET accredited courses</span></li>
       <li>%(tick)s<span>30-day money-back guarantee</span></li>
     </ul>
-    <p class="muted small">Subscriptions are per learner, per year (minimum 10 seats); a one-time purchase has unlimited use and no renewal. Sales tax, if any, is added on the invoice.</p>
+    <p class="muted small">Subscriptions are per learner, per year (minimum 10 seats). Sales tax, if any, is added on the invoice.</p>
   </aside>
 </form>
 <section class="done" id="doneView" hidden tabindex="-1"></section>
@@ -1707,6 +1732,8 @@ def build_data_assets():
     write_data_asset("catalog.js", "/* generated by scripts/build.py */\nwindow.OSC_ITEMS=%s;\n" % json.dumps(items, separators=(",", ":"), ensure_ascii=False))
     idx = [[p["title"], "/products/%s" % p["handle"], "Course", (product_collection(p) or {}).get("title", ""), round(price_from(p["_tiers"]), 2), p["duration_hours"] or 0] for p in PRODUCTS]
     idx += [[x["title"], "/pages/courses/%s" % x["handle"], "Library", x["category"], round(price_from(x["_tiers"]), 2), x["duration_hours"] or 0] for x in LIBRARY]
+    idx += [[x["title"], base + x["handle"], "Soon", cat, None, x["duration_hours"] or 0] for base, x, cat in
+            [("/pages/courses/", x, x["category"]) for x in SOON_LIBRARY] + [("/products/", p, (product_collection(p) or {}).get("title", "")) for p in SOON_PRODUCTS]]
     idx += [[a["title"], "/blogs/resources/%s" % a["handle"], "Guide", a.get("category", "Safety and SCORM basics"), None, 0,
              a.get("seo_description", "") + " " + a.get("target_query", "")] for a in ARTICLES]
     idx += [[f["q"], "/pages/faq/%s#%s" % (cat["slug"], f["id"]), "FAQ", cat["title"], None, 0, plain(f["answer"], 300)]
@@ -1728,7 +1755,7 @@ document.addEventListener('DOMContentLoaded', function () {
     hits.sort(function (a, b) { return (a[0].toLowerCase().indexOf(words[0]) === -1) - (b[0].toLowerCase().indexOf(words[0]) === -1) || (a[2] === 'Course' ? -1 : 1) - (b[2] === 'Course' ? -1 : 1); });
     count.textContent = hits.length + (hits.length === 1 ? ' result' : ' results') + ' for "' + input.value.trim() + '"';
     list.innerHTML = hits.slice(0, 200).map(function (r) {
-      var detail = (r[2] === 'Guide' || r[2] === 'FAQ') ? ' · ' + r[2] : (r[5] ? ' · ' + r[5] + ' hrs' : '') + ' · from $' + r[4].toFixed(2) + '/seat';
+      var detail = (r[2] === 'Guide' || r[2] === 'FAQ') ? ' · ' + r[2] : (r[5] ? ' · ' + r[5] + ' hrs' : '') + (r[2] === 'Soon' ? ' · Coming soon' : ' · from $' + r[4].toFixed(2) + '/seat');
       return '<li><a href="' + base + r[1] + '">' + esc(r[0]) + '</a><span class="muted small">' + esc(r[3]) + detail + '</span></li>';
     }).join('');
   };
@@ -1797,9 +1824,9 @@ def main():
     for c in COLLECTIONS:
         build_collection(c, [PROD_BY_HANDLE[h] for h in c["products"] if h in PROD_BY_HANDLE], c["title"],
                          "/collections/%s" % c["handle"], "best-selling")
-    for p in PRODUCTS:
+    for p in PRODUCTS + SOON_PRODUCTS:
         build_product(p)
-    for x in LIBRARY:
+    for x in LIBRARY + SOON_LIBRARY:
         build_library_page(x)
     build_directory()
     build_hubs()
@@ -1815,8 +1842,8 @@ def main():
     print("built docs/ for %s: %d pages in sitemap (%d products, %d library courses, %d collections)" % (
         "https://" + CUSTOM_DOMAIN if CUSTOM_DOMAIN else "https://lj-web-management.github.io" + BASE + "/ (preview, noindex)",
         len(set(SITEMAP)), len(PRODUCTS), len(LIBRARY), len(COLLECTIONS)))
-    print("hidden (in catalog.json, not in the LMS): %d products, %d library courses" % (
-        sum(1 for k, _ in HIDDEN if k == "product"), sum(1 for k, _ in HIDDEN if k == "library")))
+    print("coming soon (no LMS course yet): %d products, %d library courses; bundles: %d" % (
+        len(SOON_PRODUCTS), len(SOON_LIBRARY), sum(len(g["bundles"]) for g in BUNDLES)))
 
 
 if __name__ == "__main__":

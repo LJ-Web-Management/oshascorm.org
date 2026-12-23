@@ -31112,7 +31112,57 @@
     }
    ],
    "seo_title": "Defensive Driving Safety Training\n– OSHASCORM.ORG",
-   "seo_description": "Defensive Driving Safety Training: 1 hr online course for fleet drivers. Meets OSHA General Duty Clause. Instant certificate, group pricing for teams."
+   "seo_description": "Defensive Driving Safety Training: 1 hr online course for fleet drivers. Meets OSHA General Duty Clause. Instant certificate, group pricing for teams.",
+   "lms_id": 521,
+   "lms_name": "OSHA Driving Safety Training",
+   "lms_sku": "OSHA-DRV-SFT",
+   "lms_url": "https://hazwoper-osha.com/online-courses/osha-driving-safety-training",
+   "lms_price": {
+    "base": 59.99,
+    "bulk": [
+     [
+      1,
+      1,
+      59.99
+     ],
+     [
+      2,
+      10,
+      59.39
+     ],
+     [
+      11,
+      20,
+      58.79
+     ],
+     [
+      21,
+      50,
+      58.19
+     ],
+     [
+      51,
+      100,
+      56.99
+     ],
+     [
+      101,
+      250,
+      55.79
+     ],
+     [
+      251,
+      500,
+      55.19
+     ],
+     [
+      501,
+      1000,
+      53.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "demolition-safety-training",
@@ -33488,7 +33538,47 @@
     }
    ],
    "seo_title": "DOT Hazmat General Awareness Training (49 CFR 172.704)\n– OSHASCORM.ORG",
-   "seo_description": "Hazmat Transportation: General online training (4 hrs). Meets 49 CFR 172.704(a)(1). Instant certificate; B2B seat pricing available."
+   "seo_description": "Hazmat Transportation: General online training (4 hrs). Meets 49 CFR 172.704(a)(1). Instant certificate; B2B seat pricing available.",
+   "lms_id": 152,
+   "lms_name": "DOT Hazmat Transportation: General Awareness Training",
+   "lms_sku": "DOT4Hr",
+   "lms_url": "https://hazwoper-osha.com/online-courses/dot-hazmat-transportation-general-awareness-training",
+   "lms_price": {
+    "base": 99.99,
+    "bulk": [
+     [
+      1,
+      1,
+      99.99
+     ],
+     [
+      2,
+      10,
+      98.99
+     ],
+     [
+      11,
+      20,
+      97.99
+     ],
+     [
+      21,
+      50,
+      96.99
+     ],
+     [
+      51,
+      100,
+      94.99
+     ],
+     [
+      101,
+      250,
+      92.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "dot-hazmat-ground-shipper-certification-training",
@@ -34691,7 +34781,57 @@
     }
    ],
    "seo_title": "ELDT Class A CDL Theory Training (FMCSA)\n– OSHASCORM.ORG",
-   "seo_description": "CDL Entry Level Driver online training (30 hrs). Meets 49 CFR Part 380 Subpart F. Instant certificate; B2B seat pricing available."
+   "seo_description": "CDL Entry Level Driver online training (30 hrs). Meets 49 CFR Part 380 Subpart F. Instant certificate; B2B seat pricing available.",
+   "lms_id": 304,
+   "lms_name": "CDL Entry Level Driver Training (ELDT) - Class A",
+   "lms_sku": "ELDTClassA",
+   "lms_url": "https://hazwoper-osha.com/online-courses/cdl-entry-level-driver-training-eldt-class-a",
+   "lms_price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ],
+     [
+      251,
+      500,
+      147.19
+     ],
+     [
+      501,
+      1000,
+      143.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "eldt-class-b-cdl-theory-training-fmcsa",
@@ -34741,7 +34881,57 @@
     }
    ],
    "seo_title": "ELDT Class B CDL Theory Training (FMCSA)\n– OSHASCORM.ORG",
-   "seo_description": "CDL Entry Level Driver online training (25 hrs). Meets 49 CFR Part 380 Subpart F. Instant certificate; B2B seat pricing available."
+   "seo_description": "CDL Entry Level Driver online training (25 hrs). Meets 49 CFR Part 380 Subpart F. Instant certificate; B2B seat pricing available.",
+   "lms_id": 309,
+   "lms_name": "CDL Entry Level Driver Training (ELDT) - Class B",
+   "lms_sku": "CDL ELDT C-B",
+   "lms_url": "https://hazwoper-osha.com/online-courses/cdl-entry-level-driver-training-eldt-class-b-new",
+   "lms_price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ],
+     [
+      251,
+      500,
+      147.19
+     ],
+     [
+      501,
+      1000,
+      143.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "eldt-class-b-to-class-a-upgrade-training-fmcsa",
@@ -34791,7 +34981,57 @@
     }
    ],
    "seo_title": "ELDT Class B to Class A Upgrade Training (FMCSA)\n– OSHASCORM.ORG",
-   "seo_description": "CDL Entry Level Driver online training (15 hrs). Meets 49 CFR Part 380 Subpart F. Instant certificate; B2B seat pricing available."
+   "seo_description": "CDL Entry Level Driver online training (15 hrs). Meets 49 CFR Part 380 Subpart F. Instant certificate; B2B seat pricing available.",
+   "lms_id": 316,
+   "lms_name": "CDL Entry Level Driver Training (ELDT) – Class B to Class A Upgrade",
+   "lms_sku": "ELDTB-AUpgrade",
+   "lms_url": "https://hazwoper-osha.com/online-courses/cdl-eldt-class-b-to-class-a-upgrade-new",
+   "lms_price": {
+    "base": 129.99,
+    "bulk": [
+     [
+      1,
+      1,
+      129.99
+     ],
+     [
+      2,
+      10,
+      128.69
+     ],
+     [
+      11,
+      20,
+      127.39
+     ],
+     [
+      21,
+      50,
+      126.09
+     ],
+     [
+      51,
+      100,
+      123.49
+     ],
+     [
+      101,
+      250,
+      120.89
+     ],
+     [
+      251,
+      500,
+      119.59
+     ],
+     [
+      501,
+      1000,
+      116.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "eldt-hazmat-h-endorsement-training",
@@ -34841,7 +35081,47 @@
     }
    ],
    "seo_title": "ELDT Hazmat (H) Endorsement Training\n– OSHASCORM.ORG",
-   "seo_description": "CDL Entry Level Driver online training (6 hrs). Meets 49 CFR Part 380. Instant certificate; B2B seat pricing available."
+   "seo_description": "CDL Entry Level Driver online training (6 hrs). Meets 49 CFR Part 380. Instant certificate; B2B seat pricing available.",
+   "lms_id": 281,
+   "lms_name": "CDL Entry Level Driver Training (ELDT) - HAZMAT (H) Endorsement",
+   "lms_sku": "ELDTHEndorsement",
+   "lms_url": "https://hazwoper-osha.com/online-courses/cdl-entry-level-driver-training-eldt-hazmat-h-endorsement",
+   "lms_price": {
+    "base": 79.99,
+    "bulk": [
+     [
+      1,
+      1,
+      79.99
+     ],
+     [
+      2,
+      10,
+      79.19
+     ],
+     [
+      11,
+      20,
+      78.39
+     ],
+     [
+      21,
+      50,
+      77.59
+     ],
+     [
+      51,
+      100,
+      75.99
+     ],
+     [
+      101,
+      250,
+      74.39
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "eldt-hazmat-tanker-x-endorsement-training",
@@ -34891,7 +35171,47 @@
     }
    ],
    "seo_title": "ELDT Hazmat & Tanker (X) Endorsement Training\n– OSHASCORM.ORG",
-   "seo_description": "CDL Entry Level Driver online training (8 hrs). Meets 49 CFR Part 380. Instant certificate; B2B seat pricing available."
+   "seo_description": "CDL Entry Level Driver online training (8 hrs). Meets 49 CFR Part 380. Instant certificate; B2B seat pricing available.",
+   "lms_id": 493,
+   "lms_name": "CDL Entry Level Driver Training (ELDT) - Hazmat and Tanker (X) Endorsement",
+   "lms_sku": "X Endorsment",
+   "lms_url": "https://hazwoper-osha.com/online-courses/cdl-entry-level-driver-training-eldt-hazmat-and-tank-vehicle-x-endorsement",
+   "lms_price": {
+    "base": 129.99,
+    "bulk": [
+     [
+      1,
+      1,
+      129.99
+     ],
+     [
+      2,
+      10,
+      128.69
+     ],
+     [
+      11,
+      20,
+      127.39
+     ],
+     [
+      21,
+      50,
+      126.09
+     ],
+     [
+      51,
+      100,
+      123.49
+     ],
+     [
+      101,
+      250,
+      120.89
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "eldt-passenger-p-endorsement-training",
@@ -34941,7 +35261,57 @@
     }
    ],
    "seo_title": "ELDT Passenger (P) Endorsement Training\n– OSHASCORM.ORG",
-   "seo_description": "CDL Entry Level Driver online training (5 hrs). Meets 49 CFR Part 380. Instant certificate; B2B seat pricing available."
+   "seo_description": "CDL Entry Level Driver online training (5 hrs). Meets 49 CFR Part 380. Instant certificate; B2B seat pricing available.",
+   "lms_id": 293,
+   "lms_name": "CDL Entry Level Driver Training (ELDT) - Passenger (P) Endorsement",
+   "lms_sku": "ELDTPEndorsement",
+   "lms_url": "https://hazwoper-osha.com/online-courses/cdl-entry-level-driver-training-eldt-passenger-p-endorsement",
+   "lms_price": {
+    "base": 79.99,
+    "bulk": [
+     [
+      1,
+      1,
+      79.99
+     ],
+     [
+      2,
+      10,
+      79.19
+     ],
+     [
+      11,
+      20,
+      78.39
+     ],
+     [
+      21,
+      50,
+      77.59
+     ],
+     [
+      51,
+      100,
+      75.99
+     ],
+     [
+      101,
+      250,
+      74.39
+     ],
+     [
+      251,
+      500,
+      73.59
+     ],
+     [
+      501,
+      1000,
+      71.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "eldt-school-bus-s-endorsement-training",
@@ -34991,7 +35361,57 @@
     }
    ],
    "seo_title": "ELDT School Bus (S) Endorsement Training\n– OSHASCORM.ORG",
-   "seo_description": "CDL Entry Level Driver online training (5 hrs). Meets 49 CFR Part 380. Instant certificate; B2B seat pricing available."
+   "seo_description": "CDL Entry Level Driver online training (5 hrs). Meets 49 CFR Part 380. Instant certificate; B2B seat pricing available.",
+   "lms_id": 299,
+   "lms_name": "CDL Entry Level Driver Training (ELDT) - School Bus (S) Endorsement",
+   "lms_sku": "CELDTSBS",
+   "lms_url": "https://hazwoper-osha.com/online-courses/cdl-entry-level-driver-training-eldt-school-bus-s-endorsement",
+   "lms_price": {
+    "base": 79.99,
+    "bulk": [
+     [
+      1,
+      1,
+      79.99
+     ],
+     [
+      2,
+      10,
+      79.19
+     ],
+     [
+      11,
+      20,
+      78.39
+     ],
+     [
+      21,
+      50,
+      77.59
+     ],
+     [
+      51,
+      100,
+      75.99
+     ],
+     [
+      101,
+      250,
+      74.39
+     ],
+     [
+      251,
+      500,
+      73.59
+     ],
+     [
+      501,
+      1000,
+      71.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "eldt-tanker-n-endorsement-training",
@@ -35041,7 +35461,47 @@
     }
    ],
    "seo_title": "ELDT Tanker (N) Endorsement Training\n– OSHASCORM.ORG",
-   "seo_description": "CDL Entry Level Driver Tanker Endorsement online training (4 hrs). Meets 49 CFR Part 380. Instant certificate; B2B seat pricing available."
+   "seo_description": "CDL Entry Level Driver Tanker Endorsement online training (4 hrs). Meets 49 CFR Part 380. Instant certificate; B2B seat pricing available.",
+   "lms_id": 499,
+   "lms_name": "CDL Entry Level Driver Training (ELDT) Tanker (N) Endorsement",
+   "lms_sku": "CDL-ELDT-N",
+   "lms_url": "https://hazwoper-osha.com/online-courses/cdl-entry-level-driver-training-eldt-tanker-n-endorsement",
+   "lms_price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "electric-power-generation-transmission-and-distribution-safety-training",
@@ -38555,7 +39015,57 @@
     }
    ],
    "seo_title": "FEMA ICS-100 Introduction to Incident Command System\n– OSHASCORM.ORG",
-   "seo_description": "Introduction to the Incident Command System online training (3 hrs). Meets FEMA NIMS. Instant certificate; B2B seat pricing available."
+   "seo_description": "Introduction to the Incident Command System online training (3 hrs). Meets FEMA NIMS. Instant certificate; B2B seat pricing available.",
+   "lms_id": 548,
+   "lms_name": "Introduction to the Incident Command System (ICS 100) Training",
+   "lms_sku": "ICS-100",
+   "lms_url": "https://hazwoper-osha.com/online-courses/introduction-to-the-incident-command-system-ics-100-training",
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "fema-ics-200-basic-incident-command-system",
@@ -38606,7 +39116,57 @@
     }
    ],
    "seo_title": "FEMA ICS-200 Basic Incident Command System\n– OSHASCORM.ORG",
-   "seo_description": "Basic Incident Command System online training (4 hrs). Meets FEMA NIMS. Instant certificate; B2B seat pricing available."
+   "seo_description": "Basic Incident Command System online training (4 hrs). Meets FEMA NIMS. Instant certificate; B2B seat pricing available.",
+   "lms_id": 550,
+   "lms_name": "Basic Incident Command System for Initial Response (ICS 200) Training",
+   "lms_sku": "TRN-ICS200-BIR",
+   "lms_url": "https://hazwoper-osha.com/online-courses/basic-incident-command-system-for-initial-response-ics-200-training",
+   "lms_price": {
+    "base": 79.99,
+    "bulk": [
+     [
+      1,
+      1,
+      79.99
+     ],
+     [
+      2,
+      10,
+      79.19
+     ],
+     [
+      11,
+      20,
+      78.39
+     ],
+     [
+      21,
+      50,
+      77.59
+     ],
+     [
+      51,
+      100,
+      75.99
+     ],
+     [
+      101,
+      250,
+      74.39
+     ],
+     [
+      251,
+      500,
+      73.59
+     ],
+     [
+      501,
+      1000,
+      71.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "fema-ics-300-intermediate-ics-refresher",
@@ -50117,7 +50677,57 @@
     }
    ],
    "seo_title": "OSHA 24-Hour HAZWOPER Training for TSDF Operations\n– OSHASCORM.ORG",
-   "seo_description": "24-Hour HAZWOPER online training (24 hrs). Meets 29 CFR 1910.120(p). Instant certificate; B2B seat pricing available."
+   "seo_description": "24-Hour HAZWOPER online training (24 hrs). Meets 29 CFR 1910.120(p). Instant certificate; B2B seat pricing available.",
+   "lms_id": 135,
+   "lms_name": "OSHA 24-Hour HAZWOPER - RCRA TSD Operations Training",
+   "lms_sku": "24TSDF-NP",
+   "lms_url": "https://hazwoper-osha.com/online-courses/24-hour-hazwoper-tsd-operations-p",
+   "lms_price": {
+    "base": 229.99,
+    "bulk": [
+     [
+      1,
+      1,
+      229.99
+     ],
+     [
+      2,
+      10,
+      227.69
+     ],
+     [
+      11,
+      20,
+      225.39
+     ],
+     [
+      21,
+      50,
+      223.09
+     ],
+     [
+      51,
+      100,
+      218.49
+     ],
+     [
+      101,
+      250,
+      213.89
+     ],
+     [
+      251,
+      500,
+      211.59
+     ],
+     [
+      501,
+      1000,
+      206.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-24-hour-hazwoper-training",
@@ -50269,7 +50879,47 @@
     }
    ],
    "seo_title": "OSHA 30-Hour Construction Training (DOL Card)\n– OSHASCORM.ORG",
-   "seo_description": "30-Hour Construction Industry Outreach with DOL Card online training (30 hrs). Instant certificate; B2B seat pricing available."
+   "seo_description": "30-Hour Construction Industry Outreach with DOL Card online training (30 hrs). Instant certificate; B2B seat pricing available.",
+   "lms_id": 318,
+   "lms_name": "OSHA 30-Hour Construction Industry Outreach Training with DOL Card",
+   "lms_sku": "30HOUR-CIOT",
+   "lms_url": "https://hazwoper-osha.com/online-courses/osha-30-hour-construction-industry-outreach-training",
+   "lms_price": {
+    "base": 189.99,
+    "bulk": [
+     [
+      1,
+      1,
+      189.99
+     ],
+     [
+      2,
+      10,
+      188.09
+     ],
+     [
+      11,
+      20,
+      186.19
+     ],
+     [
+      21,
+      50,
+      184.29
+     ],
+     [
+      51,
+      100,
+      180.49
+     ],
+     [
+      101,
+      250,
+      176.69
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-30-hour-general-industry-outreach-training-with-dol-card",
@@ -51115,7 +51765,47 @@
     }
    ],
    "seo_title": "OSHA 8-Hour HAZWOPER Refresher with Ammonia Safety\n– OSHASCORM.ORG",
-   "seo_description": "8-Hour HAZWOPER and Safe Ammonia Handling Refresher online training (8 hrs). Meets 29 CFR 1910.120(e)(8). Instant certificate; B2B seat pricing available."
+   "seo_description": "8-Hour HAZWOPER and Safe Ammonia Handling Refresher online training (8 hrs). Meets 29 CFR 1910.120(e)(8). Instant certificate; B2B seat pricing available.",
+   "lms_id": 357,
+   "lms_name": "OSHA 8-Hour HAZWOPER and Safe Ammonia Handling Refresher Training",
+   "lms_sku": "HAZ-8H-AMM-REF",
+   "lms_url": "https://hazwoper-osha.com/online-courses/osha-8-hour-hazwoper-and-safe-ammonia-handling-refresher-training",
+   "lms_price": {
+    "base": 89.99,
+    "bulk": [
+     [
+      1,
+      1,
+      89.99
+     ],
+     [
+      2,
+      10,
+      89.09
+     ],
+     [
+      11,
+      20,
+      88.19
+     ],
+     [
+      21,
+      50,
+      87.29
+     ],
+     [
+      51,
+      100,
+      85.49
+     ],
+     [
+      101,
+      250,
+      83.69
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-8-hour-hazwoper-supervisor-refresher-training",
@@ -51368,7 +52058,47 @@
     }
    ],
    "seo_title": "OSHA Aerial Lift & Scissor Lift Certification Training\n– OSHASCORM.ORG",
-   "seo_description": "OSHA Aerial Lift & Scissor Lift Certification Training: 2 hrs online course for construction. Meets 29 CFR 1926.453. Instant certificate, group pricing for teams."
+   "seo_description": "OSHA Aerial Lift & Scissor Lift Certification Training: 2 hrs online course for construction. Meets 29 CFR 1926.453. Instant certificate, group pricing for teams.",
+   "lms_id": 249,
+   "lms_name": "OSHA Aerial - Scissor and Boom Lift Safety Training",
+   "lms_sku": "ASLT",
+   "lms_url": "https://hazwoper-osha.com/online-courses/aerialscissor-lift-training",
+   "lms_price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-agricultural-field-sanitation-training",
@@ -53805,7 +54535,47 @@
     }
    ],
    "seo_title": "OSHA Back Safety & Safe Lifting Training\n– OSHASCORM.ORG",
-   "seo_description": "OSHA Back Safety & Safe Lifting Training: 1 hr online course for manufacturing. Meets OSHA General Duty Clause. Instant certificate, group pricing for teams."
+   "seo_description": "OSHA Back Safety & Safe Lifting Training: 1 hr online course for manufacturing. Meets OSHA General Duty Clause. Instant certificate, group pricing for teams.",
+   "lms_id": 296,
+   "lms_name": "Back Safety and Injury Prevention Training",
+   "lms_sku": "BSIPT",
+   "lms_url": "https://hazwoper-osha.com/online-courses/back-safety-and-injury-prevention-training",
+   "lms_price": {
+    "base": 29.99,
+    "bulk": [
+     [
+      1,
+      1,
+      29.99
+     ],
+     [
+      2,
+      10,
+      29.69
+     ],
+     [
+      11,
+      20,
+      29.39
+     ],
+     [
+      21,
+      50,
+      29.09
+     ],
+     [
+      51,
+      100,
+      28.49
+     ],
+     [
+      101,
+      250,
+      27.89
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-benzene-awareness-training",
@@ -54546,7 +55316,47 @@
     }
    ],
    "seo_title": "OSHA Confined Space Competent Person Training\n– OSHASCORM.ORG",
-   "seo_description": "Competent Person online training (4 hrs). Meets 29 CFR 1926.1204 (Construction). Instant certificate; B2B seat pricing available."
+   "seo_description": "Competent Person online training (4 hrs). Meets 29 CFR 1926.1204 (Construction). Instant certificate; B2B seat pricing available.",
+   "lms_id": 399,
+   "lms_name": "OSHA Competent Person for Confined Spaces Training",
+   "lms_sku": "OSHA-CPCST",
+   "lms_url": "https://hazwoper-osha.com/online-courses/osha-competent-person-for-confined-spaces-training",
+   "lms_price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-confined-space-supervisor-training",
@@ -54688,7 +55498,47 @@
     }
    ],
    "seo_title": "OSHA Confined Space Training\n– OSHASCORM.ORG",
-   "seo_description": "OSHA Confined Space Training: 1 hr online course for general industry. Meets 29 CFR 1910.146. Instant certificate, group pricing for teams."
+   "seo_description": "OSHA Confined Space Training: 1 hr online course for general industry. Meets 29 CFR 1910.146. Instant certificate, group pricing for teams.",
+   "lms_id": 100,
+   "lms_name": "OSHA Confined Space Awareness Training",
+   "lms_sku": "CSAT",
+   "lms_url": "https://hazwoper-osha.com/online-courses/confined-space-awareness-training-for-construction-industry",
+   "lms_price": {
+    "base": 49.99,
+    "bulk": [
+     [
+      1,
+      1,
+      49.99
+     ],
+     [
+      2,
+      10,
+      49.49
+     ],
+     [
+      11,
+      20,
+      48.99
+     ],
+     [
+      21,
+      50,
+      48.49
+     ],
+     [
+      51,
+      100,
+      47.49
+     ],
+     [
+      101,
+      250,
+      46.49
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-crane-and-derrick-safety-training-for-construction",
@@ -55076,7 +55926,47 @@
     }
    ],
    "seo_title": "OSHA Excavation Competent Person Training\n– OSHASCORM.ORG",
-   "seo_description": "Competent Person online training (4 hrs). Meets 29 CFR 1926 Subpart P. Instant certificate; B2B seat pricing available."
+   "seo_description": "Competent Person online training (4 hrs). Meets 29 CFR 1926 Subpart P. Instant certificate; B2B seat pricing available.",
+   "lms_id": 411,
+   "lms_name": "OSHA Competent Person for Excavation, Trenching, and Shoring Training",
+   "lms_sku": "OSHA-CP-ETS-TRN",
+   "lms_url": "https://hazwoper-osha.com/online-courses/competent-person-for-excavation-trenching-and-shoring",
+   "lms_price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-excavation-trenching-safety-training",
@@ -55329,7 +56219,47 @@
     }
    ],
    "seo_title": "OSHA Fall Protection Competent Person Training\n– OSHASCORM.ORG",
-   "seo_description": "Competent Person online training (4 hrs). Meets 29 CFR 1926.503(a). Instant certificate; B2B seat pricing available."
+   "seo_description": "Competent Person online training (4 hrs). Meets 29 CFR 1926.503(a). Instant certificate; B2B seat pricing available.",
+   "lms_id": 353,
+   "lms_name": "OSHA Competent Person for Fall Protection Training",
+   "lms_sku": "CPFallProtection",
+   "lms_url": "https://hazwoper-osha.com/online-courses/osha-competent-person-for-fall-protection-training-new",
+   "lms_price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-fall-protection-training",
@@ -55471,7 +56401,57 @@
     }
    ],
    "seo_title": "OSHA Fire Safety & Fire Extinguisher Training\n– OSHASCORM.ORG",
-   "seo_description": "OSHA Fire Safety & Fire Extinguisher Training: 1 hr online course for workplace safety. Meets 29 CFR 1910.39. Instant certificate, group pricing for teams."
+   "seo_description": "OSHA Fire Safety & Fire Extinguisher Training: 1 hr online course for workplace safety. Meets 29 CFR 1910.39. Instant certificate, group pricing for teams.",
+   "lms_id": 222,
+   "lms_name": "OSHA Fire Safety Training for Workplace Safety",
+   "lms_sku": "FIRE SAFETY",
+   "lms_url": "https://hazwoper-osha.com/online-courses/fire-safety-training",
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-fire-safety-for-workplace-safety-for-healthcare-facilities",
@@ -55915,7 +56895,47 @@
     }
    ],
    "seo_title": "OSHA Forklift Certification Training\n– OSHASCORM.ORG",
-   "seo_description": "OSHA Forklift Certification Training: 2 hrs online course for warehouse. Meets 29 CFR 1910.178. Instant certificate, group pricing for teams."
+   "seo_description": "OSHA Forklift Certification Training: 2 hrs online course for warehouse. Meets 29 CFR 1910.178. Instant certificate, group pricing for teams.",
+   "lms_id": 248,
+   "lms_name": "OSHA Forklift Safety Training",
+   "lms_sku": "FST",
+   "lms_url": "https://hazwoper-osha.com/online-courses/forklift-safety-training",
+   "lms_price": {
+    "base": 59.99,
+    "bulk": [
+     [
+      1,
+      1,
+      59.99
+     ],
+     [
+      2,
+      10,
+      59.39
+     ],
+     [
+      11,
+      20,
+      58.79
+     ],
+     [
+      21,
+      50,
+      58.19
+     ],
+     [
+      51,
+      100,
+      56.99
+     ],
+     [
+      101,
+      250,
+      55.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-full-body-harness-training",
@@ -56067,7 +57087,57 @@
     }
    ],
    "seo_title": "OSHA GFCI & Ground-Fault Protection Training\n– OSHASCORM.ORG",
-   "seo_description": "Ground Fault Protection/GFCI online training (1 hr). Meets 29 CFR 1926.404. Instant certificate; B2B seat pricing available."
+   "seo_description": "Ground Fault Protection/GFCI online training (1 hr). Meets 29 CFR 1926.404. Instant certificate; B2B seat pricing available.",
+   "lms_id": 528,
+   "lms_name": "OSHA Ground Fault Protection/GFCI Safety Training (NFPA 70E 2024)",
+   "lms_sku": "OGFP-STN",
+   "lms_url": "https://hazwoper-osha.com/online-courses/osha-ground-fault-protection-gfci-safety-training-nfpa-70e-2024",
+   "lms_price": {
+    "base": 59.99,
+    "bulk": [
+     [
+      1,
+      1,
+      59.99
+     ],
+     [
+      2,
+      10,
+      59.39
+     ],
+     [
+      11,
+      20,
+      58.79
+     ],
+     [
+      21,
+      50,
+      58.19
+     ],
+     [
+      51,
+      100,
+      56.99
+     ],
+     [
+      101,
+      250,
+      55.79
+     ],
+     [
+      251,
+      500,
+      55.19
+     ],
+     [
+      501,
+      1000,
+      53.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-hand-power-tool-safety-training",
@@ -58609,7 +59679,47 @@
     }
    ],
    "seo_title": "OSHA Pallet Jack Safety Training (Manual & Electric)\n– OSHASCORM.ORG",
-   "seo_description": "Pallet Jack online training (1 hr). Meets 29 CFR 1910.178 (general PIT requirements). Instant certificate; B2B seat pricing available."
+   "seo_description": "Pallet Jack online training (1 hr). Meets 29 CFR 1910.178 (general PIT requirements). Instant certificate; B2B seat pricing available.",
+   "lms_id": 470,
+   "lms_name": "Pallet Jack (Manual, Electric) Online Training",
+   "lms_sku": "OPJ-ST",
+   "lms_url": "https://hazwoper-osha.com/online-courses/osha-pallet-jack-safety-training",
+   "lms_price": {
+    "base": 69.99,
+    "bulk": [
+     [
+      1,
+      1,
+      69.99
+     ],
+     [
+      2,
+      10,
+      69.29
+     ],
+     [
+      11,
+      20,
+      68.59
+     ],
+     [
+      21,
+      50,
+      67.89
+     ],
+     [
+      51,
+      100,
+      66.49
+     ],
+     [
+      101,
+      250,
+      65.09
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-permit-required-confined-space-entry-training",
@@ -59054,7 +60164,57 @@
     }
    ],
    "seo_title": "OSHA Respirable Crystalline Silica Awareness Training\n– OSHASCORM.ORG",
-   "seo_description": "OSHA Respirable Crystalline Silica Awareness Training: 1 hr online course for construction. Meets 29 CFR 1910.1053. Instant certificate, group pricing for teams."
+   "seo_description": "OSHA Respirable Crystalline Silica Awareness Training: 1 hr online course for construction. Meets 29 CFR 1910.1053. Instant certificate, group pricing for teams.",
+   "lms_id": 166,
+   "lms_name": "OSHA Silica Awareness Training",
+   "lms_sku": "SAT",
+   "lms_url": "https://hazwoper-osha.com/online-courses/osha-silica-awareness-online-training",
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ],
+     [
+      251,
+      500,
+      36.79
+     ],
+     [
+      501,
+      1000,
+      35.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-respiratory-protection-training",
@@ -59206,7 +60366,47 @@
     }
    ],
    "seo_title": "OSHA Rigging Competent Person Training\n– OSHASCORM.ORG",
-   "seo_description": "Competent Person online training (4 hrs). Meets 29 CFR 1926.1400. Instant certificate; B2B seat pricing available."
+   "seo_description": "Competent Person online training (4 hrs). Meets 29 CFR 1926.1400. Instant certificate; B2B seat pricing available.",
+   "lms_id": 406,
+   "lms_name": "OSHA Competent Person for Basic Rigging and Inspection Training",
+   "lms_sku": "OSHA-RIG-CP-BRIT-001",
+   "lms_url": "https://hazwoper-osha.com/online-courses/osha-competent-person-for-basic-rigging-and-inspection-training",
+   "lms_price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-scaffold-competent-person-training",
@@ -59257,7 +60457,47 @@
     }
    ],
    "seo_title": "OSHA Scaffold Competent Person Training\n– OSHASCORM.ORG",
-   "seo_description": "Scaffolding Erection and Inspection online training (4 hrs). Meets 29 CFR 1926.451(f). Instant certificate; B2B seat pricing available."
+   "seo_description": "Scaffolding Erection and Inspection online training (4 hrs). Meets 29 CFR 1926.451(f). Instant certificate; B2B seat pricing available.",
+   "lms_id": 244,
+   "lms_name": "OSHA Scaffolding Erection and Inspection Training for Competent Person",
+   "lms_sku": "ED",
+   "lms_url": "https://hazwoper-osha.com/online-courses/osha-scaffolding-erection-and-inspection-training-for-competent-person",
+   "lms_price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-scaffold-qualified-person-training",
@@ -59308,7 +60548,57 @@
     }
    ],
    "seo_title": "OSHA Scaffold Qualified Person Training\n– OSHASCORM.ORG",
-   "seo_description": "Qualified Person online training (4 hrs). Meets 29 CFR 1926.451. Instant certificate; B2B seat pricing available."
+   "seo_description": "Qualified Person online training (4 hrs). Meets 29 CFR 1926.451. Instant certificate; B2B seat pricing available.",
+   "lms_id": 393,
+   "lms_name": "OSHA Qualified Person for Scaffolding Safety Training",
+   "lms_sku": "OSHA-SCAF-QP-TRN",
+   "lms_url": "https://hazwoper-osha.com/online-courses/osha-qualified-person-for-scaffolding-safety-training",
+   "lms_price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ],
+     [
+      251,
+      500,
+      147.19
+     ],
+     [
+      501,
+      1000,
+      143.99
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-scaffold-safety-training",
@@ -59541,7 +60831,47 @@
     }
    ],
    "seo_title": "OSHA Silica Competent Person Training\n– OSHASCORM.ORG",
-   "seo_description": "OSHA Silica Competent Person Training: 4 hrs online course for silica. Meets 29 CFR 1926.1153. Instant certificate, group pricing for teams."
+   "seo_description": "OSHA Silica Competent Person Training: 4 hrs online course for silica. Meets 29 CFR 1926.1153. Instant certificate, group pricing for teams.",
+   "lms_id": 365,
+   "lms_name": "OSHA Competent Person for Silica Training",
+   "lms_sku": "CPST",
+   "lms_url": "https://hazwoper-osha.com/online-courses/osha-competent-person-for-silica-training-new",
+   "lms_price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-slips-trips-falls-prevention-training",
@@ -59895,7 +61225,47 @@
     }
    ],
    "seo_title": "OSHA Suspended Scaffold Competent Person Training\n– OSHASCORM.ORG",
-   "seo_description": "Competent Person online training (4 hrs). Meets 29 CFR 1926.451 Subpart L. Instant certificate; B2B seat pricing available."
+   "seo_description": "Competent Person online training (4 hrs). Meets 29 CFR 1926.451 Subpart L. Instant certificate; B2B seat pricing available.",
+   "lms_id": 422,
+   "lms_name": "OSHA Competent Person for Swing Stage (Suspended) Scaffold Training",
+   "lms_sku": "OSHA-CP-SSST",
+   "lms_url": "https://hazwoper-osha.com/online-courses/osha-competent-person-for-swing-stage-suspended-scaffold-training",
+   "lms_price": {
+    "base": 159.99,
+    "bulk": [
+     [
+      1,
+      1,
+      159.99
+     ],
+     [
+      2,
+      10,
+      158.39
+     ],
+     [
+      11,
+      20,
+      156.79
+     ],
+     [
+      21,
+      50,
+      155.19
+     ],
+     [
+      51,
+      100,
+      151.99
+     ],
+     [
+      101,
+      250,
+      148.79
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-toxic-and-hazardous-substances-safety-training",
@@ -60306,7 +61676,47 @@
     }
    ],
    "seo_title": "OSHA Workplace Ergonomics Training\n– OSHASCORM.ORG",
-   "seo_description": "OSHA Workplace Ergonomics Training: 1 hr online course for office. Meets OSHA General Duty Clause. Instant certificate, group pricing for teams."
+   "seo_description": "OSHA Workplace Ergonomics Training: 1 hr online course for office. Meets OSHA General Duty Clause. Instant certificate, group pricing for teams.",
+   "lms_id": 269,
+   "lms_name": "Ergonomics Safety Training",
+   "lms_sku": "EST",
+   "lms_url": "https://hazwoper-osha.com/online-courses/ergonomics-safety-training",
+   "lms_price": {
+    "base": 39.99,
+    "bulk": [
+     [
+      1,
+      1,
+      39.99
+     ],
+     [
+      2,
+      10,
+      39.59
+     ],
+     [
+      11,
+      20,
+      39.19
+     ],
+     [
+      21,
+      50,
+      38.79
+     ],
+     [
+      51,
+      100,
+      37.99
+     ],
+     [
+      101,
+      250,
+      37.19
+     ]
+    ],
+    "checked": "2026-12-05"
+   }
   },
   {
    "handle": "osha-workplace-violence-prevention-for-healthcare-behavioral-health",

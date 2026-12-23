@@ -655,7 +655,6 @@ button,input,select,textarea{font:inherit;letter-spacing:inherit;color:inherit}
 .co-info{display:grid;gap:4px;min-width:0}
 .co-info strong{color:var(--ink);font-size:14.5px;line-height:1.35}
 .co-badge{justify-self:start;padding:2px 9px;border-radius:999px;background:var(--sky);color:var(--blue-dark);font-size:11.5px;font-weight:700;letter-spacing:.3px}
-.co-badge--once{background:#FFF1D6;color:#7A4D00}
 .co-meta{color:var(--muted);font-size:13px}
 .co-price{display:grid;justify-items:end;font-weight:700;color:var(--ink);white-space:nowrap}
 .co-price s{font-weight:400;font-size:12.5px;color:var(--muted)}
@@ -830,12 +829,31 @@ button,input,select,textarea{font:inherit;letter-spacing:inherit;color:inherit}
 .bundle-steps li>span{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;font-family:Poppins,system-ui,sans-serif;font-size:14px;font-weight:700}
 .bundle-steps h3{font-size:16px;margin:3px 0 2px}
 .bundle-steps p{margin:0;font-size:15px;line-height:1.5;color:var(--text)}
-.bundle-series{margin-top:28px}
-.bundle-series h2{font-size:20px;margin:0 0 12px}
-.bundle-series ul{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:8px}
-.bundle-series li a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);font-weight:600;color:var(--ink);text-decoration:none}
-.bundle-series li a:hover{border-color:var(--accent);color:var(--blue)}
-.bundle-series .small{margin:0;color:var(--muted)}
+.bundle-note{margin:18px 0 0;color:var(--muted)}
+.bundle-jump{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.bundle-jump a{display:inline-block;padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);font-weight:600;font-size:15px;text-decoration:none}
+.bundle-jump a:hover{border-color:var(--accent);color:var(--blue)}
+.bundle-group{padding-top:40px;scroll-margin-top:90px}
+.bundle-group h2{font-size:24px;margin:0 0 18px}
+.bundle-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:start}
+.bundle-card{display:flex;flex-direction:column;gap:10px;padding:22px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);scroll-margin-top:90px}
+.bundle-card h3{font-size:18px;line-height:1.3;margin:0}
+.bundle-card p{margin:0;font-size:15px;line-height:1.5}
+.bundle-card .bundle-for{font-size:14px;color:var(--muted)}
+.bundle-card details{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.bundle-card summary{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;cursor:pointer;font-weight:700;font-size:15px;color:var(--ink);list-style:none}
+.bundle-card summary::-webkit-details-marker{display:none}
+.bundle-card details[open] summary svg{transform:rotate(180deg)}
+.bundle-card details ul{margin:0;padding:0 0 14px 18px;display:grid;gap:7px;font-size:14.5px;line-height:1.4}
+.bundle-layout{scroll-margin-top:90px}
+/* courses in the catalogue whose SCORM package is not ready */
+.soon-tag{display:inline-block;padding:2px 9px;border-radius:999px;background:#FFE7B8;color:#6B4500;font-size:12px;font-weight:700;line-height:1.5;white-space:nowrap}
+.soon-box{margin:18px 0;padding:22px;background:var(--sky);border:1px solid #B9DDF0;border-radius:var(--radius)}
+.soon-box p{margin:12px 0 16px;color:var(--ink)}
+.soon-box .small{margin:14px 0 0}
+.once-quote{min-height:52px;font-size:15.5px}
+@media (max-width:989px){.bundle-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:749px){.bundle-grid{grid-template-columns:1fr}}
 @media (max-width:989px){.contact-layout{grid-template-columns:1fr;gap:32px}.contact-form-card{order:-1}}
 @media (max-width:749px){.contact-hero h1{font-size:30px}.contact-hero .lead{font-size:16.5px}.contact-form-card{padding:20px 16px 8px}.contact-layout{padding-top:28px}}
 .contact-steps{list-style:none;display:flex;gap:10px 24px;flex-wrap:wrap;margin:0 0 8px;padding:0 0 16px;border-bottom:1px solid var(--line);font-family:Poppins,system-ui,sans-serif;font-size:15px;font-weight:500;color:var(--ink)}

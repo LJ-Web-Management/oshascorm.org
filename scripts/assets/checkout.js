@@ -51,11 +51,11 @@ document.addEventListener('DOMContentLoaded', function () {
   var order = null;
   var payMethod = function () { var r = form.querySelector('input[name=payMethod]:checked'); return r ? r.value : 'card'; };
   var PO_RE = /^[a-zA-Z0-9\s]{5,}$/; // hazwoper-osha.com checkout's PO number rule
-  var planLabel = function (r) { return r.plan === 'once' ? 'One-time purchase, SCORM package, unlimited use' : 'Subscription, SCORM package, 12 months with updates'; };
+  var PLAN_LABEL = 'Subscription, SCORM package, 12 months with updates';
   var summarize = function () {
     var rows = Cart.detailed();
     var total = 0, regular = 0;
-    rows.forEach(function (r) { total += r.tier.total; regular += r.plan === 'once' ? r.tier.total : r.tier.regular; });
+    rows.forEach(function (r) { total += r.tier.total; regular += r.tier.regular; });
     total = Math.round(total * 100) / 100;
     regular = Math.round(regular * 100) / 100;
     return { rows: rows, total: total, regular: regular, allMapped: rows.length > 0 && rows.every(function (r) { return r.item.m > 0; }) };
@@ -70,11 +70,11 @@ document.addEventListener('DOMContentLoaded', function () {
     } else {
       box.innerHTML = order.rows.map(function (r) {
         return '<div class="co-line">' +
-          '<span class="co-thumb"><img src="' + B + (r.item.i || '/images/placeholder.svg') + '" alt="" width="72" height="48" loading="lazy">' + (r.plan === 'once' ? '' : '<span class="co-qty" aria-hidden="true">' + r.tier.seats + '</span>') + '</span>' +
+          '<span class="co-thumb"><img src="' + B + (r.item.i || '/images/placeholder.svg') + '" alt="" width="72" height="48" loading="lazy">' + '<span class="co-qty" aria-hidden="true">' + r.tier.seats + '</span>' + '</span>' +
           '<div class="co-info"><strong>' + esc(r.item.t) + '</strong>' +
-          '<span class="co-badge' + (r.plan === 'once' ? ' co-badge--once' : '') + '">' + (r.plan === 'once' ? 'One-time purchase' : 'Subscription · 12 months') + '</span>' +
-          '<span class="co-meta">SCORM package · ' + (r.plan === 'once' ? 'unlimited use, no seat limit' : r.tier.seats + ' seats × ' + money(r.tier.perSeat) + ' / seat / year') + '</span></div>' +
-          '<span class="co-price">' + (r.plan !== 'once' && r.tier.regular > r.tier.total ? '<s>' + money(r.tier.regular) + '</s>' : '') + money(r.tier.total) + '</span></div>';
+          '<span class="co-badge">Subscription · 12 months</span>' +
+          '<span class="co-meta">SCORM package · ' + r.tier.seats + ' seats × ' + money(r.tier.perSeat) + ' / seat / year' + '</span></div>' +
+          '<span class="co-price">' + (r.tier.regular > r.tier.total ? '<s>' + money(r.tier.regular) + '</s>' : '') + money(r.tier.total) + '</span></div>';
       }).join('');
     }
     document.querySelector('[data-co-regular]').textContent = money(order.regular);
@@ -149,8 +149,8 @@ document.addEventListener('DOMContentLoaded', function () {
   var orderText = function (b, extra) {
     var lines = ['SCORM package order from oshascorm.org', ''];
     order.rows.forEach(function (r, i) {
-      lines.push((i + 1) + '. ' + r.item.t + ' [' + planLabel(r) + ']');
-      lines.push('   ' + (r.plan === 'once' ? 'Unlimited use (no seat limit) = ' : r.tier.seats + ' seats x ' + money(r.tier.perSeat) + ' = ') + money(r.tier.total) +
+      lines.push((i + 1) + '. ' + r.item.t + ' [' + PLAN_LABEL + ']');
+      lines.push('   ' + r.tier.seats + ' seats x ' + money(r.tier.perSeat) + ' = ' + money(r.tier.total) +
         (r.item.m ? ' | LMS course id ' + r.item.m : '') + (r.item.s ? ' | SKU ' + r.item.s : ''));
       lines.push('   https://oshascorm.org' + r.item.u);
     });
@@ -166,7 +166,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
   // ---------------------------------------------------------------- request mode
   var sendRequest = function (b, extra) {
-    var subject = 'SCORM order: ' + (order.rows.length === 1 ? order.rows[0].item.t + (order.rows[0].plan === 'once' ? ' (one-time, unlimited use)' : ' (' + order.rows[0].tier.seats + ' seats)') : order.rows.length + ' courses') + ' – ' + b.company;
+    var subject = 'SCORM order: ' + (order.rows.length === 1 ? order.rows[0].item.t + ' (' + order.rows[0].tier.seats + ' seats)' : order.rows.length + ' courses') + ' – ' + b.company;
     var body = orderText(b, extra);
     var href = 'mailto:' + cfg.orderEmail + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
     showDone(
@@ -203,13 +203,11 @@ document.addEventListener('DOMContentLoaded', function () {
   };
 
   // The order's notes: a SCORM delivery line, then one line per course with its purchase type, so the
-  // team sees that every course (one-time or subscription) is a SCORM package, whatever fields the API keeps.
+  // team sees that every course is a SCORM package, whatever fields the API keeps.
   var scormNote = function (b) {
     return ['SCORM PACKAGE ORDER (' + b.scormVersion + '): deliver every course below as a SCORM package (ZIP) for the buyer\'s LMS' +
       (b.lms ? ' (' + b.lms + ')' : '') + ', not as online course seats.'].concat(order.rows.map(function (r) {
-      return r.plan === 'once'
-        ? 'ONE-TIME PURCHASE, SCORM package (unlimited use, no seat limit; priced as ' + r.tier.seats + ' seats): ' + r.item.t
-        : 'SUBSCRIPTION, SCORM package (12 months, updates included): ' + r.item.t + ' x' + r.tier.seats;
+      return 'SUBSCRIPTION, SCORM package (12 months, updates included): ' + r.item.t + ' x' + r.tier.seats;
     })).join('\n');
   };
 
@@ -270,9 +268,9 @@ document.addEventListener('DOMContentLoaded', function () {
           sku: r.item.s,
           delivery_format: 'scorm',
           scorm_version: b.scormVersion,
-          purchase_type: r.plan === 'once' ? 'one_time' : 'subscription',
-          license_term: r.plan === 'once' ? 'perpetual' : '12_months',
-          seat_limit: r.plan === 'once' ? 'unlimited' : r.tier.seats,
+          purchase_type: 'subscription',
+          license_term: '12_months',
+          seat_limit: r.tier.seats,
           // No learners: a SCORM package is loaded into the buyer's own LMS, so nobody is enrolled in the
           // online course (hazwoper-osha.com's checkout also sends [] when the buyer takes no seat).
           users: []

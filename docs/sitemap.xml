@@ -120,6 +120,7 @@
   <url><loc>https://oshascorm.org/pages/courses/ammonia-refrigeration-basics-and-safety-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/anhydrous-ammonia-handling-in-agriculture-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/architectural-drawing-interpretation</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/articulating-knuckle-boom-crane-operator-certification-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/as-built-drawing-documentation</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/authorized-gas-tester-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/autoclave-and-sterilizer-safety-training</loc></url>
@@ -134,6 +135,7 @@
   <url><loc>https://oshascorm.org/pages/courses/batteries-and-dc-circuits</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/battery-energy-storage-system-bess-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/bearings-and-lubrication-fundamentals</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/behavioral-health-de-escalation-and-workplace-violence-prevention-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/belts-pulleys-and-chain-drives</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/biological-safety-cabinet-and-fume-hood-use-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/blasting-and-explosives-safety-in-mining-training</loc></url>
@@ -146,15 +148,18 @@
   <url><loc>https://oshascorm.org/pages/courses/building-maintenance-fundamentals</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/business-continuity-and-disaster-recovery-planning-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/cal-osha-24-hour-hazwoper-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/cal-osha-24-hour-hazwoper-tsdf-rcra-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/cal-osha-40-hour-hazwoper-training-2026</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/cal-osha-8-hour-asbestos-abatement-and-inspection-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/cal-osha-8-hour-hazwoper-refresher-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/cal-osha-8-hour-hazwoper-tsdf-rcra-refresher-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/cal-osha-active-shooter-workplace-violence-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/cal-osha-chemical-handling-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/cal-osha-cleanroom-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/cal-osha-compressed-gas-cylinder-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/cal-osha-data-privacy-cybersecurity-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/cal-osha-fire-safety-emergency-evacuation-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/cal-osha-forklift-certification-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/cal-osha-general-industry-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/cal-osha-hazard-communication-hazcom-ghs-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/cal-osha-heat-illness-prevention-training-for-construction</loc></url>
@@ -162,6 +167,7 @@
   <url><loc>https://oshascorm.org/pages/courses/cal-osha-incident-investigation-train-the-trainer-mastery</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/cal-osha-incident-investigation-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/cal-osha-incident-reporting-procedures-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/cal-osha-indoor-heat-illness-prevention-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/cal-osha-industrial-ergonomics-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/cal-osha-injury-and-illness-prevention-program-iipp-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/cal-osha-lockout-tagout-loto-training</loc></url>
@@ -179,6 +185,8 @@
   <url><loc>https://oshascorm.org/pages/courses/cal-osha-workplace-harassment-prevention-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/cal-osha-workplace-violence-prevention-plan-training-sb-553</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/calibration-fundamentals</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/california-sexual-harassment-prevention-training-sb-1343-employees</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/california-sexual-harassment-prevention-training-sb-1343-supervisors</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/capacity-planning-forecasting</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/cargo-securement-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/central-plant-operations-fundamentals</loc></url>
@@ -215,6 +223,7 @@
   <url><loc>https://oshascorm.org/pages/courses/cooling-systems-design-optimization</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/cooling-tower-operations-and-maintenance</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/correctional-facility-fire-and-life-safety-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/cosmetic-gmp-basic-training-course</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/current-good-manufacturing-practices-for-food-facilities-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/curtain-wall-and-building-envelope-installation-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/damaged-defective-and-recalled-lithium-battery-shipping-training</loc></url>
@@ -229,6 +238,7 @@
   <url><loc>https://oshascorm.org/pages/courses/data-center-raised-floor-and-confined-space-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/data-center-ups-and-battery-system-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/dcim-platform-fundamentals</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/defensive-driving-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/demolition-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/design-and-operation-of-ammonia-evaporators-condensers-and-controls-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/digger-derrick-operator-certification-training</loc></url>
@@ -249,6 +259,7 @@
   <url><loc>https://oshascorm.org/pages/courses/dot-hazmat-function-specific-training-class-5-oxidizers-organic-peroxides</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/dot-hazmat-function-specific-training-class-6-toxic-infectious-substances</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/dot-hazmat-function-specific-training-class-7-radioactive-materials</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/dot-hazmat-function-specific-training-class-8-corrosive-materials</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/dot-hazmat-function-specific-training-class-9-miscellaneous-dangerous-goods</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/dot-hazmat-function-specific-training-labeling</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/dot-hazmat-function-specific-training-markings</loc></url>
@@ -257,6 +268,7 @@
   <url><loc>https://oshascorm.org/pages/courses/dot-hazmat-function-specific-training-security-awareness</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/dot-hazmat-function-specific-training-shipping-papers</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/dot-hazmat-function-specific-training-the-hazmat-table</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/dot-hazmat-general-awareness-training-49-cfr-172-704</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/dot-hazmat-ground-shipper-certification-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/dot-hazmat-in-depth-security-plan-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/dot-hazmat-transportation-10-hour-advanced-general-awareness-training</loc></url>
@@ -267,10 +279,19 @@
   <url><loc>https://oshascorm.org/pages/courses/dot-physical-qualification-and-medical-certification-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/dot-pre-trip-and-post-trip-vehicle-inspection-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/dot-propane-cylinder-requalification-and-visual-inspection-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/dot-reasonable-suspicion-training-for-supervisors-drug-alcohol</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/drug-and-alcohol-abuse-prevention-training-for-construction-workers</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/dry-ice-shipping-by-air-and-ground-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/ductwork-testing-and-air-balancing</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/dust-disturbance-and-mitigation-awareness-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/eldt-class-a-cdl-theory-training-fmcsa</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/eldt-class-b-cdl-theory-training-fmcsa</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/eldt-class-b-to-class-a-upgrade-training-fmcsa</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/eldt-hazmat-h-endorsement-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/eldt-hazmat-tanker-x-endorsement-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/eldt-passenger-p-endorsement-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/eldt-school-bus-s-endorsement-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/eldt-tanker-n-endorsement-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/electric-power-generation-transmission-and-distribution-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/electric-power-transmission-and-distribution-line-construction-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/electrical-safety-best-practices</loc></url>
@@ -286,6 +307,7 @@
   <url><loc>https://oshascorm.org/pages/courses/em-385-1-1-8-hour-refresher-training-for-workers</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/em-385-1-1-train-the-trainer-certification</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/emergency-action-plan-micro-module-accounting-for-personnel-after-evacuation</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/emergency-action-plan-micro-module-evacuation-routes-assembly-points</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/emergency-action-plan-micro-module-shelter-in-place-procedures</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/emergency-operations-center-management-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/emergency-standby-power-systems-fundamentals</loc></url>
@@ -294,6 +316,10 @@
   <url><loc>https://oshascorm.org/pages/courses/epa-clean-air-act-general-duty-chemical-accident-prevention-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/epa-hazardous-waste-manifest-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/epa-lead-renovation-repair-and-painting-rrp-certification-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/epa-lead-rrp-certified-renovator-initial-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/epa-lead-rrp-dust-sampling-technician-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/epa-lead-rrp-renovator-refresher-online-no-hands-on</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/epa-lead-rrp-renovator-refresher-with-hands-on</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/epa-npdes-stormwater-pollution-prevention-plan-swppp-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/epa-pesticide-worker-protection-standard-wps-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/epa-rcra-dot-combined-hazardous-materials-compliance-training</loc></url>
@@ -315,7 +341,11 @@
   <url><loc>https://oshascorm.org/pages/courses/facility-management-fundamentals</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/fall-prevention-training-for-senior-care-facilities</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/fall-protection-train-the-trainer-certification</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/fema-ics-100-introduction-to-incident-command-system</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/fema-ics-200-basic-incident-command-system</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/fema-ics-300-intermediate-ics-refresher</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/fiber-optics-network-cabling</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/fire-prevention-and-protection-for-construction-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/first-aid-cpr-and-aed-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/fleet-safety-management-and-mvr-monitoring-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/flow-measurement-fundamentals</loc></url>
@@ -324,6 +354,13 @@
   <url><loc>https://oshascorm.org/pages/courses/food-defense-and-intentional-adulteration-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/food-safety-fundamentals-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/food-safety-manager-exam-preparation-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/forklift-operator-safety-class-i-electric-motor-rider-trucks</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/forklift-operator-safety-class-ii-electric-motor-narrow-aisle-trucks</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/forklift-operator-safety-class-iii-electric-motor-hand-rider-trucks</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/forklift-operator-safety-class-iv-internal-combustion-cushion-tire</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/forklift-operator-safety-class-v-internal-combustion-pneumatic-tire</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/forklift-operator-safety-class-vi-electric-and-ic-engine-tractors</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/forklift-operator-safety-class-vii-rough-terrain-forklifts</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/foundry-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/fsma-preventive-controls-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/functional-and-full-scale-exercise-development-training</loc></url>
@@ -345,16 +382,22 @@
   <url><loc>https://oshascorm.org/pages/courses/haccp-hazard-analysis-critical-control-point-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/hand-signal-and-equipment-spotter-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/hazard-communication-hazcom-with-the-globally-harmonized-system-ghs-for-automotive-repair</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/hazard-communication-hazcom-with-the-globally-harmonized-system-ghs-for-warehousing-logistics</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/hazardous-drug-handling-training-usp-800</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/hazardous-liquid-pipeline-operator-qualification-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/hazardous-materials-management-for-military-installations-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/hazardous-waste-contingency-plan-and-emergency-coordinator-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/hazardous-waste-generator-improvements-rule-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/hazardous-waste-land-disposal-restrictions-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/hazardous-waste-satellite-accumulation-area-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/hazcom-micro-module-chemical-inventory-management</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/hazcom-micro-module-ghs-label-elements-pictograms</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/hazcom-micro-module-reading-safety-data-sheets-sds</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/hazwoper-train-the-trainer-certification</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/heat-pump-systems</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/heavy-equipment-operator-certification-backhoe-loaders</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/heavy-equipment-operator-certification-bulldozers-graders</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/heavy-equipment-operator-certification-excavators</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/helicopter-underwater-egress-training-huet-awareness</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/high-pressure-boiler-operations</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/highwall-and-pit-safety-training-surface-mining</loc></url>
@@ -373,6 +416,7 @@
   <url><loc>https://oshascorm.org/pages/courses/incident-response-troubleshooting</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/indoor-air-quality-and-mold-response-for-facility-managers-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/indoor-air-quality-fundamentals</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/industrial-hygiene-fundamentals-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/industrial-radiography-ndt-radiation-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/industrial-robot-lockout-tagout-and-cell-entry-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/industrial-robot-safety-awareness-training</loc></url>
@@ -381,6 +425,7 @@
   <url><loc>https://oshascorm.org/pages/courses/infrastructure-commissioning-startup</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/injection-molding-machine-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/instrumentation-fundamentals</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/intermediate-incident-command-system-ics-300-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/knife-and-cutting-tool-safety-in-food-processing-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/laboratory-chemical-hygiene-plan-training-lab-standard</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/laboratory-chemical-waste-management-training</loc></url>
@@ -427,6 +472,7 @@
   <url><loc>https://oshascorm.org/pages/courses/msha-part-46-8-hour-refresher-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/msha-part-46-new-miner-general-safety-and-health-training-part-2</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/msha-part-46-new-miner-site-entry-training-part-1</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/msha-part-48-8-hour-annual-refresher-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/msha-part-48-new-miner-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/msha-part-48-subpart-a-underground-new-miner-training-coal-metal-nonmetal</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/msha-part-48-subpart-b-surface-miner-training-coal-surface-m-nm</loc></url>
@@ -443,6 +489,7 @@
   <url><loc>https://oshascorm.org/pages/courses/nec-code-update-training-current-code-cycle</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/needlestick-safety-and-sharps-injury-prevention-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/new-hire-safety-compliance-onboarding-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/nfpa-70e-arc-flash-safety-training-2024-edition</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/nfpa-70e-qualified-electrical-worker-certification-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/non-destructive-testing-ndt-safety-in-aerospace-manufacturing</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/non-ionizing-radiation-laser-safety-training</loc></url>
@@ -454,11 +501,24 @@
   <url><loc>https://oshascorm.org/pages/courses/oil-gas-lease-operator-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/oilfield-journey-management-and-driving-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/oilfield-pipe-scale-and-equipment-decontamination-safety-training-norm-contaminated-equipment</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/orientation-video-bloodborne-pathogens</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/orientation-video-emergency-action-plan</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/orientation-video-ergonomics</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/orientation-video-fire-extinguishers-and-pass</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/orientation-video-forklift-safety</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/orientation-video-hazard-communication</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/orientation-video-hearing-protection</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/orientation-video-personal-protective-equipment-ppe</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/orientation-video-safety-in-confined-spaces</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/orientation-video-slips-trips-and-falls</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-10-hour-construction-industry-outreach-training-with-dol-card</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-10-hour-general-industry-outreach-training-with-dol-card</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-10-hour-outreach-trainer-course-osha-500</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-1910-269-qualified-utility-worker-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-24-hour-hazwoper-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-24-hour-hazwoper-training-for-tsdf-operations</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-30-hour-construction-industry-outreach-training-with-dol-card</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-30-hour-general-industry-outreach-training-with-dol-card</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-30-hour-outreach-trainer-course-osha-502-update</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-300-recordkeeping-and-reporting-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-4-hour-hazwoper-first-responder-awareness-level-training</loc></url>
@@ -467,8 +527,10 @@
   <url><loc>https://oshascorm.org/pages/courses/osha-8-hour-hazwoper-incident-commander-training-1910-120-q</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-8-hour-hazwoper-refresher-for-tsdf-operations</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-8-hour-hazwoper-refresher-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-8-hour-hazwoper-refresher-with-ammonia-safety</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-8-hour-hazwoper-supervisor-refresher-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-8-hour-hazwoper-supervisor-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-aerial-lift-scissor-lift-certification-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-agricultural-field-sanitation-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-air-monitoring-and-gas-detection-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-amputation-prevention-in-poultry-meat-processing-training</loc></url>
@@ -479,6 +541,8 @@
   <url><loc>https://oshascorm.org/pages/courses/osha-ansi-acrylonitrile-exposure-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-ansi-arsenic-inorganic-exposure-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-ansi-beryllium-exposure-awareness-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-ansi-carbon-monoxide-exposure-awareness-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-ansi-chlorine-exposure-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-ansi-coke-oven-emissions-exposure-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-ansi-cotton-dust-exposure-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-ansi-diacetyl-flavorings-related-lung-disease-exposure-awareness-training</loc></url>
@@ -486,17 +550,24 @@
   <url><loc>https://oshascorm.org/pages/courses/osha-ansi-ethylene-oxide-exposure-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-ansi-formaldehyde-exposure-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-ansi-hydrogen-cyanide-exposure-awareness-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-ansi-hydrogen-sulfide-h2s-certification-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-ansi-isocyanates-mdi-tdi-exposure-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-ansi-lockout-tagout-loto-certificate-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-ansi-manganese-and-manganese-compounds-exposure-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-ansi-methylene-chloride-exposure-awareness-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-ansi-naphthalene-exposure-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-ansi-nitrogen-dioxide-nitrous-fumes-exposure-awareness-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-ansi-ozone-exposure-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-ansi-perchloroethylene-perc-exposure-awareness-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-ansi-phosgene-exposure-awareness-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-ansi-respirable-crystalline-silica-general-industry-exposure-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-ansi-styrene-exposure-awareness-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-ansi-sulfur-dioxide-exposure-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-ansi-toluene-exposure-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-ansi-trichloroethylene-tce-exposure-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-ansi-vinyl-chloride-exposure-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-asbestos-awareness-training-class-iv</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-back-safety-safe-lifting-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-benzene-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-bloodborne-pathogens-certification-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-cadmium-awareness-training</loc></url>
@@ -505,22 +576,32 @@
   <url><loc>https://oshascorm.org/pages/courses/osha-competent-person-for-concrete-and-masonry-construction-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-compressed-gas-cylinder-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-concrete-and-masonry-awareness-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-confined-space-competent-person-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-confined-space-supervisor-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-confined-space-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-crane-and-derrick-safety-training-for-construction</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-electrical-safety-related-work-practices-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-electrical-safety-training-nfpa-70e-2024</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-emergency-action-plan-eap-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-epa-16-hour-asbestos-operations-and-maintenance-o-m-class-iii-worker-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-excavation-competent-person-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-excavation-trenching-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-eye-and-face-protection-for-construction-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-fall-protection-competent-person-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-fall-protection-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-fire-safety-fire-extinguisher-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-fire-safety-for-workplace-safety-for-healthcare-facilities</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-fire-safety-for-workplace-safety-for-manufacturing</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-fire-safety-for-workplace-safety-for-warehousing</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-flammable-and-combustible-liquids-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-focus-four-struck-by-hazards-prevention-for-construction-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-forklift-certification-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-full-body-harness-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-gfci-ground-fault-protection-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-hand-power-tool-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-hazard-communication-hazcom-ghs-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-hazwoper-and-rcra-hazardous-waste-management-technician-safety-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-heat-illness-prevention-training-general-industry</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-hexavalent-chromium-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-hexavalent-chromium-safety-and-remediation-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-hot-work-safety-for-construction-training</loc></url>
@@ -534,30 +615,43 @@
   <url><loc>https://oshascorm.org/pages/courses/osha-inspection-preparation-and-response-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-ionizing-radiation-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-job-hazard-analysis-for-construction-supervisors</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-job-hazard-analysis-for-food-beverage-processing</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-job-hazard-analysis-for-healthcare-facilities-management</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-job-hazard-analysis-for-mining</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-job-hazard-analysis-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-ladder-safety-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-lead-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-lockout-tagout-loto-for-manufacturing</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-lockout-tagout-loto-for-pulp-paper</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-lockout-tagout-loto-for-utilities-electrical-gas</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-lockout-tagout-loto-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-machine-guarding-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-motorized-mobile-platforms-safety-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-noise-exposure-and-hearing-conservation-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-overhead-and-gantry-crane-safety-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-pallet-jack-safety-training-manual-electric</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-permit-required-confined-space-entry-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-powered-mobile-equipment-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-ppe-personal-protective-equipment-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-process-safety-management-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-respirable-crystalline-silica-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-respiratory-protection-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-rigging-competent-person-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-scaffold-competent-person-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-scaffold-qualified-person-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-scaffold-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-scba-awareness-and-safe-use-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-silica-competent-person-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-slips-trips-falls-prevention-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-spill-prevention-and-response-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-steel-erection-safety-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-suspended-scaffold-competent-person-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-toxic-and-hazardous-substances-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-warehouse-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-welding-cutting-and-brazing-for-construction-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-whistleblower-and-anti-retaliation-rights-training-section-11-c</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-workplace-ergonomics-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/osha-workplace-violence-prevention-for-healthcare-behavioral-health</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-workplace-violence-prevention-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/osha-workzone-traffic-control-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/overhead-and-underground-line-worker-safety-training</loc></url>
@@ -601,6 +695,7 @@
   <url><loc>https://oshascorm.org/pages/courses/radioactive-materials-handling-emergency-response-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/radiofrequency-rf-safety-and-hazard-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/radon-awareness-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/rail-hazmat-function-specific-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/railroad-track-worker-safety-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/rcra-e-manifest-advanced-compliance-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/rcra-universal-waste-handler-training</loc></url>
@@ -609,6 +704,8 @@
   <url><loc>https://oshascorm.org/pages/courses/refrigeration-cycle-fundamentals</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/reproductive-and-pregnancy-related-workplace-hazard-awareness-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/residential-hvac-systems</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/respiratory-fit-test-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/respiratory-protection-program-administrator-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/responsible-ai-use-for-managers-leadership</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/return-to-work-program-management-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/rf-exposure-awareness-for-tower-antenna-work</loc></url>
@@ -631,13 +728,16 @@
   <url><loc>https://oshascorm.org/pages/courses/sanitary-design-and-cleaning-chemical-safety-for-food-facilities-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/sanitation-controls-and-ssops-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/scada-systems-fundamentals</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/scaffold-safety-awareness-spanish-concientizaci-n-de-seguridad-en-andamios</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/security-compliance-for-data-centers</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/serious-injury-and-fatality-prevention-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/server-room-ergonomics-and-manual-handling-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/severe-weather-preparedness-tornado-hurricane-and-earthquake-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/sexual-harassment-prevention-training-for-employees</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/sexual-harassment-prevention-training-for-managers-supervisors</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/shift-work-and-fatigue-risk-management-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/ship-s-machinery-and-piping-systems-safety-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/shipboard-confined-space-entry-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/shipping-lithium-batteries-excepted-cells-and-batteries</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/shipping-lithium-batteries-fully-regulated-and-excepted-cells-and-batteries-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/shipping-lithium-batteries-fully-regulated-cells-and-batteries</loc></url>
@@ -645,6 +745,7 @@
   <url><loc>https://oshascorm.org/pages/courses/shipyard-employment-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/shipyard-fall-protection-training-scaffolds-ladders-working-surfaces</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/shipyard-fire-prevention-and-protection-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/shipyard-personal-protective-equipment-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/shipyard-rigging-and-materials-handling-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/shipyard-surface-preparation-and-preservation-coatings-blasting-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/signal-person-certification-training</loc></url>
@@ -683,6 +784,7 @@
   <url><loc>https://oshascorm.org/pages/courses/underground-construction-caissons-cofferdams-and-compressed-air-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/underground-metal-nonmetal-mine-safety-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/unexploded-ordnance-uxo-awareness-training</loc></url>
+  <url><loc>https://oshascorm.org/pages/courses/ups-operations-load-testing</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/ups-systems-fundamentals</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/used-oil-management-compliance-training</loc></url>
   <url><loc>https://oshascorm.org/pages/courses/utility-locating-and-ground-disturbance-safety-training-call-811</loc></url>
@@ -808,6 +910,7 @@
   <url><loc>https://oshascorm.org/products/osha-competent-person-for-confined-spaces-training</loc></url>
   <url><loc>https://oshascorm.org/products/osha-competent-person-for-excavation-trenching-and-shoring-training</loc></url>
   <url><loc>https://oshascorm.org/products/osha-competent-person-for-fall-protection-training</loc></url>
+  <url><loc>https://oshascorm.org/products/osha-competent-person-for-fall-protection-training-refresher</loc></url>
   <url><loc>https://oshascorm.org/products/osha-competent-person-for-silica-training</loc></url>
   <url><loc>https://oshascorm.org/products/osha-competent-person-for-swing-stage-suspended-scaffold-training</loc></url>
   <url><loc>https://oshascorm.org/products/osha-compressed-gas-cylinder-safety-training</loc></url>
