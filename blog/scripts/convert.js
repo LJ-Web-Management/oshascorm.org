@@ -598,7 +598,12 @@ async function main() {
       html,
     };
     fs.writeFileSync(postFile(slug), JSON.stringify(post, null, 2) + "\n");
-    fs.renameSync(filePath, path.join(PROCESSED_DIR, filename));
+    // Zips are not archived: they bloat the repo, and git history keeps them.
+    if (path.extname(filename).toLowerCase() === ".zip") {
+      fs.unlinkSync(filePath);
+    } else {
+      fs.renameSync(filePath, path.join(PROCESSED_DIR, filename));
+    }
     console.log("  -> /blog/" + slug);
   }
   console.log("Done. " + files.length + " post(s) converted. Next: python3 scripts/build.py");

@@ -2,3 +2,7 @@
 __pycache__/
 *.pyc
 node_modules/
+
+# Blog source zips are never archived. New ones in blog/uploads/ must stay
+# committable, because that push starts the publishing workflow.
+/blog/uploads/processed/*.zip
