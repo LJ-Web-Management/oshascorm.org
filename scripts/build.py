@@ -76,7 +76,7 @@ TF_BUNDLE = "SdBt9LkC"  # the same bundle form as a popup: "Request this course"
 TF_BUNDLE_LIVE = "01M9XYFN417GXYFG7W2QP057ZW"  # "Bundle Form - New Site": contact details, courses, notes
 CLARITY_ID = "zrqr4lih92"  # Microsoft Clarity project
 TYPEFORM_JS = "https://embed.typeform.com/next/embed.js"
-TF_CONTACT_LIVE = "01M9MGTWGTCH805JS0CP8V3S2A"  # contact page form (Typeform live embed)
+TF_CONTACT = "DUuhwASR"  # contact form shared by all the training sites; its hidden field "site" says which page sent it
 GENERATED = ["assets", "products", "collections", "pages", "policies", "blogs", "blog", "downloads", "cart", "checkout", "search"]
 
 with open(os.path.join(HERE, "catalog.json"), encoding="utf-8") as f:
@@ -1482,11 +1482,11 @@ def build_simple_pages():
   </div>
   <section class="contact-form-card" aria-labelledby="contactFormTitle">
     <h2 id="contactFormTitle">Send us a message</h2>
-    <p>Write your message, then add your contact details so our team can get back to you. <strong>Need a quote?</strong> Say so in your message, along with the courses and number of seats you need.</p>
-    <ol class="contact-steps"><li><span>1</span>Message</li><li><span>2</span>Contact info</li></ol>
-    <div class="contact-tf" data-tf-live="%(tf)s"></div>
+    <p>Add your contact details, then write your message. <strong>Need a quote?</strong> Say so in your message, along with the courses and number of seats you need.</p>
+    <ol class="contact-steps"><li><span>1</span>Contact info</li><li><span>2</span>Message</li></ol>
+    <div class="contact-tf" data-tf-widget="%(tf)s" data-tf-opacity="0" data-tf-iframe-props="title=Contact form" data-tf-disable-scroll data-tf-auto-resize data-tf-medium="snippet" data-tf-hidden="site=https://oshascorm.org/pages/contact"></div>
   </section>
-</div>""" % {"crumbs": breadcrumbs([("Contact us", None)]), "cards": contact_cards, "help": help_items, "tf": TF_CONTACT_LIVE}
+</div>""" % {"crumbs": breadcrumbs([("Contact us", None)]), "cards": contact_cards, "help": help_items, "tf": TF_CONTACT}
     page("/pages/contact", "Contact Us", "Contact OSHASCORM.org about SCORM safety training packages, quotes, white-label licensing and LMS support. Call %s or email %s." % (PHONE, EMAIL),
          body, typeform=True, jsonld=[breadcrumb_ld([("Contact us", None)])])
     for key, pol in CAT["policies"].items():
